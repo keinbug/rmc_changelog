@@ -80098,6 +80098,109 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-11-28T18:23:08+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 77621
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_skate/client.lua",
+        "resources/[selfcode]/rmc_skate/config.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_skate/client.lua",
+          "status": "M",
+          "lines": [
+            "-    S.mounted, S.air, S.trick, S.charge, S.manual, S.push = false, nil, nil, nil, nil, nil",
+            "+    S.mounted, S.air, S.trick, S.charge, S.manual = false, nil, nil, nil, nil",
+            "+-- Hinlegen / Aufheben mit Animation (Buecken zum Boden)",
+            "+local function playOnce(anim)",
+            "+    local ped = PlayerPedId()",
+            "+    RequestAnimDict(anim.dict)",
+            "+    local timeout = GetGameTimer() + 2000",
+            "+    while not HasAnimDictLoaded(anim.dict) and GetGameTimer() < timeout do Wait(0) end",
+            "+    TaskPlayAnim(ped, anim.dict, anim.name, 8.0, -8.0, -1, 48, 0.0, false, false, false)",
+            "+    Wait(Config.HandleAnimTime)",
+            "+    StopAnimTask(ped, anim.dict, anim.name, 1.0)",
+            "+end",
+            "+",
+            "+local function placeBoard()",
+            "+    local ped = PlayerPedId()",
+            "+    if S.busy or IsPedInAnyVehicle(ped, false) or IsEntityDead(ped) then return end",
+            "+    S.busy = true",
+            "+    playOnce(Config.Anims.place)",
+            "+    spawnBoard()",
+            "+    S.busy = false",
+            "+end",
+            "+",
+            "+local function pickupBoard()",
+            "+    if S.busy then return end",
+            "+    S.busy = true",
+            "+    dismount()",
+            "+    local ped = PlayerPedId()",
+            "+    if S.carrier and DoesEntityExist(S.carrier) and not IsPedRagdoll(ped)",
+            "+        and #(GetEntityCoords(ped) - GetEntityCoords(S.carrier)) < 5.0 then",
+            "+        TaskTurnPedToFaceEntity(ped, S.carrier, 400)",
+            "+        Wait(400)",
+            "+        playOnce(Config.Anims.pickup)",
+            "+    end",
+            "+    removeBoard()",
+            "+    S.busy = false",
+            "+end",
+            "+",
+            "-    if S.carrier then removeBoard() else spawnBoard() end",
+            "+    if S.carrier then pickupBoard() else placeBoard() end",
+            "-local function tryPush(veh, now)",
+            "-    if S.push and now < S.push then return end",
+            "-    S.push = now + Config.PushCooldown",
+            "-",
+            "+-- Zusaetzliche Beschleunigung beim Vorwaertsfahren (Fahrrad allein ist zu lahm)",
+            "+local function extraAccel(veh, dt)",
+            "-    local along = math.max(0.0, vel.x * fwd.x + vel.y * fwd.y)",
+            "-    local speed = math.min(Config.MaxSpeed, along + Config.PushBoost)",
+            "-    SetEntityVelocity(veh, fwd.x * speed, fwd.y * speed, vel.z)",
+            "-",
+            "-    -- kurz in die Knie = Abstoss-Bewegung",
+            "-    playAnim(Config.Anims.push, 2)",
+            "-    SetTimeout(Config.PushAnimTime, function()",
+            "-        if S.mounted and not S.air and not S.charge then playAnim(Config.Anims.idle, 1) end",
+            "-    end)",
+            "+    local along = vel.x * fwd.x + vel.y * fwd.y",
+            "+    if along < 0.5 or along >= Config.MaxSpeed then return end",
+            "+    local add = math.min(Config.ExtraAccel * dt, Config.MaxSpeed - along)",
+            "+    SetEntityVelocity(veh, vel.x + fwd.x * add, vel.y + fwd.y * add, vel.z)",
+            "+    if f and not S.manual then extraAccel(veh, dt) end",
+            "-    -- Antreten"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_skate/config.lua",
+          "status": "M",
+          "lines": [
+            "-Config.MaxSpeed     = 14.0 -- m/s (ca. 50 km/h)",
+            "+Config.MaxSpeed     = 33.3 -- m/s (ca. 120 km/h)",
+            "+Config.ExtraAccel   = 5.0  -- m/s² zusaetzliche Beschleunigung, solange W gedrueckt ist",
+            "-Config.PushBoost    = 3.0  -- m/s Schub pro Antreten (bis MaxSpeed)",
+            "-Config.PushCooldown = 700  -- ms zwischen zwei Abstoessen",
+            "-Config.PushAnimTime = 350  -- ms Dauer der Abstoss-Bewegung",
+            "+-- Hinlegen / Aufheben -------------------------------------------------------",
+            "+Config.HandleAnimTime = 900 -- ms Buecken, bevor das Board liegt bzw. weg ist",
+            "-    push     = 21,  -- Shift  antreten = schneller werden",
+            "-    push   = { dict = 'move_crouch_proto',   name = 'idle_intro' },",
+            "+    place  = { dict = 'pickup_object',       name = 'pickup_low' },",
+            "+    pickup = { dict = 'pickup_object',       name = 'pickup_low' },"
+          ]
+        }
+      ]
     }
   ]
 }

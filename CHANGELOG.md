@@ -2,6 +2,35 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-28 18:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_skate/client.lua`
+```diff
+-    S.mounted, S.air, S.trick, S.charge, S.manual, S.push = false, nil, nil, nil, nil, nil
++    S.mounted, S.air, S.trick, S.charge, S.manual = false, nil, nil, nil, nil
++-- Hinlegen / Aufheben mit Animation (Buecken zum Boden)
++local function playOnce(anim)
++    local ped = PlayerPedId()
++    RequestAnimDict(anim.dict)
++    local timeout = GetGameTimer() + 2000
++    while not HasAnimDictLoaded(anim.dict) and GetGameTimer() < timeout do Wait(0) end
++    TaskPlayAnim(ped, anim.dict, anim.name, 8.0, -8.0, -1, 48, 0.0, false, false, false)
++    Wait(Config.HandleAnimTime)
+```
+`~ resources/[selfcode]/rmc_skate/config.lua`
+```diff
+-Config.MaxSpeed     = 14.0 -- m/s (ca. 50 km/h)
++Config.MaxSpeed     = 33.3 -- m/s (ca. 120 km/h)
++Config.ExtraAccel   = 5.0  -- m/s² zusaetzliche Beschleunigung, solange W gedrueckt ist
+-Config.PushBoost    = 3.0  -- m/s Schub pro Antreten (bis MaxSpeed)
+-Config.PushCooldown = 700  -- ms zwischen zwei Abstoessen
+-Config.PushAnimTime = 350  -- ms Dauer der Abstoss-Bewegung
++-- Hinlegen / Aufheben -------------------------------------------------------
++Config.HandleAnimTime = 900 -- ms Buecken, bevor das Board liegt bzw. weg ist
+-    push     = 21,  -- Shift  antreten = schneller werden
+-    push   = { dict = 'move_crouch_proto',   name = 'idle_intro' },
+```
+
 ## 2026-11-28 17:23 Uhr
 **+1** neu · **~10** geändert · **-0** gelöscht
 `+ resources/[manuell_start]/ox_inventory/web/images/skateboard.png`
@@ -1037,31 +1066,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +        if r[1] and type(r[2]) == 'table' then return ref end
 +        return nil
 -    local r = withTimeout(4000, function() return exports.ox_inventory:GetInventory(ref) end)
-```
-
-## 2026-11-24 17:23 Uhr
-**+2** neu · **~3** geändert · **-0** gelöscht
-`+ resources/[selfcode]/api_new/fxmanifest.lua.bak-inventory`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/api_new/server/inventory.lua`
-```diff
-+ Neue Datei
-```
-`~ resources/[selfcode]/api_new/fxmanifest.lua`
-```diff
-+    'server/inventory.lua',
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
--    Price     = 5000,
--    MaxAmount = 10,                 -- max. Stück pro Kauf
-+    Price     = 12000,
-+    MaxAmount = 5,                 -- max. Stück pro Kauf
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/***","webhookId":"1551161552537653269","channelId":"1551161550096699392"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"1552971076718297
-+{"webhooks":{"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","webhookId":"1552971107500433498","channelId":"1552971103910236172"},"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","webhookId":"1570424984998912021","channelId":"1570424980183842916"
 ```
