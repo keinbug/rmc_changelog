@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-29 00:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"support":{"webhookId":"1552971101741654046","url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211136"},"esx_test":{"webhookId":"1557386332483887194","url":"https://discord.com/api/webhooks/1557386332483887194/***","channelId":"15573863296864133
++{"categoryId":"1551161549018759170","webhooks":{"support":{"webhookId":"1552971101741654046","channelId":"1552971099317211136","url":"https://discord.com/api/webhooks/1552971101741654046/***"},"esx_test":{"webhookId":"1557386332483887194","channelId":"1557386329686413342","url":"https://discord.com
+```
+
 ## 2026-11-28 23:23 Uhr
 **+1** neu · **~1** geändert · **-0** gelöscht
 `+ resources/[esx_addons]/EasyAdmin/backups/banlist_22_24_28_11_2026.json`
@@ -970,97 +978,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +  local jobs = type(a.jobs) == 'table' and a.jobs or {}
 +  local blipCfg = type(Config.AlertBlip) == 'table' and Config.AlertBlip or {}
 +  local title = (a.keyword and a.keyword ~= '' and (a.keyword .. ' - ') or '') .. tostring(a.title or 'Einsatz')
-```
-
-## 2026-11-24 22:23 Uhr
-**+3** neu · **~6** geändert · **-2** gelöscht
-`+ resources/[esx_addons]/EasyAdmin/backups/banlist_22_10_24_11_2026.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[esx_addons]/EasyAdmin/backups/banlist_22_12_24_11_2026.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-bridge/html/index.html`
-```diff
-+ Neue Datei
-```
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--            "id": 11,
--            "backupDate": "21_54_19_11_2026",
--            "backupFile": "banlist_21_54_19_11_2026.json",
--            "backupTimestamp": 1795121677
--        },
--        {
--            "id": 11,
--            "backupDate": "21_56_19_11_2026",
--            "backupFile": "banlist_21_56_19_11_2026.json",
--            "backupTimestamp": 1795121802
-```
-`~ resources/[selfcode]/tms-bridge/README.md`
-```diff
-+### Ränge
-+
-+Beim Abgleich überträgt die Ressource auch alle Jobs mit ihren Rängen (ESX: `job_grades`, QBCore/Qbox: `Shared.Jobs`).
-+Im MDT unter **Ränge & Rechte → Aus dem Spiel** übernimmst du die Ränge eines Jobs für eine Fraktion.
-+
-+### Mugshots
-+
-+Mit `Config.Mugshots = true` nimmt die Ressource einmal alle 24 Stunden das Kopfbild jedes Charakters auf, der online ist.
-+Das Bild landet in der Datenbank des Panels und erscheint in der Akte. Auf dem Spielserver wird nichts gespeichert.
-+Ohne Freigabe im Panel werden keine Bilder aufgenommen.
-```
-`~ resources/[selfcode]/tms-bridge/client.lua`
-```diff
-+-- ─── Mugshot ───────────────────────────────────────────────────────────────
-+-- Der Server fordert höchstens einmal in 24 Stunden ein Bild an. Aufgenommen wird das Kopfbild des
-+-- eigenen Charakters (wie im Pausemenü); die unsichtbare NUI-Seite wandelt es in ein JPEG um.
-+
-+local mugToken = nil
-+
-+RegisterNetEvent('tms-bridge:mugshot', function(token)
-+  if mugToken then return end
-+  mugToken = token
-+  CreateThread(function()
-```
-`~ resources/[selfcode]/tms-bridge/config.lua`
-```diff
-+-- Mugshots: einmal alle 24 Stunden pro Charakter ein Kopfbild aufnehmen und an TMS senden.
-+-- Gespeichert wird das Bild in der Datenbank des Panels. Gilt nur mit Freigabe im Panel (wie oben).
-+Config.Mugshots = true
-+
--Config.Notruf = false
-+Config.Notruf = true
-```
-`~ resources/[selfcode]/tms-bridge/fxmanifest.lua`
-```diff
--version '0.3.0'
-+version '0.4.0'
-+-- Unsichtbare Seite, die das Kopfbild des Charakters in ein JPEG umwandelt (Mugshots)
-+ui_page 'html/index.html'
-+files { 'html/index.html' }
-+
-```
-`~ resources/[selfcode]/tms-bridge/server.lua`
-```diff
-+  -- Jobs mit ihren Rängen: ESX führt sie in der Datenbank, QBCore und Qbox in ihrer Konfiguration.
-+  local okGrades = okVehicles and (function()
-+    local out = {}
-+    if layout == 'esx' then
-+      local rows = query('SELECT g.job_name AS job, g.grade, g.label, j.label AS jobLabel FROM job_grades g LEFT JOIN jobs j ON j.name = g.job_name')
-+      if not rows then return false end
-+      for i = 1, #rows do
-+        local r = rows[i]
-+        if r.job ~= 'unemployed' then out[#out + 1] = { job = r.job, grade = tonumber(r.grade) or 0, label = r.label, jobLabel = r.jobLabel } end
-+      end
-```
-`− resources/[esx_addons]/EasyAdmin/backups/banlist_21_54_19_11_2026.json`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/backups/banlist_21_56_19_11_2026.json`
-```diff
-- Gelöscht
 ```
