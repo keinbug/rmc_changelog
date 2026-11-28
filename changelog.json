@@ -80294,6 +80294,89 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-11-28T23:23:00+01:00",
+      "initial": false,
+      "counts": {
+        "added": 1,
+        "modified": 1,
+        "deleted": 0,
+        "total": 77621
+      },
+      "truncated": false,
+      "added": [
+        "resources/[esx_addons]/EasyAdmin/backups/banlist_22_24_28_11_2026.json"
+      ],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_22_24_28_11_2026.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-    \"lastBackup\": 1795900947,",
+            "+    \"lastBackup\": 1795901072,",
+            "-            \"id\": 11,",
+            "-            \"backupFile\": \"banlist_22_09_23_11_2026.json\",",
+            "-            \"backupTimestamp\": 1795468143,",
+            "-            \"backupDate\": \"22_09_23_11_2026\"",
+            "-        },",
+            "-        {",
+            "-            \"id\": 11,",
+            "+            \"backupDate\": \"22_10_24_11_2026\",",
+            "-            \"backupDate\": \"22_10_24_11_2026\"",
+            "+            \"id\": 11",
+            "-            \"id\": 11,",
+            "+            \"backupDate\": \"22_12_24_11_2026\",",
+            "-            \"backupDate\": \"22_12_24_11_2026\"",
+            "+            \"id\": 11",
+            "-            \"id\": 11,",
+            "+            \"backupDate\": \"22_12_25_11_2026\",",
+            "-            \"backupDate\": \"22_12_25_11_2026\"",
+            "+            \"id\": 11",
+            "-            \"id\": 11,",
+            "+            \"backupDate\": \"22_14_25_11_2026\",",
+            "-            \"backupDate\": \"22_14_25_11_2026\"",
+            "+            \"id\": 11",
+            "-            \"id\": 11,",
+            "+            \"backupDate\": \"22_16_26_11_2026\",",
+            "-            \"backupDate\": \"22_16_26_11_2026\"",
+            "+            \"id\": 11",
+            "-            \"id\": 11,",
+            "+            \"backupDate\": \"22_18_26_11_2026\",",
+            "-            \"backupDate\": \"22_18_26_11_2026\"",
+            "+            \"id\": 11",
+            "-            \"id\": 11,",
+            "+            \"backupDate\": \"22_19_27_11_2026\",",
+            "-            \"backupDate\": \"22_19_27_11_2026\"",
+            "+            \"id\": 11",
+            "-            \"id\": 11,",
+            "+            \"backupDate\": \"22_21_27_11_2026\",",
+            "-            \"backupDate\": \"22_21_27_11_2026\"",
+            "+            \"id\": 11",
+            "+            \"backupFile\": \"banlist_22_22_28_11_2026.json\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1795900947",
+            "+        },",
+            "+        {",
+            "+            \"backupDate\": \"22_24_28_11_2026\",",
+            "-            \"backupTimestamp\": 1795900947,",
+            "-            \"backupFile\": \"banlist_22_22_28_11_2026.json\"",
+            "+            \"backupTimestamp\": 1795901072,",
+            "+            \"backupFile\": \"banlist_22_24_28_11_2026.json\""
+          ]
+        }
+      ]
     }
   ]
 }

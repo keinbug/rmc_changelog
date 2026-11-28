@@ -2,6 +2,26 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-28 23:23 Uhr
+**+1** neu · **~1** geändert · **-0** gelöscht
+`+ resources/[esx_addons]/EasyAdmin/backups/banlist_22_24_28_11_2026.json`
+```diff
++ Neue Datei
+```
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-    "lastBackup": 1795900947,
++    "lastBackup": 1795901072,
+-            "id": 11,
+-            "backupFile": "banlist_22_09_23_11_2026.json",
+-            "backupTimestamp": 1795468143,
+-            "backupDate": "22_09_23_11_2026"
+-        },
+-        {
+-            "id": 11,
++            "backupDate": "22_10_24_11_2026",
+```
+
 ## 2026-11-28 22:23 Uhr
 **+0** neu · **~1** geändert · **-1** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -1043,31 +1063,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[esx_addons]/EasyAdmin/backups/banlist_21_56_19_11_2026.json`
 ```diff
 - Gelöscht
-```
-
-## 2026-11-24 21:23 Uhr
-**+6** neu · **~0** geändert · **-0** gelöscht
-`+ resources/[selfcode]/tms-bridge/README.md`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-bridge/client.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-bridge/config.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-bridge/endpoint.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-bridge/fxmanifest.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-bridge/server.lua`
-```diff
-+ Neue Datei
 ```
