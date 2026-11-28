@@ -2,6 +2,108 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-28 17:23 Uhr
+**+1** neu · **~10** geändert · **-0** gelöscht
+`+ resources/[manuell_start]/ox_inventory/web/images/skateboard.png`
+```diff
++ Neue Datei
+```
+`~ resources/[brutal]/brutal_ambulancejob/config.lua`
+```diff
+-    DeathTime = 2, -- time til respawn is available
+-    WaitTime = 2,   -- time til the player bleeds out
++    DeathTime = 900, -- time til respawn is available
++    WaitTime = 40,   -- time til the player bleeds out
+```
+`~ resources/[manuell_start]/ox_inventory/data/items.lua`
+```diff
++	-- rmc_skate: Benutzen = Board rausholen / einpacken (wird nicht verbraucht)
++	["skateboard"] = {
++		label = "Skateboard",
++		weight = 2000,
++		stack = false,
++		close = true,
++		description = "Benutzen, um das Skateboard rauszuholen oder einzupacken.",
++	},
++
+```
+`~ resources/[manuell_start]/ox_inventory/data/shops.lua`
+```diff
++			{ name = 'skateboard', price = 1000 },
+```
+`~ resources/[selfcode]/rmc_core/client/death_owner_notify.lua`
+```diff
++-- esx_basicneeds: Hunger/Durst-Stand merken (esx_status feuert jede Sekunde onTick)
++local needsEmpty = { hunger = false, thirst = false }
++
++AddEventHandler("esx_status:onTick", function(statuses)
++    if type(statuses) ~= "table" then return end
++    for _, s in pairs(statuses) do
++        if s.name == "hunger" or s.name == "thirst" then
++            needsEmpty[s.name] = (tonumber(s.percent) or 100) <= 0
++        end
++    end
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++    -- esx_basicneeds: Grund, wenn Hunger/Durst beim Tod auf 0 % war (und kein Spieler-Täter)
++    NeedsReasons = {
++        hunger = "Verhungert",
++        thirst = "Verdurstet",
++        both   = "Verhungert & Verdurstet",
++    },
++    -- Grund, wenn per ESX /kill (oder Discord-Bridge-Kill) getötet
++    CommandKillReason = "Admin-Kill (/kill Command)",
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"doors":{"webhookId":"1559665847771988080","channelId":"1559665845330907296","url":"https://discord.com/api/webhooks/1559665847771988080/***"},"lager":{"webhookId":"1551161582942158879","channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***"},
++{"webhooks":{"support":{"webhookId":"1552971101741654046","url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211136"},"esx_test":{"webhookId":"1557386332483887194","url":"https://discord.com/api/webhooks/1557386332483887194/***","channelId":"15573863296864133
+```
+`~ resources/[selfcode]/rmc_core/server/death_owner_notify.lua`
+```diff
++    -- esx_basicneeds: Verhungert / Verdurstet (nur wenn kein Spieler-Täter)
++    if (not resolvedKillerId or resolvedKillerId <= 0) and type(data) == "table" and data.needs then
++        local needsReasons = C.NeedsReasons or {}
++        local r = ({
++            hunger = needsReasons.hunger or "Verhungert",
++            thirst = needsReasons.thirst or "Verdurstet",
++            both   = needsReasons.both or "Verhungert & Verdurstet",
++        })[data.needs]
++        if r then deathReason = r end
++    end
+```
+`~ resources/[selfcode]/rmc_skate/client.lua`
+```diff
+-local combo = { list = {}, points = 0.0, bankAt = nil }
+-local best = GetResourceKvpInt('skate_best')
+-local railA = nil
+-local function drawText(text, x, y, scale)
+-    SetTextFont(4)
+-    SetTextScale(scale, scale)
+-    SetTextColour(255, 255, 255, 230)
+-    SetTextOutline()
+-    SetTextCentre(true)
+-    BeginTextCommandDisplayText('STRING')
+```
+`~ resources/[selfcode]/rmc_skate/config.lua`
+```diff
+-Config.Command     = 'skate'      -- /skate holt das Board raus bzw. packt es ein (nil = aus)
+-Config.Item        = 'skateboard' -- benutzbares Item fuer ESX / QBCore (nil = aus)
+-Config.RailCommand = 'skaterail'  -- Hilfsbefehl zum Vermessen von Grind-Rails (nil = aus)
++-- Skateboard gibt es nur noch per Item (kein Command mehr)
++Config.Item = 'skateboard' -- benutzbares Item fuer ESX / QBCore
++-- Antreten (Shift) ----------------------------------------------------------
++Config.PushBoost    = 3.0  -- m/s Schub pro Antreten (bis MaxSpeed)
++Config.PushCooldown = 700  -- ms zwischen zwei Abstoessen
++Config.PushAnimTime = 350  -- ms Dauer der Abstoss-Bewegung
++
+```
+`~ server.cfg`
+```diff
+(Secrets — Inhalt unterdrückt)
+```
+
 ## 2026-11-28 16:23 Uhr
 **+6** neu · **~4** geändert · **-0** gelöscht
 `+ resources/[esx_addons]/EasyAdmin/plugins/entitylaser/laser_client.lua`
@@ -962,12 +1064,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/***","webhookId":"1551161552537653269","channelId":"1551161550096699392"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"1552971076718297
 +{"webhooks":{"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","webhookId":"1552971107500433498","channelId":"1552971103910236172"},"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","webhookId":"1570424984998912021","channelId":"1570424980183842916"
-```
-
-## 2026-11-24 10:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"esx":{"webhookId":"1557386326951592027","url":"https://discord.com/api/webhooks/1557386326951592027/***","channelId":"1420103430562910370"},"hotdog":{"webhookId":"1474547103081566412","url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979"},"
-+{"webhooks":{"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/***","webhookId":"1551161552537653269","channelId":"1551161550096699392"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"1552971076718297
 ```
