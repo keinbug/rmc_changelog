@@ -80201,6 +80201,99 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-11-28T22:23:02+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 1,
+        "total": 77620
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
+      ],
+      "deleted": [
+        "resources/[esx_addons]/EasyAdmin/backups/banlist_22_06_23_11_2026.json"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "+    \"lastBackup\": 1795900947,",
+            "-            \"backupTimestamp\": 1795468018,",
+            "-            \"backupDate\": \"22_06_23_11_2026\",",
+            "-            \"backupFile\": \"banlist_22_06_23_11_2026.json\",",
+            "-            \"id\": 11",
+            "-        },",
+            "-        {",
+            "-            \"backupTimestamp\": 1795468143,",
+            "-            \"backupDate\": \"22_09_23_11_2026\",",
+            "+            \"id\": 11,",
+            "-            \"id\": 11",
+            "+            \"backupTimestamp\": 1795468143,",
+            "+            \"backupDate\": \"22_09_23_11_2026\"",
+            "-            \"backupTimestamp\": 1795554633,",
+            "-            \"backupDate\": \"22_10_24_11_2026\",",
+            "+            \"id\": 11,",
+            "-            \"id\": 11",
+            "+            \"backupTimestamp\": 1795554633,",
+            "+            \"backupDate\": \"22_10_24_11_2026\"",
+            "-            \"backupTimestamp\": 1795554758,",
+            "-            \"backupDate\": \"22_12_24_11_2026\",",
+            "+            \"id\": 11,",
+            "-            \"id\": 11",
+            "+            \"backupTimestamp\": 1795554758,",
+            "+            \"backupDate\": \"22_12_24_11_2026\"",
+            "-            \"backupTimestamp\": 1795641174,",
+            "-            \"backupDate\": \"22_12_25_11_2026\",",
+            "+            \"id\": 11,",
+            "-            \"id\": 11",
+            "+            \"backupTimestamp\": 1795641174,",
+            "+            \"backupDate\": \"22_12_25_11_2026\"",
+            "-            \"backupTimestamp\": 1795641299,",
+            "-            \"backupDate\": \"22_14_25_11_2026\",",
+            "+            \"id\": 11,",
+            "-            \"id\": 11",
+            "+            \"backupTimestamp\": 1795641299,",
+            "+            \"backupDate\": \"22_14_25_11_2026\"",
+            "-            \"backupTimestamp\": 1795727801,",
+            "-            \"backupDate\": \"22_16_26_11_2026\",",
+            "+            \"id\": 11,",
+            "-            \"id\": 11",
+            "+            \"backupTimestamp\": 1795727801,",
+            "+            \"backupDate\": \"22_16_26_11_2026\"",
+            "-            \"backupTimestamp\": 1795727926,",
+            "-            \"backupDate\": \"22_18_26_11_2026\",",
+            "+            \"id\": 11,",
+            "-            \"id\": 11",
+            "+            \"backupTimestamp\": 1795727926,",
+            "+            \"backupDate\": \"22_18_26_11_2026\"",
+            "-            \"backupTimestamp\": 1795814362,",
+            "-            \"backupDate\": \"22_19_27_11_2026\",",
+            "+            \"id\": 11,",
+            "-            \"id\": 11",
+            "+            \"backupTimestamp\": 1795814362,",
+            "+            \"backupDate\": \"22_19_27_11_2026\"",
+            "-            \"backupTimestamp\": 1795814487,",
+            "-            \"backupDate\": \"22_21_27_11_2026\",",
+            "+            \"id\": 11,",
+            "-            \"id\": 11",
+            "+            \"backupTimestamp\": 1795814487,"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_22_06_23_11_2026.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        }
+      ]
     }
   ]
 }

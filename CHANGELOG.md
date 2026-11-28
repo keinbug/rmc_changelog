@@ -2,6 +2,26 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-28 22:23 Uhr
+**+0** neu · **~1** geändert · **-1** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
++    "lastBackup": 1795900947,
+-            "backupTimestamp": 1795468018,
+-            "backupDate": "22_06_23_11_2026",
+-            "backupFile": "banlist_22_06_23_11_2026.json",
+-            "id": 11
+-        },
+-        {
+-            "backupTimestamp": 1795468143,
+-            "backupDate": "22_09_23_11_2026",
++            "id": 11,
+```
+`− resources/[esx_addons]/EasyAdmin/backups/banlist_22_06_23_11_2026.json`
+```diff
+- Gelöscht
+```
+
 ## 2026-11-28 18:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_skate/client.lua`
@@ -1050,20 +1070,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `+ resources/[selfcode]/tms-bridge/server.lua`
 ```diff
 + Neue Datei
-```
-
-## 2026-11-24 18:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/api_new/server/inventory.lua`
-```diff
--    local ref
--        ref = owner and { id = id, owner = owner } or id
--    else
--        ref = (kind == 'trunk' and 'trunk' or 'glove') .. trim(id)
-+        local ref = owner and { id = id, owner = owner } or id
-+        local r = withTimeout(4000, function() return exports.ox_inventory:GetInventory(ref) end)
-+        if r == nil then return nil, nil, 'ox_inventory hat das Inventar nicht rechtzeitig geladen' end
-+        if r[1] and type(r[2]) == 'table' then return ref end
-+        return nil
--    local r = withTimeout(4000, function() return exports.ox_inventory:GetInventory(ref) end)
 ```
