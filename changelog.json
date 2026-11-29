@@ -80429,6 +80429,32 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-11-29T18:22:29+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 77621
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\",\"webhookId\":\"1535733186921898004\",\"channelId\":\"1535733166138990602\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"webhookId\":\"155152",
+            "+{\"updatedAt\":\"2026-11-29T17:01:27Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"housing\":{\"url\":\"https://discord.com/api/webhooks/1570424984998912021/***\",\"webhookId\":\"1570424984998912021\",\"channelId\":\"1570424980183842916\"},\"staff\":{\"url\":\"https://discord.com/api/webhooks/1552971123233394708/**"
+          ]
+        }
+      ]
     }
   ]
 }
