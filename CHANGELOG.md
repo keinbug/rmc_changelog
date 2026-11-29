@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-29 10:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"support":{"webhookId":"1552971101741654046","channelId":"1552971099317211136","url":"https://discord.com/api/webhooks/1552971101741654046/***"},"esx_test":{"webhookId":"1557386332483887194","channelId":"1557386329686413342","url":"https://discord.com
++{"categoryId":"1551161549018759170","webhooks":{"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186921898004","channelId":"1535733166138990602"},"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","webhookId":"155152
+```
+
 ## 2026-11-29 00:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -931,51 +939,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","webhookId":"1552971107500433498","channelId":"1552971103910236172"},"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","webhookId":"1570424984998912021","channelId":"1570424980183842916"
 +{"categoryId":"1551161549018759170","updatedAt":"2026-11-24T23:01:08Z","webhooks":{"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","webhookId":"1570424984998912021","channelId":"1570424980183842916"},"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/**
-```
-
-## 2026-11-24 23:23 Uhr
-**+0** neu · **~4** geändert · **-0** gelöscht
-`~ resources/[selfcode]/tms-bridge/README.md`
-```diff
-+## Alarmierung aus dem Panel ins Spiel
-+
-+In der Leitstelle im MDT: Einsatz öffnen → **Alarmieren → Im Spiel alarmieren** → Fraktion wählen.
-+Alle Spieler mit dem Job der Fraktion (z. B. `police`, `ambulance`) bekommen die Meldung innerhalb weniger Sekunden.
-+
-+- Mit **cd_dispatch** (Codesign) erscheint sie dort als Meldung mit Blip.
-+- Für andere Dispatch-Skripte feuert die Ressource das Server-Event `tms-bridge:alert`:
-+
-+```lua
-+AddEventHandler('tms-bridge:alert', function(alert)
-```
-`~ resources/[selfcode]/tms-bridge/config.lua`
-```diff
-+-- Alarmierung aus dem Panel ins Spiel: Wird in der Leitstelle „Im Spiel alarmieren“ gewählt,
-+-- bekommen alle Spieler mit dem Job der Fraktion (z. B. police, ambulance) die Meldung.
-+-- Läuft cd_dispatch (Codesign), erscheint sie dort mit Blip. Andere Skripte: Server-Event 'tms-bridge:alert'.
-+Config.Alerts = true
-+
-+-- Wie oft die Ressource nach neuen Alarmierungen fragt, in Sekunden (mindestens 2).
-+Config.AlertInterval = 5
-+
-+-- Blip und Ton für cd_dispatch.
-+Config.AlertBlip = { sprite = 431, scale = 1.2, time = 5, sound = 1 }
-```
-`~ resources/[selfcode]/tms-bridge/fxmanifest.lua`
-```diff
--version '0.4.0'
-+version '0.6.1'
-```
-`~ resources/[selfcode]/tms-bridge/server.lua`
-```diff
-+-- ─── Alarmierung aus dem Panel ─────────────────────────────────────────────
-+-- Die Leitstelle alarmiert im MDT eine Fraktion („Im Spiel alarmieren“). Die Ressource holt die
-+-- Alarmierung ab und löst sie für alle Spieler mit dem passenden Job aus.
-+--   · cd_dispatch (Codesign): Meldung mit Blip über cd_dispatch:AddNotification
-+--   · immer zusätzlich das Server-Event 'tms-bridge:alert' (alert) – für andere Dispatch-Skripte
-+
-+local function fireAlert(a)
-+  local jobs = type(a.jobs) == 'table' and a.jobs or {}
-+  local blipCfg = type(Config.AlertBlip) == 'table' and Config.AlertBlip or {}
-+  local title = (a.keyword and a.keyword ~= '' and (a.keyword .. ' - ') or '') .. tostring(a.title or 'Einsatz')
 ```
