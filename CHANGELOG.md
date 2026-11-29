@@ -2,6 +2,1008 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-30 00:19 Uhr
+**+241** neu · **~5** geändert · **-0** gelöscht
+`+ resources/[selfcode]/rmc_core/client/waffe.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/waffe.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/waffe.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/waffe.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/.fxap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/_manifest.ymf`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/bkr_id1_09.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/bkr_id1_09_interior_v_gun_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/id1_09.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/id1_09_interior_v_gun_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/tstudio_qx_ammunation_01_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/tstudio_qx_ammunation_lod01.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/hei_id2_13.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/hei_id2_13_interior_v_gun2_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_0.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_ground_3.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_interior_v_gun2_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/tstudio_qx_ammunation_02_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/tstudio_qx_ammunation_lod02.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_bldg2.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd_d2.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd_detail.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_interior_v_gun_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_0.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_interior_v_gun_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_strm_0.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hi@hei_dt1_22_0.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_03_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_ext_legion.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_lod03.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/hei_hw1_07.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/hei_hw1_07_interior_v_gun2_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/tstudio_qx_ammunation_04_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/tstudio_qx_ammunation_lod04.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/hei_bh1_01.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/hei_bh1_01_interior_v_gun2_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/tstudio_qx_ammunation_05_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/tstudio_qx_ammunation_lod05.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/hei_kt1_11.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/hei_kt1_11_interior_v_gun2_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/tstudio_qx_ammunation_06_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/tstudio_qx_ammunation_lod06.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/ch1_11_shp02_blg03.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/hei_ch1_11.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/hei_ch1_11_interior_v_gun2_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/tstudio_qx_ammunation_07_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/tstudio_qx_ammunation_lod07.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/ch3_03_0.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/ch3_03_forecrta.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/hei_ch3_03.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/hei_ch3_03_interior_v_gun2_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/tstudio_qx_ammunation_08_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/tstudio_qx_ammunation_lod08.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_0.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_glue_02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_gun1.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_gun1o001.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/hi@cs4_07_0.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07_interior_v_gun2_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07_strm_0.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_roads_critical_1.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_09_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_ext_sandy.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_lod09.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/cs1_06_0.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hei_cs1_06.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hei_cs1_06_interior_v_gun2_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hi@cs1_06_0.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_10_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_ext_paleto.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_lod10.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/ch1_04b_0.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/ch1_04b_land_e.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/hei_ch1_04b.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/hei_ch1_04b_interior_v_gun2_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/tstudio_qx_ammunation_11_milo_.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/tstudio_qx_ammunation_lod11.ymap`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ybn/tstudio_qx_ammunation_col.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ybn/tstudio_qx_ammunation_col2.ybn`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ycd/tstudio_qx_ammunation_r1_waterfall@uv_anim.ycd`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_entryframe.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_ext_paleto.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_ext_sandy.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_frames.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_frames2.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_l3_fakeplane.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_l3_fakeplane_lod.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_lod1.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ammusign01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ammusign02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bench01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bench02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bosschair.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bullet.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_cashreg.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_coffeshelf.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_door01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_edoor_l.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_edoor_r.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_exitsign.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_faucet.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_flyer01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_flyerstand.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen03.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker03.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door03.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door04.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_lockerdetail01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_officedoor.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_officedoor2.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistol_50.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistol_50_2.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistolstand.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_rangetarget.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_redbutton.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_safe.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_safedoor.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sectab01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sectab02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_serviceshelf01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_serviceshelf02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sniperrifle_luxe.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_toilet.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_toiletdoor.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_vent_01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_vent_02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weaponcustomizer.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor03.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_workbench.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_carpet01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_ceiling01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_ceilingdetails.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_construction.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counter.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counter_weaponlock.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counterdetails.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_decals.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_fakedoor.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_fakedoors.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_hallwaycage.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightpannel.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightpannel2.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightproxy.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightswitches.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff02.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff03.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff04.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff05.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff06.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff07.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff08.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_metalbeams.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_mirror01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officecage.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officecageglass.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officedetails01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officeflag.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_overlays.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_overlays_mlo2.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_s2_lightdetails.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_s2_lightpannel.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_spiralstairs.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_walldetails01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_waterfall.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_counter.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_counter2.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_locker2.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_bin.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_decals.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_details01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_lightproxy.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_mirror01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_sink.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_ceilingsdetails.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_clothing.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_clothing_rail.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_decals.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightdetails.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightpannel.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightproxy.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_overlays.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_shelfstuff.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_stairs.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_workbench_details.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_ceilingsdetails.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_crackstar.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_decals.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_deta01.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_glasswall.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_glasswall_counter.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_lightproxy.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_metalcounter.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_stairs.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_ceilingdetails.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_decals.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_glasswall.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_lightproxy.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_loosetargets.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_overlays.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_bigsign.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_bulletdrop.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_ceilingdetails.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_decals.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightdetails.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightpannel.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightproxy.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lockerstuff.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_loosetargets.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_overlays.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_sandbags.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth_l.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth_r.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srdetails.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_shell.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_shell2.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_assets_tex.ytd`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_int_tex.ytd`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_lockerstuff_tex.ytd`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_lodtex.ytd`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_assets.ytyp`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_lods.ytyp`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_mlo.ytyp`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_mlo2.ytyp`
+```diff
++ Neue Datei
+```
+`+ resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_uvanim.ytyp`
+```diff
++ Neue Datei
+```
+`~ resources/[manuell_start]/ox_inventory/data/shops.lua`
+```diff
++			{ name = 'WEAPON_APPISTOL', price = 40, },
+-			{ name = 'weapon_pistol', price = 25000, metadata = { registered = false }, license = 'weapon' }
++ 			{ name = 'weapon_appistol', price = 25000, metadata = { registered = true }, license = 'weapon' },
++			{ name = 'weapon_pistol', price = 25000, metadata = { registered = true }, license = 'weapon' }
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++
++-- ====== WAFFE: AUFSÄTZE & SKINS (/waffe) =====
++-- Waffe in die Hand nehmen -> /waffe -> passende Aufsätze/Skins aus dem Inventar
++-- per Drag & Drop auf die Waffe ziehen. Zum Abbauen ein Teil aus dem Slot zurück
++-- ins Inventar ziehen (oder Rechtsklick). Läuft komplett über ox_inventory
++-- (Item wird verbraucht bzw. zurückgegeben, Metadaten bleiben an der Waffe).
++Config.Waffe = {
++    Enabled = true,
++    Command = 'waffe',
++
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-11-29T21:29:14Z","webhooks":{"versicherung":{"webhookId":"1535733186921898004","url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602"},"default":{"webhookId":"1551161552537653269","url":"https://discor
++{"webhooks":{"staff":{"webhookId":"1552971123233394708","url":"https://discord.com/api/webhooks/1552971123233394708/***","channelId":"1552971120460828763"},"faction":{"webhookId":"1551161573194731652","url":"https://discord.com/api/webhooks/1551161573194731652/***","channelId":"1551161570439208960"
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
++    'html/photo/waffe.js',
++    'html/photo/waffe.css',
+```
+`~ resources/[selfcode]/rmc_core/html/photo/index.html`
+```diff
++    <link rel="stylesheet" href="waffe.css" />
++    <script src="waffe.js"></script>
+```
+
 ## 2026-11-29 23:23 Uhr
 **+3** neu · **~7** geändert · **-0** gelöscht
 `+ resources/[devcore]/devcore_smoke/_backup/dc_hookahs-20261129-222743.sql`
@@ -2441,12 +3443,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "backupDate": "21_59_20_11_2026",
 -            "backupTimestamp": 1795208376,
 -            "backupFile": "banlist_21_59_20_11_2026.json",
-```
-
-## 2026-11-25 18:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-11-25T10:34:50Z","webhooks":{"basicneeds":{"url":"https://discord.com/api/webhooks/1552971931869777932/***","channelId":"1417917687723724872","webhookId":"1552971931869777932"},"sozialstunden":{"url":"https://discord.com/api/webhooks/1552971083731181709/***","channelId":"15529710
-+{"updatedAt":"2026-11-25T17:01:01Z","categoryId":"1551161549018759170","webhooks":{"willkommen":{"url":"https://discord.com/api/webhooks/1551161597853049005/***","channelId":"1551161595436990575","webhookId":"1551161597853049005"},"me":{"url":"https://discord.com/api/webhooks/1513950212480307490/**
 ```
