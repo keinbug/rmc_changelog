@@ -80455,6 +80455,3527 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-11-29T22:23:42+01:00",
+      "initial": false,
+      "counts": {
+        "added": 126,
+        "modified": 176,
+        "deleted": 3,
+        "total": 77744
+      },
+      "truncated": false,
+      "added": [
+        "resources/[devcore]/devcore_hookah_props/.fxap",
+        "resources/[devcore]/devcore_hookah_props/fxmanifest.lua",
+        "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah.ytd",
+        "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah.ytyp",
+        "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_a_close.ydr",
+        "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_a_open_clean.ydr",
+        "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_a_open_ignited.ydr",
+        "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_handle.ydr",
+        "resources/[devcore]/devcore_smoke/_backup/hookah.lua.bak-20261129-221838",
+        "resources/[devcore]/devcore_smoke/_backup/hookah.lua.bak-20261129-222024",
+        "resources/[devcore]/devcore_smoke/client/hookah.lua",
+        "resources/[devcore]/devcore_smoke/client/hookah_utils.lua",
+        "resources/[devcore]/devcore_smoke/configs/hookah.lua",
+        "resources/[devcore]/devcore_smoke/configs/ui_config.lua",
+        "resources/[devcore]/devcore_smoke/server/hookah_server.lua",
+        "resources/[devcore]/devcore_smoke/sql/dc_hookahs.sql",
+        "resources/[devcore]/devcore_smoke/stream/lightcoal@anim.ycd",
+        "resources/[devcore]/devcore_smoke/ui/icons/banana_kush_joint.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/banana_kush_weed.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/blue_dream_joint.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/blue_dream_weed.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/blueberry_liquid.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/bong.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/cherry_liquid.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/cig_marlboro.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/cig_redwood.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/cigar_cuban.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/cigar_redwood.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/classic_hookah.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/classic_lighter.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/gold_lighter.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/hookah_bamboo_coals.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/hookah_blackberry_tobacco.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/hookah_blueberry_tobacco.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/hookah_cherry_tobacco.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/hookah_coconut_coals.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/hookah_raspberry_tobacco.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/hookah_wooden_coals.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/lighter.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/marlboro_pack.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/ocb_paper.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/og_kush_joint.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/og_kush_weed.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/puff_vape.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/purple_haze_joint.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/purple_haze_weed.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/raw_paper.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/redwood_blueberry_chew.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/redwood_cherry_chew.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/redwood_cigar_pack.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/redwood_mint_chew.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/redwood_pack.png",
+        "resources/[devcore]/devcore_smoke/ui/icons/vape.png",
+        "resources/[devcore]/devcore_smoke/ui/index.html",
+        "resources/[manuell_start]/ox_inventory/_backup/bridge_esx_client.lua.bak-20261129-215209",
+        "resources/[manuell_start]/ox_inventory/_backup/de.json.bak-20261129-215039",
+        "resources/[manuell_start]/ox_inventory/_backup/en.json.bak-20261129-215039",
+        "resources/[manuell_start]/ox_inventory/_backup/locales_de.json.bak-20261129-215411",
+        "resources/[manuell_start]/ox_inventory/_backup/locales_en.json.bak-20261129-215411",
+        "resources/[manuell_start]/ox_inventory/_backup/modules_ownedshops_client.lua.bak-20261129-215411",
+        "resources/[manuell_start]/ox_inventory/_backup/modules_ownedshops_server.lua.bak-20261129-215411",
+        "resources/[manuell_start]/ox_inventory/_backup/modules_shops_server.lua.bak-20261129-215411",
+        "resources/[manuell_start]/ox_inventory/data/items.lua.bak-20261129-214250",
+        "resources/[manuell_start]/ox_inventory/data/liveitems.json",
+        "resources/[manuell_start]/ox_inventory/data/liveitems.json.bak",
+        "resources/[manuell_start]/ox_inventory/data/ownedshops.lua",
+        "resources/[manuell_start]/ox_inventory/locales/locales/ar.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/cs.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/da.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/de.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/el.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/en.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/es.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/et.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/fi.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/fr.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/hr.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/hu.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/id.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/it.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/ja.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/ko.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/lt.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/nl.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/no.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/pl.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/pt-br.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/pt.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/ro.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/ru.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/sl.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/sr.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/sv.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/tr.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/zh-cn.json",
+        "resources/[manuell_start]/ox_inventory/locales/locales/zh-tw.json",
+        "resources/[manuell_start]/ox_inventory/modules/discordlogs/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/liveitems/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/liveitems/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/liveitems/shared.lua",
+        "resources/[manuell_start]/ox_inventory/modules/ownedshops/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/ownedshops/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/throw/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/throw/server.lua",
+        "resources/[manuell_start]/ox_inventory/server_config/discordlogs.lua",
+        "resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/LICENSE",
+        "resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/assets/index.css",
+        "resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/assets/index.js",
+        "resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/index.html",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BREAD.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BRIEFCASE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BRIEFCASE_02.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_DAGGER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GARBAGEBAG.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GAS.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GRENADELAUNCHER_SMOKE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HANDCUFFS.png",
+        "resources/[manuell_start]/ox_inventory/web/images/ammo-firework.png",
+        "resources/[manuell_start]/ox_inventory/web/images/cigar_redwood.png",
+        "resources/[manuell_start]/ox_inventory/web/images/redwood_blueberry_chew.png",
+        "resources/[manuell_start]/ox_inventory/web/images/redwood_cherry_chew.png",
+        "resources/[manuell_start]/ox_inventory/web/images/redwood_cigar_pack.png",
+        "resources/[manuell_start]/ox_inventory/web/images/redwood_mint_chew.png",
+        "resources/[manuell_start]/ox_inventory/web/images/redwood_strawberry_chew.png",
+        "resources/[manuell_start]/ox_inventory/web/images/redwood_vanilla_chew.png",
+        "resources/[manuell_start]/ox_inventory/web/images/test.png"
+      ],
+      "modified": [
+        "resources/[devcore]/devcore_smoke/.fxap",
+        "resources/[devcore]/devcore_smoke/bridge/esx/client.lua",
+        "resources/[devcore]/devcore_smoke/bridge/esx/server.lua",
+        "resources/[devcore]/devcore_smoke/bridge/qb/client.lua",
+        "resources/[devcore]/devcore_smoke/bridge/qb/server.lua",
+        "resources/[devcore]/devcore_smoke/client/client.lua",
+        "resources/[devcore]/devcore_smoke/client/functions.lua",
+        "resources/[devcore]/devcore_smoke/client/utils.lua",
+        "resources/[devcore]/devcore_smoke/configs/config.lua",
+        "resources/[devcore]/devcore_smoke/configs/items.lua",
+        "resources/[devcore]/devcore_smoke/fxmanifest.lua",
+        "resources/[devcore]/devcore_smoke/server/server.lua",
+        "resources/[manuell_start]/ox_inventory/client.lua",
+        "resources/[manuell_start]/ox_inventory/data/items.lua",
+        "resources/[manuell_start]/ox_inventory/fxmanifest.lua",
+        "resources/[manuell_start]/ox_inventory/init.lua",
+        "resources/[manuell_start]/ox_inventory/locales/de.json",
+        "resources/[manuell_start]/ox_inventory/locales/en.json",
+        "resources/[manuell_start]/ox_inventory/modules/bridge/esx/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/bridge/esx/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/bridge/nd/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/bridge/ox/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/bridge/qbx/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/hooks/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/inventory/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/items/shared.lua",
+        "resources/[manuell_start]/ox_inventory/modules/mysql/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/shops/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/shops/server.lua",
+        "resources/[manuell_start]/ox_inventory/modules/utils/client.lua",
+        "resources/[manuell_start]/ox_inventory/server.lua",
+        "resources/[manuell_start]/ox_inventory/web/build/assets/index.css",
+        "resources/[manuell_start]/ox_inventory/web/build/assets/index.js",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ACIDPACKAGE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ADVANCEDRIFLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_APPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTRIFLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTRIFLE_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTSHOTGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTSMG.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_AUTOSHOTGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BALL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BAT.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BATTLEAXE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BOTTLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BULLPUPRIFLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BULLPUPRIFLE_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BULLPUPSHOTGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BZGAS.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_CANDYCANE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_CARBINERIFLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_CARBINERIFLE_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_CERAMICPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATMG.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATMG_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATPDW.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATSHOTGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMPACTLAUNCHER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMPACTRIFLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_CROWBAR.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_DBSHOTGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_DIGISCANNER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_DOUBLEACTION.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_EMPLAUNCHER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FERTILIZERCAN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FIREEXTINGUISHER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FIREWORK.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FLARE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FLAREGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FLASHLIGHT.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GADGETPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GOLFCLUB.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GRENADE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GRENADELAUNCHER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GUSENBERG.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HAMMER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HATCHET.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HAZARDCAN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYRIFLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYSHOTGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYSNIPER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYSNIPER_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HOMINGLAUNCHER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_KNIFE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_KNUCKLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MACHETE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MACHINEPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MARKSMANPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MARKSMANRIFLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MARKSMANRIFLE_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_METALDETECTOR.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MG.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MICROSMG.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MILITARYRIFLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MINIGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MINISMG.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MOLOTOV.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MUSKET.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_NAVYREVOLVER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_NIGHTSTICK.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PETROLCAN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PIPEBOMB.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOL50.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOLXM3.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOL_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_POOLCUE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PRECISIONRIFLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PROXMINE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PUMPSHOTGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PUMPSHOTGUN_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAILGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAILGUNXM3.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAYCARBINE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAYMINIGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAYPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_REVOLVER.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_REVOLVER_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RPG.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SAWNOFFSHOTGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SMG.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SMG_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SMOKEGRENADE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNIPERRIFLE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNOWBALL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNSPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNSPISTOL_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SPECIALCARBINE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SPECIALCARBINE_MK2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_STICKYBOMB.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_STONE_HATCHET.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_STUNGUN.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SWITCHBLADE.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_TECPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_VINTAGEPISTOL.png",
+        "resources/[manuell_start]/ox_inventory/web/images/WEAPON_WRENCH.png",
+        "resources/[manuell_start]/ox_inventory/web/images/advancedkit.png",
+        "resources/[manuell_start]/ox_inventory/web/images/ammo-9.png",
+        "resources/[manuell_start]/ox_inventory/web/images/ammo-musket.png",
+        "resources/[manuell_start]/ox_inventory/web/images/ammo-rifle.png",
+        "resources/[manuell_start]/ox_inventory/web/images/ammo-rifle2.png",
+        "resources/[manuell_start]/ox_inventory/web/images/ammo-shotgun.png",
+        "resources/[manuell_start]/ox_inventory/web/images/armour.png",
+        "resources/[manuell_start]/ox_inventory/web/images/at_flashlight.png",
+        "resources/[manuell_start]/ox_inventory/web/images/bandage.png",
+        "resources/[manuell_start]/ox_inventory/web/images/black_money.png",
+        "resources/[manuell_start]/ox_inventory/web/images/burger.png",
+        "resources/[manuell_start]/ox_inventory/web/images/cigarette.png",
+        "resources/[manuell_start]/ox_inventory/web/images/cocaine.png",
+        "resources/[manuell_start]/ox_inventory/web/images/donut.png",
+        "resources/[manuell_start]/ox_inventory/web/images/fries.png",
+        "resources/[manuell_start]/ox_inventory/web/images/garbage.png",
+        "resources/[manuell_start]/ox_inventory/web/images/hookah_blackberry_tobacco.png",
+        "resources/[manuell_start]/ox_inventory/web/images/hookah_blueberry_tobacco.png",
+        "resources/[manuell_start]/ox_inventory/web/images/hookah_cherry_tobacco.png",
+        "resources/[manuell_start]/ox_inventory/web/images/hookah_raspberry_tobacco.png",
+        "resources/[manuell_start]/ox_inventory/web/images/lockpick.png",
+        "resources/[manuell_start]/ox_inventory/web/images/medikit.png",
+        "resources/[manuell_start]/ox_inventory/web/images/meth.png",
+        "resources/[manuell_start]/ox_inventory/web/images/money.png",
+        "resources/[manuell_start]/ox_inventory/web/images/mustard.png",
+        "resources/[manuell_start]/ox_inventory/web/images/panties.png",
+        "resources/[manuell_start]/ox_inventory/web/images/paperbag.png",
+        "resources/[manuell_start]/ox_inventory/web/images/parachute.png",
+        "resources/[manuell_start]/ox_inventory/web/images/phone.png",
+        "resources/[manuell_start]/ox_inventory/web/images/radio.png",
+        "resources/[manuell_start]/ox_inventory/web/images/readme.md",
+        "resources/[manuell_start]/ox_inventory/web/images/sprunk.png",
+        "resources/[manuell_start]/ox_inventory/web/images/trash_bread.png",
+        "resources/[manuell_start]/ox_inventory/web/images/trash_can.png",
+        "resources/[manuell_start]/ox_inventory/web/images/trash_chips.png",
+        "resources/[manuell_start]/ox_inventory/web/images/water.png",
+        "resources/[manuell_start]/ox_inventory/web/images/weed.png",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [
+        "resources/[devcore]/devcore_smoke/LICENSE.md",
+        "resources/[devcore]/devcore_smoke/README.md",
+        "resources/[manuell_start]/ox_inventory/README.md"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[devcore]/devcore_hookah_props/.fxap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_hookah_props/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_a_close.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_a_open_clean.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_a_open_ignited.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_handle.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/_backup/hookah.lua.bak-20261129-221838",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/_backup/hookah.lua.bak-20261129-222024",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/client/hookah.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/client/hookah_utils.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/configs/hookah.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/configs/ui_config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/server/hookah_server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/sql/dc_hookahs.sql",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/stream/lightcoal@anim.ycd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/banana_kush_joint.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/banana_kush_weed.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/blue_dream_joint.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/blue_dream_weed.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/blueberry_liquid.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/bong.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/cherry_liquid.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/cig_marlboro.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/cig_redwood.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/cigar_cuban.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/cigar_redwood.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/classic_hookah.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/classic_lighter.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/gold_lighter.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/hookah_bamboo_coals.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/hookah_blackberry_tobacco.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/hookah_blueberry_tobacco.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/hookah_cherry_tobacco.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/hookah_coconut_coals.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/hookah_raspberry_tobacco.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/hookah_wooden_coals.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/lighter.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/marlboro_pack.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/ocb_paper.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/og_kush_joint.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/og_kush_weed.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/puff_vape.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/purple_haze_joint.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/purple_haze_weed.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/raw_paper.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/redwood_blueberry_chew.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/redwood_cherry_chew.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/redwood_cigar_pack.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/redwood_mint_chew.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/redwood_pack.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/icons/vape.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/ui/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/_backup/bridge_esx_client.lua.bak-20261129-215209",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/_backup/de.json.bak-20261129-215039",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/_backup/en.json.bak-20261129-215039",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/_backup/locales_de.json.bak-20261129-215411",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/_backup/locales_en.json.bak-20261129-215411",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/_backup/modules_ownedshops_client.lua.bak-20261129-215411",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/_backup/modules_ownedshops_server.lua.bak-20261129-215411",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/_backup/modules_shops_server.lua.bak-20261129-215411",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/items.lua.bak-20261129-214250",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/liveitems.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/liveitems.json.bak",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/ownedshops.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/ar.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/cs.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/da.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/de.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/el.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/en.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/es.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/et.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/fi.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/fr.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/hr.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/hu.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/id.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/it.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/ja.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/ko.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/lt.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/nl.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/no.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/pl.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/pt-br.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/pt.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/ro.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/ru.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/sl.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/sr.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/sv.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/tr.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/zh-cn.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/locales/zh-tw.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/discordlogs/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/liveitems/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/liveitems/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/liveitems/shared.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/ownedshops/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/ownedshops/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/throw/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/throw/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/server_config/discordlogs.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/LICENSE",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/assets/index.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/assets/index.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BREAD.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BRIEFCASE.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BRIEFCASE_02.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_DAGGER.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GARBAGEBAG.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GAS.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GRENADELAUNCHER_SMOKE.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HANDCUFFS.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/ammo-firework.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/cigar_redwood.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/redwood_blueberry_chew.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/redwood_cherry_chew.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/redwood_cigar_pack.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/redwood_mint_chew.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/redwood_strawberry_chew.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/redwood_vanilla_chew.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/test.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/.fxap",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/bridge/esx/client.lua",
+          "status": "M",
+          "lines": [
+            "-if GetResourceState('es_extended') ~= 'started' then return end\r",
+            "-Framework = 'ESX'\r",
+            "-ESX = Config.Export()\r",
+            "-STATE = {\r",
+            "-    ACT = nil,\r",
+            "-    CONTENT = nil,\r",
+            "-    CURRENT_PROP = nil,\r",
+            "-    HIGH = nil,\r",
+            "-    INV = '',\r",
+            "-    LIGHTER = nil,\r",
+            "-    MENU = false,\r",
+            "-    OTHER_PROP = {}, \r",
+            "-    POS = '',\r",
+            "-    SELECT_ITEM = nil,\r",
+            "-    SIZE = nil,\r",
+            "-    SOUNDPLAYING = nil,\r",
+            "-    USING = nil,\r",
+            "-    SMOKE = false,\r",
+            "-}\r",
+            "-\r",
+            "-\r",
+            "-\r",
+            "-Citizen.CreateThread(function()\r",
+            "-    if GetResourceState('devcore_keyinteraction') ~= 'started' then\r",
+            "-        Config.Settings.DefaultKeyInteraction = true\r",
+            "-    end\r",
+            "-end)\r",
+            "-\r",
+            "-Citizen.CreateThread(function()\r",
+            "-    if GetResourceState('ox_target') ~= 'started' then\r",
+            "-        Config.Settings.UsingTargetForGive = false\r",
+            "-    elseif GetResourceState('qb-target') ~= 'started' then\r",
+            "-        Config.Settings.UsingTargetForGive = false\r",
+            "-    end\r",
+            "-end)\r",
+            "-\r",
+            "-\r",
+            "-Citizen.CreateThread(function()\r",
+            "-    if GetResourceState('ox_inventory') == 'started' then\r",
+            "-        STATE.INV = 'ox'\r",
+            "-        ox_inventory = exports.ox_inventory\r",
+            "-    elseif GetResourceState('qs-inventory') == 'started' then\r",
+            "-            STATE.INV = 'qs'\r",
+            "-    else\r",
+            "-        STATE.INV = 'other'\r",
+            "-    end\r",
+            "-    if GetResourceState('xsound') == 'started' then\r",
+            "-        xSound = exports.xsound\r",
+            "-        end\r",
+            "-end)\r",
+            "-\r",
+            "-function GetPlayerItems()\r",
+            "-    return ESX.GetPlayerData().inventory\r",
+            "-end\r",
+            "-\r",
+            "-\r",
+            "-function GetClosePlayer()\r",
+            "-    return ESX.Game.GetClosestPlayer()\r",
+            "-end \r",
+            "-\r"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/bridge/esx/server.lua",
+          "status": "M",
+          "lines": [
+            "+function GetPlayerJob(source)\r",
+            "+    local p = ESX.GetPlayerFromId(source)\r",
+            "+    return p and p.job and p.job.name or nil\r",
+            "+end\r",
+            "+\r",
+            "+\r",
+            "+-- ── Hookah usable items ────────────────────────────────────────────────────\r",
+            "+Citizen.CreateThread(function()\r",
+            "+    Wait(500)\r",
+            "+    for itemKey, _ in pairs(Config.Hookah.Items) do\r",
+            "+        RegisterUsableItem(itemKey, function(source)\r",
+            "+            TriggerClientEvent('hookah:useItem', source, itemKey)\r",
+            "+        end)\r",
+            "+    end\r",
+            "+end)\r"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/bridge/qb/client.lua",
+          "status": "M",
+          "lines": [
+            "-if GetResourceState('qb-core') ~= 'started'  then return end\r",
+            "-if GetResourceState('qbx_core') ~= 'started' and GetResourceState('qb-core') ~= 'started' then return end\r",
+            "-\r",
+            "-Framework = 'QB'\r",
+            "-QBCore = Config.Export()\r",
+            "-STATE = {}\r",
+            "-showKeyInteract = false\r",
+            "-\r",
+            "-\r",
+            "-Citizen.CreateThread(function()\r",
+            "-    if GetResourceState('ox_inventory') == 'started' then\r",
+            "-        STATE.INV = 'ox'\r",
+            "-        ox_inventory = exports.ox_inventory\r",
+            "-    elseif GetResourceState('qs-inventory') == 'started' then\r",
+            "-            STATE.INV = 'qs'\r",
+            "-    \r",
+            "-        elseif GetResourceState('qb-inventory') == 'started' then\r",
+            "-            STATE.INV = 'qb'\r",
+            "-    else\r",
+            "-        STATE.INV = 'qb'\r",
+            "-    end\r",
+            "-    if GetResourceState('xsound') == 'started' then\r",
+            "-        xSound = exports.xsound\r",
+            "-        end\r",
+            "-end)\r",
+            "-\r",
+            "-\r",
+            "-Citizen.CreateThread(function()\r",
+            "-    if GetResourceState('devcore_keyinteraction') ~= 'started' then\r",
+            "-        Config.Settings.DefaultKeyInteraction = true\r",
+            "-    end\r",
+            "-end)\r",
+            "-\r",
+            "-Citizen.CreateThread(function()\r",
+            "-    if GetResourceState('ox_target') ~= 'started' then\r",
+            "-        Config.Settings.UsingTargetForGive = false\r",
+            "-    elseif GetResourceState('qb-target') ~= 'started' then\r",
+            "-        Config.Settings.UsingTargetForGive = false\r",
+            "-    end\r",
+            "-end)\r",
+            "-\r",
+            "-\r",
+            "-\r",
+            "-function GetClosePlayer()\r",
+            "-    return QBCore.Functions.GetClosestPlayer()\r",
+            "-end \r",
+            "-\r",
+            "-\r",
+            "-function GetPlayerItems()\r",
+            "-    return QBCore.Functions.GetPlayerData().items\r",
+            "-end\r",
+            "-\r",
+            "-function OpenChargeMenu(item)\r",
+            "-local Options = {}\r",
+            "-local allowed = false\r",
+            "-    local idata = {}\r",
+            "-\r",
+            "-\r",
+            "-        QBCore.Functions.TriggerCallback(GetCurrentResourceName()..':server:getInv', function(inventory)\r",
+            "-        local PlyInv = inventory\r"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/bridge/qb/server.lua",
+          "status": "M",
+          "lines": [
+            "-if GetResourceState('qb-core') ~= 'started' then return end\r",
+            "-if GetResourceState('qbx_core') ~= 'started' and GetResourceState('qb-core') ~= 'started' then return end\r",
+            "+if GetResourceState('qb-core') ~= 'started' and GetResourceState('qbx_core') ~= 'started' then return end\r",
+            "+function GetPlayerJob(source)\r",
+            "+    local p = QBCore.Functions.GetPlayer(source)\r",
+            "+    return p and p.PlayerData and p.PlayerData.job and p.PlayerData.job.name or nil\r",
+            "+end\r",
+            "+\r",
+            "+\r",
+            "+-- ── Hookah usable items ───────────────────────────────────────────────────────\r",
+            "+Citizen.CreateThread(function()\r",
+            "+    Wait(500)\r",
+            "+    for itemKey, _ in pairs(Config.Hookah.Items) do\r",
+            "+        RegisterUsableItem(itemKey, function(source)\r",
+            "+            TriggerClientEvent('hookah:useItem', source, itemKey)\r",
+            "+        end)\r",
+            "+    end\r",
+            "+end)\r"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/client/client.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/client/functions.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/client/utils.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/configs/config.lua",
+          "status": "M",
+          "lines": [
+            "-Config = {}\r",
+            "-\r",
+            "-\r",
+            "-Config.Export = function()\r",
+            "-    if Framework == 'ESX'  then -- ESX\r",
+            "-    return exports['es_extended']:getSharedObject()\r",
+            "-    elseif Framework == 'QB'  then -- QB or QBX \r",
+            "-    return exports['qb-core']:GetCoreObject()\r",
+            "-    end\r",
+            "-end\r",
+            "-\r",
+            "-\r",
+            "-Config.Settings = {\r",
+            "-    UsingTargetForGive = true, -- If u are using ox_target / qb_target\r",
+            "-    DisableOptionsMenu = false,\r",
+            "-    DefaultKeyInteraction = false, -- For use Devcore Key Interactions you need to add the script to the server https://store.devcore.cz/package/6932072\r",
+            "-    OptionsMenuPosition = 'top-right', -- Position for options menu\r",
+            "-    OxDurabilitySystem = false, -- Durability for lighters true for enable (only for ox_inventory)\r",
+            "-    TakeEarItemCommand = 'takecig', -- An order to remove a stored smoking item in a position behind the ear..\r",
+            "-    DisableCombatButtons = true, -- true if you want disable combat and aim buttons\r",
+            "-    SoundEffects = true, -- only with xsound\r",
+            "-    \r",
+            "-    RollingJointsMinigame = { -- minigame from ox_lib\r",
+            "-        Enable = true, -- true if you want to have a mini-game before packing your joints\r",
+            "-        Difficulty = 'easy', -- easy / medium / hard\r",
+            "-        areaSize = 50,\r",
+            "-        speedMultiplier = 1,\r",
+            "-        Buttons = {'a', 'd'}\r",
+            "-    },\r",
+            "-}\r",
+            "-\r",
+            "-\r",
+            "-Config.HighSystem = { -- High Effect Settings\r",
+            "-    MaxHigh = 1.6, -- Max high value \r",
+            "-    Effect = 'spectator9', -- High effect up to size 1.0\r",
+            "-    ShakeCamWhileAiming = true, -- Cam vibration during aiming at high effect above 1.0\r",
+            "-    DisableSprint = true, -- disable sprint when high effect is above 1.0\r",
+            "-    RemoveHigh = {\r",
+            "-        Remove = 0.04, -- Set a rank that is removed every 15 seconds (this makes the effect go away more slowly)\r",
+            "-        Time = 15, -- Every 15 seconds 0.04 values are taken from the high effect\r",
+            "-        RemoveEffect = 'DrugsDrivingOut', -- The name of the effect that is executed when the high effect is above 1.0, each time the effect is reduced, false for disable. https://forge.plebmasters.de/animpostfx\r",
+            "-    },\r",
+            "-    HighMovement = { -- Movement will change when Hight value exceeds size 1.0\r",
+            "-        enable = true,\r",
+            "-        anim = 'move_m@drunk@slightlydrunk',\r",
+            "-    }\r",
+            "-}\r",
+            "-\r",
+            "-\r",
+            "-Config.Buttons = { \r",
+            "-    Use = 176, -- LEFT CLICK ON MOUSE\r",
+            "-    Accept = 38, -- E \r",
+            "-    Light = 38, -- E \r",
+            "-    Charge = 10, -- PAGEUP\r",
+            "-    Options = 310, -- R \r",
+            "-    ChangePos = 310, -- R \r",
+            "-    EarPos = 10, -- PAGEUP\r",
+            "-    Give = 58, -- G\r",
+            "-    Throw = 105, -- X \r",
+            "-    Back = 105, -- X \r"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/configs/items.lua",
+          "status": "M",
+          "lines": [
+            "-    --\r",
+            "-                Offset = vector3(0.12, 0.01, 0.02),\r",
+            "-                Rot = vector3(-119.0, 36.0, -32.0),},\r",
+            "+                Offset = vector3(0.114000, 0.021000, 0.000000),\r",
+            "+                Rot = vector3(234.522827, 0.000000, -3.900002),},\r",
+            "-                Offset = vector3(0.12, 0.01, 0.02),\r",
+            "-                Rot = vector3(-119.0, 36.0, -32.0),},\r",
+            "+                Offset = vector3(0.114000, 0.021000, 0.000000),\r",
+            "+                Rot = vector3(234.522827, 0.000000, -3.900002),},\r",
+            "+\r",
+            "+    ['redwood_cigar_pack'] = { -- Item name \r",
+            "+        Prop = {Default = 'prop_cigar_pack_02'}, -- Prop model name \r",
+            "+        Quantity = 5, -- Number of items in a packet of cigarettes\r",
+            "+        ItemInPack = 'cigar_redwood', -- Name of the item that will be in the cigarette pack\r",
+            "+        Positions = {  -- Prop position in hand\r",
+            "+                BoneID = 57005,\r",
+            "+                Offset = vector3(0.14, 0.02, 0.0),\r",
+            "+                Rot = vector3(-89.0, 192.0, -6.0),\r",
+            "+        },\r",
+            "+        Anims = {\r",
+            "+            ['OPEN'] = { -- Animation when taking items out of a pack of cigarettes\r",
+            "+                [1] = {anim = 'a_uncuff', dict = 'mp_arresting', params = {1.0, -1.0, 2000, 49, 1}},},\r",
+            "+            ['TAKEOUT'] = { -- Animation of putting the cigarette in the pocket and taking it out of the pocket\r",
+            "+                [1] = {anim = 'enter', dict = 'amb@world_human_smoking@male@male_a@enter', params = {1.0, -1.0, 1300, 49, 1}},},\r",
+            "+         }\r",
+            "+    },\r",
+            "+        label = 'Cigarette Redwood',\r",
+            "+        label = 'Marlboro Cigarette',\r",
+            "-        Prop = {Default = 'prop_cs_ciggy_01', Light = 'prop_cs_ciggy_01b'}, -- Default is prop before lighting and Light is prop after lighting the cigarette (if you want to use only one prop, remove the Light prop and leave only the Default prop)\r",
+            "+        Prop = {Default = 'prop_cs_ciggy_01', Light = 'prop_cs_ciggy_01b'},\r",
+            "+        label = 'Cuban Cigar',\r",
+            "-    ['cigar_davidoff'] = { -- ITEM NAME\r",
+            "+    ['cigar_redwood'] = { -- ITEM NAME\r",
+            "+        label = 'Redwood Cigar',\r",
+            "+        label = 'Og Kush Joint',\r",
+            "+        label = 'Banana Kush Joint',\r",
+            "+    label = 'Purple Haze Joint',\r",
+            "+    label = 'Blue Dream Joint',\r",
+            "+        label = 'Bong',\r",
+            "-            Size = 1, -- TYPE : BONG : After filling the bong, the set size is added.\r",
+            "+            Size = 2, -- TYPE : BONG : After filling the bong, the set size is added.\r",
+            "+        label = 'Vape',\r",
+            "+        label = 'Puff Vape',\r",
+            "+-- CHEW -- TYPE : CHEW\r",
+            "+\r",
+            "+    ['redwood_cherry_chew'] = { -- ITEM NAME\r",
+            "+        label = 'Cherry Chewing Tobacco',\r",
+            "+        Type = 'CHEW', -- NEED_LIGHTER (joints, cigarette, cigar), BONG(bongs), VAPE(Must be topped up with liquid), VAPE-PUFF(It has an adjustable maximum amount of puffs), CHEW (chewing tobacco)\r",
+            "+        Setting = {\r",
+            "+            Size = 20, -- Number of uses in the chew pack. After the USE animation the pack is returned with Size-1. NOT shown in the mouth-status bar (that is always 0-100).\r",
+            "+            Remove = 3, Time = 3000}, -- The mouth-status bar (0-100) decreases by Remove every Time ms while chewing\r",
+            "+            TimeForAddStatus = 6000, -- Interval (ms) at which status effects (stress, armor, etc.) are applied while chewing\r",
+            "+        AfterExhale = {\r",
+            "+            RemoveAfterExhale = 1, -- Each use removes 1 from the pack size\r",
+            "+            ExhaleEffect = {enable = true, intensity = 60, effect = false}, -- screen blackout effect after smoke exhalation and Animpostfx effect-- https://forge.plebmasters.de/animpostfx\r",
+            "+            ShakeCam = {effect = 'VIBRATE_SHAKE', value = 0.5},  -- Shake cam effect after exhale smoke for disable, effect = false\r",
+            "+        Status = {\r",
+            "+            ['ARMOR'] = nil, -- Adds armor after each puff of smoke\r",
+            "+            ['STRESS'] = 1, -- Removes stress after smoke exhalation\r",
+            "+            ['HIGH'] = nil, -- Adds a high after exhaling smoke\r"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+\r",
+            "-name         'realistic-smoking'\r",
+            "+name         'devcore_smoke'\r",
+            "-version      '3.3'\r",
+            "+version      '4.0'\r",
+            "+ui_page 'ui/index.html'\r",
+            "+\r",
+            "+files {\r",
+            "+\t'ui/index.html',\r",
+            "+\t'ui/icons/*.png',\r",
+            "+}\r",
+            "+\r",
+            "+\t'@oxmysql/lib/MySQL.lua',\r",
+            "-\t'server/*.lua',\r",
+            "+\t'server/*.lua'\r",
+            "+\t'ui/**',\r",
+            "-}\r",
+            "+\t'UseHookah',\r",
+            "+}"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/server/server.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/client.lua",
+          "status": "M",
+          "lines": [
+            "+require 'modules.liveitems.client'",
+            "-\t\t\tif cache.vehicle then",
+            "+\t\t\tlocal canOpenGlovebox = (not client.gloveboxseatrestriction and cache.vehicle) or (cache.vehicle and (cache.seat == -1 or cache.seat == 0))",
+            "+\t\t\tif canOpenGlovebox then",
+            "-\t\t\tif cache.vehicle then",
+            "+\t\t\tlocal canOpenGlovebox = (not client.gloveboxseatrestriction and cache.vehicle) or (cache.vehicle and (cache.seat == -1 or cache.seat == 0))",
+            "+\t\t\tif canOpenGlovebox then",
+            "+",
+            "+-- Server-Benachrichtigungen laufen über lib.notify (bei ESX → esx_notify)",
+            "+RegisterNetEvent('ox_inventory:notify', function(data)",
+            "+\tlib.notify(data)",
+            "+end)",
+            "-\t\t\t\t-- Melee (z. B. Stunrod/Schlagstock) braucht Control 140 zum Schlagen",
+            "-\t\t\t\tif not currentWeapon.melee then",
+            "-\t\t\t\t\tDisableControlAction(0, 140, true)",
+            "-\t\t\t\tend",
+            "+\t\t\t\tDisableControlAction(0, 140, true)",
+            "-\tif not slotData or not slotData.metadata.ammo or slotData.metadata.ammo == 0 then return end",
+            "+\tif usingItem or not slotData or not slotData.metadata.ammo or slotData.metadata.ammo == 0 then",
+            "+\t\treturn",
+            "+\tend",
+            "-RegisterNUICallback('giveItem', function(data, cb)",
+            "-\tcb(1)",
+            "-",
+            "-    if usingItem then return end",
+            "-",
+            "-\tif client.giveplayerlist then",
+            "-\t\tlocal coords = cache.vehicle and GetWorldPositionOfEntityBone(playerPed, 0) or GetEntityCoords(playerPed)",
+            "-",
+            "-\t\tlocal nearbyPlayers = lib.getNearbyPlayers(coords, 3.0)",
+            "-        local nearbyCount = #nearbyPlayers",
+            "+-- Übergeben: Pfeil über dem Kopf der Spieler in der Nähe, E zum Übergeben (ohne ox_lib-Menü)",
+            "+local giveMode = false",
+            "+local GIVE_DISTANCE = 3.0",
+            "+local GIVE_TIMEOUT = 15000",
+            "-\t\tif nearbyCount == 0 then return end",
+            "+---@return { serverId: number, ped: number }[]",
+            "+local function getGiveCandidates()",
+            "+    local candidates = {}",
+            "-        if nearbyCount == 1 then",
+            "-\t\t\tlocal option = nearbyPlayers[1]",
+            "-",
+            "-            if not isGiveTargetValid(option.ped, option.coords) then return end",
+            "+    if cache.vehicle then",
+            "+        for seat = -1, GetVehicleMaxNumberOfPassengers(cache.vehicle) - 1 do",
+            "+            local ped = GetPedInVehicleSeat(cache.vehicle, seat)",
+            "-            return giveItemToTarget(GetPlayerServerId(option.id), data.slot, data.count)",
+            "+            if ped ~= 0 and ped ~= cache.ped and IsPedAPlayer(ped) and IsEntityVisible(ped) then",
+            "+                candidates[#candidates + 1] = { serverId = GetPlayerServerId(NetworkGetPlayerIndexFromPed(ped)), ped = ped }",
+            "+            end",
+            "-        local giveList, n = {}, 0",
+            "-",
+            "-\t\tfor i = 1, #nearbyPlayers do",
+            "-\t\t\tlocal option = nearbyPlayers[i]",
+            "-",
+            "-            if isGiveTargetValid(option.ped, option.coords) then",
+            "-\t\t\t\toption.id = GetPlayerServerId(option.id)",
+            "-\t\t\t\tlocal playerName = Utils.getPlayerName(option.id)",
+            "-                ---@diagnostic disable-next-line: inject-field",
+            "-\t\t\t\toption.label = playerName"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/items.lua",
+          "status": "M",
+          "lines": [
+            "-}",
+            "+",
+            "+\t['cigar_redwood'] = {",
+            "+\t\tlabel = 'Redwood Cigar',",
+            "+\t\tstack = true,",
+            "+\t\tweight = 100,",
+            "+\t\tclose = true,",
+            "+\t\tclient = {",
+            "+\t\t\texport = 'devcore_smoke.StartPlayerSmoking'",
+            "+\t\t}",
+            "+\t},",
+            "+",
+            "+\t['redwood_cherry_chew'] = {",
+            "+\t\tlabel = 'Cherry Chewing Tobacco',",
+            "+\t\tstack = true,",
+            "+\t\tweight = 100,",
+            "+\t\tclose = true,",
+            "+\t\tclient = {",
+            "+\t\t\texport = 'devcore_smoke.StartPlayerSmoking'",
+            "+\t\t}",
+            "+\t},",
+            "+",
+            "+\t['redwood_mint_chew'] = {",
+            "+\t\tlabel = 'Mint Chewing Tobacco',",
+            "+\t\tstack = true,",
+            "+\t\tweight = 100,",
+            "+\t\tclose = true,",
+            "+\t\tclient = {",
+            "+\t\t\texport = 'devcore_smoke.StartPlayerSmoking'",
+            "+\t\t}",
+            "+\t},",
+            "+",
+            "+\t['redwood_blueberry_chew'] = {",
+            "+\t\tlabel = 'Blueberry Chewing Tobacco',",
+            "+\t\tstack = true,",
+            "+\t\tweight = 100,",
+            "+\t\tclose = true,",
+            "+\t\tclient = {",
+            "+\t\t\texport = 'devcore_smoke.StartPlayerSmoking'",
+            "+\t\t}",
+            "+\t},",
+            "+",
+            "+\t['redwood_vanilla_chew'] = {",
+            "+\t\tlabel = 'Vanilla Chewing Tobacco',",
+            "+\t\tstack = true,",
+            "+\t\tweight = 100,",
+            "+\t\tclose = true,",
+            "+\t\tclient = {",
+            "+\t\t\texport = 'devcore_smoke.StartPlayerSmoking'",
+            "+\t\t}",
+            "+\t},",
+            "+",
+            "+\t['redwood_strawberry_chew'] = {",
+            "+\t\tlabel = 'Strawberry Chewing Tobacco',",
+            "+\t\tstack = true,",
+            "+\t\tweight = 100,",
+            "+\t\tclose = true,",
+            "+\t\tclient = {",
+            "+\t\t\texport = 'devcore_smoke.StartPlayerSmoking'",
+            "+\t\t}"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-version '2.47.9'",
+            "+version '2.48.1'"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/init.lua",
+          "status": "M",
+          "lines": [
+            "-        enablestealcommand = GetConvarBool('inventory:enablestealcommand', true)",
+            "+        enablestealcommand = GetConvarBool('inventory:enablestealcommand', true),",
+            "+        gloveboxseatrestriction = GetConvarInt('inventory:gloveboxseatrestriction', 0) == 1"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/de.json",
+          "status": "M",
+          "lines": [
+            "-  \"place_too_far\": \"Zu weit entfernt\"",
+            "+  \"place_too_far\": \"Zu weit entfernt\",",
+            "+  \"give_no_player\": \"Kein Spieler in der Nähe\",",
+            "+  \"give_help\": \"~INPUT_PICKUP~ %s übergeben~n~~INPUT_CELLPHONE_CANCEL~ Abbrechen\",",
+            "+  \"give_help_none\": \"Kein Spieler in der Nähe~n~~INPUT_CELLPHONE_CANCEL~ Abbrechen\",",
+            "+  \"os_not_ready\": \"Shops werden noch geladen, versuche es gleich nochmal\",",
+            "+  \"os_invalid\": \"Ungültige Aktion\",",
+            "+  \"os_not_buyable\": \"Dieser Shop kann nicht gekauft werden\",",
+            "+  \"os_already_owned\": \"Dieser Shop gehört bereits jemandem\",",
+            "+  \"os_too_far\": \"Du bist zu weit entfernt\",",
+            "+  \"os_max_shops\": \"Du kannst maximal %s Shop(s) besitzen\",",
+            "+  \"os_no_money_cash\": \"Du hast nicht genug Bargeld ($%s)\",",
+            "+  \"os_no_money_bank\": \"Du hast nicht genug Geld auf dem Konto ($%s)\",",
+            "+  \"os_no_money_register\": \"Nicht genug Geld in der Shop-Kasse ($%s)\",",
+            "+  \"os_bought\": \"Du hast %s für $%s gekauft\",",
+            "+  \"os_not_owner\": \"Dieser Shop gehört dir nicht\",",
+            "+  \"os_not_owned\": \"Dieser Shop hat keinen Inhaber\",",
+            "+  \"os_price_range\": \"Der Preis muss zwischen $1 und $%s liegen\",",
+            "+  \"os_price_set\": \"Preis für %s auf $%s gesetzt\",",
+            "+  \"os_order_empty\": \"Du hast nichts ausgewählt\",",
+            "+  \"os_order_too_big\": \"Maximal %s Stück pro Bestellung\",",
+            "+  \"os_order_placed\": \"Bestellung über $%s aufgegeben – hol sie am Großhandel ab\",",
+            "+  \"os_order_ready_in\": \"Abholbereit in ca. %s Minuten\",",
+            "+  \"os_no_orders_ready\": \"Keine abholbereiten Bestellungen\",",
+            "+  \"os_cannot_carry\": \"Du kannst keine weitere Lieferkiste tragen\",",
+            "+  \"os_picked_up\": \"%s Lieferkiste(n) abgeholt (%s noch offen)\",",
+            "+  \"os_crate_label\": \"Lieferung: %s\",",
+            "+  \"os_no_crates\": \"Du hast keine Lieferkiste für diesen Shop dabei\",",
+            "+  \"os_delivered\": \"%s Lieferkiste(n) eingelagert\",",
+            "+  \"os_invalid_amount\": \"Ungültiger Betrag\",",
+            "+  \"os_withdrawn\": \"$%s aus der Kasse genommen\",",
+            "+  \"os_deposited\": \"$%s in die Kasse gelegt\",",
+            "+  \"os_name_length\": \"Der Name muss 3 bis 40 Zeichen lang sein\",",
+            "+  \"os_renamed\": \"Shop umbenannt in %s\",",
+            "+  \"os_sold\": \"Shop verkauft – $%s wurden auf dein Konto überwiesen\",",
+            "+  \"os_shop_closed\": \"Dieser Shop ist geschlossen\",",
+            "+  \"os_admin_saved\": \"Einstellung gespeichert\",",
+            "+  \"os_admin_owner_removed\": \"Inhaber entfernt\",",
+            "+  \"os_pay_cash\": \"Bar bezahlen\",",
+            "+  \"os_pay_bank\": \"Mit Karte bezahlen\",",
+            "+  \"os_pay_register\": \"Aus der Shop-Kasse (%s)\",",
+            "+  \"os_choose_payment\": \"Wie möchtest du bezahlen?\",",
+            "+  \"os_in_stock\": \"Im Lager: %s\",",
+            "+  \"os_no_catalogue\": \"Für diesen Shop gibt es keine Großhandels-Ware\",",
+            "+  \"os_order_title\": \"Großhandel – %s\",",
+            "+  \"os_order_pay\": \"Bestellung bezahlen (%s)\",",
+            "+  \"os_price_line\": \"Verkauf: %s | Lager: %s | Einkauf: %s\",",
+            "+  \"os_set_price\": \"Preis für %s\",",
+            "+  \"os_price_max\": \"Verkaufspreis (max. %s)\",",
+            "+  \"os_stock_prices\": \"Lager & Preise\",",
+            "+  \"os_stock_total\": \"%s Artikel im Lager\",",
+            "+  \"os_withdraw\": \"Geld entnehmen\",",
+            "+  \"os_deposit\": \"Geld einzahlen\",",
+            "+  \"os_amount\": \"Betrag\",",
+            "+  \"os_method\": \"Bar oder Konto\",",
+            "+  \"os_register\": \"Kasse: %s\",",
+            "+  \"os_register_short\": \"Kasse\",",
+            "+  \"os_register_desc\": \"Einnahmen entnehmen oder Geld einzahlen\",",
+            "+  \"os_order\": \"Ware bestellen\",",
+            "+  \"os_order_desc\": \"Großhandel – %s offene Bestellung(en)\","
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/locales/en.json",
+          "status": "M",
+          "lines": [
+            "-  \"place_too_far\": \"Too far away\"",
+            "+  \"place_too_far\": \"Too far away\",",
+            "+  \"give_no_player\": \"No player nearby\",",
+            "+  \"give_help\": \"~INPUT_PICKUP~ Give %s~n~~INPUT_CELLPHONE_CANCEL~ Cancel\",",
+            "+  \"give_help_none\": \"No player nearby~n~~INPUT_CELLPHONE_CANCEL~ Cancel\",",
+            "+  \"os_not_ready\": \"Shops are still loading, try again shortly\",",
+            "+  \"os_invalid\": \"Invalid action\",",
+            "+  \"os_not_buyable\": \"This shop cannot be bought\",",
+            "+  \"os_already_owned\": \"This shop already has an owner\",",
+            "+  \"os_too_far\": \"You are too far away\",",
+            "+  \"os_max_shops\": \"You can own at most %s shop(s)\",",
+            "+  \"os_no_money_cash\": \"You do not have enough cash ($%s)\",",
+            "+  \"os_no_money_bank\": \"You do not have enough money in your bank ($%s)\",",
+            "+  \"os_no_money_register\": \"Not enough money in the register ($%s)\",",
+            "+  \"os_bought\": \"You bought %s for $%s\",",
+            "+  \"os_not_owner\": \"You do not own this shop\",",
+            "+  \"os_not_owned\": \"This shop has no owner\",",
+            "+  \"os_price_range\": \"Price must be between $1 and $%s\",",
+            "+  \"os_price_set\": \"Price of %s set to $%s\",",
+            "+  \"os_order_empty\": \"Nothing selected\",",
+            "+  \"os_order_too_big\": \"At most %s items per order\",",
+            "+  \"os_order_placed\": \"Order for $%s placed – pick it up at the wholesaler\",",
+            "+  \"os_order_ready_in\": \"Ready in about %s minutes\",",
+            "+  \"os_no_orders_ready\": \"No orders ready for pickup\",",
+            "+  \"os_cannot_carry\": \"You cannot carry another delivery crate\",",
+            "+  \"os_picked_up\": \"Picked up %s crate(s) (%s still pending)\",",
+            "+  \"os_crate_label\": \"Delivery: %s\",",
+            "+  \"os_no_crates\": \"You are not carrying a crate for this shop\",",
+            "+  \"os_delivered\": \"Stocked %s crate(s)\",",
+            "+  \"os_invalid_amount\": \"Invalid amount\",",
+            "+  \"os_withdrawn\": \"Took $%s from the register\",",
+            "+  \"os_deposited\": \"Put $%s into the register\",",
+            "+  \"os_name_length\": \"Name must be 3 to 40 characters\",",
+            "+  \"os_renamed\": \"Shop renamed to %s\",",
+            "+  \"os_sold\": \"Shop sold – $%s was transferred to your bank\",",
+            "+  \"os_shop_closed\": \"This shop is closed\",",
+            "+  \"os_admin_saved\": \"Setting saved\",",
+            "+  \"os_admin_owner_removed\": \"Owner removed\",",
+            "+  \"os_pay_cash\": \"Pay with cash\",",
+            "+  \"os_pay_bank\": \"Pay by card\",",
+            "+  \"os_pay_register\": \"From the shop register (%s)\",",
+            "+  \"os_choose_payment\": \"How do you want to pay?\",",
+            "+  \"os_in_stock\": \"In stock: %s\",",
+            "+  \"os_no_catalogue\": \"This shop has no wholesale goods\",",
+            "+  \"os_order_title\": \"Wholesale – %s\",",
+            "+  \"os_order_pay\": \"Pay order (%s)\",",
+            "+  \"os_price_line\": \"Sell: %s | Stock: %s | Cost: %s\",",
+            "+  \"os_set_price\": \"Price for %s\",",
+            "+  \"os_price_max\": \"Selling price (max %s)\",",
+            "+  \"os_stock_prices\": \"Stock & prices\",",
+            "+  \"os_stock_total\": \"%s items in stock\",",
+            "+  \"os_withdraw\": \"Withdraw money\",",
+            "+  \"os_deposit\": \"Deposit money\",",
+            "+  \"os_amount\": \"Amount\",",
+            "+  \"os_method\": \"Cash or bank\",",
+            "+  \"os_register\": \"Register: %s\",",
+            "+  \"os_register_short\": \"Register\",",
+            "+  \"os_register_desc\": \"Withdraw earnings or deposit money\",",
+            "+  \"os_order\": \"Order goods\",",
+            "+  \"os_order_desc\": \"Wholesale – %s open order(s)\","
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/bridge/esx/client.lua",
+          "status": "M",
+          "lines": [
+            "-function client.setPlayerStatus(values)",
+            "-\tfor name, value in pairs(values) do",
+            "-\t\tif value > 0 then TriggerEvent('esx_status:add', name, value) else TriggerEvent('esx_status:remove', name, -value) end",
+            "+if not lib.checkDependency('es_extended', '1.16.0') then",
+            "+\t---@diagnostic disable-next-line: duplicate-set-field",
+            "+\tfunction client.setPlayerStatus(values)",
+            "+\t\tfor name, value in pairs(values) do",
+            "+\t\t\tif value > 0 then TriggerEvent('esx_status:add', name, value) else TriggerEvent('esx_status:remove', name, -value) end",
+            "+\t\tend",
+            "+",
+            "+---------------------------------------------------------------------------",
+            "+-- Benachrichtigungen über ESX.ShowNotification statt ox_lib",
+            "+-- Gilt für alle lib.notify-Aufrufe in ox_inventory (Shops, Übergeben, Item-Creator, ...)",
+            "+---------------------------------------------------------------------------",
+            "+local oxNotify = lib.notify",
+            "+local notifyTitle = GetConvar('inventory:notifytitle', 'Inventar')",
+            "+",
+            "+local notifyTypes = {",
+            "+\tinform = 'info',",
+            "+\tinfo = 'info',",
+            "+\tsuccess = 'success',",
+            "+\terror = 'error',",
+            "+\twarning = 'warning',",
+            "+}",
+            "+",
+            "+---@param data table | string",
+            "+lib.notify = function(data)",
+            "+\tif type(data) == 'string' then",
+            "+\t\tdata = { description = data }",
+            "+\tend",
+            "+",
+            "+\tif type(data) ~= 'table' then return end",
+            "+",
+            "+\tlocal message = data.description or data.title",
+            "+",
+            "+\tif not message or message == '' then return end",
+            "+",
+            "+\tlocal title = data.description and data.title or notifyTitle",
+            "+\tlocal notifyType = notifyTypes[data.type or 'inform'] or 'info'",
+            "+\tlocal length = tonumber(data.duration) or 4000",
+            "+",
+            "+\tlocal ok = pcall(function()",
+            "+\t\t-- ESX.ShowNotification (bei RedMoon-City -> okokNotify)",
+            "+\t\texports.es_extended:getSharedObject().ShowNotification(message, notifyType, length, title)",
+            "+\tend)",
+            "+",
+            "+\t-- Fallback, falls es_extended nicht läuft",
+            "+\tif not ok then",
+            "+\t\toxNotify(data)",
+            "+\tend",
+            "+end"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/bridge/esx/server.lua",
+          "status": "M",
+          "lines": [
+            "+local db = require 'modules.mysql.server'",
+            "+",
+            "+db.setup({",
+            "+\tuser = { table = 'users', col = 'identifier' },",
+            "+\tvehicle = { table = 'owned_vehicles', col = 'plate' },",
+            "+})",
+            "+",
+            "+local itemStatuses = {}",
+            "+",
+            "+for name, item in pairs(lib.load('data.items') or {}) do",
+            "+\titemStatuses[name] = item.client?.status",
+            "+end",
+            "+",
+            "+local isESXversion = lib.checkDependency('es_extended', '1.16.0')",
+            "+if isESXversion then",
+            "+\tAddEventHandler('ox_inventory:usedItem', function(playerId, itemName)",
+            "+\t\tlocal status = itemStatuses[itemName]",
+            "+",
+            "+\t\tif not status then return end",
+            "+",
+            "+\t\tfor name, value in pairs(status) do",
+            "+\t\t\tif type(value) == 'number' then",
+            "+\t\t\t\tTriggerEvent('esx_status:add', playerId, name, value)",
+            "+\t\t\tend",
+            "+\t\tend",
+            "+\tend)",
+            "+end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/bridge/nd/server.lua",
+          "status": "M",
+          "lines": [
+            "+local db = require 'modules.mysql.server'",
+            "+",
+            "+db.setup({",
+            "+\tuser = { table = 'nd_characters', col = 'charid' },",
+            "+\tvehicle = { table = 'nd_vehicles', col = 'id' },",
+            "+})",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/bridge/ox/server.lua",
+          "status": "M",
+          "lines": [
+            "+local db = require 'modules.mysql.server'",
+            "+",
+            "+db.setup({",
+            "+\tuser = { table = 'character_inventory', col = 'charid' },",
+            "+\tvehicle = { table = 'vehicles', col = 'id' },",
+            "+})"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/bridge/qbx/server.lua",
+          "status": "M",
+          "lines": [
+            "+",
+            "+local db = require 'modules.mysql.server'",
+            "+",
+            "+db.setup({",
+            "+\tuser = { table = 'players', col = 'citizenid' },",
+            "+\tvehicle = { table = 'player_vehicles', col = 'id' },",
+            "+})",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/hooks/server.lua",
+          "status": "M",
+          "lines": [
+            "+---Interner Hook (z.B. für Discord-Logs). fn wird vor der Aktion aufgerufen;",
+            "+---danach wird das Event hookId mit (success, payload) ausgelöst.",
+            "+---@param event string",
+            "+---@param fn fun(payload: table): boolean?",
+            "+---@return string hookId",
+            "+function server.registerInternalHook(event, fn)",
+            "+\tif not eventHooks[event] then",
+            "+\t\teventHooks[event] = {}",
+            "+\tend",
+            "+",
+            "+\tlocal idx = #eventHooks[event] + 1",
+            "+\tlocal hookId = ('%s:internal:%s:%s'):format(shared.resource, event, idx)",
+            "+",
+            "+\t-- __index = mt, damit TriggerEventHooks \"hook.__call\" findet (wie bei registerHook)",
+            "+\tlocal mt = { __call = function(_, payload) return fn(payload) end }",
+            "+\tmt.__index = mt",
+            "+",
+            "+\teventHooks[event][idx] = setmetatable({ resource = shared.resource .. ':internal', hookId = hookId }, mt)",
+            "+",
+            "+\treturn hookId",
+            "+end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/inventory/server.lua",
+          "status": "M",
+          "lines": [
+            "+local db = require 'modules.mysql.server'",
+            "+---@param invType string",
+            "+---@param detailed? boolean return the full inventory instead of only the id",
+            "+---@return (string|number)[] | OxInventory[]",
+            "+function Inventory.GetInventories(invType, detailed)",
+            "+\tif type(invType) ~= 'string' then",
+            "+\t\terror(('expected invType to be a string (received %s)'):format(type(invType)))",
+            "+\tend",
+            "+",
+            "+\tlocal returnData = {}",
+            "+",
+            "+\tfor _, inv in pairs(Inventories) do",
+            "+\t\tif inv.type == invType then",
+            "+\t\t\treturnData[#returnData + 1] = detailed and inv or inv.id",
+            "+\t\tend",
+            "+\tend",
+            "+",
+            "+\treturn returnData",
+            "+end",
+            "+",
+            "+exports('GetInventories', Inventory.GetInventories)",
+            "+",
+            "-local ThrownItems = {}",
+            "-local thrownId = 0",
+            "-local THROWN_LIFETIME = 10 * 60000 -- nach 10 Minuten verschwindet das Prop samt Item",
+            "-",
+            "-local function removeThrown(id)",
+            "-\tlocal thrown = ThrownItems[id]",
+            "-\tif not thrown then return end",
+            "-",
+            "-\tThrownItems[id] = nil",
+            "-",
+            "-\tif thrown.netId then",
+            "-\t\tlocal entity = NetworkGetEntityFromNetworkId(thrown.netId)",
+            "-\t\tif entity ~= 0 and DoesEntityExist(entity) then DeleteEntity(entity) end",
+            "-",
+            "-\t\tTriggerClientEvent('ox_inventory:thrownRemoved', -1, id)",
+            "-\tend",
+            "-end",
+            "-",
+            "-lib.callback.register('ox_inventory:getThrownItems', function()",
+            "-\tlocal list = {}",
+            "-",
+            "-\tfor id, thrown in pairs(ThrownItems) do",
+            "-\t\tif thrown.netId and thrown.coords then",
+            "-\t\t\tlist[#list + 1] = { id = id, coords = thrown.coords, label = thrown.label, count = thrown.count }",
+            "-\t\tend",
+            "-\tend",
+            "-",
+            "-\treturn list",
+            "-end)",
+            "-",
+            "-lib.callback.register('ox_inventory:discardItem', function(source, slot, count, name)",
+            "-\tlocal inventory = Inventory(source) --[[@as OxInventory]]",
+            "-",
+            "-\tif not inventory or type(slot) ~= 'number' then return false end",
+            "-",
+            "-\tlocal item = inventory.items[slot]",
+            "-",
+            "-\tif not item or (name and item.name ~= name) then return false end"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/items/shared.lua",
+          "status": "M",
+          "lines": [
+            "+-- Live-Items (ingame erstellt, siehe modules/liveitems)",
+            "+shared.newItem = newItem",
+            "+require('modules.liveitems.shared').registerInitial(ItemList, newItem)",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/mysql/server.lua",
+          "status": "M",
+          "lines": [
+            "-    local playerTable, playerColumn, vehicleTable, vehicleColumn",
+            "-",
+            "-    if shared.framework == 'ox' then",
+            "-        playerTable = 'character_inventory'",
+            "-        playerColumn = 'charid'",
+            "-        vehicleTable = 'vehicles'",
+            "-        vehicleColumn = 'id'",
+            "-    elseif shared.framework == 'esx' then",
+            "-        playerTable = 'users'",
+            "-        playerColumn = 'identifier'",
+            "-        vehicleTable = 'owned_vehicles'",
+            "-        vehicleColumn = 'plate'",
+            "-    elseif shared.framework == 'nd' then",
+            "-        playerTable = 'nd_characters'",
+            "-        playerColumn = 'charid'",
+            "-        vehicleTable = 'nd_vehicles'",
+            "-        vehicleColumn = 'id'",
+            "-    elseif shared.framework == 'qbx' then",
+            "-        playerTable = 'players'",
+            "-        playerColumn = 'citizenid'",
+            "-        vehicleTable = 'player_vehicles'",
+            "-        vehicleColumn = 'id'",
+            "-    else",
+            "-        return",
+            "-    end",
+            "-",
+            "-    for k, v in pairs(Query) do",
+            "-        Query[k] = v:gsub('{user_table}', playerTable):gsub('{user_column}', playerColumn):gsub('{vehicle_table}',",
+            "-            vehicleTable):gsub('{vehicle_column}', vehicleColumn)",
+            "-    end",
+            "-",
+            "-    Wait(0)",
+            "-",
+            "-    local success, result = pcall(MySQL.scalar.await, 'SELECT 1 FROM ox_inventory')",
+            "+    local success = pcall(MySQL.scalar.await, 'SELECT 1 FROM ox_inventory')",
+            "-        MySQL.query([[CREATE TABLE `ox_inventory` (",
+            "+        return MySQL.query([[CREATE TABLE `ox_inventory` (",
+            "-    else",
+            "-        -- Shouldn't be needed anymore; was used for some data conversion for v2.5.0 (back in March 2022)",
+            "-        -- result = MySQL.query.await(\"SELECT owner, name FROM ox_inventory WHERE NOT owner = ''\")",
+            "-",
+            "-        -- if result and next(result) then",
+            "-        -- \tlocal parameters = {}",
+            "-        -- \tlocal count = 0",
+            "-",
+            "-        -- \tfor i = 1, #result do",
+            "-        -- \t\tlocal data = result[i]",
+            "-        -- \t\tlocal snip = data.name:sub(-#data.owner, #data.name)",
+            "-",
+            "-        -- \t\tif data.owner == snip then",
+            "-        -- \t\t\tlocal name = data.name:sub(0, #data.name - #snip)",
+            "-",
+            "-        -- \t\t\tcount += 1",
+            "-        -- \t\t\tparameters[count] = { query = 'UPDATE ox_inventory SET `name` = ? WHERE `owner` = ? AND `name` = ?', values = { name, data.owner, data.name } }",
+            "-        -- \t\tend",
+            "-        -- \tend",
+            "-",
+            "-        -- \tif #parameters > 0 then",
+            "-        -- \t\tMySQL.transaction(parameters)",
+            "-        -- \tend"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/shops/client.lua",
+          "status": "M",
+          "lines": [
+            "-if not lib then return end",
+            "-",
+            "-local shopTypes = {}",
+            "-local shops = {}",
+            "-local createBlip = require 'modules.utils.client'.CreateBlip",
+            "-",
+            "-for shopType, shopData in pairs(lib.load('data.shops') or {} --[[@as table<string, OxShop>]]) do",
+            "-\tlocal shop = {",
+            "-\t\tname = shopData.name,",
+            "-\t\tgroups = shopData.groups or shopData.jobs,",
+            "-\t\tblip = shopData.blip,",
+            "-\t\tlabel = shopData.label,",
+            "-        icon = shopData.icon",
+            "-\t}",
+            "-",
+            "-\tif shared.target then",
+            "-\t\tshop.model = shopData.model",
+            "-\t\tshop.targets = shopData.targets",
+            "-\telse",
+            "-\t\tshop.locations = shopData.locations",
+            "-\tend",
+            "-",
+            "-\tshopTypes[shopType] = shop",
+            "-\tlocal blip = shop.blip",
+            "-",
+            "-\tif blip then",
+            "-\t\tblip.name = ('ox_shop_%s'):format(shopType)",
+            "-\t\tAddTextEntry(blip.name, shop.name or shopType)",
+            "-\tend",
+            "-end",
+            "-",
+            "-local function onEnterShop(point)",
+            "-\tif not point.entity then",
+            "-\t\tlocal model = lib.requestModel(point.ped)",
+            "-",
+            "-\t\tif not model then return end",
+            "-",
+            "-\t\tlocal entity = CreatePed(0, model, point.coords.x, point.coords.y, point.coords.z, point.heading, false, true)",
+            "-",
+            "-\t\tif point.scenario then TaskStartScenarioInPlace(entity, point.scenario, 0, true) end",
+            "-",
+            "-\t\tSetModelAsNoLongerNeeded(model)",
+            "-\t\tFreezeEntityPosition(entity, true)",
+            "-\t\tSetEntityInvincible(entity, true)",
+            "-\t\tSetBlockingOfNonTemporaryEvents(entity, true)",
+            "-",
+            "-\t\texports.ox_target:addLocalEntity(entity, {",
+            "-            {",
+            "-                icon = point.icon or 'fas fa-shopping-basket',",
+            "-                label = point.label,",
+            "-                groups = point.groups,",
+            "-                onSelect = function()",
+            "-                    client.openInventory('shop', { id = point.invId, type = point.type })",
+            "-                end,",
+            "-                iconColor = point.iconColor,",
+            "-                distance = point.shopDistance or 2.0",
+            "-            }",
+            "-\t\t})",
+            "-",
+            "-\t\tpoint.entity = entity"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/shops/server.lua",
+          "status": "M",
+          "lines": [
+            "+local OwnedShops = require 'modules.ownedshops.server'",
+            "-\t\t\t\tprice = (server.randomprices and (not slot.currency or slot.currency == 'money')) and (math.ceil(slot.price * (math.random(80, 120)/100))) or slot.price or 0,",
+            "+\t\t\t\tprice = (server.randomprices and not slot.fixedPrice and (not slot.currency or slot.currency == 'money')) and (math.ceil(slot.price * (math.random(80, 120)/100))) or slot.price or 0,",
+            "-\t\t\tallowCard = properties.allowCard,",
+            "-\t\tallowCard = shop.allowCard,",
+            "+\t-- Kaufbare Shops: Inhaber-Shop nutzt sein eigenes Lager",
+            "+\tlocal ownedItems, ownedLabel = OwnedShops.buildItems(shopType, id)",
+            "+",
+            "+\tif ownedItems then",
+            "+\t\tshop[id].items = ownedItems",
+            "+\t\tshop[id].slots = #ownedItems",
+            "+\t\tshop[id].label = ownedLabel or shop.name",
+            "+\t\tshop[id].owned = true",
+            "+\tend",
+            "+",
+            "+---Baut die Slots eines bereits erstellten Shops neu auf (Kauf/Verkauf, Lager- oder Preisänderung).",
+            "+---@param shopType string",
+            "+---@param id number",
+            "+local function refreshOwnedShop(shopType, id)",
+            "+\tlocal base = Shops[shopType]",
+            "+\tlocal shop = base and base[id]",
+            "+",
+            "+\tif not shop then return end",
+            "+",
+            "+\tlocal items, label = OwnedShops.buildItems(shopType, id)",
+            "+",
+            "+\tif items then",
+            "+\t\tshop.items = items",
+            "+\t\tshop.slots = #items",
+            "+\t\tshop.label = label or base.name",
+            "+\t\tshop.owned = true",
+            "+\telse",
+            "+\t\tshop.items = table.clone(base.inventory)",
+            "+\t\tshop.slots = #base.inventory",
+            "+\t\tshop.label = base.name",
+            "+\t\tshop.owned = nil",
+            "+\tend",
+            "+",
+            "+\tsetupShopItems(id, shopType, base.name, shop.groups)",
+            "+end",
+            "+",
+            "+OwnedShops.onChange = refreshOwnedShop",
+            "+",
+            "+\t\tlocal ownedType, ownedIndex = shop.id:match('^(.-) (%d+)$')",
+            "+",
+            "+\t\tif ownedIndex and OwnedShops.isClosed(ownedType, tonumber(ownedIndex)) then",
+            "+\t\t\treturn false, nil, 'os_shop_closed'",
+            "+\t\tend",
+            "+",
+            "+\t\t-- Inhaber darf im eigenen Shop nicht einkaufen",
+            "+\t\tif ownedIndex and OwnedShops.isShopOwner(shop.id, playerInv.owner) then",
+            "+\t\t\treturn false, nil, 'os_owner_cannot_buy'",
+            "+\t\tend",
+            "+",
+            "+\t\tplayerInv.shopPayment = data.payment == 'bank' and 'bank' or 'cash'",
+            "-local function getBankBalance(inv)",
+            "-\tlocal player = server.GetPlayerFromId and server.GetPlayerFromId(inv.id)",
+            "-\tlocal account = player and player.getAccount and player.getAccount('bank')",
+            "-",
+            "-\treturn player, account and account.money or 0"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/utils/client.lua",
+          "status": "M",
+          "lines": [
+            "-if not lib then return end",
+            "-",
+            "-local Utils = {}",
+            "-",
+            "-function Utils.PlayAnim(wait, dict, name, blendIn, blendOut, duration, flag, rate, lockX, lockY, lockZ)",
+            "-    lib.requestAnimDict(dict)",
+            "-    TaskPlayAnim(cache.ped, dict, name, blendIn, blendOut, duration, flag, rate, lockX, lockY, lockZ)",
+            "-    RemoveAnimDict(dict)",
+            "-",
+            "-    if wait > 0 then Wait(wait) end",
+            "-end",
+            "-",
+            "-function Utils.PlayAnimAdvanced(wait, dict, name, posX, posY, posZ, rotX, rotY, rotZ, blendIn, blendOut, duration, flag,",
+            "-                                time)",
+            "-    lib.requestAnimDict(dict)",
+            "-    TaskPlayAnimAdvanced(cache.ped, dict, name, posX, posY, posZ, rotX, rotY, rotZ, blendIn, blendOut, duration, flag,",
+            "-        time, 0, 0)",
+            "-    RemoveAnimDict(dict)",
+            "-",
+            "-    if wait > 0 then Wait(wait) end",
+            "-end",
+            "-",
+            "-function Utils.Raycast(flag, destination, size)",
+            "-    local playerCoords = GetEntityCoords(cache.ped)",
+            "-    destination = destination or GetOffsetFromEntityInWorldCoords(cache.ped, 0.0, 2.2, -0.25)",
+            "-    local rayHandle = StartShapeTestCapsule(playerCoords.x, playerCoords.y, playerCoords.z + 0.5, destination.x,",
+            "-        destination.y, destination.z, size or 2.2, flag or 30, cache.ped, 4)",
+            "-    while true do",
+            "-        Wait(0)",
+            "-        local result, _, coords, _, entityHit = GetShapeTestResult(rayHandle)",
+            "-        if result ~= 1 then",
+            "-            -- DrawLine(playerCoords.x, playerCoords.y, playerCoords.z + 0.5, destination.x, destination.y, destination.z, 0, 0, 255, 255)",
+            "-            -- DrawLine(playerCoords.x, playerCoords.y, playerCoords.z + 0.5, coords.x, coords.y, coords.z, 255, 0, 0, 255)",
+            "-            local entityType",
+            "-            if entityHit then entityType = GetEntityType(entityHit) end",
+            "-            if entityHit and entityType ~= 0 then",
+            "-                return entityHit, entityType",
+            "-            end",
+            "-            return false",
+            "-        end",
+            "-    end",
+            "-end",
+            "-",
+            "-function Utils.GetClosestPlayer()",
+            "-    local players = GetActivePlayers()",
+            "-    local playerCoords = GetEntityCoords(cache.ped)",
+            "-    local targetDistance, targetId, targetPed",
+            "-",
+            "-    for i = 1, #players do",
+            "-        local player = players[i]",
+            "-",
+            "-        if player ~= cache.playerId then",
+            "-            local ped = GetPlayerPed(player)",
+            "-            local distance = #(playerCoords - GetEntityCoords(ped))",
+            "-",
+            "-            if distance < (targetDistance or 2) then",
+            "-                targetDistance = distance",
+            "-                targetId = player",
+            "-                targetPed = ped",
+            "-            end"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/server.lua",
+          "status": "M",
+          "lines": [
+            "+require 'modules.liveitems.server'",
+            "+require 'modules.throw.server'",
+            "+require 'modules.discordlogs.server'",
+            "+",
+            "+            if inv.player.ped == 0 then",
+            "+                Wait(0)",
+            "+            end",
+            "-                    if not data.id then",
+            "-                        data.id = (invType == 'glovebox' and 'glove' or 'trunk') .. plate",
+            "-                    end",
+            "+                    data.id = (invType == 'glovebox' and 'glove' or 'trunk') .. plate",
+            "-        else",
+            "+        elseif invType ~= 'glovebox' and invType ~= 'trunk' then",
+            "+---@deprecated GetVehicleType was made available on the client",
+            "-    if inventory and inventory.player then",
+            "+    if inventory and not inventory.usingItem and inventory.player then",
+            "-                    return TriggerClientEvent('esx:showNotification', source, locale('no_durability', label), 'error')",
+            "+                    return TriggerClientEvent('ox_inventory:notify', source,",
+            "+                        { type = 'error', description = locale('no_durability', label) })",
+            "-                        return TriggerClientEvent('esx:showNotification', source, locale('not_enough_durability', label), 'error')",
+            "+                        return TriggerClientEvent('ox_inventory:notify', source,",
+            "+                            { type = 'error', description = locale('not_enough_durability', label) })",
+            "-                return TriggerClientEvent('esx:showNotification', source, locale('no_durability', label), 'error')",
+            "+                return TriggerClientEvent('ox_inventory:notify', source,",
+            "+                    { type = 'error', description = locale('no_durability', label) })",
+            "-                return TriggerClientEvent('esx:showNotification', source, locale('not_enough_durability', label), 'error')",
+            "+                return TriggerClientEvent('ox_inventory:notify', source,",
+            "+                    { type = 'error', description = locale('not_enough_durability', label) })",
+            "-                return TriggerClientEvent('esx:showNotification', source, locale('cannot_use', label), 'error')",
+            "+                return TriggerClientEvent('ox_inventory:notify', source,",
+            "+                    { type = 'error', description = locale('cannot_use', label) })",
+            "-                    return TriggerClientEvent('esx:showNotification', source, locale('item_not_enough', item.name), 'error')",
+            "+                    return TriggerClientEvent('ox_inventory:notify', source,",
+            "+                        { type = 'error', description = locale('item_not_enough', item.name) })",
+            "-        local adminId = source",
+            "-",
+            "-        TriggerEvent('ox_inventory_discord_logs:adminItem', {",
+            "-            source = adminId,",
+            "-            target = args.target,",
+            "-            itemName = item.name,",
+            "-            itemLabel = item.label,",
+            "-            count = count,",
+            "-            action = 'give',",
+            "-        })",
+            "-        local adminId = source",
+            "-",
+            "-        TriggerEvent('ox_inventory_discord_logs:adminItem', {",
+            "-            source = adminId,",
+            "-            target = args.target,",
+            "-            itemName = item.name,",
+            "-            itemLabel = item.label,",
+            "-            count = count,",
+            "-            action = 'remove',",
+            "-        })",
+            "-        local adminId = source",
+            "-",
+            "-        TriggerEvent('ox_inventory_discord_logs:adminItem', {",
+            "-            source = adminId,",
+            "-            target = args.target,",
+            "-            itemName = item.name,"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/build/assets/index.css",
+          "status": "M",
+          "lines": [
+            "-body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;user-select:none;height:100vh;margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif;background:0 0!important;overflow:hidden!important}#ro",
+            "-",
+            "-.inventory-control .inventory-control-payment{display:flex;width:100%;gap:4px;padding:4px;box-sizing:border-box;background-color:#0c0c0c66;border-radius:4px}.inventory-control .inventory-control-payment-button{flex:1;color:#ffffff99;text-transform:uppercase;background-color:transparent;border:none;",
+            "+@import \"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap\";body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;user-select:none;height:100vh;margin:0;font-family:Inter,Segoe UI,Roboto,sans-serif;background:0 0!import"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/build/assets/index.js",
+          "status": "M",
+          "lines": [
+            "-var e=Object.create,t=Object.defineProperty,n=Object.getOwnPropertyDescriptor,r=Object.getOwnPropertyNames,i=Object.getPrototypeOf,a=Object.prototype.hasOwnProperty,o=(e,t)=>()=>(t||(e((t={exports:{}}).exports,t),e=null),t.exports),s=(e,i,o,s)=>{if(i&&typeof i==`object`||typeof i==`function`)for(va",
+            "+var e=Object.create,t=Object.defineProperty,n=Object.getOwnPropertyDescriptor,r=Object.getOwnPropertyNames,i=Object.getPrototypeOf,a=Object.prototype.hasOwnProperty,o=(e,t)=>()=>(t||(e((t={exports:{}}).exports,t,t.exports),e=null),t.exports),s=(e,i,o,s)=>{if(i&&typeof i==`object`||typeof i==`functi",
+            "-`+me+e+he}var _e=!1;function ve(e,t){if(!e||_e)return``;_e=!0;var n=Error.prepareStackTrace;Error.prepareStackTrace=void 0;try{var r={DetermineComponentFrameRoot:function(){try{if(t){var n=function(){throw Error()};if(Object.defineProperty(n.prototype,`props`,{set:function(){throw Error()}}),typeof",
+            "+`+ke+e+Ae}var Me=!1;function Ne(e,t){if(!e||Me)return``;Me=!0;var n=Error.prepareStackTrace;Error.prepareStackTrace=void 0;try{var r={DetermineComponentFrameRoot:function(){try{if(t){var n=function(){throw Error()};if(Object.defineProperty(n.prototype,\"props\",{set:function(){throw Error()}}),typeof",
+            "-`+c[r].replace(` at new `,` at `);return e.displayName&&u.includes(`<anonymous>`)&&(u=u.replace(`<anonymous>`,e.displayName)),u}while(1<=r&&0<=i);break}}}finally{_e=!1,Error.prepareStackTrace=n}return(n=e?e.displayName||e.name:``)?ge(n):``}function ye(e,t){switch(e.tag){case 26:case 27:case 5:retur",
+            "+`+c[r].replace(` at new `,` at `);return e.displayName&&u.includes(`<anonymous>`)&&(u=u.replace(`<anonymous>`,e.displayName)),u}while(1<=r&&0<=i);break}}}finally{Me=!1,Error.prepareStackTrace=n}return(n=e?e.displayName||e.name:``)?je(n):``}function Pe(e,t){switch(e.tag){case 26:case 27:case 5:retur",
+            "-`+e.stack}}var xe=Object.prototype.hasOwnProperty,Se=t.unstable_scheduleCallback,Ce=t.unstable_cancelCallback,we=t.unstable_shouldYield,Te=t.unstable_requestPaint,Ee=t.unstable_now,De=t.unstable_getCurrentPriorityLevel,Oe=t.unstable_ImmediatePriority,ke=t.unstable_UserBlockingPriority,Ae=t.unstable",
+            "-`).replace(Md,``)}function Pd(e,t){return t=Nd(t),Nd(e)===t}function Z(e,t,n,r,a,o){switch(n){case`children`:typeof r==`string`?t===`body`||t===`textarea`&&r===``||Gt(e,r):(typeof r==`number`||typeof r==`bigint`)&&t!==`body`&&Gt(e,``+r);break;case`className`:kt(e,`class`,r);break;case`tabIndex`:kt(",
+            "-]`).replace(`lheading`,Xh).replace(`|table`,``).replace(`blockquote`,` {0,3}>`).replace(`|fences`,``).replace(`|list`,``).replace(`|html`,``).replace(`|tag`,``).getRegex()},dg=/^\\\\([!\"#$%&'()*+,\\-./:;<=>?@\\[\\]\\\\^_`{|}~])/,fg=/^(`+)([^`]|[^`][\\s\\S]*?[^`])\\1(?!`)/,pg=/^( {2,}|\\\\)\\n(?!\\s*$)/,mg=/^(`+|",
+            "-`),n=t.length-1;for(;n>=0&&Hh.blankLine.test(t[n]);)n--;return t.length-n<=2?e:t.slice(0,n+1).join(`",
+            "-`)}function t_(e,t){if(e.indexOf(t[1])===-1)return-1;let n=0;for(let r=0;r<e.length;r++)if(e[r]===`\\\\`)r++;else if(e[r]===t[0])n++;else if(e[r]===t[1]&&(n--,n<0))return r;return n>0?-2:-1}function n_(e,t=0){let n=t,r=``;for(let t of e)if(t===`\t`){let e=4-n%4;r+=` `.repeat(e),n+=e}else r+=t,n++;retu",
+            "-`).map(e=>{let t=e.match(n.other.beginningSpace);if(t===null)return e;let[r]=t;return r.length>=i.length?e.slice(i.length):e}).join(`",
+            "-`)}var a_=class{options;rules;lexer;constructor(e){this.options=e||Rh}space(e){let t=this.rules.block.newline.exec(e);if(t&&t[0].length>0)return{type:`space`,raw:t[0]}}code(e){let t=this.rules.block.code.exec(e);if(t){let e=this.options.pedantic?t[0]:e_(t[0]);return{type:`code`,raw:e,codeBlockStyle",
+            "-`),depth:t[1].length,text:e,tokens:this.lexer.inline(e)}}}hr(e){let t=this.rules.block.hr.exec(e);if(t)return{type:`hr`,raw:$g(t[0],`",
+            "-`)}}blockquote(e){let t=this.rules.block.blockquote.exec(e);if(t){let e=$g(t[0],`",
+            "+`+e.stack}}var Ie=Object.prototype.hasOwnProperty,Le=t.unstable_scheduleCallback,R=t.unstable_cancelCallback,Re=t.unstable_shouldYield,ze=t.unstable_requestPaint,Be=t.unstable_now,Ve=t.unstable_getCurrentPriorityLevel,He=t.unstable_ImmediatePriority,Ue=t.unstable_UserBlockingPriority,We=t.unstable_",
+            "+`).replace($f,``)}function tp(e,t){return t=ep(t),ep(e)===t}function np(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||un(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&un(e,``+r);else return;break;case`className`:Jt(e,`class`,r);bre",
+            "+]`).replace(`|table`,``).replace(`blockquote`,` {0,3}>`).replace(`|fences`,``).replace(`|list`,``).replace(`|html`,``).replace(`|tag`,``).replace(`lheading`,Vh).getRegex()},ig=/^\\\\([!\"#$%&'()*+,\\-./:;<=>?@\\[\\]\\\\^_`{|}~])/,ag=/^(`+)([^`]|[^`][\\s\\S]*?[^`])\\1(?!`)/,og=/^( {2,}|\\\\)\\n(?!\\s*$)[ \\t]*/,sg=",
+            "+`),n=t.length-1;for(;n>=0&&jh.blankLine.test(t[n]);)n--;return t.length-n<=2?e:t.slice(0,n+1).join(`",
+            "+`)}function l_(e){return e.trim().replace(jh.multipleSpaceGlobal,` `).toLowerCase().toUpperCase().toLowerCase()}function u_(e,t){if(e.indexOf(t[0])===-1&&e.indexOf(t[1])===-1)return-1;let n=0;for(let r=0;r<e.length;r++)if(e[r]===`\\\\`)r++;else if(e[r]===t[0])n++;else if(e[r]===t[1]&&(n--,n<0))return",
+            "+`:e[i-1],s=i+1;for(;s<r&&e[s]===a;)s++;o!==` `&&o!==`\t`&&o!==`",
+            "+`&&o!==`\\r`&&o!==`\\f`&&(a===`~`?n=i:t[a]=i),i=s-1}return{maskedSrc:e,lastPossibleEmStrongCloserIndex:t,lastPossibleDelCloserIndex:n}}function p_(e,t){let n=f_(t),r=d_.get(e);r?r.push(n):d_.set(e,[n])}function m_(e){let t=d_.get(e);t&&(t.pop(),t.length===0&&d_.delete(e))}function h_(e,t,n){let r=d_.",
+            "+`)}function y_(e,t){let n=0,r=0,i=0,a=0,o=``;for(;i<t;){let t=n,s=r;for(;e[t]===` `||e[t]===`\t`;)s+=b_(e[t],s),t++;if(e[t]!==`>`||s-a>3)break;o+=` `.repeat(s-r)+`>`,i++,n=t+1,r=s+1,a=e[n]===` `||e[n]===`\t`?r+1:r}if(i===0)return{depth:i,expanded:e,keptIndent:e,content:e};let s=``,c=``;for(;(e[n]===`",
+            "+`).map(e=>{let t=e.match(n.other.beginningSpace);if(t===null)return e;let[r]=t;return e.slice(Math.min(r.length,i.length))}).join(`",
+            "+`)}function w_(e,t,n,r){if(!t.includes(`<`))return!1;for(let i=0;i<t.length;i++){if(t[i]===`\\\\`){i++;continue}if(t[i]===\"`\"){let e=r.inline.code.exec(t.slice(i));if(e){i+=e[0].length-1;continue}}if(t[i]!==`<`)continue;let a=e.slice(n+i),o=r.inline.tag.exec(a)||r.inline.autolink.exec(a);if(o){if(o[0",
+            "+`))&&(n+=`",
+            "+`),{type:`code`,raw:e,lang:t[2]?t[2].trim().replace(this.rules.inline.anyPunctuation,`$1`):t[2],text:n}}}heading(e){let t=this.rules.block.heading.exec(e);if(t){let e=t[2].trim();if(this.rules.other.endingHash.test(e)){let t=s_(e,`#`);(this.options.pedantic||!t||this.rules.other.endingSpaceTabChar.",
+            "+`),depth:t[1].length,text:e,tokens:this.lexer.inline(e)}}}hr(e){let t=this.rules.block.hr.exec(e);if(t)return{type:`hr`,raw:s_(t[0],`",
+            "+`)}}blockquote(e){let t=this.rules.block.blockquote.exec(e);if(t){let e=s_(t[0],`",
+            "-`),n=``,r=``,i=[];for(;e.length>0;){let t=!1,a=[],o;for(o=0;o<e.length;o++)if(this.rules.other.blockquoteStart.test(e[o]))a.push(e[o]),t=!0;else if(!t)a.push(e[o]);else break;e=e.slice(o);let s=a.join(`",
+            "-`),c=s.replace(this.rules.other.blockquoteSetextReplace,`",
+            "+`),n=``,r=``,i=[];for(;e.length>0;){let t=!1,a=[],o=0;for(;o<e.length;o++)if(this.rules.other.blockquoteStart.test(e[o]))a.push(e[o]),t=!0;else if(!t)a.push(e[o]);else break;e=e.slice(o);let s=a.join(`",
+            "+`),c=(this.lexer.state.top&&!this.lexer.state.inBlockquote&&s.includes(`\t`)?v_(a):s).replace(this.rules.other.blockquoteMarkerWhitespace,(e,t,n)=>n.startsWith(` `)?t+` `+n.slice(1):t+__(n,t.length)).replace(this.rules.other.blockquoteSetextReplace,`",
+            "-${c}`:c;let l=this.lexer.state.top;if(this.lexer.state.top=!0,this.lexer.blockTokens(c,i,!0),this.lexer.state.top=l,e.length===0)break;let u=i.at(-1);if(u?.type===`code`)break;if(u?.type===`blockquote`){let t=u,a=t.raw+`",
+            "+${c}`:c;let l=this.lexer.state.top,u=this.lexer.state.inBlockquote;if(this.lexer.state.top=!0,this.lexer.state.inBlockquote=!0,this.lexer.blockTokens(c,i,!0),this.lexer.state.top=l,this.lexer.state.inBlockquote=u,e.length===0)break;let d=i.at(-1);if(d?.type===`code`||d?.type===`heading`||d?.type===",
+            "+`),o=t.raw+`",
+            "+`+a.replace(this.rules.other.blockquoteSetextReplace2,``);this.lexer.state.inBlockquote=!0;let s=this.blockquote(o);this.lexer.state.inBlockquote=u,i[i.length-1]=s;let c=o.substring(s.raw.length).replace(/^\\n/,``),l=c?c.split(`",
+            "+`).length:0,f=l?e.slice(0,-l):e;if(f.length>0&&(n=`${n}",
+            "+${f.join(`",
+            "+`)}`),r=r.substring(0,r.length-t.text.length)+s.text,e=e.slice(f.length),e.length>0&&this.rules.other.blockquoteStart.test(e[0]))continue;break}if(d?.type===`list`){let t=d,a=t.raw+`",
+            "-`),o=this.blockquote(a);i[i.length-1]=o,n=n.substring(0,n.length-t.raw.length)+o.raw,r=r.substring(0,r.length-t.text.length)+o.text;break}else if(u?.type===`list`){let t=u,a=t.raw+`",
+            "-`+e.join(`",
+            "-`),o=this.list(a);i[i.length-1]=o,n=n.substring(0,n.length-u.raw.length)+o.raw,r=r.substring(0,r.length-t.raw.length)+o.raw,e=a.substring(i.at(-1).raw.length).split(`",
+            "-`);continue}}return{type:`blockquote`,raw:n,tokens:i,text:r}}}list(e){let t=this.rules.block.list.exec(e);if(t){let n=t[1].trim(),r=n.length>1,i={type:`list`,raw:``,ordered:r,start:r?+n.slice(0,-1):``,loose:!1,items:[]};n=r?`\\\\d{1,9}\\\\${n.slice(-1)}`:`\\\\${n}`,this.options.pedantic&&(n=r?n:`[*+-]`);",
+            "-`,1)[0],t[1].length),l=e.split(`",
+            "-`,1)[0],u=!c.trim(),d=0;if(this.options.pedantic?(d=2,s=c.trimStart()):u?d=t[1].length+1:(d=c.search(this.rules.other.nonSpaceChar),d=d>4?1:d,s=c.slice(d),d+=t[1].length),u&&this.rules.other.blankLine.test(l)&&(r+=l+`",
+            "-`,e=e.substring(l.length+1),n=!0),!n){let t=this.rules.other.nextBulletRegex(d),n=this.rules.other.hrRegex(d),i=this.rules.other.fencesBeginRegex(d),a=this.rules.other.headingBeginRegex(d),o=this.rules.other.htmlBeginRegex(d),f=this.rules.other.blockquoteBeginRegex(d);for(;e;){let p=e.split(`",
+            "-`,1)[0],m;if(l=p,this.options.pedantic?(l=l.replace(this.rules.other.listReplaceNesting,`  `),m=l):m=l.replace(this.rules.other.tabCharGlobal,`    `),i.test(l)||a.test(l)||o.test(l)||f.test(l)||t.test(l)||n.test(l))break;if(m.search(this.rules.other.nonSpaceChar)>=d||!l.trim())s+=`",
+            "-`+m.slice(d);else{if(u||c.replace(this.rules.other.tabCharGlobal,`    `).search(this.rules.other.nonSpaceChar)>=4||i.test(c)||a.test(c)||n.test(c))break;s+=`",
+            "-`+l}u=!l.trim(),r+=p+`",
+            "-`,e=e.substring(p.length+1),c=m.slice(d)}}i.loose||(o?i.loose=!0:this.rules.other.doubleBlankLine.test(r)&&(o=!0)),i.items.push({type:`list_item`,raw:r,task:!!this.options.gfm&&this.rules.other.listIsTask.test(s),loose:!1,text:s,tokens:[]}),i.raw+=r}let s=i.items.at(-1);if(s)s.raw=s.raw.trimEnd(),s",
+            "-`),href:n,title:r}}}table(e){let t=this.rules.block.table.exec(e);if(!t||!this.rules.other.tableDelimiter.test(t[2]))return;let n=Qg(t[1]),r=t[2].replace(this.rules.other.tableAlignChars,``).split(`|`),i=t[3]?.trim()?t[3].replace(this.rules.other.tableRowBlankLine,``).split(`",
+            "-`):[],a={type:`table`,raw:$g(t[0],`",
+            "-`),header:[],align:[],rows:[]};if(n.length===r.length){for(let e of r)this.rules.other.tableAlignRight.test(e)?a.align.push(`right`):this.rules.other.tableAlignCenter.test(e)?a.align.push(`center`):this.rules.other.tableAlignLeft.test(e)?a.align.push(`left`):a.align.push(null);for(let e=0;e<n.lengt",
+            "+`),o=this.list(a);i[i.length-1]=o;let s=o.raw.length>t.raw.length?a.slice(t.raw.length+1,o.raw.length).split(`",
+            "+`).length:0;if(s>0){let t=e.slice(0,s).join(`",
+            "+`);n=`${n}",
+            "+${t}`,r=`${r}",
+            "+${t}`}if(e=e.slice(s),e.length>0&&!this.rules.other.blockquoteStart.test(e[0]))break}}return{type:`blockquote`,raw:n,tokens:i,text:r}}}list(e){let t=this.rules.block.list.exec(e);if(t){if(!this.options.pedantic&&this.lexer.state.lastToken?.type===`text`&&!this.rules.other.listInterruptsParagraph.te",
+            "+`,1)[0],d=t[1].length,f=this.options.pedantic?__(u,d):u.replace(this.rules.other.leadingSpaceTab,e=>__(e,d)),p=e.split(`"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ACIDPACKAGE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ADVANCEDRIFLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_APPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTRIFLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTRIFLE_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTSHOTGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTSMG.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_AUTOSHOTGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BALL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BAT.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BATTLEAXE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BOTTLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BULLPUPRIFLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BULLPUPRIFLE_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BULLPUPSHOTGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_BZGAS.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_CANDYCANE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_CARBINERIFLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_CARBINERIFLE_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_CERAMICPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATMG.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATMG_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATPDW.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATSHOTGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMPACTLAUNCHER.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMPACTRIFLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_CROWBAR.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_DBSHOTGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_DIGISCANNER.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_DOUBLEACTION.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_EMPLAUNCHER.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FERTILIZERCAN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FIREEXTINGUISHER.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FIREWORK.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FLARE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FLAREGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_FLASHLIGHT.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GADGETPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GOLFCLUB.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GRENADE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GRENADELAUNCHER.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_GUSENBERG.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HAMMER.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HATCHET.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HAZARDCAN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYRIFLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYSHOTGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYSNIPER.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYSNIPER_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_HOMINGLAUNCHER.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_KNIFE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_KNUCKLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MACHETE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MACHINEPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MARKSMANPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MARKSMANRIFLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MARKSMANRIFLE_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_METALDETECTOR.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MG.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MICROSMG.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MILITARYRIFLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MINIGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MINISMG.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MOLOTOV.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_MUSKET.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_NAVYREVOLVER.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_NIGHTSTICK.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PETROLCAN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PIPEBOMB.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOL50.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOLXM3.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOL_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_POOLCUE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PRECISIONRIFLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PROXMINE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PUMPSHOTGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_PUMPSHOTGUN_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAILGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAILGUNXM3.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAYCARBINE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAYMINIGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAYPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_REVOLVER.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_REVOLVER_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_RPG.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SAWNOFFSHOTGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SMG.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SMG_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SMOKEGRENADE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNIPERRIFLE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNOWBALL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNSPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNSPISTOL_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SPECIALCARBINE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SPECIALCARBINE_MK2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_STICKYBOMB.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_STONE_HATCHET.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_STUNGUN.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_SWITCHBLADE.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_TECPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_VINTAGEPISTOL.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/WEAPON_WRENCH.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/advancedkit.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/ammo-9.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/ammo-musket.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/ammo-rifle.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/ammo-rifle2.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/ammo-shotgun.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/armour.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/at_flashlight.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/bandage.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/black_money.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/burger.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/cigarette.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/cocaine.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/donut.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/fries.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/garbage.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/hookah_blackberry_tobacco.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/hookah_blueberry_tobacco.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/hookah_cherry_tobacco.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/hookah_raspberry_tobacco.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/lockpick.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/medikit.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/meth.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/money.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/mustard.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/panties.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/paperbag.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/parachute.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/phone.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/radio.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/readme.md",
+          "status": "M",
+          "lines": [
+            "-- All files prefixed with _ammo-_, _at\\__, and _WEAPON\\__.",
+            "+",
+            "+- All files prefixed with _ammo-_, \\_at\\_\\_, and \\_WEAPON\\_\\_."
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/sprunk.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/trash_bread.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/trash_can.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/trash_chips.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/water.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/weed.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-11-29T17:01:27Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"housing\":{\"url\":\"https://discord.com/api/webhooks/1570424984998912021/***\",\"webhookId\":\"1570424984998912021\",\"channelId\":\"1570424980183842916\"},\"staff\":{\"url\":\"https://discord.com/api/webhooks/1552971123233394708/**",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-11-29T20:44:54Z\",\"webhooks\":{\"einreise\":{\"webhookId\":\"1552971088328392714\",\"channelId\":\"1552971085937381431\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\"},\"versicherung\":{\"webhookId\":\"1535733186921898004\",\"channelId\":\"1535733"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/LICENSE.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[devcore]/devcore_smoke/README.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/README.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        }
+      ]
     }
   ]
 }
