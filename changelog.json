@@ -86584,6 +86584,40 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-11-30T22:23:05+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 77998
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[okok]/okokBanking/transactions.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[okok]/okokBanking/transactions.json",
+          "status": "M",
+          "lines": [
+            "+        {",
+            "+            \"receiver_name\": \"Fabi Huber\",",
+            "+            \"sender_identifier\": \"bank\",",
+            "+            \"sender_name\": \"Geldbörse\",",
+            "+            \"date\": \"2026/11/30 - 22:03:26\",",
+            "+            \"type\": \"deposit\",",
+            "+            \"value\": 300000,",
+            "+            \"reason\": \"Einzahlung auf Bankkonto\",",
+            "+            \"receiver_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\"",
+            "+        },"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-30 22:23 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
++        {
++            "receiver_name": "Fabi Huber",
++            "sender_identifier": "bank",
++            "sender_name": "Geldbörse",
++            "date": "2026/11/30 - 22:03:26",
++            "type": "deposit",
++            "value": 300000,
++            "reason": "Einzahlung auf Bankkonto",
++            "receiver_identifier": "char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1"
++        },
+```
+
 ## 2026-11-30 19:23 Uhr
 **+0** neu · **~1** geändert · **-2** gelöscht
 `~ resources/[okok]/okokBanking/transactions.json`
@@ -3440,55 +3456,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"me":{"url":"https://discord.com/api/webhooks/1513950212480307490/***","channelId":"1513950191936344245","webhookId":"1513950212480307490"},"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","channelId":"1552971094267527169","web
 +{"categoryId":"1551161549018759170","updatedAt":"2026-11-26T17:00:36Z","webhooks":{"basicneeds":{"url":"https://discord.com/api/webhooks/1552971931869777932/***","webhookId":"1552971931869777932","channelId":"1417917687723724872"},"faction":{"url":"https://discord.com/api/webhooks/15511615731947316
-```
-
-## 2026-11-26 15:22 Uhr
-**+12** neu · **~0** geändert · **-0** gelöscht
-`+ resources/[selfcode]/tms-pawn/README.md`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-pawn/client/main.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-pawn/config.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-pawn/fxmanifest.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-pawn/server/main.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-pawn/server_config.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-poster/README.md`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-poster/client/main.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-poster/config.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-poster/fxmanifest.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-poster/server/main.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-poster/server_config.lua`
-```diff
-+ Neue Datei
 ```
