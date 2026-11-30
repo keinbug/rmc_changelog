@@ -2,6 +2,40 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-30 23:22 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-    "lastBackup": 1795987701,
++    "lastBackup": 1796074237,
+-            "backupDate": "22_12_25_11_2026",
+-            "backupFile": "banlist_22_12_25_11_2026.json",
+-            "id": 11,
+-            "backupTimestamp": 1795641174
+-        },
+-        {
+-            "backupDate": "22_14_25_11_2026",
+-            "backupFile": "banlist_22_14_25_11_2026.json",
+```
+`~ resources/[manuell_start]/ox_inventory/data/shops.lua`
+```diff
+-	Ammunation = {
+-		name = 'Waffenladen',
+-		allowCard = true, -- Kartenzahlung (Bank) erlaubt; false/entfernen = nur Bar
+-		blip = {
+-			id = 110, colour = 69, scale = 0.8
+-		}, inventory = {
+-			{ name = 'ammo-9', price = 15, },
+-			{ name = 'WEAPON_APPISTOL', price = 40, },
+-			{ name = 'WEAPON_KNIFE', price = 2000 },
+-            { name = 'bulletproof', price = 2000 },
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"einreise":{"url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431","webhookId":"1552971088328392714"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602","webhookId":"153573318692
++{"webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410","webhookId":"1551520460649406564"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602","webhookId":"1535733
+```
+
 ## 2026-11-30 22:23 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[okok]/okokBanking/transactions.json`
@@ -3448,12 +3482,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "reason": "Fahrzeugrückgabegebühr",
 -            "sender_identifier": "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba"
 -        }
-```
-
-## 2026-11-26 18:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"me":{"url":"https://discord.com/api/webhooks/1513950212480307490/***","channelId":"1513950191936344245","webhookId":"1513950212480307490"},"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","channelId":"1552971094267527169","web
-+{"categoryId":"1551161549018759170","updatedAt":"2026-11-26T17:00:36Z","webhooks":{"basicneeds":{"url":"https://discord.com/api/webhooks/1552971931869777932/***","webhookId":"1552971931869777932","channelId":"1417917687723724872"},"faction":{"url":"https://discord.com/api/webhooks/15511615731947316
 ```

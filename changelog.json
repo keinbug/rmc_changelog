@@ -86618,6 +86618,138 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-11-30T23:22:34+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 3,
+        "deleted": 0,
+        "total": 77998
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+        "resources/[manuell_start]/ox_inventory/data/shops.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-    \"lastBackup\": 1795987701,",
+            "+    \"lastBackup\": 1796074237,",
+            "-            \"backupDate\": \"22_12_25_11_2026\",",
+            "-            \"backupFile\": \"banlist_22_12_25_11_2026.json\",",
+            "-            \"id\": 11,",
+            "-            \"backupTimestamp\": 1795641174",
+            "-        },",
+            "-        {",
+            "-            \"backupDate\": \"22_14_25_11_2026\",",
+            "-            \"backupFile\": \"banlist_22_14_25_11_2026.json\",",
+            "-            \"id\": 11,",
+            "-            \"backupTimestamp\": 1795641299",
+            "-        },",
+            "-        {",
+            "-            \"backupDate\": \"22_16_26_11_2026\",",
+            "-            \"backupTimestamp\": 1795727801",
+            "+            \"backupTimestamp\": 1795727801,",
+            "+            \"backupDate\": \"22_16_26_11_2026\"",
+            "-            \"backupDate\": \"22_18_26_11_2026\",",
+            "-            \"backupTimestamp\": 1795727926",
+            "+            \"backupTimestamp\": 1795727926,",
+            "+            \"backupDate\": \"22_18_26_11_2026\"",
+            "-            \"backupDate\": \"22_19_27_11_2026\",",
+            "-            \"backupTimestamp\": 1795814362",
+            "+            \"backupTimestamp\": 1795814362,",
+            "+            \"backupDate\": \"22_19_27_11_2026\"",
+            "-            \"backupDate\": \"22_21_27_11_2026\",",
+            "-            \"backupTimestamp\": 1795814487",
+            "+            \"backupTimestamp\": 1795814487,",
+            "+            \"backupDate\": \"22_21_27_11_2026\"",
+            "-            \"backupDate\": \"22_22_28_11_2026\",",
+            "-            \"backupTimestamp\": 1795900947",
+            "+            \"backupTimestamp\": 1795900947,",
+            "+            \"backupDate\": \"22_22_28_11_2026\"",
+            "-            \"backupDate\": \"22_24_28_11_2026\",",
+            "-            \"backupTimestamp\": 1795901072",
+            "+            \"backupTimestamp\": 1795901072,",
+            "+            \"backupDate\": \"22_24_28_11_2026\"",
+            "-            \"backupFile\": \"banlist_22_26_29_11_2026.json\",",
+            "+            \"backupFile\": \"banlist_22_26_29_11_2026.json\",",
+            "-            \"backupFile\": \"banlist_22_28_29_11_2026.json\",",
+            "+            \"backupFile\": \"banlist_22_28_29_11_2026.json\",",
+            "+        },",
+            "+        {",
+            "+            \"backupFile\": \"banlist_22_28_30_11_2026.json\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1796074112,",
+            "+            \"backupDate\": \"22_28_30_11_2026\"",
+            "+        },",
+            "+        {",
+            "+            \"backupTimestamp\": 1796074237,",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_22_30_30_11_2026.json\",",
+            "+            \"backupDate\": \"22_30_30_11_2026\""
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/shops.lua",
+          "status": "M",
+          "lines": [
+            "-\tAmmunation = {",
+            "-\t\tname = 'Waffenladen',",
+            "-\t\tallowCard = true, -- Kartenzahlung (Bank) erlaubt; false/entfernen = nur Bar",
+            "-\t\tblip = {",
+            "-\t\t\tid = 110, colour = 69, scale = 0.8",
+            "-\t\t}, inventory = {",
+            "-\t\t\t{ name = 'ammo-9', price = 15, },",
+            "-\t\t\t{ name = 'WEAPON_APPISTOL', price = 40, },",
+            "-\t\t\t{ name = 'WEAPON_KNIFE', price = 2000 },",
+            "-            { name = 'bulletproof', price = 2000 },",
+            "-\t\t\t{ name = 'WEAPON_BAT', price = 150 },",
+            "- \t\t\t{ name = 'weapon_appistol', price = 25000, metadata = { registered = true }, license = 'weapon' },",
+            "-\t\t\t{ name = 'weapon_pistol', price = 25000, metadata = { registered = true }, license = 'weapon' }",
+            "-\t\t}, locations = {",
+            "-\t\t\tvec3(22.14, -1106.79, 29.8)",
+            "-\t\t}, targets = {",
+            "-\t\t\t{ loc = vec3(22.702741622925,-1105.9803466797,29.797040939331), length = 0.6, width = 0.5, heading = 180.0, minZ = 21.8, maxZ = 22.2, distance = 2.0 },",
+            "-\t\t}",
+            "-\t},",
+            "+\t-- Ammunation = {",
+            "+\t-- \tname = 'Waffenladen',",
+            "+\t-- \tallowCard = true, -- Kartenzahlung (Bank) erlaubt; false/entfernen = nur Bar",
+            "+\t-- \tblip = {",
+            "+\t-- \t\tid = 110, colour = 69, scale = 0.8",
+            "+\t-- \t}, inventory = {",
+            "+\t-- \t\t{ name = 'ammo-9', price = 15, },",
+            "+\t-- \t\t{ name = 'WEAPON_APPISTOL', price = 40, },",
+            "+\t-- \t\t{ name = 'WEAPON_KNIFE', price = 2000 },",
+            "+    --         { name = 'bulletproof', price = 2000 },",
+            "+\t-- \t\t{ name = 'WEAPON_BAT', price = 150 },",
+            "+ \t-- \t\t{ name = 'weapon_appistol', price = 25000, metadata = { registered = true }, license = 'weapon' },",
+            "+\t-- \t\t{ name = 'weapon_pistol', price = 25000, metadata = { registered = true }, license = 'weapon' }",
+            "+\t-- \t}, locations = {",
+            "+\t-- \t\tvec3(22.14, -1106.79, 29.8)",
+            "+\t-- \t}, targets = {",
+            "+\t-- \t\t{ loc = vec3(22.702741622925,-1105.9803466797,29.797040939331), length = 0.6, width = 0.5, heading = 180.0, minZ = 21.8, maxZ = 22.2, distance = 2.0 },",
+            "+\t-- \t}",
+            "+\t-- },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\"},\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\",\"channelId\":\"1535733166138990602\",\"webhookId\":\"153573318692",
+            "+{\"webhooks\":{\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"channelId\":\"1551519788675768410\",\"webhookId\":\"1551520460649406564\"},\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\",\"channelId\":\"1535733166138990602\",\"webhookId\":\"1535733"
+          ]
+        }
+      ]
     }
   ]
 }
