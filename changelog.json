@@ -86483,6 +86483,107 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-11-30T19:23:13+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 2,
+        "total": 77998
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[okok]/okokBanking/transactions.json"
+      ],
+      "deleted": [
+        "resources/[selfcode]/ox_inventory_discord_logs/fxmanifest.lua",
+        "resources/[selfcode]/ox_inventory_discord_logs/server.lua"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[okok]/okokBanking/transactions.json",
+          "status": "M",
+          "lines": [
+            "-    \"char4:95e98569cca18ee079f5fe27ab54152ede42f277\": [",
+            "+    \"char1:dcdd8750773c33c2ce3ff658853fe0c909367dba\": [",
+            "-            \"reason\": \"Savings account interest payment (Period 45)\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"value\": 3016,",
+            "-            \"date\": \"2026/11/26 - 10:01:09\",",
+            "-            \"receiver_identifier\": \"char4:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"sender_name\": \"Savings Interest\"",
+            "-        },",
+            "+            \"receiver_name\": \"cd_garage\",",
+            "+            \"sender_identifier\": \"char1:dcdd8750773c33c2ce3ff658853fe0c909367dba\",",
+            "+            \"sender_name\": \"Jayden Anderson\",",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"type\": \"withdraw\",",
+            "+            \"date\": \"2026/09/25 - 21:55:44\",",
+            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "+            \"value\": 500",
+            "+        }",
+            "+    ],",
+            "+    \"char4:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\": [",
+            "-            \"reason\": \"Savings account interest payment (Period 44)\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"value\": 2943,",
+            "-            \"date\": \"2026/11/18 - 10:00:25\",",
+            "-            \"receiver_identifier\": \"char4:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"sender_name\": \"Savings Interest\"",
+            "+            \"receiver_name\": \"cd_garage\",",
+            "+            \"sender_identifier\": \"char4:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\",",
+            "+            \"sender_name\": \"Coco Black\",",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"type\": \"withdraw\",",
+            "+            \"date\": \"2026/11/03 - 03:14:08\",",
+            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "+            \"value\": 2500",
+            "-            \"reason\": \"Savings account interest payment (Period 43)\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"value\": 2871,",
+            "-            \"date\": \"2026/11/10 - 10:00:58\",",
+            "-            \"receiver_identifier\": \"char4:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"sender_name\": \"Savings Interest\"",
+            "+            \"receiver_name\": \"Geldbörse\",",
+            "+            \"sender_identifier\": \"char4:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\",",
+            "+            \"sender_name\": \"Coco Akimoto\",",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"type\": \"withdraw\",",
+            "+            \"date\": \"2026/11/03 - 01:44:14\",",
+            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "+            \"value\": 21920",
+            "-            \"reason\": \"Savings account interest payment (Period 42)\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"value\": 2801,",
+            "-            \"date\": \"2026/11/02 - 10:01:02\","
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/ox_inventory_discord_logs/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/ox_inventory_discord_logs/server.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        }
+      ]
     }
   ]
 }

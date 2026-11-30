@@ -2,6 +2,30 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-30 19:23 Uhr
+**+0** neu · **~1** geändert · **-2** gelöscht
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char4:95e98569cca18ee079f5fe27ab54152ede42f277": [
++    "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
+-            "reason": "Savings account interest payment (Period 45)",
+-            "sender_identifier": "bank",
+-            "type": "interest_savings",
+-            "receiver_name": "Savings Account",
+-            "value": 3016,
+-            "date": "2026/11/26 - 10:01:09",
+-            "receiver_identifier": "char4:95e98569cca18ee079f5fe27ab54152ede42f277",
+-            "sender_name": "Savings Interest"
+```
+`− resources/[selfcode]/ox_inventory_discord_logs/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/ox_inventory_discord_logs/server.lua`
+```diff
+- Gelöscht
+```
+
 ## 2026-11-30 17:22 Uhr
 **+12** neu · **~2** geändert · **-0** gelöscht
 `+ resources/[manuell_start]/ox_inventory/_backup/index.css.bak-20261130-163925`
@@ -3467,25 +3491,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `+ resources/[selfcode]/tms-poster/server_config.lua`
 ```diff
 + Neue Datei
-```
-
-## 2026-11-26 10:22 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char1:66c02ef36d33a8fd6b8a8025e2fbb923addd21cb": [
--        {
--            "value": 100,
--            "receiver_name": "Bank (Kartenerneuerung)",
--            "date": "2026/02/17 - 21:57:11",
--            "sender_identifier": "char1:66c02ef36d33a8fd6b8a8025e2fbb923addd21cb",
--            "sender_name": "Nova Brandt",
--            "receiver_identifier": "bank"
--        },
--        {
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-11-25T23:01:09Z","categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"doors":{"webhookId":"1559665847771988080","url":"https://discord.
-+{"categoryId":"1551161549018759170","webhooks":{"me":{"url":"https://discord.com/api/webhooks/1513950212480307490/***","channelId":"1513950191936344245","webhookId":"1513950212480307490"},"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","channelId":"1552971094267527169","web
 ```
