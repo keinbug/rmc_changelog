@@ -2,6 +2,67 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-11-30 17:22 Uhr
+**+12** neu · **~2** geändert · **-0** gelöscht
+`+ resources/[manuell_start]/ox_inventory/_backup/index.css.bak-20261130-163925`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/client_tree.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/html/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/html/music.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/html/script.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/html/sounds/LIESMICH.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/html/style.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_advent/server_tree.lua`
+```diff
++ Neue Datei
+```
+`~ resources/[manuell_start]/ox_inventory/web/build/assets/index.css`
+```diff
+-@import "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap";body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;user-select:none;height:100vh;margin:0;font-family:Inter,Segoe UI,Roboto,sans-serif;background:0 0!import
++@import "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap";body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;user-select:none;height:100vh;margin:0;font-family:Inter,Segoe UI,Roboto,sans-serif;background:0 0!import
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-11-30T09:00:51Z","webhooks":{"doors":{"url":"https://discord.com/api/webhooks/1559665847771988080/***","webhookId":"1559665847771988080","channelId":"1559665845330907296"},"versicherung":{"url":"https://discord.com/api/webhooks/15357331869218980
++{"webhooks":{"einreise":{"url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431","webhookId":"1552971088328392714"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602","webhookId":"153573318692
+```
+
 ## 2026-11-30 10:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -3427,12 +3488,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-11-25T23:01:09Z","categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"doors":{"webhookId":"1559665847771988080","url":"https://discord.
 +{"categoryId":"1551161549018759170","webhooks":{"me":{"url":"https://discord.com/api/webhooks/1513950212480307490/***","channelId":"1513950191936344245","webhookId":"1513950212480307490"},"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","channelId":"1552971094267527169","web
-```
-
-## 2026-11-26 00:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-11-25T17:01:01Z","categoryId":"1551161549018759170","webhooks":{"willkommen":{"url":"https://discord.com/api/webhooks/1551161597853049005/***","channelId":"1551161595436990575","webhookId":"1551161597853049005"},"me":{"url":"https://discord.com/api/webhooks/1513950212480307490/**
-+{"updatedAt":"2026-11-25T23:01:09Z","categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"doors":{"webhookId":"1559665847771988080","url":"https://discord.
 ```

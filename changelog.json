@@ -86351,6 +86351,138 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-11-30T17:22:36+01:00",
+      "initial": false,
+      "counts": {
+        "added": 12,
+        "modified": 2,
+        "deleted": 0,
+        "total": 78000
+      },
+      "truncated": false,
+      "added": [
+        "resources/[manuell_start]/ox_inventory/_backup/index.css.bak-20261130-163925",
+        "resources/[selfcode]/rmc_advent/client.lua",
+        "resources/[selfcode]/rmc_advent/client_tree.lua",
+        "resources/[selfcode]/rmc_advent/config.lua",
+        "resources/[selfcode]/rmc_advent/fxmanifest.lua",
+        "resources/[selfcode]/rmc_advent/html/index.html",
+        "resources/[selfcode]/rmc_advent/html/music.js",
+        "resources/[selfcode]/rmc_advent/html/script.js",
+        "resources/[selfcode]/rmc_advent/html/sounds/LIESMICH.txt",
+        "resources/[selfcode]/rmc_advent/html/style.css",
+        "resources/[selfcode]/rmc_advent/server.lua",
+        "resources/[selfcode]/rmc_advent/server_tree.lua"
+      ],
+      "modified": [
+        "resources/[manuell_start]/ox_inventory/web/build/assets/index.css",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[manuell_start]/ox_inventory/_backup/index.css.bak-20261130-163925",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/client_tree.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/html/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/html/music.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/html/script.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/html/sounds/LIESMICH.txt",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/html/style.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/server_tree.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/build/assets/index.css",
+          "status": "M",
+          "lines": [
+            "-@import \"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap\";body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;user-select:none;height:100vh;margin:0;font-family:Inter,Segoe UI,Roboto,sans-serif;background:0 0!import",
+            "+@import \"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap\";body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;user-select:none;height:100vh;margin:0;font-family:Inter,Segoe UI,Roboto,sans-serif;background:0 0!import"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-11-30T09:00:51Z\",\"webhooks\":{\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"webhookId\":\"1559665847771988080\",\"channelId\":\"1559665845330907296\"},\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/15357331869218980",
+            "+{\"webhooks\":{\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\"},\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\",\"channelId\":\"1535733166138990602\",\"webhookId\":\"153573318692"
+          ]
+        }
+      ]
     }
   ]
 }
