@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-01 00:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410","webhookId":"1551520460649406564"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602","webhookId":"1535733
++{"updatedAt":"2026-11-30T23:03:00Z","webhooks":{"freecam_photo":{"channelId":"1551519788675768410","webhookId":"1551520460649406564","url":"https://discord.com/api/webhooks/1551520460649406564/***"},"ausbluten":{"channelId":"1552971076718297200","webhookId":"1552971079239077968","url":"https://disc
+```
+
 ## 2026-11-30 23:22 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -3466,20 +3474,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `~ resources/[selfcode]/rmc_core/fxmanifest.lua`
 ```diff
 +    'usePepperSpray',
-```
-
-## 2026-11-26 19:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
-+    "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9": [
-+            "sender_identifier": "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9",
-+            "date": "2026/09/16 - 20:15:27",
-+            "reason": "Fahrzeugrückgabegebühr",
--            "value": 500,
--            "date": "2026/09/25 - 21:55:44",
--            "reason": "Fahrzeugrückgabegebühr",
--            "sender_identifier": "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba"
--        }
 ```
