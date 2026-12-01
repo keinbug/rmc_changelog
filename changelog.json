@@ -86828,6 +86828,67 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-01T22:18:45+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 77998
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_advent/config.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_advent/config.lua",
+          "status": "M",
+          "lines": [
+            "-    [4]  = { label = '2x Reparaturset',          icon = 'star',  rewards = { { type = 'item', name = 'repairkit', amount = 2 } } },",
+            "-    [5]  = { label = 'Schutzweste',              icon = 'bell',  rewards = { { type = 'item', name = 'bulletproof', amount = 1 } } },",
+            "+    [4]  = { label = '1x Zelt',          icon = 'star',  rewards = { { type = 'item', name = 'tent_1', amount = 1 } } },",
+            "+    [5]  = { label = 'Schutzweste',              icon = 'bell',  rewards = { { type = 'item', name = 'bulletproof', amount = 10 } } },",
+            "-    [7]  = { label = '5x Kekse + Kindersekt',    icon = 'snow',  rewards = {",
+            "-                { type = 'item', name = 'kekse', amount = 5 },",
+            "-                { type = 'item', name = 'kindersekt', amount = 1 },",
+            "+    [7]  = { label = '5x Einhorn Cupcake + Kindersekt',    icon = 'snow',  rewards = {",
+            "+                { type = 'item', name = 'einhorncupcake', amount = 2 },",
+            "+                { type = 'item', name = 'eiscaffee', amount = 2 },",
+            "-                { type = 'item', name = 'medikit', amount = 2 },",
+            "-                { type = 'item', name = 'bandage', amount = 5 },",
+            "+                { type = 'item', name = 'medikit', amount = 5 },",
+            "+                { type = 'item', name = 'banane', amount = 5 },",
+            "-    [12] = { label = 'Goldkette',                icon = 'bell',  rewards = { { type = 'item', name = 'goldkette', amount = 1 } } },",
+            "+    [12] = { label = 'Shisha',                icon = 'bell',  rewards = { { type = 'item', name = 'classic_hookah', amount = 1 } } },",
+            "-    [16] = { label = '2x Erweitertes Reparaturset', icon = 'candy', rewards = { { type = 'item', name = 'advancedrepairkit', amount = 2 } } },",
+            "-    [17] = { label = 'Nitro',                    icon = 'star',  rewards = { { type = 'item', name = 'nitrous', amount = 1 } } },",
+            "-    [18] = { label = 'Golduhr',                  icon = 'bell',  rewards = { { type = 'item', name = 'golduhr', amount = 1 } } },",
+            "-    [19] = { label = '3x Casinoticket',          icon = 'snow',  rewards = { { type = 'item', name = 'casinoticket', amount = 3 } } },",
+            "+    [16] = { label = 'Tauchanzug', icon = 'candy', rewards = { { type = 'item', name = 'wetsuit', amount = 1 } } },",
+            "+    [17] = { label = 'Skateboard',                    icon = 'star',  rewards = { { type = 'item', name = 'skateboard', amount = 1 } } },",
+            "+    [18] = { label = 'Whisky',                  icon = 'bell',  rewards = { { type = 'item', name = 'mount_whiskey', amount = 1 } } },",
+            "+    [19] = { label = 'Shisha Tabak',          icon = 'snow',  rewards = { { type = 'item', name = 'hookah_cherry_tobacco', amount = 10 } } },",
+            "-                { type = 'item', name = 'champ', amount = 2 },",
+            "+                { type = 'item', name = 'bleuterd', amount = 2 },",
+            "-    [22] = { label = '2x Goldbarren',            icon = 'candy', rewards = { { type = 'item', name = 'goldbarren', amount = 2 } } },",
+            "-    [23] = { label = 'Rubbellos VIP + Diamant + 15.000 $', icon = 'star', image = 'diamond', rewards = {",
+            "+    [22]  = { label = '10.000 $',                 icon = 'candy', image = 'money', rewards = { { type = 'money', amount = 10000 } } },",
+            "+    [23] = { label = 'Rubbellos VIP + 15.000 $', icon = 'star', image = 'diamond', rewards = {",
+            "-                { type = 'item', name = 'diamond', amount = 1 },",
+            "+                { type = 'item', name = 'goldenesticket', amount = 1 },",
+            "-    [24] = { label = 'Heiligabend: 75.000 $ Bank + 3x Goldbarren + Goldenes Ticket', icon = 'gift', gold = true, image = 'goldenesticket', rewards = {",
+            "+    [24] = { label = 'Heiligabend: 75.000 $ Bank + Goldenes Ticket', icon = 'gift', gold = true, image = 'goldenesticket', rewards = {",
+            "-                { type = 'item', name = 'goldbarren', amount = 3 },",
+            "-                { type = 'item', name = 'champ', amount = 3 },",
+            "+                { type = 'item', name = 'bleuterd', amount = 3 },"
+          ]
+        }
+      ]
     }
   ]
 }
