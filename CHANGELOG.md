@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-01 18:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-01T09:01:27Z","webhooks":{"join":{"url":"https://discord.com/api/webhooks/1552971091771924552/***","channelId":"1448120760391565352","webhookId":"1552971091771924552"},"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/***","channelId":"1551161550096699392"
++{"webhooks":{"esx_paycheck":{"url":"https://discord.com/api/webhooks/1557386357381533816/***","webhookId":"1557386357381533816","channelId":"1557386352226598913"},"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","webhookId":"1552971096847028264","channelId":"1552971094267527
+```
+
 ## 2026-12-01 10:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -3406,30 +3414,6 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 - Gelöscht
 ```
 `− resources/[selfcode]/tms-poster/server_config.lua`
-```diff
-- Gelöscht
-```
-
-## 2026-11-26 22:22 Uhr
-**+0** neu · **~1** geändert · **-2** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--            "backupDate": "22_01_21_11_2026",
--            "backupTimestamp": 1795294863,
--            "id": 11,
--            "backupFile": "banlist_22_01_21_11_2026.json"
--        },
--        {
--            "backupDate": "22_03_21_11_2026",
--            "backupTimestamp": 1795294988,
--            "id": 11,
--            "backupFile": "banlist_22_03_21_11_2026.json"
-```
-`− resources/[esx_addons]/EasyAdmin/backups/banlist_22_01_21_11_2026.json`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/backups/banlist_22_03_21_11_2026.json`
 ```diff
 - Gelöscht
 ```
