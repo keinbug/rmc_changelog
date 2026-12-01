@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-01 10:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-11-30T23:03:00Z","webhooks":{"freecam_photo":{"channelId":"1551519788675768410","webhookId":"1551520460649406564","url":"https://discord.com/api/webhooks/1551520460649406564/***"},"ausbluten":{"channelId":"1552971076718297200","webhookId":"1552971079239077968","url":"https://disc
++{"updatedAt":"2026-12-01T09:01:27Z","webhooks":{"join":{"url":"https://discord.com/api/webhooks/1552971091771924552/***","channelId":"1448120760391565352","webhookId":"1552971091771924552"},"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/***","channelId":"1551161550096699392"
+```
+
 ## 2026-12-01 00:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -3424,54 +3432,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[esx_addons]/EasyAdmin/backups/banlist_22_03_21_11_2026.json`
 ```diff
 - Gelöscht
-```
-
-## 2026-11-26 21:23 Uhr
-**+3** neu · **~4** geändert · **-0** gelöscht
-`+ resources/[manuell_start]/ox_inventory/web/images/pepperspray.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/client/pfefferspray.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/server/pfefferspray.lua`
-```diff
-+ Neue Datei
-```
-`~ resources/[manuell_start]/ox_inventory/data/items.lua`
-```diff
-+	["pepperspray"] = {
-+		label = "Pfefferspray",
-+		weight = 300,
-+		stack = false,
-+		close = true,
-+		consume = 0,
-+		description = "Reizgas – blendet Getroffene für kurze Zeit. Benutzen zum Ziehen/Wegstecken.",
-+		client = {
-+			export = "rmc_core.usePepperSpray",
-+			image = "pepperspray.png",
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
-+            { key = 'pepperspray',    name = 'pfefferspray',    topic = 'Pfefferspray-Treffer',              label = 'Pfefferspray' },
-+-- ====== PFEFFERSPRAY ======
-+-- Item "pepperspray" (ox_inventory) benutzen = ziehen / wegstecken.
-+-- Gezogen: [LMB] halten = sprühen, [X] = wegstecken.
-+-- Getroffene Spieler sehen EffectDuration ms lang verschwommen.
-+Config.Pfefferspray = {
-+    Enabled = true,
-+    Item = 'pepperspray',
-+    -- nil = jeder darf sprühen. Später nur Polizei z.B.: { police = true, sheriff = true }
-+    AllowedJobs = nil,
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-11-26T17:00:36Z","webhooks":{"basicneeds":{"url":"https://discord.com/api/webhooks/1552971931869777932/***","webhookId":"1552971931869777932","channelId":"1417917687723724872"},"faction":{"url":"https://discord.com/api/webhooks/15511615731947316
-+{"updatedAt":"2026-11-26T19:59:05Z","webhooks":{"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","channelId":"1570427413605781594","webhookId":"1570427416076091415"},"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","channelId":"155297109426752716
-```
-`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
-```diff
-+    'usePepperSpray',
 ```

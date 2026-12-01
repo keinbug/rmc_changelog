@@ -86776,6 +86776,32 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-01T10:22:29+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 77998
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-11-30T23:03:00Z\",\"webhooks\":{\"freecam_photo\":{\"channelId\":\"1551519788675768410\",\"webhookId\":\"1551520460649406564\",\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\"},\"ausbluten\":{\"channelId\":\"1552971076718297200\",\"webhookId\":\"1552971079239077968\",\"url\":\"https://disc",
+            "+{\"updatedAt\":\"2026-12-01T09:01:27Z\",\"webhooks\":{\"join\":{\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"channelId\":\"1448120760391565352\",\"webhookId\":\"1552971091771924552\"},\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"channelId\":\"1551161550096699392\""
+          ]
+        }
+      ]
     }
   ]
 }
