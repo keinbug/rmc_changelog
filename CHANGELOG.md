@@ -2,6 +2,35 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-01 23:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-    "lastBackup": 1796074237,
++    "lastBackup": 1796160804,
+-            "backupFile": "banlist_22_16_26_11_2026.json",
+-            "id": 11,
+-            "backupTimestamp": 1795727801,
+-            "backupDate": "22_16_26_11_2026"
+-        },
+-        {
+-            "backupFile": "banlist_22_18_26_11_2026.json",
+-            "id": 11,
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
++    "char2:726b2e82f8613191a738a5158a2b2cd5c7dbeea1": [
+-            "receiver_name": "cd_garage",
+-            "sender_identifier": "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba",
+-            "sender_name": "Jayden Anderson",
+-            "receiver_identifier": "cd_garage",
+-            "type": "withdraw",
+-            "date": "2026/09/25 - 21:55:44",
+-            "reason": "Fahrzeugrückgabegebühr",
+-            "value": 500
+```
+
 ## 2026-12-01 22:18 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_advent/config.lua`
@@ -3269,12 +3298,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[selfcode]/api_new/fxmanifest.lua.bak-pfaendung`
 ```diff
 - Gelöscht
-```
-
-## 2026-11-27 10:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"faction":{"channelId":"1551161570439208960","url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652"},"esx":{"channelId":"1420103430562910370","url":"https://discord.com/api/webhooks/1557386326951592027/***",
-+{"categoryId":"1551161549018759170","webhooks":{"esx_chat":{"webhookId":"1557386337580220497","channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***"},"afk":{"webhookId":"1512475306554953789","channelId":"1512475286229356617","url":"https://discord.com/api
 ```
