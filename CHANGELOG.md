@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-02 21:23 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
++    "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5": [
++        {
++            "sender_identifier": "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5",
++            "receiver_name": "Bank (Kartenkauf)",
++            "type": "card_purchase",
++            "receiver_identifier": "bank",
++            "reason": "Kartenkauf: Gold Card",
++            "value": 300,
++            "date": "2026/11/11 - 21:03:10",
++            "sender_name": "Ashley Brooks"
+```
+
 ## 2026-12-02 18:23 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -3694,41 +3710,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `+ resources/[esx_addons]/EasyAdmin/backups/banlist_22_21_27_11_2026.json`
 ```diff
 + Neue Datei
-```
-
-## 2026-11-27 22:23 Uhr
-**+0** neu · **~2** geändert · **-2** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--        {
--            "backupTimestamp": 1795381456,
--            "backupDate": "22_04_22_11_2026",
--            "backupFile": "banlist_22_04_22_11_2026.json",
--            "id": 11
--        },
--        {
--            "backupTimestamp": 1795381581,
--            "backupDate": "22_06_22_11_2026",
--            "backupFile": "banlist_22_06_22_11_2026.json",
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9": [
-+    "char4:95e98569cca18ee079f5fe27ab54152ede42f277": [
--            "sender_identifier": "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9",
--            "date": "2026/09/16 - 20:15:27",
--            "receiver_identifier": "cd_garage",
--            "sender_name": "Jayden Anderson",
--            "reason": "Fahrzeugrückgabegebühr",
--            "type": "withdraw",
--            "receiver_name": "cd_garage",
--            "value": 500
-```
-`− resources/[esx_addons]/EasyAdmin/backups/banlist_22_04_22_11_2026.json`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/backups/banlist_22_06_22_11_2026.json`
-```diff
-- Gelöscht
 ```

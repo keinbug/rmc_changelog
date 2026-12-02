@@ -88045,6 +88045,90 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-02T21:23:17+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78114
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[okok]/okokBanking/transactions.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[okok]/okokBanking/transactions.json",
+          "status": "M",
+          "lines": [
+            "+    \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\": [",
+            "+        {",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
+            "+            \"receiver_name\": \"Bank (Kartenkauf)\",",
+            "+            \"type\": \"card_purchase\",",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"reason\": \"Kartenkauf: Gold Card\",",
+            "+            \"value\": 300,",
+            "+            \"date\": \"2026/11/11 - 21:03:10\",",
+            "+            \"sender_name\": \"Ashley Brooks\"",
+            "+        },",
+            "+        {",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
+            "+            \"receiver_name\": \"Geldbörse\",",
+            "+            \"type\": \"withdraw\",",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "+            \"value\": 5000,",
+            "+            \"date\": \"2026/11/11 - 21:03:03\",",
+            "+            \"sender_name\": \"Ashley Brooks\"",
+            "+        },",
+            "+        {",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
+            "+            \"receiver_name\": \"cd_garage\",",
+            "+            \"type\": \"withdraw\",",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "+            \"value\": 500,",
+            "+            \"date\": \"2026/10/24 - 21:00:02\",",
+            "+            \"sender_name\": \"Jasmin Rossi\"",
+            "+        },",
+            "+        {",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
+            "+            \"receiver_name\": \"cd_garage\",",
+            "+            \"type\": \"withdraw\",",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "+            \"value\": 500,",
+            "+            \"date\": \"2026/10/18 - 21:08:22\",",
+            "+            \"sender_name\": \"Jasmin Rossi\"",
+            "+        },",
+            "+        {",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
+            "+            \"receiver_name\": \"Geldbörse\",",
+            "+            \"type\": \"withdraw\",",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "+            \"value\": 50000,",
+            "+            \"date\": \"2026/09/16 - 15:56:43\",",
+            "+            \"sender_name\": \"Emilia Walker\"",
+            "+        },",
+            "+        {",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
+            "+            \"receiver_name\": \"Geldbörse\",",
+            "+            \"type\": \"withdraw\",",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "+            \"value\": 5000,",
+            "+            \"date\": \"2026/07/11 - 00:56:45\",",
+            "+            \"sender_name\": \"Nala Sibeko\""
+          ]
+        }
+      ]
     }
   ]
 }
