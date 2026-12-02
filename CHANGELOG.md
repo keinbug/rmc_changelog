@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-02 10:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"esx_paycheck":{"url":"https://discord.com/api/webhooks/1557386357381533816/***","webhookId":"1557386357381533816","channelId":"1557386352226598913"},"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","webhookId":"1552971096847028264","channelId":"1552971094267527
++{"categoryId":"1551161549018759170","webhooks":{"minijobs":{"url":"https://discord.com/api/webhooks/1570426351809335326/***","webhookId":"1570426351809335326","channelId":"1570426349213188196"},"sperrzone":{"url":"https://discord.com/api/webhooks/1552971115209564220/***","webhookId":"15529711152095
+```
+
 ## 2026-12-01 23:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -3267,35 +3275,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +local function rememberLabel(name, owner, label)
 +    if type(label) == 'string' and label ~= '' and label ~= name then
 +        SetResourceKvp(labelKey(name, owner), label)
-```
-
-## 2026-11-27 16:22 Uhr
-**+1** neu · **~1** geändert · **-5** gelöscht
-`+ resources/[selfcode]/api_new/server/faction.lua`
-```diff
-+ Neue Datei
-```
-`~ resources/[selfcode]/api_new/fxmanifest.lua`
-```diff
-+    'server/faction.lua',
-```
-`− resources/[selfcode]/api_new/README.md`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/api_new/README.md.bak-pfaendung`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/api_new/fxmanifest.lua.bak-inventory`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/api_new/fxmanifest.lua.bak-lifeinvader`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/api_new/fxmanifest.lua.bak-pfaendung`
-```diff
-- Gelöscht
 ```
