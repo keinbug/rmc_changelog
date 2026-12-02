@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-02 23:23 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-    "lastBackup": 1796160804,
++    "lastBackup": 1796247365,
+-            "backupDate": "22_19_27_11_2026",
+-            "backupFile": "banlist_22_19_27_11_2026.json",
+-            "backupTimestamp": 1795814362,
+-            "id": 11
+-        },
+-        {
+-            "backupDate": "22_21_27_11_2026",
+-            "backupFile": "banlist_22_21_27_11_2026.json",
+```
+
 ## 2026-12-02 21:23 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[okok]/okokBanking/transactions.json`
@@ -3699,15 +3715,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-11-27T17:01:14Z","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/15704274160760
 +{"webhooks":{"txadmin":{"channelId":"1552989823604756600","webhookId":"1552989826213617715","url":"https://discord.com/api/webhooks/1552989826213617715/***"},"esx_useractions":{"channelId":"1557386339866120252","webhookId":"1557386342755991582","url":"https://discord.com/api/webhooks/15573863427559
-```
-
-## 2026-11-27 23:23 Uhr
-**+2** neu · **~0** geändert · **-0** gelöscht
-`+ resources/[esx_addons]/EasyAdmin/backups/banlist_22_19_27_11_2026.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[esx_addons]/EasyAdmin/backups/banlist_22_21_27_11_2026.json`
-```diff
-+ Neue Datei
 ```
