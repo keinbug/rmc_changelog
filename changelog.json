@@ -87064,6 +87064,961 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-02T13:23:20+01:00",
+      "initial": false,
+      "counts": {
+        "added": 116,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78114
+      },
+      "truncated": false,
+      "added": [
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/.fxap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/fxmanifest.lua",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/ipl_loader.lua",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/_manifest.ymf",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ammunation/tstudio_qx_ammunation_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ammunation/tstudio_qx_ammunation_mlo2.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/jurassic/johanni_jurassic_int.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/lacima/tstudio_jhn_vw_estate_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/lsia/turbosaif_lsia_int.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/mrpd/tstudio_mrpd_int.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/mrpd/tstudio_mrpd_int_garage.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pearls/tstudio_jhn_resort_int_pearls_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pearls/tstudio_jhn_resort_int_villa_l_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pearls/tstudio_jhn_resort_int_villa_s_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_e01_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_e02_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_e03_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_eg_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_candystick01_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_candystick02_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift01_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift02_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift03_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift04_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift05_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift06_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_elf_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_nutcracker_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_pingiun_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_santa_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_teddy_int.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_xmas_asset_int.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/tropical_heights/johanni_skybar_lobby_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/tropical_heights/johanni_skybar_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ushero/tstudio_jhn_ushero_lobby_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ushero/tstudio_jhn_ushero_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/vmc/turbosaif_vmc_2floor_int.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/vmc/turbosaif_vmc_int.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ybn/tstudio_legionsquare_ext.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ybn/tstudio_legionsquare_xmas_frozenwater_col.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ybn/tstudio_mission_row_xmas_frozenwater_col.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ycd/clip@tstudio_legionsquare.ycd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_bazar01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_candystick01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_candystick02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_column01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_deer01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_deer02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift04.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift05.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift06.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lamp01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lamp02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lantern01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lantern02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lantern03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_santa_sleigh.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_sign01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_statue03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_elf.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_gingerhouse.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_nutcracker.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_pingiun.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_santa.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_sleigh.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_teddy.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmassign.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasheartl.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasheartr.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasletter2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasletter5.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_lp.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_xmas_frozenwater.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_mission_row_xmas_frozenwater.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_parks_xmas_asset_gramophone.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_parks_xmas_asset_pillar_lights.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_parks_xmas_asset_text_lights.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_03_a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_03_b.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_03_c.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_04_d.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_01.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_01b.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_02.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03b.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03c.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03d.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03e.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_04.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_traffic_01a.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_traffic_01b.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_traffic_01d.yft",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/map1.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext_bulbs.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext_lights.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext_props.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park1_bulbs.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park1_lights.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park2_bulbs.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park2_lights.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_mission_row_xmas_decorations_park01.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_mission_row_xmas_decorations_park02.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_legionsquare_asset_santa_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_legionsquare_asset_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_legionsquare_xmas_asset_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_parks_xmas_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_asset.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_asset_santa_sleigh.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_ext.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_xmas_asset.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_parks_xmas_assets.ytyp"
+      ],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/.fxap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/ipl_loader.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/_manifest.ymf",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ammunation/tstudio_qx_ammunation_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ammunation/tstudio_qx_ammunation_mlo2.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/jurassic/johanni_jurassic_int.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/lacima/tstudio_jhn_vw_estate_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/lsia/turbosaif_lsia_int.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/mrpd/tstudio_mrpd_int.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/mrpd/tstudio_mrpd_int_garage.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pearls/tstudio_jhn_resort_int_pearls_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pearls/tstudio_jhn_resort_int_villa_l_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pearls/tstudio_jhn_resort_int_villa_s_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_e01_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_e02_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_e03_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_eg_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_candystick01_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_candystick02_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift01_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift02_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift03_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift04_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift05_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift06_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_elf_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_nutcracker_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_pingiun_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_santa_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_teddy_int.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_xmas_asset_int.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/tropical_heights/johanni_skybar_lobby_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/tropical_heights/johanni_skybar_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ushero/tstudio_jhn_ushero_lobby_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ushero/tstudio_jhn_ushero_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/vmc/turbosaif_vmc_2floor_int.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/vmc/turbosaif_vmc_int.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ybn/tstudio_legionsquare_ext.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ybn/tstudio_legionsquare_xmas_frozenwater_col.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ybn/tstudio_mission_row_xmas_frozenwater_col.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ycd/clip@tstudio_legionsquare.ycd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_bazar01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_candystick01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_candystick02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_column01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_deer01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_deer02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift03.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift04.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift05.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift06.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lamp01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lamp02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lantern01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lantern02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lantern03.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_santa_sleigh.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_sign01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_statue03.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_elf.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_gingerhouse.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_nutcracker.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_pingiun.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_santa.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_sleigh.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_teddy.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmassign.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasheartl.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasheartr.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasletter2.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasletter5.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_lp.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_xmas_frozenwater.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_mission_row_xmas_frozenwater.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_parks_xmas_asset_gramophone.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_parks_xmas_asset_pillar_lights.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_parks_xmas_asset_text_lights.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_03_a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_03_b.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_03_c.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_04_d.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_01.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_01b.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_02.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03b.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03c.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03d.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03e.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_04.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_traffic_01a.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_traffic_01b.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_traffic_01d.yft",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/map1.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext_bulbs.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext_lights.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext_props.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park1_bulbs.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park1_lights.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park2_bulbs.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park2_lights.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_mission_row_xmas_decorations_park01.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_mission_row_xmas_decorations_park02.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_legionsquare_asset_santa_txt.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_legionsquare_asset_txt.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_legionsquare_xmas_asset_txt.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_parks_xmas_txt.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_asset.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_asset_santa_sleigh.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_ext.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_xmas_asset.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_parks_xmas_assets.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"minijobs\":{\"url\":\"https://discord.com/api/webhooks/1570426351809335326/***\",\"webhookId\":\"1570426351809335326\",\"channelId\":\"1570426349213188196\"},\"sperrzone\":{\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"15529711152095",
+            "+{\"webhooks\":{\"esx_useractions\":{\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"webhookId\":\"1557386342755991582\",\"channelId\":\"1557386339866120252\"},\"sozialstunden\":{\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"1552971083731181709\",\"channelId\":\"1552"
+          ]
+        }
+      ]
     }
   ]
 }
