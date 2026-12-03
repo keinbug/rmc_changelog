@@ -91523,6 +91523,379 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-04T00:22:43+01:00",
+      "initial": false,
+      "counts": {
+        "added": 9,
+        "modified": 14,
+        "deleted": 0,
+        "total": 78094
+      },
+      "truncated": false,
+      "added": [
+        "backups/rmc_core-module-entfernt-20261203/client/naturkatastrophen.lua",
+        "backups/rmc_core-module-entfernt-20261203/config.lua",
+        "backups/rmc_core-module-entfernt-20261203/data/discord_webhooks.json",
+        "backups/rmc_core-module-entfernt-20261203/fxmanifest.lua",
+        "backups/rmc_core-module-entfernt-20261203/html/photo/index.html",
+        "backups/rmc_core-module-entfernt-20261203/ox_inventory/items.lua",
+        "backups/rmc_core-module-entfernt-20261203/server/naturkatastrophen.lua",
+        "backups/rmc_core-module-entfernt-20261203/server/webhook_links.lua",
+        "backups/rmc_core-module-entfernt-20261203/tabellen_bell_changelog.sql"
+      ],
+      "modified": [
+        "resources/[manuell_start]/ox_inventory/data/items.lua",
+        "resources/[selfcode]/rmc_core/client/naturkatastrophen.lua",
+        "resources/[selfcode]/rmc_core/client/sperrzone.lua",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/fxmanifest.lua",
+        "resources/[selfcode]/rmc_core/html/photo/index.html",
+        "resources/[selfcode]/rmc_core/server/naturkatastrophen.lua",
+        "resources/[selfcode]/rmc_core/server/webhook_links.lua",
+        "resources/[selfcode]/rmc_doors/client/main.lua",
+        "resources/[selfcode]/rmc_doors/config.lua",
+        "resources/[selfcode]/rmc_doors/fxmanifest.lua",
+        "resources/[selfcode]/rmc_doors/html/app.js",
+        "resources/[selfcode]/rmc_doors/server/extras.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "backups/rmc_core-module-entfernt-20261203/client/naturkatastrophen.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_core-module-entfernt-20261203/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_core-module-entfernt-20261203/data/discord_webhooks.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_core-module-entfernt-20261203/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_core-module-entfernt-20261203/html/photo/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_core-module-entfernt-20261203/ox_inventory/items.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_core-module-entfernt-20261203/server/naturkatastrophen.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_core-module-entfernt-20261203/server/webhook_links.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_core-module-entfernt-20261203/tabellen_bell_changelog.sql",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/items.lua",
+          "status": "M",
+          "lines": [
+            "-\t[\"jammer\"] = {",
+            "-\t\tlabel = \"Störsender\",",
+            "-\t\tweight = 2500,",
+            "-\t\tstack = false,",
+            "-\t\tclose = true,",
+            "-\t\tconsume = 0,",
+            "-\t\tdescription = \"Mobiler Funk-Störsender. Benutzen, um ihn aufzustellen – stört den Funk im Umkreis.\",",
+            "-\t\tclient = {",
+            "-\t\t\texport = \"rmc_core.useJammer\",",
+            "-\t\t\timage = \"jammer.png\",",
+            "-\t\t},",
+            "-\t},",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/naturkatastrophen.lua",
+          "status": "M",
+          "lines": [
+            "+-- State kommt server-autoritativ.",
+            "+-- Initial-Fetch (Join / Resource-Restart)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/sperrzone.lua",
+          "status": "M",
+          "lines": [
+            "+-- Fahrzeug in das man gerade einsteigt, angehängte Fahrzeuge (Flatbed)."
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "-            { key = 'bell',           name = 'klingel',         topic = 'Wohnungs-Klingel',                  label = 'Klingel' },",
+            "-Config.Bell = {",
+            "-    Enabled = true,",
+            "-    -- Command zum Öffnen des Creator-/Verwaltungsmenüs (nur Owner, siehe OwnerGroups)",
+            "-    CommandName = 'bell',",
+            "-    -- ESX-Gruppen, die /bell nutzen dürfen (NPCs anlegen/bearbeiten/löschen)",
+            "-    OwnerGroups = { owner = true },",
+            "-",
+            "-    -- Standard-Ped, wenn im Dialog nichts anderes angegeben wird",
+            "-    DefaultPedModel = 'a_m_y_business_01',",
+            "-    -- Optionales Standard-Szenario (leer = keins). z.B. WORLD_HUMAN_CLIPBOARD",
+            "-    DefaultScenario = '',",
+            "-    -- Neue NPCs: Nachricht hinterlassen standardmäßig an?",
+            "-    DefaultAllowMessage = true,",
+            "-",
+            "-    -- ox_target Reichweite am NPC",
+            "-    TargetDistance = 2.5,",
+            "-    -- NPC wird erst in dieser Distanz gespawnt (Performance)",
+            "-    SpawnDistance = 80.0,",
+            "-",
+            "-    -- Cooldown in Sekunden (pro Spieler, pro NPC) fürs Rufen",
+            "-    CooldownSec = 30,",
+            "-    -- Cooldown fürs Hinterlassen einer Nachricht",
+            "-    MessageCooldownSec = 30,",
+            "-    -- Max. Zeichen pro Nachricht / max. gespeicherte Nachrichten pro NPC",
+            "-    MaxMessageLength = 255,",
+            "-    MaxMessagesPerBell = 50,",
+            "-",
+            "-    -- Notify für den Klingelnden nach Erfolg",
+            "-    NotifyOnRing = 'Mitarbeiter wurden informiert.',",
+            "-    NotifyOnRingNobody = 'Aktuell ist niemand erreichbar.',",
+            "-    -- Notify bei Cooldown (%s = verbleibende Sekunden)",
+            "-    NotifyOnCooldown = 'Bitte warte noch %s Sekunden.',",
+            "-    -- Nur Spieler benachrichtigen, die im Dienst sind (falls dein ESX onDuty nutzt)",
+            "-    OnlyNotifyOnDuty = false,",
+            "-",
+            "-    -- ox_target Labels",
+            "-    Labels = {",
+            "-        Ring = 'Mitarbeiter rufen',",
+            "-        LeaveMessage = 'Nachricht hinterlassen',",
+            "-        ReadMessages = 'Nachrichten abrufen',",
+            "-    },",
+            "-",
+            "-    -- GTA-Frontend-Sound fürs Job-Team (SMS-/Message-Ton)",
+            "-    StaffSound = {",
+            "-        Enabled = true,",
+            "-        Name = 'Text_Arrive_Tone',",
+            "-        Set = 'Phone_SoundSet_Default',",
+            "-    },",
+            "-",
+            "-    -- Antwort per SMS (lb-phone) auf hinterlassene Nachrichten",
+            "-    Reply = {",
+            "-        Enabled = true,",
+            "-        PhoneResource = 'lb-phone',",
+            "-        MaxLength = 500,",
+            "-        -- Absender pro ESX-Job (Key = job.name). Sender = Name, der im Handy als Absender steht.",
+            "-        -- Logo = Bild-URL, die als Anhang mitgeschickt wird (nil = kein Logo).",
+            "-        -- Nicht eingetragene Jobs: Absender = ESX-Job-Label, kein Logo.",
+            "-        Jobs = {",
+            "-            police    = { Sender = 'LSPD', Logo = 'https://api.rmc-rp.de/uploads/lspd_logo.png' },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-03T21:33:11Z\",\"webhooks\":{\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\",\"webhookId\":\"1535733186921898004\",\"channelId\":\"1535733166138990602\"},\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027",
+            "+{\"webhooks\":{\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"channelId\":\"1559665845330907296\",\"webhookId\":\"1559665847771988080\"},\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\"},"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-    'html/photo/jammer.js',",
+            "-    'useJammer',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/index.html",
+          "status": "M",
+          "lines": [
+            "-    <script src=\"jammer.js\"></script>"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/naturkatastrophen.lua",
+          "status": "M",
+          "lines": [
+            "+-- State wird server-autoritativ gehalten und an alle Clients gebroadcastet."
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/webhook_links.lua",
+          "status": "M",
+          "lines": [
+            "-    bell           = 'https://discord.com/api/webhooks/1471556835994767400/***',",
+            "+--  Nutzung aus anderem Server-Code:  GetWebhookLink('afk')",
+            "+--  oder per Export:                  exports['rmc_core']:GetWebhook('afk')"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_doors/client/main.lua",
+          "status": "M",
+          "lines": [
+            "-RegisterNetEvent('rmc_doors:rung', function(id, name, allowed, near)\r",
+            "-    local cfg = Config.Bell or {}\r",
+            "-    local sound = type(cfg.Sound) == 'table' and cfg.Sound or {}\r",
+            "-    local soundName = sound.name or 'DOOR_BUZZ'\r",
+            "-    local soundSet = sound.set or 'MP_PLAYER_APARTMENT'\r",
+            "+local function bellGameSound()\r",
+            "+    local sound = type((Config.Bell or {}).Sound) == 'table' and Config.Bell.Sound or {}\r",
+            "+    return sound.name or 'DOOR_BUZZ', sound.set or 'MP_PLAYER_APARTMENT'\r",
+            "+end\r",
+            "+\r",
+            "+-- Eigener Klingelton: läuft über die NUI. Lautstärke nach Entfernung zur Tür, außerhalb von Range stumm.\r",
+            "+local function bellVolume(mp3, door)\r",
+            "+    local volume = math.min(1.0, math.max(0.0, tonumber(mp3.Volume) or 0.6))\r",
+            "+    local range = tonumber(mp3.Range) or 60.0\r",
+            "+    if range <= 0.0 then return volume end\r",
+            "+    if not door or not door.coords then return nil end\r",
+            "+\r",
+            "+    local pos = GetEntityCoords(PlayerPedId())\r",
+            "+    local dx, dy, dz = pos.x - door.coords.x, pos.y - door.coords.y, pos.z - door.coords.z\r",
+            "+    local dist = math.sqrt(dx * dx + dy * dy + dz * dz)\r",
+            "+    if dist > range then return nil end\r",
+            "+    return volume * math.max(0.15, 1.0 - dist / range)\r",
+            "+end\r",
+            "+\r",
+            "+-- Die NUI meldet sich, wenn sie die Datei nicht abspielen konnte: dann der GTA-Sound als Ersatz.\r",
+            "+RegisterNUICallback('soundFailed', function(_, cb)\r",
+            "+    local soundName, soundSet = bellGameSound()\r",
+            "+    PlaySoundFrontend(-1, soundName, soundSet, true)\r",
+            "+    cb(1)\r",
+            "+end)\r",
+            "+RegisterNetEvent('rmc_doors:rung', function(id, name, allowed, near, ringer)\r",
+            "+    local cfg = Config.Bell or {}\r",
+            "-    if near and door and door.coords then\r",
+            "-        PlaySoundFromCoord(-1, soundName, door.coords.x + 0.0, door.coords.y + 0.0, door.coords.z + 0.0, soundSet, false, (tonumber(cfg.SoundDistance) or 25.0) + 0.0, false)\r",
+            "-    elseif allowed then\r",
+            "-        PlaySoundFrontend(-1, soundName, soundSet, true)\r",
+            "+    local mp3 = type(cfg.Mp3) == 'table' and cfg.Mp3 or nil\r",
+            "+\r",
+            "+    if mp3 and type(mp3.File) == 'string' and mp3.File ~= '' then\r",
+            "+        if allowed or (ringer and mp3.Ringer ~= false) then\r",
+            "+            local volume = bellVolume(mp3, door)\r",
+            "+            if volume and volume > 0.0 then\r",
+            "+                SendNUIMessage({ action = 'sound', file = mp3.File, volume = volume })\r",
+            "+            end\r",
+            "+        end\r",
+            "+    else\r",
+            "+        local soundName, soundSet = bellGameSound()\r",
+            "+        if near and door and door.coords then\r",
+            "+            PlaySoundFromCoord(-1, soundName, door.coords.x + 0.0, door.coords.y + 0.0, door.coords.z + 0.0, soundSet, false, (tonumber(cfg.SoundDistance) or 25.0) + 0.0, false)\r",
+            "+        elseif allowed then\r",
+            "+            PlaySoundFrontend(-1, soundName, soundSet, true)\r",
+            "+        end\r"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_doors/config.lua",
+          "status": "M",
+          "lines": [
+            "+---   Mp3       eigener Klingelton aus dem Ordner audio/ (mp3 oder ogg). Ihn hören nur Spieler, die die Tür\r",
+            "+---             fernsteuern dürfen (Job/Rang oder eingetragener Charakter), und nur in der Nähe der Tür.\r",
+            "+---               File    Datei, false = stattdessen der GTA-Sound aus Sound\r",
+            "+---               Volume  Lautstärke direkt an der Tür (0.0 bis 1.0), wird mit der Entfernung leiser\r",
+            "+---               Range   Meter um die Tür, in denen man es hört; 0 = überall in voller Lautstärke\r",
+            "+---               Ringer  true = wer klingelt, hört den Ton ebenfalls\r",
+            "+---   Sound     GTA-Sound; wird benutzt, wenn Mp3.File = false ist oder die Datei nicht abgespielt werden kann\r",
+            "+    Mp3 = { File = 'audio/bell_sound.mp3', Volume = 0.6, Range = 60.0, Ringer = true },\r"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_doors/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'audio/*.mp3',\r",
+            "+    'audio/*.ogg',\r"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_doors/html/app.js",
+          "status": "M",
+          "lines": [
+            "+// Eigene Töne (Klingel): Datei liegt im Ressourcen-Ordner, z.B. audio/bell_sound.mp3.\r",
+            "+const sounds = {};\r",
+            "+let soundFailedAt = 0;\r",
+            "+\r",
+            "+// Datei fehlt oder lässt sich nicht abspielen: dem Client melden, der spielt dann den GTA-Sound.\r",
+            "+function soundFailed(file) {\r",
+            "+    const now = Date.now();\r",
+            "+    if (now - soundFailedAt < 1000) return;\r",
+            "+    soundFailedAt = now;\r",
+            "+    post('soundFailed', { file }).catch(() => {});\r",
+            "+}\r",
+            "+\r",
+            "+function playSound(file, volume) {\r",
+            "+    if (typeof file !== 'string' || file.includes('..') || !/^[\\w\\-./]+\\.(mp3|ogg|wav)$/i.test(file)) return;\r",
+            "+\r",
+            "+    let audio = sounds[file];\r",
+            "+    if (!audio) {\r",
+            "+        audio = new Audio('../' + file);\r",
+            "+        audio.addEventListener('error', () => soundFailed(file));\r",
+            "+        sounds[file] = audio;\r",
+            "+    }\r",
+            "+\r",
+            "+    const level = Number(volume);\r",
+            "+    audio.volume = Math.min(1, Math.max(0, Number.isFinite(level) ? level : 0.6));\r",
+            "+    try {\r",
+            "+        audio.currentTime = 0;\r",
+            "+    } catch (e) { /* noch nicht geladen */ }\r",
+            "+    const started = audio.play();\r",
+            "+    if (started && started.catch) started.catch(() => soundFailed(file));\r",
+            "+}\r",
+            "+\r",
+            "+    if (msg.action === 'sound') {\r",
+            "+        playSound(msg.file, msg.volume);\r",
+            "+        return;\r",
+            "+    }\r",
+            "+\r"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_doors/server/extras.lua",
+          "status": "M",
+          "lines": [
+            "-                TriggerClientEvent('rmc_doors:rung', target, id, door.name, allowed, near)\r",
+            "+                TriggerClientEvent('rmc_doors:rung', target, id, door.name, allowed, near, target == src)\r"
+          ]
+        }
+      ]
     }
   ]
 }

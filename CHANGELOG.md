@@ -2,6 +2,151 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-04 00:22 Uhr
+**+9** neu · **~14** geändert · **-0** gelöscht
+`+ backups/rmc_core-module-entfernt-20261203/client/naturkatastrophen.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_core-module-entfernt-20261203/config.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_core-module-entfernt-20261203/data/discord_webhooks.json`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_core-module-entfernt-20261203/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_core-module-entfernt-20261203/html/photo/index.html`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_core-module-entfernt-20261203/ox_inventory/items.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_core-module-entfernt-20261203/server/naturkatastrophen.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_core-module-entfernt-20261203/server/webhook_links.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_core-module-entfernt-20261203/tabellen_bell_changelog.sql`
+```diff
++ Neue Datei
+```
+`~ resources/[manuell_start]/ox_inventory/data/items.lua`
+```diff
+-	["jammer"] = {
+-		label = "Störsender",
+-		weight = 2500,
+-		stack = false,
+-		close = true,
+-		consume = 0,
+-		description = "Mobiler Funk-Störsender. Benutzen, um ihn aufzustellen – stört den Funk im Umkreis.",
+-		client = {
+-			export = "rmc_core.useJammer",
+-			image = "jammer.png",
+```
+`~ resources/[selfcode]/rmc_core/client/naturkatastrophen.lua`
+```diff
++-- State kommt server-autoritativ.
++-- Initial-Fetch (Join / Resource-Restart)
+```
+`~ resources/[selfcode]/rmc_core/client/sperrzone.lua`
+```diff
++-- Fahrzeug in das man gerade einsteigt, angehängte Fahrzeuge (Flatbed).
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
+-            { key = 'bell',           name = 'klingel',         topic = 'Wohnungs-Klingel',                  label = 'Klingel' },
+-Config.Bell = {
+-    Enabled = true,
+-    -- Command zum Öffnen des Creator-/Verwaltungsmenüs (nur Owner, siehe OwnerGroups)
+-    CommandName = 'bell',
+-    -- ESX-Gruppen, die /bell nutzen dürfen (NPCs anlegen/bearbeiten/löschen)
+-    OwnerGroups = { owner = true },
+-
+-    -- Standard-Ped, wenn im Dialog nichts anderes angegeben wird
+-    DefaultPedModel = 'a_m_y_business_01',
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-03T21:33:11Z","webhooks":{"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186921898004","channelId":"1535733166138990602"},"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027
++{"webhooks":{"doors":{"url":"https://discord.com/api/webhooks/1559665847771988080/***","channelId":"1559665845330907296","webhookId":"1559665847771988080"},"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","channelId":"1552971103910236172","webhookId":"1552971107500433498"},
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
+-    'html/photo/jammer.js',
+-    'useJammer',
+```
+`~ resources/[selfcode]/rmc_core/html/photo/index.html`
+```diff
+-    <script src="jammer.js"></script>
+```
+`~ resources/[selfcode]/rmc_core/server/naturkatastrophen.lua`
+```diff
++-- State wird server-autoritativ gehalten und an alle Clients gebroadcastet.
+```
+`~ resources/[selfcode]/rmc_core/server/webhook_links.lua`
+```diff
+-    bell           = 'https://discord.com/api/webhooks/1471556835994767400/***',
++--  Nutzung aus anderem Server-Code:  GetWebhookLink('afk')
++--  oder per Export:                  exports['rmc_core']:GetWebhook('afk')
+```
+`~ resources/[selfcode]/rmc_doors/client/main.lua`
+```diff
+-RegisterNetEvent('rmc_doors:rung', function(id, name, allowed, near)
+-    local cfg = Config.Bell or {}
+-    local sound = type(cfg.Sound) == 'table' and cfg.Sound or {}
+-    local soundName = sound.name or 'DOOR_BUZZ'
+-    local soundSet = sound.set or 'MP_PLAYER_APARTMENT'
++local function bellGameSound()
++    local sound = type((Config.Bell or {}).Sound) == 'table' and Config.Bell.Sound or {}
++    return sound.name or 'DOOR_BUZZ', sound.set or 'MP_PLAYER_APARTMENT'
++end
++
+```
+`~ resources/[selfcode]/rmc_doors/config.lua`
+```diff
++---   Mp3       eigener Klingelton aus dem Ordner audio/ (mp3 oder ogg). Ihn hören nur Spieler, die die Tür
++---             fernsteuern dürfen (Job/Rang oder eingetragener Charakter), und nur in der Nähe der Tür.
++---               File    Datei, false = stattdessen der GTA-Sound aus Sound
++---               Volume  Lautstärke direkt an der Tür (0.0 bis 1.0), wird mit der Entfernung leiser
++---               Range   Meter um die Tür, in denen man es hört; 0 = überall in voller Lautstärke
++---               Ringer  true = wer klingelt, hört den Ton ebenfalls
++---   Sound     GTA-Sound; wird benutzt, wenn Mp3.File = false ist oder die Datei nicht abgespielt werden kann
++    Mp3 = { File = 'audio/bell_sound.mp3', Volume = 0.6, Range = 60.0, Ringer = true },
+```
+`~ resources/[selfcode]/rmc_doors/fxmanifest.lua`
+```diff
++    'audio/*.mp3',
++    'audio/*.ogg',
+```
+`~ resources/[selfcode]/rmc_doors/html/app.js`
+```diff
++// Eigene Töne (Klingel): Datei liegt im Ressourcen-Ordner, z.B. audio/bell_sound.mp3.
++const sounds = {};
++let soundFailedAt = 0;
++
++// Datei fehlt oder lässt sich nicht abspielen: dem Client melden, der spielt dann den GTA-Sound.
++function soundFailed(file) {
++    const now = Date.now();
++    if (now - soundFailedAt < 1000) return;
++    soundFailedAt = now;
++    post('soundFailed', { file }).catch(() => {});
+```
+`~ resources/[selfcode]/rmc_doors/server/extras.lua`
+```diff
+-                TriggerClientEvent('rmc_doors:rung', target, id, door.name, allowed, near)
++                TriggerClientEvent('rmc_doors:rung', target, id, door.name, allowed, near, target == src)
+```
+
 ## 2026-12-03 23:23 Uhr
 **+5** neu · **~4** geändert · **-0** gelöscht
 `+ backups/fahrzeugschaden-entfernt-20261203/owned_vehicles.sql`
@@ -4696,24 +4841,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -        {
 -            "id": 11,
 +            "backupDate": "22_10_24_11_2026",
-```
-
-## 2026-11-28 22:23 Uhr
-**+0** neu · **~1** geändert · **-1** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
-+    "lastBackup": 1795900947,
--            "backupTimestamp": 1795468018,
--            "backupDate": "22_06_23_11_2026",
--            "backupFile": "banlist_22_06_23_11_2026.json",
--            "id": 11
--        },
--        {
--            "backupTimestamp": 1795468143,
--            "backupDate": "22_09_23_11_2026",
-+            "id": 11,
-```
-`− resources/[esx_addons]/EasyAdmin/backups/banlist_22_06_23_11_2026.json`
-```diff
-- Gelöscht
 ```
