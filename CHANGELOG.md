@@ -2,6 +2,64 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-03 23:23 Uhr
+**+5** neu · **~4** geändert · **-0** gelöscht
+`+ backups/fahrzeugschaden-entfernt-20261203/owned_vehicles.sql`
+```diff
++ Neue Datei
+```
+`+ backups/fahrzeugschaden-entfernt-20261203/rmc_core/config.lua`
+```diff
++ Neue Datei
+```
+`+ backups/fahrzeugschaden-entfernt-20261203/rmc_core/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/doorkey.png`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_doors/audio/bell_sound.mp3`
+```diff
++ Neue Datei
+```
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-    "lastBackup": 1796247365,
+-            "id": 11,
+-            "backupDate": "22_22_28_11_2026",
+-            "backupFile": "banlist_22_22_28_11_2026.json",
+-            "backupTimestamp": 1795900947
+-        },
+-        {
+-            "id": 11,
+-            "backupDate": "22_24_28_11_2026",
+-            "backupFile": "banlist_22_24_28_11_2026.json",
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
+-Config.VehicleDamage = {
+-    Enabled = true,
+-    Notify = true,
+-    PreventAutoRepair = true, -- kleine GTA-Selbstreparatur rückgängig machen (echte Werkstatt-Reparatur bleibt)
+-
+-    Collision = {
+-        MinSpeedKmh = 45.0,       -- unter diesem Tempo kein Extra-Schaden
+-        MinDropKmh = 22.0,        -- plötzlicher Temposverlust = Aufprall
+-        EngineDamageScale = 1.35, -- extra Motorschaden je nach Aufprall
+-        BodyDamageScale = 1.55,
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"esx":{"webhookId":"1557386326951592027","channelId":"1420103430562910370","url":"https://discord.com/api/webhooks/1557386326951592027/***"},"bell":{"webhookId":"1471556835994767400","channelId":"1471556817061544068","url":"https://discord.com/api/web
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-03T21:33:11Z","webhooks":{"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186921898004","channelId":"1535733166138990602"},"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
+-    'IsVehicleWrecked',
+```
+
 ## 2026-12-03 22:23 Uhr
 **+4** neu · **~14** geändert · **-0** gelöscht
 `+ resources/[selfcode]/rmc_doors/_backup_1.2.0.tar.gz`
@@ -4658,33 +4716,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[esx_addons]/EasyAdmin/backups/banlist_22_06_23_11_2026.json`
 ```diff
 - Gelöscht
-```
-
-## 2026-11-28 18:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_skate/client.lua`
-```diff
--    S.mounted, S.air, S.trick, S.charge, S.manual, S.push = false, nil, nil, nil, nil, nil
-+    S.mounted, S.air, S.trick, S.charge, S.manual = false, nil, nil, nil, nil
-+-- Hinlegen / Aufheben mit Animation (Buecken zum Boden)
-+local function playOnce(anim)
-+    local ped = PlayerPedId()
-+    RequestAnimDict(anim.dict)
-+    local timeout = GetGameTimer() + 2000
-+    while not HasAnimDictLoaded(anim.dict) and GetGameTimer() < timeout do Wait(0) end
-+    TaskPlayAnim(ped, anim.dict, anim.name, 8.0, -8.0, -1, 48, 0.0, false, false, false)
-+    Wait(Config.HandleAnimTime)
-```
-`~ resources/[selfcode]/rmc_skate/config.lua`
-```diff
--Config.MaxSpeed     = 14.0 -- m/s (ca. 50 km/h)
-+Config.MaxSpeed     = 33.3 -- m/s (ca. 120 km/h)
-+Config.ExtraAccel   = 5.0  -- m/s² zusaetzliche Beschleunigung, solange W gedrueckt ist
--Config.PushBoost    = 3.0  -- m/s Schub pro Antreten (bis MaxSpeed)
--Config.PushCooldown = 700  -- ms zwischen zwei Abstoessen
--Config.PushAnimTime = 350  -- ms Dauer der Abstoss-Bewegung
-+-- Hinlegen / Aufheben -------------------------------------------------------
-+Config.HandleAnimTime = 900 -- ms Buecken, bevor das Board liegt bzw. weg ist
--    push     = 21,  -- Shift  antreten = schneller werden
--    push   = { dict = 'move_crouch_proto',   name = 'idle_intro' },
 ```

@@ -91330,6 +91330,199 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-03T23:23:19+01:00",
+      "initial": false,
+      "counts": {
+        "added": 5,
+        "modified": 4,
+        "deleted": 0,
+        "total": 78085
+      },
+      "truncated": false,
+      "added": [
+        "backups/fahrzeugschaden-entfernt-20261203/owned_vehicles.sql",
+        "backups/fahrzeugschaden-entfernt-20261203/rmc_core/config.lua",
+        "backups/fahrzeugschaden-entfernt-20261203/rmc_core/fxmanifest.lua",
+        "resources/[manuell_start]/ox_inventory/web/images/doorkey.png",
+        "resources/[selfcode]/rmc_doors/audio/bell_sound.mp3"
+      ],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/fxmanifest.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "backups/fahrzeugschaden-entfernt-20261203/owned_vehicles.sql",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/fahrzeugschaden-entfernt-20261203/rmc_core/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/fahrzeugschaden-entfernt-20261203/rmc_core/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/doorkey.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_doors/audio/bell_sound.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-    \"lastBackup\": 1796247365,",
+            "-            \"id\": 11,",
+            "-            \"backupDate\": \"22_22_28_11_2026\",",
+            "-            \"backupFile\": \"banlist_22_22_28_11_2026.json\",",
+            "-            \"backupTimestamp\": 1795900947",
+            "-        },",
+            "-        {",
+            "-            \"id\": 11,",
+            "-            \"backupDate\": \"22_24_28_11_2026\",",
+            "-            \"backupFile\": \"banlist_22_24_28_11_2026.json\",",
+            "-            \"backupTimestamp\": 1795901072",
+            "-        },",
+            "-        {",
+            "+            \"backupFile\": \"banlist_22_26_29_11_2026.json\",",
+            "-            \"backupFile\": \"banlist_22_26_29_11_2026.json\",",
+            "+            \"backupFile\": \"banlist_22_28_29_11_2026.json\",",
+            "-            \"backupFile\": \"banlist_22_28_29_11_2026.json\",",
+            "+            \"backupFile\": \"banlist_22_28_30_11_2026.json\",",
+            "-            \"backupFile\": \"banlist_22_28_30_11_2026.json\",",
+            "+            \"backupFile\": \"banlist_22_30_30_11_2026.json\",",
+            "-            \"backupFile\": \"banlist_22_30_30_11_2026.json\",",
+            "+            \"backupFile\": \"banlist_22_31_01_12_2026.json\",",
+            "-            \"backupFile\": \"banlist_22_31_01_12_2026.json\",",
+            "+            \"backupFile\": \"banlist_22_33_01_12_2026.json\",",
+            "-            \"backupFile\": \"banlist_22_33_01_12_2026.json\",",
+            "+            \"backupFile\": \"banlist_22_34_02_12_2026.json\",",
+            "-            \"backupFile\": \"banlist_22_34_02_12_2026.json\",",
+            "+            \"backupFile\": \"banlist_22_36_02_12_2026.json\",",
+            "-            \"backupFile\": \"banlist_22_36_02_12_2026.json\",",
+            "+        },",
+            "+        {",
+            "+            \"backupFile\": \"banlist_22_38_03_12_2026.json\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1796333881,",
+            "+            \"backupDate\": \"22_38_03_12_2026\"",
+            "+        },",
+            "+        {",
+            "+            \"backupFile\": \"banlist_22_40_03_12_2026.json\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1796334006,",
+            "+            \"backupDate\": \"22_40_03_12_2026\"",
+            "-    ]",
+            "+    ],",
+            "+    \"lastBackup\": 1796334006"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "-Config.VehicleDamage = {",
+            "-    Enabled = true,",
+            "-    Notify = true,",
+            "-    PreventAutoRepair = true, -- kleine GTA-Selbstreparatur rückgängig machen (echte Werkstatt-Reparatur bleibt)",
+            "-",
+            "-    Collision = {",
+            "-        MinSpeedKmh = 45.0,       -- unter diesem Tempo kein Extra-Schaden",
+            "-        MinDropKmh = 22.0,        -- plötzlicher Temposverlust = Aufprall",
+            "-        EngineDamageScale = 1.35, -- extra Motorschaden je nach Aufprall",
+            "-        BodyDamageScale = 1.55,",
+            "-        TireBurstChance = 12,     -- % bei mittlerem/hartem Crash (vorher 38)",
+            "-        WheelBreakChance = 8,     -- % Rad fällt komplett ab (nur harter Crash)",
+            "-        DoorBreakChance = 22,",
+            "-        WindowSmashChance = 55,",
+            "-        HeavyDropKmh = 55.0,      -- ab hier Türen/Reifen",
+            "-        ExtremeDropKmh = 85.0,    -- ab hier können Räder abfallen + Feuer",
+            "-        CrashFireChance = 16,     -- % Motorfeuer bei Extrem-Crash",
+            "-    },",
+            "-",
+            "-    Engine = {",
+            "-        StutterHealth = 420.0,",
+            "-        SmokeHealth = 280.0,",
+            "-        StallHealth = 160.0,",
+            "-        FireHealth = 70.0,",
+            "-        DeadHealth = 40.0,        -- nicht mehr fahrbar",
+            "-        StutterMinMs = 3500,",
+            "-        StutterMaxMs = 8000,",
+            "-        StallDurationMs = 1200,",
+            "-    },",
+            "-",
+            "-    Fire = {",
+            "-        Enabled = true,",
+            "-        PreventInstantExplosion = true, -- kein GTA-Sofort-Boom bei einem Rempler",
+            "-        ExplodeAfterMs = 45000,         -- 0 = brennt nur, explodiert nicht",
+            "-        ExplodeWarningMs = 10000,       -- Warnung vor der Explosion",
+            "-        HealthWhileBurning = -180.0,    -- Motorfeuer sichtbar, ohne sofort zu explodieren",
+            "-",
+            "-        -- GTA-Feuerlöscher (WEAPON_FIREEXTINGUISHER) auf das Auto sprühen",
+            "-        Extinguisher = {",
+            "-            Enabled = true,",
+            "-            Weapon = 'WEAPON_FIREEXTINGUISHER',",
+            "-            Range = 7.0,               -- Meter",
+            "-            SprayMinMs = 20000,        -- Löschen dauert 20–30 Sekunden",
+            "-            SprayMaxMs = 30000,",
+            "-            EngineHealthAfter = 220.0, -- nach dem Löschen (über FireHealth, damit es nicht sofort neu brennt)",
+            "-        },",
+            "-    },",
+            "-",
+            "-    Tires = {",
+            "-        OffroadBurstSpeedKmh = 130.0,   -- erst ab höherem Tempo offroad riskant",
+            "-        OffroadCheckMs = 3500,          -- seltener prüfen",
+            "-        OffroadBurstChance = 2,         -- % (vorher 7)",
+            "-        RimEngineDamage = 0.6,          -- Extra-Motorschaden alle 250ms je defektem Reifen",
+            "-        BreakOffAfterBurstChance = 10,  -- % nach geplatztem Reifen + hartem Crash (vorher 28)",
+            "-    },",
+            "-",
+            "-    -- Item \"rep_kasten\" (ox_inventory): volle Reparatur an nahegelegenem Fahrzeug",
+            "-    RepairKit = {",
+            "-        Enabled = true,",
+            "-        Item = 'rep_kasten',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx\":{\"webhookId\":\"1557386326951592027\",\"channelId\":\"1420103430562910370\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\"},\"bell\":{\"webhookId\":\"1471556835994767400\",\"channelId\":\"1471556817061544068\",\"url\":\"https://discord.com/api/web",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-03T21:33:11Z\",\"webhooks\":{\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\",\"webhookId\":\"1535733186921898004\",\"channelId\":\"1535733166138990602\"},\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-    'IsVehicleWrecked',"
+          ]
+        }
+      ]
     }
   ]
 }
