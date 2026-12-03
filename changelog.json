@@ -88315,6 +88315,2261 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-03T21:23:46+01:00",
+      "initial": false,
+      "counts": {
+        "added": 116,
+        "modified": 2,
+        "deleted": 154,
+        "total": 78076
+      },
+      "truncated": false,
+      "added": [
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/.fxap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/fxmanifest.lua",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/_manifest.ymf",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/_manifest.ymf",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ybn/joahnni_bewo_col.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ybn/johanni_bewo_wrdl_col.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ycd/clip@tstudio_paleto_bewo.ycd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/joahnni_bewo_p2_window02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/joahnni_bewo_p3_window01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_asset_gframe01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_asset_gframe02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_asset_highlightlamp.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_asset_highlightlamp_b.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_billboard.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_billboard_logo.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_bld.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_bld_decal01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_bld_decal02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_helidecal.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_lod.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_parking01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_parking02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_railing.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_ramps.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_l_shell.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_lod.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det01_windows.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det02_container.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det03_pictures.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det04_floor.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det05_banners.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det06_stairs.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det07_beams.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det08_tuning_platforms.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det09_sides.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det10_spraybooth.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det11_overlay.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det12_wheelrack.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det13_cabin.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det14_cables01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det15_vents.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det16_cables02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det17_logos.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det18_neon_stripes.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det19_exits.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det20_bar.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det21_tvscreen.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det22_lampchains.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_lighproxy.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r2_det01_lockerroom.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r2_det02_office.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_bewo_r1_neon01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_bewo_r1_neon02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_bewo_r1_neon03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_paleto_bewo_asset_dynofan.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_paleto_bewo_asset_ext_wheel.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_paleto_bewo_asset_sign01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_paleto_bewo_asset_sign01_b.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_paleto_bewo_asset_sign01_c.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_bikea.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_carlifta.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_ceilinglamp01a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_ceilinglamp03a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_colum01a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_doorframe01a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_ext_ramp01a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_gdoor1a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_gdoor2a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_mechbencha.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_neon1a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_neon2a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_podesta.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_postlifta.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_table01a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_chest_01aa.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01aa.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01ba.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01ca.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01da.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01ea.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_wheel1a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_wheel2a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_wheel3a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ymap/johanni_bewo_ext_mapping.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ymap/johanni_bewo_occl.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytd/johanni_bewo_lod_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytd/tstudio_bewo_asset_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytd/tstudio_bewo_ext_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytd/tstudio_bewo_lod_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytd/tstudio_paleto_bewo_asset_anim.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytyp/johanni_bewo_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytyp/tstudio_bewo_asset.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytyp/tstudio_paleto_bewo_asset_anim.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_carpark04.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_cprk1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_cprk1_d.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_glue_04.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_indust_02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_indust_02d_.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_struc1_slod_children.ydd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_terrain1_slod_children.ydd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_occl_10.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_rdprops_pb_p142_slod_children.ydd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_rdprops_pb_wire_em13.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_rdprops_pb_wspline133.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_roads_pb_4.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_02.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_02_1.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_02_strm_1.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_roads_pb.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_roads_pb_critical_4.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_roads_pb_critical_5.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_roads_pb_long_0.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_roads_pb_strm_4.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hi@hei_cs1_02_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hi@hei_cs1_02_1.ybn"
+      ],
+      "modified": [
+        "resources/[okok]/okokTuning/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/.fxap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/fxmanifest.lua",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/_turbosaif_bennysd_manifest.ymf",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hei_po1_08_critical_0.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hei_po1_08_long_0.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hei_po1_08_strm_0.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hei_po1_08_strm_1.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hei_po1_08_strm_2.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hi@po1_08_2.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hi@po1_08_3.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_2.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_3.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_glue_001.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_ground_02b_stp1_det.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_wareh2_d_02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_whouse_05.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_whouse_05_det_04.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ybn/turbosaif_bennysd_col.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ycd/clip@turbosaif_bennysd_screen_anim.ycd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennyd_wallart_01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennyd_wallart_02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennyd_wallart_03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_carlifts.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_ceo_desk.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_ceo_furnit.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_chillarea_bar.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_chillarea_barwall.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_chillarea_floor.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_chillarea_leds.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_chillarea_stairs.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_door_frame.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_door_front.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_door_r.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_floor_decals.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_floor_leds.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_floor_refl.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_framework.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_garage_door.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_garage_frame.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_indoor_sign.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamp_framework.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps3.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps4.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps5.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps6.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_light_stands.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lproxy.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_officewalls.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_outdoorramp.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_reception.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_roofwindows.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_screen_anim.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_screens.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_shell.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_shell_lod.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_vip_stool2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_wheel_rack.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ymap/turbosaif_bennys_docks_outdoor.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ytd/turbosaif_bennys_docks_lod_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ytyp/turbosaif_bennysd_int.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/.fxap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/client/teleport.lua",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/fxmanifest.lua",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/_manifest.ymf",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/_manifest.ymf",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ybn/tstudio_tuner_ext_col.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ybn/tstudio_tuner_int.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ycd/clip@tstudio_tuner_int.ycd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_bike.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_carlift.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_ceilinglamp01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_ceilinglamp02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_ceilinglamp03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_colum01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_door_l.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_door_r.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_doorframe01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_ext_ramp01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_gdoor1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_gdoor2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_mechbench.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_neon1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_neon2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_neon3.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_neoncarwall.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_podest.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_postlift.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_table01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_chest_01a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01a.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01b.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01c.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01d.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01e.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_wheel1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_wheel2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_wheel3.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_wheelrack.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_ext_decals.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_ext_gframes.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_ext_ramps.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_ext_walls.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r00_shell.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_banners.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_beaming.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_cabin.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_container.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_decalset1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_det1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_lp.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_roofwindows.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_vents1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r02_det1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r03_det1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r04_de1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r04_decalset1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r04_lp.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r04_neonset1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r05_carelevator_lp.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r05_carelevator_mirror.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ymap/tstudio_tuner_ext.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ymap/tstudio_tuner_ext_props.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ytd/tstudio_tuner_asset_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ytd/tstudio_tuner_int_txt.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ytyp/tstudio_tuner_asset.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ytyp/tstudio_tuner_ext.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ytyp/tstudio_tuner_int.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_7.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_8.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_ap1_01b_glue_02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_fizzy_hd_ent_02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_gm_grnd017f.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_sidebit1f.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_sidebit1f2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_sidebit1vv.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_occl_01.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_ap1_01b_graffiti.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_barriers_case6.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_case6_dixon.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_case6_forsale.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_case6_madonna.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_case6_solomun.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_case6_taleofus.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_mpbattleipl_strm_0.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/hei_ap1_01_a_strm_12.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/hei_ap1_01_b_strm_0.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/hi@ap1_01_b_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ma@ap1_01_b_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/tr_dlc_int_02_tr.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zpatch_mrpark_reds/fxmanifest.lua",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_zpatch_mrpark_reds/stream/ba_mpbattleipl_strm_0.ymap"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/.fxap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/_manifest.ymf",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/_manifest.ymf",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ybn/joahnni_bewo_col.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ybn/johanni_bewo_wrdl_col.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ycd/clip@tstudio_paleto_bewo.ycd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/joahnni_bewo_p2_window02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/joahnni_bewo_p3_window01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_asset_gframe01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_asset_gframe02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_asset_highlightlamp.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_asset_highlightlamp_b.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_billboard.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_billboard_logo.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_bld.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_bld_decal01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_bld_decal02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_helidecal.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_lod.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_parking01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_parking02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_railing.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_ext_ramps.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_l_shell.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_lod.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det01_windows.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det02_container.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det03_pictures.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det04_floor.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det05_banners.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det06_stairs.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det07_beams.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det08_tuning_platforms.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det09_sides.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det10_spraybooth.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det11_overlay.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det12_wheelrack.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det13_cabin.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det14_cables01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det15_vents.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det16_cables02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det17_logos.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det18_neon_stripes.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det19_exits.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det20_bar.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det21_tvscreen.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_det22_lampchains.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r1_lighproxy.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r2_det01_lockerroom.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/johanni_bewo_r2_det02_office.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_bewo_r1_neon01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_bewo_r1_neon02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_bewo_r1_neon03.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_paleto_bewo_asset_dynofan.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_paleto_bewo_asset_ext_wheel.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_paleto_bewo_asset_sign01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_paleto_bewo_asset_sign01_b.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_paleto_bewo_asset_sign01_c.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_bikea.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_carlifta.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_ceilinglamp01a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_ceilinglamp03a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_colum01a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_doorframe01a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_ext_ramp01a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_gdoor1a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_gdoor2a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_mechbencha.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_neon1a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_neon2a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_podesta.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_postlifta.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_table01a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_chest_01aa.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01aa.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01ba.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01ca.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01da.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01ea.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_wheel1a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_wheel2a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ydr/tstudio_tuner_asset_wheel3a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ymap/johanni_bewo_ext_mapping.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ymap/johanni_bewo_occl.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytd/johanni_bewo_lod_txt.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytd/tstudio_bewo_asset_txt.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytd/tstudio_bewo_ext_txt.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytd/tstudio_bewo_lod_txt.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytd/tstudio_paleto_bewo_asset_anim.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytyp/johanni_bewo_mlo.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytyp/tstudio_bewo_asset.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/custom/ytyp/tstudio_paleto_bewo_asset_anim.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_carpark04.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_cprk1.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_cprk1_d.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_glue_04.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_indust_02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_indust_02d_.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_struc1_slod_children.ydd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_02_terrain1_slod_children.ydd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_occl_10.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_rdprops_pb_p142_slod_children.ydd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_rdprops_pb_wire_em13.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_rdprops_pb_wspline133.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/cs1_roads_pb_4.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_02.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_02_1.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_02_strm_1.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_roads_pb.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_roads_pb_critical_4.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_roads_pb_critical_5.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_roads_pb_long_0.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hei_cs1_roads_pb_strm_4.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hi@hei_cs1_02_0.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hi@hei_cs1_02_1.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[okok]/okokTuning/config.lua",
+          "status": "M",
+          "lines": [
+            "-            coords      = vector3(127.27, -3038.03, 7.25),\r",
+            "+            coords      = vector3(174.21, 6389.57, 31.42),\r",
+            "-            coords      = vector3(127.31, -3031.08, 7.25),\r",
+            "+            coords      = vector3(177.37, 6383.40, 31.42),\r",
+            "-            coords      = vector3(127.17, -3023.96, 7.25),\r",
+            "+            coords      = vector3(172.05, 6374.85, 31.42),\r",
+            "-            name        = \"Benny Tuning\",--Heli/LKW\r",
+            "+            name        = \"Benny Tuning\",--- 4\r",
+            "-            coords      = vector3(139.1, -2977.47, 6.56),\r",
+            "+            coords      = vector3(153.19, 6384.15, 31.42),\r",
+            "-      \r",
+            "-      {\r",
+            "-            name        = \"Midnight Elite\",\r",
+            "-            jobs        = { \"midnight_elite\" },\r",
+            "-            coords      = vector3(-691.70, -2437.56, 13.28),\r",
+            "-            size        = vector3(5, 5, 5),\r",
+            "-            rotation    = 70,\r",
+            "-            type        = \"job\",\r",
+            "-            debug       = false,\r",
+            "-            blipIcon    = 72,\r",
+            "-            blipColor   = 3,\r",
+            "-            blipDisplay = 4,\r",
+            "-            blipScale   = 0.7,\r",
+            "-            blipEnabled = false,\r",
+            "-            premium     = 0, -- 0 premium price for job zones\r",
+            "-            isFree      = false,\r",
+            "-            hideMods = {\r",
+            "-                  --[\"modEngine\"] = true,\r",
+            "-                  --[\"modLivery\"] = true\r",
+            "-            }\r",
+            "-      }, \r",
+            "-      \r",
+            "+\r",
+            "-            name        = \"Midnight Elite\",\r",
+            "-            jobs        = { \"midnight_elite\" },\r",
+            "-            coords      = vector3(-688.50, -2431.47, 13.28),\r",
+            "+            name        = \"Benny Tuning\",--- 5\r",
+            "+            jobs        = { \"mechanic\" },\r",
+            "+            coords      = vector3(167.17, 6371.26, 30.60),\r",
+            "-    \r",
+            "-      {\r",
+            "-            name        = \"Midnight Elite\",\r",
+            "-            jobs        = { \"midnight_elite\" },\r",
+            "-            coords      = vector3(-685.14, -2425.54, 13.28),\r",
+            "-            size        = vector3(5, 5, 5),\r",
+            "-            rotation    = 70,\r",
+            "-            type        = \"job\",\r",
+            "-            debug       = false,\r",
+            "-            blipIcon    = 72,\r",
+            "-            blipColor   = 3,\r",
+            "-            blipDisplay = 4,\r",
+            "-            blipScale   = 0.7,\r",
+            "-            blipEnabled = false,\r",
+            "-            premium     = 0, -- 0 premium price for job zones\r",
+            "-            isFree      = false,\r",
+            "-            hideMods = {\r",
+            "-                  --[\"modEngine\"] = true,\r",
+            "-                  --[\"modLivery\"] = true\r",
+            "-            }\r",
+            "-      },  \r"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-03T17:00:36Z\",\"webhooks\":{\"lager\":{\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"webhookId\":\"1551161582942158879\"},\"join\":{\"channelId\":\"1448120760391565352\",\"url\":\"https://discord.com/api/",
+            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx\":{\"webhookId\":\"1557386326951592027\",\"channelId\":\"1420103430562910370\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\"},\"bell\":{\"webhookId\":\"1471556835994767400\",\"channelId\":\"1471556817061544068\",\"url\":\"https://discord.com/api/web"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/.fxap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/_turbosaif_bennysd_manifest.ymf",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hei_po1_08_critical_0.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hei_po1_08_long_0.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hei_po1_08_strm_0.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hei_po1_08_strm_1.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hei_po1_08_strm_2.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hi@po1_08_2.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/hi@po1_08_3.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_2.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_3.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_glue_001.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_ground_02b_stp1_det.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_wareh2_d_02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_whouse_05.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/vanilla/po1_08_whouse_05_det_04.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ybn/turbosaif_bennysd_col.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ycd/clip@turbosaif_bennysd_screen_anim.ycd",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennyd_wallart_01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennyd_wallart_02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennyd_wallart_03.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_carlifts.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_ceo_desk.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_ceo_furnit.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_chillarea_bar.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_chillarea_barwall.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_chillarea_floor.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_chillarea_leds.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_chillarea_stairs.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_door_frame.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_door_front.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_door_r.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_floor_decals.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_floor_leds.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_floor_refl.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_framework.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_garage_door.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_garage_frame.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_indoor_sign.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamp_framework.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps3.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps4.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps5.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lamps6.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_light_stands.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_lproxy.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_officewalls.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_outdoorramp.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_reception.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_roofwindows.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_screen_anim.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_screens.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_shell.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_shell_lod.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_vip_stool2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ydr/turbosaif_bennysd_wheel_rack.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ymap/turbosaif_bennys_docks_outdoor.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ytd/turbosaif_bennys_docks_lod_txt.ytd",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_bennys_docks/stream/ytyp/turbosaif_bennysd_int.ytyp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/.fxap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/client/teleport.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/_manifest.ymf",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/_manifest.ymf",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ybn/tstudio_tuner_ext_col.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ybn/tstudio_tuner_int.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ycd/clip@tstudio_tuner_int.ycd",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_bike.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_carlift.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_ceilinglamp01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_ceilinglamp02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_ceilinglamp03.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_colum01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_door_l.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_door_r.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_doorframe01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_ext_ramp01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_gdoor1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_gdoor2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_mechbench.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_neon1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_neon2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_neon3.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_neoncarwall.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_podest.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_postlift.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_table01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_chest_01a.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01a.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01b.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01c.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01d.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_tool_draw_01e.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_wheel1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_wheel2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_wheel3.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_asset_wheelrack.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_ext_decals.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_ext_gframes.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_ext_ramps.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_ext_walls.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r00_shell.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_banners.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_beaming.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_cabin.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_container.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_decalset1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_det1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_lp.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_roofwindows.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r01_vents1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r02_det1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r03_det1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r04_de1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r04_decalset1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r04_lp.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r04_neonset1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r05_carelevator_lp.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ydr/tstudio_tuner_r05_carelevator_mirror.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ymap/tstudio_tuner_ext.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ymap/tstudio_tuner_ext_props.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ytd/tstudio_tuner_asset_txt.ytd",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ytd/tstudio_tuner_int_txt.ytd",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ytyp/tstudio_tuner_asset.ytyp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ytyp/tstudio_tuner_ext.ytyp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/custom/ytyp/tstudio_tuner_int.ytyp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_7.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_8.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_ap1_01b_glue_02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_fizzy_hd_ent_02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_gm_grnd017f.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_sidebit1f.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_sidebit1f2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_01_b_sidebit1vv.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ap1_occl_01.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_ap1_01b_graffiti.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_barriers_case6.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_case6_dixon.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_case6_forsale.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_case6_madonna.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_case6_solomun.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_case6_taleofus.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ba_mpbattleipl_strm_0.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/hei_ap1_01_a_strm_12.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/hei_ap1_01_b_strm_0.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/hi@ap1_01_b_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/ma@ap1_01_b_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_redstuner/stream/vanilla/tr_dlc_int_02_tr.ytyp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zpatch_mrpark_reds/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_zpatch_mrpark_reds/stream/ba_mpbattleipl_strm_0.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        }
+      ]
     }
   ]
 }
