@@ -91989,6 +91989,32 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-04T10:22:40+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78094
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-04T05:32:28Z\",\"webhooks\":{\"lager\":{\"webhookId\":\"1551161582942158879\",\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\"},\"txadmin\":{\"webhookId\":\"1552989826213617715\",\"channelId\":\"155298982360475",
+            "+{\"updatedAt\":\"2026-12-04T09:00:42Z\",\"webhooks\":{\"faction\":{\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\",\"channelId\":\"1551161570439208960\"},\"joinleave\":{\"url\":\"https://discord.com/api/webhooks/1570427416076091415/***\",\"webhookId\":\"157042741607609"
+          ]
+        }
+      ]
     }
   ]
 }
