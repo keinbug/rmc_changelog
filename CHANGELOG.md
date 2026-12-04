@@ -2,6 +2,35 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-04 23:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
++    "lastBackup": 1796420641,
+-        {
+-            "backupFile": "banlist_22_26_29_11_2026.json",
+-            "id": 11,
+-            "backupDate": "22_26_29_11_2026",
+-            "backupTimestamp": 1795987576
+-        },
+-        {
+-            "backupFile": "banlist_22_28_29_11_2026.json",
+-            "id": 11,
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9": [
++    "char3:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
+-            "type": "withdraw",
+-            "receiver_identifier": "cd_garage",
+-            "sender_name": "Jayden Anderson",
+-            "receiver_name": "cd_garage",
+-            "date": "2026/09/16 - 20:15:27",
+-            "value": 500,
+-            "sender_identifier": "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9",
+-            "reason": "Fahrzeugrückgabegebühr"
+```
+
 ## 2026-12-04 18:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -4834,12 +4863,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[manuell_start]/ox_inventory/README.md`
 ```diff
 - Gelöscht
-```
-
-## 2026-11-29 18:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186921898004","channelId":"1535733166138990602"},"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","webhookId":"155152
-+{"updatedAt":"2026-11-29T17:01:27Z","categoryId":"1551161549018759170","webhooks":{"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","webhookId":"1570424984998912021","channelId":"1570424980183842916"},"staff":{"url":"https://discord.com/api/webhooks/1552971123233394708/**
 ```
