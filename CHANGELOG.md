@@ -2,6 +2,27 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-04 07:22 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5": [
++    "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9": [
+-            "sender_identifier": "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5",
+-            "receiver_name": "Bank (Kartenkauf)",
+-            "type": "card_purchase",
+-            "receiver_identifier": "bank",
+-            "reason": "Kartenkauf: Gold Card",
+-            "value": 300,
+-            "date": "2026/11/11 - 21:03:10",
+-            "sender_name": "Ashley Brooks"
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"doors":{"url":"https://discord.com/api/webhooks/1559665847771988080/***","channelId":"1559665845330907296","webhookId":"1559665847771988080"},"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","channelId":"1552971103910236172","webhookId":"1552971107500433498"},
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-04T05:32:28Z","webhooks":{"lager":{"webhookId":"1551161582942158879","channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***"},"txadmin":{"webhookId":"1552989826213617715","channelId":"155298982360475
+```
+
 ## 2026-12-04 00:22 Uhr
 **+9** neu · **~14** geändert · **-0** gelöscht
 `+ backups/rmc_core-module-entfernt-20261203/client/naturkatastrophen.lua`
@@ -4821,24 +4842,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"support":{"webhookId":"1552971101741654046","url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211136"},"esx_test":{"webhookId":"1557386332483887194","url":"https://discord.com/api/webhooks/1557386332483887194/***","channelId":"15573863296864133
 +{"categoryId":"1551161549018759170","webhooks":{"support":{"webhookId":"1552971101741654046","channelId":"1552971099317211136","url":"https://discord.com/api/webhooks/1552971101741654046/***"},"esx_test":{"webhookId":"1557386332483887194","channelId":"1557386329686413342","url":"https://discord.com
-```
-
-## 2026-11-28 23:23 Uhr
-**+1** neu · **~1** geändert · **-0** gelöscht
-`+ resources/[esx_addons]/EasyAdmin/backups/banlist_22_24_28_11_2026.json`
-```diff
-+ Neue Datei
-```
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--    "lastBackup": 1795900947,
-+    "lastBackup": 1795901072,
--            "id": 11,
--            "backupFile": "banlist_22_09_23_11_2026.json",
--            "backupTimestamp": 1795468143,
--            "backupDate": "22_09_23_11_2026"
--        },
--        {
--            "id": 11,
-+            "backupDate": "22_10_24_11_2026",
 ```
