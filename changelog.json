@@ -92176,6 +92176,1377 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-05T00:22:58+01:00",
+      "initial": false,
+      "counts": {
+        "added": 168,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78262
+      },
+      "truncated": false,
+      "added": [
+        "resources/[t1ger]/t1ger_lib/.fxap",
+        "resources/[t1ger]/t1ger_lib/README.md",
+        "resources/[t1ger]/t1ger_lib/client/framework.lua",
+        "resources/[t1ger]/t1ger_lib/client/minigames/drilling.lua",
+        "resources/[t1ger]/t1ger_lib/client/modules/scaleforms.lua",
+        "resources/[t1ger]/t1ger_lib/client/modules/target.lua",
+        "resources/[t1ger]/t1ger_lib/client/modules/vehicleprops.lua",
+        "resources/[t1ger]/t1ger_lib/client/utils.lua",
+        "resources/[t1ger]/t1ger_lib/config.lua",
+        "resources/[t1ger]/t1ger_lib/fxmanifest.lua",
+        "resources/[t1ger]/t1ger_lib/server/framework.lua",
+        "resources/[t1ger]/t1ger_lib/server/modules/sharedaccount.lua",
+        "resources/[t1ger]/t1ger_lib/server/modules/stash.lua",
+        "resources/[t1ger]/t1ger_lib/server/utils.lua",
+        "resources/[t1ger]/t1ger_mechanic/.fxap",
+        "resources/[t1ger]/t1ger_mechanic/bridge/config.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/framework/client.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/framework/server.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/garage/client.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/garage/server.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/init.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/inventory/client.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/inventory/server.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/jobaccount/server.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/notification/client.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/notification/server.lua",
+        "resources/[t1ger]/t1ger_mechanic/bridge/target/client.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/actions/flatbedtow.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/actions/flipvehicle.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/actions/impoundvehicle.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/actions/menu.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/actions/propemotes.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/actions/pushvehicle.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/actions/unlockvehicle.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/carjack.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/carlifts/class.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/carlifts/main.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/main.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/missions/breakdown.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/missions/carscrapping.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/missions/main.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/missions/roadsiderepair.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/repairs/body.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/repairs/functions.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/repairs/main.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/shop/admin.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/shop/billing.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/shop/main.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/shop/markers/boss.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/shop/markers/duty.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/shop/markers/garage.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/shop/markers/markers.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/shop/markers/storage.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/shop/markers/supplier.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/shop/markers/workbench.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/vehicledata/diagnostic.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/vehicledata/functions.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/vehicledata/main.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/vehicledata/patchkit.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/vehicledata/repair.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/vehicledata/servicehistory.lua",
+        "resources/[t1ger]/t1ger_mechanic/client/workflow.lua",
+        "resources/[t1ger]/t1ger_mechanic/fxmanifest.lua",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehicledoor.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclehood.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehicletrunk.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclewheel.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclewindow.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_alternator.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_brakes.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_electricmotor.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_evbattery.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_fuelinjector.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_powersteeringpump.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_radiator.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_transmission.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_carjack.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_diagnostictool.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_fuelcan.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_jumpstarter.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_patchkit.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit_adv.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit_tire.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_servicebook.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/acid.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/aluminium.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/brass.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/carbon_fiber.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/copper.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/electric_scrap.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/glass.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/plastic.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/rubber.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/scrap_metal.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/steel.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/synthetic_oil.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_consign.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_roadbarrier.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_roadcone.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_toolbox.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_toolstrolley.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_airfilter.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_batterycoolant.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_brakefluid.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_brakepad.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_coolant.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_drivebelt.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_fuelfilter.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_hvwiring.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_oilfilter.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_sparkplugs.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_steeringfluid.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_tires.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_transmissionfluid.png",
+        "resources/[t1ger]/t1ger_mechanic/install/items/items.sql",
+        "resources/[t1ger]/t1ger_mechanic/install/items/ox_inventory.txt",
+        "resources/[t1ger]/t1ger_mechanic/install/items/qb-inventory.txt",
+        "resources/[t1ger]/t1ger_mechanic/install/main.sql",
+        "resources/[t1ger]/t1ger_mechanic/locales/en.json",
+        "resources/[t1ger]/t1ger_mechanic/server/billing.lua",
+        "resources/[t1ger]/t1ger_mechanic/server/carlifts/class.lua",
+        "resources/[t1ger]/t1ger_mechanic/server/carlifts/main.lua",
+        "resources/[t1ger]/t1ger_mechanic/server/functions.lua",
+        "resources/[t1ger]/t1ger_mechanic/server/hooks.lua",
+        "resources/[t1ger]/t1ger_mechanic/server/main.lua",
+        "resources/[t1ger]/t1ger_mechanic/server/missions.lua",
+        "resources/[t1ger]/t1ger_mechanic/server/shop/class.lua",
+        "resources/[t1ger]/t1ger_mechanic/server/shop/handler.lua",
+        "resources/[t1ger]/t1ger_mechanic/server/shop/main.lua",
+        "resources/[t1ger]/t1ger_mechanic/server/vehicledata.lua",
+        "resources/[t1ger]/t1ger_mechanic/shared/config.lua",
+        "resources/[t1ger]/t1ger_mechanic/shared/missions.lua",
+        "resources/[t1ger]/t1ger_mechanic/shared/parts.lua",
+        "resources/[t1ger]/t1ger_mechanic/shared/shop.lua",
+        "resources/[t1ger]/t1ger_mechanic/shared/supplier.lua",
+        "resources/[t1ger]/t1ger_mechanic/shared/workbench.lua",
+        "resources/[t1ger]/t1ger_mechanic/web/assets/index-B_J93re8.js",
+        "resources/[t1ger]/t1ger_mechanic/web/assets/index-DH6_GD8x.css",
+        "resources/[t1ger]/t1ger_mechanic/web/favicon.ico",
+        "resources/[t1ger]/t1ger_mechanic/web/index.html",
+        "resources/[t1ger]/t1ger_mechanicprops/.fxap",
+        "resources/[t1ger]/t1ger_mechanicprops/fxmanifest.lua",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_airfilter.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_alternator.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_batterycoolant.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakefluid.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakepad.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakes.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_coolant.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_drivebelt.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_electricmotor.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_engine.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_evbattery.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_fuelfilter.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_fuelinjector.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_hvwiring.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_mechprops.ytyp",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_oil.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_oilfilter.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_powersteeringpump.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_radiator.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_sparkplugs.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_steeringfluid.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_tires.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_transmission.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_transmissionfluid.ydr",
+        "resources/[t1ger]/t1ger_mechanicprops/versioncheck.lua"
+      ],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[t1ger]/t1ger_lib/.fxap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/README.md",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/client/framework.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/client/minigames/drilling.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/client/modules/scaleforms.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/client/modules/target.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/client/modules/vehicleprops.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/client/utils.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/server/framework.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/server/modules/sharedaccount.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/server/modules/stash.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_lib/server/utils.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/.fxap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/framework/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/framework/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/garage/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/garage/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/init.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/inventory/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/inventory/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/jobaccount/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/notification/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/notification/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/bridge/target/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/actions/flatbedtow.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/actions/flipvehicle.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/actions/impoundvehicle.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/actions/menu.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/actions/propemotes.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/actions/pushvehicle.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/actions/unlockvehicle.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/carjack.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/carlifts/class.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/carlifts/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/missions/breakdown.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/missions/carscrapping.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/missions/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/missions/roadsiderepair.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/repairs/body.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/repairs/functions.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/repairs/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/shop/admin.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/shop/billing.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/shop/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/shop/markers/boss.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/shop/markers/duty.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/shop/markers/garage.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/shop/markers/markers.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/shop/markers/storage.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/shop/markers/supplier.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/shop/markers/workbench.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/vehicledata/diagnostic.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/vehicledata/functions.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/vehicledata/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/vehicledata/patchkit.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/vehicledata/repair.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/vehicledata/servicehistory.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/workflow.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehicledoor.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclehood.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehicletrunk.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclewheel.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclewindow.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_alternator.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_brakes.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_electricmotor.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_evbattery.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_fuelinjector.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_powersteeringpump.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_radiator.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_transmission.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_carjack.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_diagnostictool.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_fuelcan.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_jumpstarter.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_patchkit.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit_adv.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit_tire.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_servicebook.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/acid.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/aluminium.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/brass.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/carbon_fiber.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/copper.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/electric_scrap.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/glass.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/plastic.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/rubber.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/scrap_metal.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/steel.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/synthetic_oil.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_consign.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_roadbarrier.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_roadcone.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_toolbox.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_toolstrolley.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_airfilter.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_batterycoolant.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_brakefluid.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_brakepad.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_coolant.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_drivebelt.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_fuelfilter.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_hvwiring.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_oilfilter.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_sparkplugs.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_steeringfluid.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_tires.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_transmissionfluid.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/items.sql",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/ox_inventory.txt",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/items/qb-inventory.txt",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/install/main.sql",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/locales/en.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/billing.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/carlifts/class.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/carlifts/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/functions.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/hooks.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/missions.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/shop/class.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/shop/handler.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/shop/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/server/vehicledata.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/shared/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/shared/missions.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/shared/parts.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/shared/shop.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/shared/supplier.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/shared/workbench.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/web/assets/index-B_J93re8.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/web/assets/index-DH6_GD8x.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/web/favicon.ico",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/web/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/.fxap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_airfilter.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_alternator.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_batterycoolant.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakefluid.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakepad.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakes.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_coolant.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_drivebelt.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_electricmotor.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_engine.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_evbattery.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_fuelfilter.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_fuelinjector.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_hvwiring.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_mechprops.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_oil.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_oilfilter.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_powersteeringpump.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_radiator.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_sparkplugs.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_steeringfluid.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_tires.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_transmission.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_transmissionfluid.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanicprops/versioncheck.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"channelId\":\"1551161550096699392\",\"webhookId\":\"1551161552537653269\"},\"housing\":{\"url\":\"https://discord.com/api/webhooks/1570424984998912021/***\",\"channelId\":\"1570424980183842916\",\"webhookId\":\"157042498499891202",
+            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"sozialstunden\":{\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"1552971083731181709\",\"channelId\":\"1552971081491419187\"},\"adminjail\":{\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"webhookId\":\"155116157"
+          ]
+        }
+      ]
     }
   ]
 }

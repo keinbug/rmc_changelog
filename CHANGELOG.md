@@ -2,6 +2,686 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-05 00:22 Uhr
+**+168** neu · **~1** geändert · **-0** gelöscht
+`+ resources/[t1ger]/t1ger_lib/.fxap`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/README.md`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/client/framework.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/client/minigames/drilling.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/client/modules/scaleforms.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/client/modules/target.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/client/modules/vehicleprops.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/client/utils.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/server/framework.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/server/modules/sharedaccount.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/server/modules/stash.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_lib/server/utils.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/.fxap`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/framework/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/framework/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/garage/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/garage/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/init.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/inventory/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/inventory/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/jobaccount/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/notification/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/notification/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/bridge/target/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/actions/flatbedtow.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/actions/flipvehicle.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/actions/impoundvehicle.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/actions/menu.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/actions/propemotes.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/actions/pushvehicle.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/actions/unlockvehicle.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/carjack.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/carlifts/class.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/carlifts/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/missions/breakdown.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/missions/carscrapping.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/missions/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/missions/roadsiderepair.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/repairs/body.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/repairs/functions.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/repairs/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/shop/admin.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/shop/billing.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/shop/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/shop/markers/boss.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/shop/markers/duty.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/shop/markers/garage.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/shop/markers/markers.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/shop/markers/storage.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/shop/markers/supplier.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/shop/markers/workbench.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/vehicledata/diagnostic.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/vehicledata/functions.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/vehicledata/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/vehicledata/patchkit.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/vehicledata/repair.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/vehicledata/servicehistory.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/client/workflow.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehicledoor.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclehood.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehicletrunk.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclewheel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclewindow.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_alternator.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_brakes.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_electricmotor.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_evbattery.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_fuelinjector.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_powersteeringpump.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_radiator.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_transmission.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_carjack.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_diagnostictool.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_fuelcan.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_jumpstarter.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_patchkit.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit_adv.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit_tire.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_servicebook.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/acid.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/aluminium.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/brass.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/carbon_fiber.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/copper.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/electric_scrap.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/glass.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/plastic.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/rubber.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/scrap_metal.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/steel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/synthetic_oil.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_consign.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_roadbarrier.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_roadcone.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_toolbox.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_toolstrolley.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_airfilter.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_batterycoolant.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_brakefluid.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_brakepad.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_coolant.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_drivebelt.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_fuelfilter.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_hvwiring.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_oilfilter.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_sparkplugs.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_steeringfluid.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_tires.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_transmissionfluid.png`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/items.sql`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/ox_inventory.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/items/qb-inventory.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/install/main.sql`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/locales/en.json`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/billing.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/carlifts/class.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/carlifts/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/functions.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/hooks.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/missions.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/shop/class.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/shop/handler.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/shop/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/server/vehicledata.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/shared/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/shared/missions.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/shared/parts.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/shared/shop.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/shared/supplier.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/shared/workbench.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/web/assets/index-B_J93re8.js`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/web/assets/index-DH6_GD8x.css`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/web/favicon.ico`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanic/web/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/.fxap`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_airfilter.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_alternator.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_batterycoolant.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakefluid.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakepad.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakes.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_coolant.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_drivebelt.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_electricmotor.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_engine.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_evbattery.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_fuelfilter.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_fuelinjector.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_hvwiring.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_mechprops.ytyp`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_oil.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_oilfilter.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_powersteeringpump.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_radiator.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_sparkplugs.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_steeringfluid.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_tires.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_transmission.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_transmissionfluid.ydr`
+```diff
++ Neue Datei
+```
+`+ resources/[t1ger]/t1ger_mechanicprops/versioncheck.lua`
+```diff
++ Neue Datei
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/***","channelId":"1551161550096699392","webhookId":"1551161552537653269"},"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","channelId":"1570424980183842916","webhookId":"157042498499891202
++{"categoryId":"1551161549018759170","webhooks":{"sozialstunden":{"url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"1552971083731181709","channelId":"1552971081491419187"},"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"155116157
+```
+
 ## 2026-12-04 23:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -3421,1446 +4101,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","updatedAt":"2026-11-29T20:44:54Z","webhooks":{"einreise":{"webhookId":"1552971088328392714","channelId":"1552971085937381431","url":"https://discord.com/api/webhooks/1552971088328392714/***"},"versicherung":{"webhookId":"1535733186921898004","channelId":"1535733
 +{"categoryId":"1551161549018759170","updatedAt":"2026-11-29T21:29:14Z","webhooks":{"versicherung":{"webhookId":"1535733186921898004","url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602"},"default":{"webhookId":"1551161552537653269","url":"https://discor
-```
-
-## 2026-11-29 22:23 Uhr
-**+126** neu · **~176** geändert · **-3** gelöscht
-`+ resources/[devcore]/devcore_hookah_props/.fxap`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_hookah_props/fxmanifest.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah.ytd`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah.ytyp`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_a_close.ydr`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_a_open_clean.ydr`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_a_open_ignited.ydr`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_hookah_props/stream/prop_devcore_hookah_handle.ydr`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/_backup/hookah.lua.bak-20261129-221838`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/_backup/hookah.lua.bak-20261129-222024`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/client/hookah.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/client/hookah_utils.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/configs/hookah.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/configs/ui_config.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/server/hookah_server.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/sql/dc_hookahs.sql`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/stream/lightcoal@anim.ycd`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/banana_kush_joint.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/banana_kush_weed.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/blue_dream_joint.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/blue_dream_weed.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/blueberry_liquid.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/bong.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/cherry_liquid.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/cig_marlboro.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/cig_redwood.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/cigar_cuban.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/cigar_redwood.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/classic_hookah.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/classic_lighter.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/gold_lighter.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/hookah_bamboo_coals.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/hookah_blackberry_tobacco.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/hookah_blueberry_tobacco.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/hookah_cherry_tobacco.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/hookah_coconut_coals.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/hookah_raspberry_tobacco.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/hookah_wooden_coals.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/lighter.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/marlboro_pack.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/ocb_paper.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/og_kush_joint.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/og_kush_weed.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/puff_vape.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/purple_haze_joint.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/purple_haze_weed.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/raw_paper.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/redwood_blueberry_chew.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/redwood_cherry_chew.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/redwood_cigar_pack.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/redwood_mint_chew.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/redwood_pack.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/icons/vape.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/ui/index.html`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/_backup/bridge_esx_client.lua.bak-20261129-215209`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/_backup/de.json.bak-20261129-215039`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/_backup/en.json.bak-20261129-215039`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/_backup/locales_de.json.bak-20261129-215411`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/_backup/locales_en.json.bak-20261129-215411`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/_backup/modules_ownedshops_client.lua.bak-20261129-215411`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/_backup/modules_ownedshops_server.lua.bak-20261129-215411`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/_backup/modules_shops_server.lua.bak-20261129-215411`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/data/items.lua.bak-20261129-214250`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/data/liveitems.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/data/liveitems.json.bak`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/data/ownedshops.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/ar.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/cs.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/da.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/de.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/el.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/en.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/es.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/et.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/fi.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/fr.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/hr.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/hu.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/id.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/it.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/ja.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/ko.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/lt.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/nl.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/no.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/pl.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/pt-br.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/pt.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/ro.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/ru.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/sl.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/sr.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/sv.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/tr.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/zh-cn.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/locales/locales/zh-tw.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/modules/discordlogs/server.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/modules/liveitems/client.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/modules/liveitems/server.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/modules/liveitems/shared.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/modules/ownedshops/client.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/modules/ownedshops/server.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/modules/throw/client.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/modules/throw/server.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/server_config/discordlogs.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/LICENSE`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/assets/index.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/assets/index.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/build.bak-20261129-1716/index.html`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BREAD.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BRIEFCASE.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BRIEFCASE_02.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/WEAPON_DAGGER.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/WEAPON_GARBAGEBAG.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/WEAPON_GAS.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/WEAPON_GRENADELAUNCHER_SMOKE.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/WEAPON_HANDCUFFS.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/ammo-firework.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/cigar_redwood.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/redwood_blueberry_chew.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/redwood_cherry_chew.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/redwood_cigar_pack.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/redwood_mint_chew.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/redwood_strawberry_chew.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/redwood_vanilla_chew.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/test.png`
-```diff
-+ Neue Datei
-```
-`~ resources/[devcore]/devcore_smoke/.fxap`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[devcore]/devcore_smoke/bridge/esx/client.lua`
-```diff
--if GetResourceState('es_extended') ~= 'started' then return end
--Framework = 'ESX'
--ESX = Config.Export()
--STATE = {
--    ACT = nil,
--    CONTENT = nil,
--    CURRENT_PROP = nil,
--    HIGH = nil,
--    INV = '',
--    LIGHTER = nil,
-```
-`~ resources/[devcore]/devcore_smoke/bridge/esx/server.lua`
-```diff
-+function GetPlayerJob(source)
-+    local p = ESX.GetPlayerFromId(source)
-+    return p and p.job and p.job.name or nil
-+end
-+
-+
-+-- ── Hookah usable items ────────────────────────────────────────────────────
-+Citizen.CreateThread(function()
-+    Wait(500)
-+    for itemKey, _ in pairs(Config.Hookah.Items) do
-```
-`~ resources/[devcore]/devcore_smoke/bridge/qb/client.lua`
-```diff
--if GetResourceState('qb-core') ~= 'started'  then return end
--if GetResourceState('qbx_core') ~= 'started' and GetResourceState('qb-core') ~= 'started' then return end
--
--Framework = 'QB'
--QBCore = Config.Export()
--STATE = {}
--showKeyInteract = false
--
--
--Citizen.CreateThread(function()
-```
-`~ resources/[devcore]/devcore_smoke/bridge/qb/server.lua`
-```diff
--if GetResourceState('qb-core') ~= 'started' then return end
--if GetResourceState('qbx_core') ~= 'started' and GetResourceState('qb-core') ~= 'started' then return end
-+if GetResourceState('qb-core') ~= 'started' and GetResourceState('qbx_core') ~= 'started' then return end
-+function GetPlayerJob(source)
-+    local p = QBCore.Functions.GetPlayer(source)
-+    return p and p.PlayerData and p.PlayerData.job and p.PlayerData.job.name or nil
-+end
-+
-+
-+-- ── Hookah usable items ───────────────────────────────────────────────────────
-```
-`~ resources/[devcore]/devcore_smoke/client/client.lua`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[devcore]/devcore_smoke/client/functions.lua`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[devcore]/devcore_smoke/client/utils.lua`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[devcore]/devcore_smoke/configs/config.lua`
-```diff
--Config = {}
--
--
--Config.Export = function()
--    if Framework == 'ESX'  then -- ESX
--    return exports['es_extended']:getSharedObject()
--    elseif Framework == 'QB'  then -- QB or QBX 
--    return exports['qb-core']:GetCoreObject()
--    end
--end
-```
-`~ resources/[devcore]/devcore_smoke/configs/items.lua`
-```diff
--    --
--                Offset = vector3(0.12, 0.01, 0.02),
--                Rot = vector3(-119.0, 36.0, -32.0),},
-+                Offset = vector3(0.114000, 0.021000, 0.000000),
-+                Rot = vector3(234.522827, 0.000000, -3.900002),},
--                Offset = vector3(0.12, 0.01, 0.02),
--                Rot = vector3(-119.0, 36.0, -32.0),},
-+                Offset = vector3(0.114000, 0.021000, 0.000000),
-+                Rot = vector3(234.522827, 0.000000, -3.900002),},
-+
-```
-`~ resources/[devcore]/devcore_smoke/fxmanifest.lua`
-```diff
-+
--name         'realistic-smoking'
-+name         'devcore_smoke'
--version      '3.3'
-+version      '4.0'
-+ui_page 'ui/index.html'
-+
-+files {
-+	'ui/index.html',
-+	'ui/icons/*.png',
-```
-`~ resources/[devcore]/devcore_smoke/server/server.lua`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/client.lua`
-```diff
-+require 'modules.liveitems.client'
--			if cache.vehicle then
-+			local canOpenGlovebox = (not client.gloveboxseatrestriction and cache.vehicle) or (cache.vehicle and (cache.seat == -1 or cache.seat == 0))
-+			if canOpenGlovebox then
--			if cache.vehicle then
-+			local canOpenGlovebox = (not client.gloveboxseatrestriction and cache.vehicle) or (cache.vehicle and (cache.seat == -1 or cache.seat == 0))
-+			if canOpenGlovebox then
-+
-+-- Server-Benachrichtigungen laufen über lib.notify (bei ESX → esx_notify)
-+RegisterNetEvent('ox_inventory:notify', function(data)
-```
-`~ resources/[manuell_start]/ox_inventory/data/items.lua`
-```diff
--}
-+
-+	['cigar_redwood'] = {
-+		label = 'Redwood Cigar',
-+		stack = true,
-+		weight = 100,
-+		close = true,
-+		client = {
-+			export = 'devcore_smoke.StartPlayerSmoking'
-+		}
-```
-`~ resources/[manuell_start]/ox_inventory/fxmanifest.lua`
-```diff
--version '2.47.9'
-+version '2.48.1'
-```
-`~ resources/[manuell_start]/ox_inventory/init.lua`
-```diff
--        enablestealcommand = GetConvarBool('inventory:enablestealcommand', true)
-+        enablestealcommand = GetConvarBool('inventory:enablestealcommand', true),
-+        gloveboxseatrestriction = GetConvarInt('inventory:gloveboxseatrestriction', 0) == 1
-```
-`~ resources/[manuell_start]/ox_inventory/locales/de.json`
-```diff
--  "place_too_far": "Zu weit entfernt"
-+  "place_too_far": "Zu weit entfernt",
-+  "give_no_player": "Kein Spieler in der Nähe",
-+  "give_help": "~INPUT_PICKUP~ %s übergeben~n~~INPUT_CELLPHONE_CANCEL~ Abbrechen",
-+  "give_help_none": "Kein Spieler in der Nähe~n~~INPUT_CELLPHONE_CANCEL~ Abbrechen",
-+  "os_not_ready": "Shops werden noch geladen, versuche es gleich nochmal",
-+  "os_invalid": "Ungültige Aktion",
-+  "os_not_buyable": "Dieser Shop kann nicht gekauft werden",
-+  "os_already_owned": "Dieser Shop gehört bereits jemandem",
-+  "os_too_far": "Du bist zu weit entfernt",
-```
-`~ resources/[manuell_start]/ox_inventory/locales/en.json`
-```diff
--  "place_too_far": "Too far away"
-+  "place_too_far": "Too far away",
-+  "give_no_player": "No player nearby",
-+  "give_help": "~INPUT_PICKUP~ Give %s~n~~INPUT_CELLPHONE_CANCEL~ Cancel",
-+  "give_help_none": "No player nearby~n~~INPUT_CELLPHONE_CANCEL~ Cancel",
-+  "os_not_ready": "Shops are still loading, try again shortly",
-+  "os_invalid": "Invalid action",
-+  "os_not_buyable": "This shop cannot be bought",
-+  "os_already_owned": "This shop already has an owner",
-+  "os_too_far": "You are too far away",
-```
-`~ resources/[manuell_start]/ox_inventory/modules/bridge/esx/client.lua`
-```diff
--function client.setPlayerStatus(values)
--	for name, value in pairs(values) do
--		if value > 0 then TriggerEvent('esx_status:add', name, value) else TriggerEvent('esx_status:remove', name, -value) end
-+if not lib.checkDependency('es_extended', '1.16.0') then
-+	---@diagnostic disable-next-line: duplicate-set-field
-+	function client.setPlayerStatus(values)
-+		for name, value in pairs(values) do
-+			if value > 0 then TriggerEvent('esx_status:add', name, value) else TriggerEvent('esx_status:remove', name, -value) end
-+		end
-+
-```
-`~ resources/[manuell_start]/ox_inventory/modules/bridge/esx/server.lua`
-```diff
-+local db = require 'modules.mysql.server'
-+
-+db.setup({
-+	user = { table = 'users', col = 'identifier' },
-+	vehicle = { table = 'owned_vehicles', col = 'plate' },
-+})
-+
-+local itemStatuses = {}
-+
-+for name, item in pairs(lib.load('data.items') or {}) do
-```
-`~ resources/[manuell_start]/ox_inventory/modules/bridge/nd/server.lua`
-```diff
-+local db = require 'modules.mysql.server'
-+
-+db.setup({
-+	user = { table = 'nd_characters', col = 'charid' },
-+	vehicle = { table = 'nd_vehicles', col = 'id' },
-+})
-+
-```
-`~ resources/[manuell_start]/ox_inventory/modules/bridge/ox/server.lua`
-```diff
-+local db = require 'modules.mysql.server'
-+
-+db.setup({
-+	user = { table = 'character_inventory', col = 'charid' },
-+	vehicle = { table = 'vehicles', col = 'id' },
-+})
-```
-`~ resources/[manuell_start]/ox_inventory/modules/bridge/qbx/server.lua`
-```diff
-+
-+local db = require 'modules.mysql.server'
-+
-+db.setup({
-+	user = { table = 'players', col = 'citizenid' },
-+	vehicle = { table = 'player_vehicles', col = 'id' },
-+})
-+
-```
-`~ resources/[manuell_start]/ox_inventory/modules/hooks/server.lua`
-```diff
-+---Interner Hook (z.B. für Discord-Logs). fn wird vor der Aktion aufgerufen;
-+---danach wird das Event hookId mit (success, payload) ausgelöst.
-+---@param event string
-+---@param fn fun(payload: table): boolean?
-+---@return string hookId
-+function server.registerInternalHook(event, fn)
-+	if not eventHooks[event] then
-+		eventHooks[event] = {}
-+	end
-+
-```
-`~ resources/[manuell_start]/ox_inventory/modules/inventory/server.lua`
-```diff
-+local db = require 'modules.mysql.server'
-+---@param invType string
-+---@param detailed? boolean return the full inventory instead of only the id
-+---@return (string|number)[] | OxInventory[]
-+function Inventory.GetInventories(invType, detailed)
-+	if type(invType) ~= 'string' then
-+		error(('expected invType to be a string (received %s)'):format(type(invType)))
-+	end
-+
-+	local returnData = {}
-```
-`~ resources/[manuell_start]/ox_inventory/modules/items/shared.lua`
-```diff
-+-- Live-Items (ingame erstellt, siehe modules/liveitems)
-+shared.newItem = newItem
-+require('modules.liveitems.shared').registerInitial(ItemList, newItem)
-+
-```
-`~ resources/[manuell_start]/ox_inventory/modules/mysql/server.lua`
-```diff
--    local playerTable, playerColumn, vehicleTable, vehicleColumn
--
--    if shared.framework == 'ox' then
--        playerTable = 'character_inventory'
--        playerColumn = 'charid'
--        vehicleTable = 'vehicles'
--        vehicleColumn = 'id'
--    elseif shared.framework == 'esx' then
--        playerTable = 'users'
--        playerColumn = 'identifier'
-```
-`~ resources/[manuell_start]/ox_inventory/modules/shops/client.lua`
-```diff
--if not lib then return end
--
--local shopTypes = {}
--local shops = {}
--local createBlip = require 'modules.utils.client'.CreateBlip
--
--for shopType, shopData in pairs(lib.load('data.shops') or {} --[[@as table<string, OxShop>]]) do
--	local shop = {
--		name = shopData.name,
--		groups = shopData.groups or shopData.jobs,
-```
-`~ resources/[manuell_start]/ox_inventory/modules/shops/server.lua`
-```diff
-+local OwnedShops = require 'modules.ownedshops.server'
--				price = (server.randomprices and (not slot.currency or slot.currency == 'money')) and (math.ceil(slot.price * (math.random(80, 120)/100))) or slot.price or 0,
-+				price = (server.randomprices and not slot.fixedPrice and (not slot.currency or slot.currency == 'money')) and (math.ceil(slot.price * (math.random(80, 120)/100))) or slot.price or 0,
--			allowCard = properties.allowCard,
--		allowCard = shop.allowCard,
-+	-- Kaufbare Shops: Inhaber-Shop nutzt sein eigenes Lager
-+	local ownedItems, ownedLabel = OwnedShops.buildItems(shopType, id)
-+
-+	if ownedItems then
-+		shop[id].items = ownedItems
-```
-`~ resources/[manuell_start]/ox_inventory/modules/utils/client.lua`
-```diff
--if not lib then return end
--
--local Utils = {}
--
--function Utils.PlayAnim(wait, dict, name, blendIn, blendOut, duration, flag, rate, lockX, lockY, lockZ)
--    lib.requestAnimDict(dict)
--    TaskPlayAnim(cache.ped, dict, name, blendIn, blendOut, duration, flag, rate, lockX, lockY, lockZ)
--    RemoveAnimDict(dict)
--
--    if wait > 0 then Wait(wait) end
-```
-`~ resources/[manuell_start]/ox_inventory/server.lua`
-```diff
-+require 'modules.liveitems.server'
-+require 'modules.throw.server'
-+require 'modules.discordlogs.server'
-+
-+            if inv.player.ped == 0 then
-+                Wait(0)
-+            end
--                    if not data.id then
--                        data.id = (invType == 'glovebox' and 'glove' or 'trunk') .. plate
--                    end
-```
-`~ resources/[manuell_start]/ox_inventory/web/build/assets/index.css`
-```diff
--body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;user-select:none;height:100vh;margin:0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif;background:0 0!important;overflow:hidden!important}#ro
--
--.inventory-control .inventory-control-payment{display:flex;width:100%;gap:4px;padding:4px;box-sizing:border-box;background-color:#0c0c0c66;border-radius:4px}.inventory-control .inventory-control-payment-button{flex:1;color:#ffffff99;text-transform:uppercase;background-color:transparent;border:none;
-+@import "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap";body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;user-select:none;height:100vh;margin:0;font-family:Inter,Segoe UI,Roboto,sans-serif;background:0 0!import
-```
-`~ resources/[manuell_start]/ox_inventory/web/build/assets/index.js`
-```diff
--var e=Object.create,t=Object.defineProperty,n=Object.getOwnPropertyDescriptor,r=Object.getOwnPropertyNames,i=Object.getPrototypeOf,a=Object.prototype.hasOwnProperty,o=(e,t)=>()=>(t||(e((t={exports:{}}).exports,t),e=null),t.exports),s=(e,i,o,s)=>{if(i&&typeof i==`object`||typeof i==`function`)for(va
-+var e=Object.create,t=Object.defineProperty,n=Object.getOwnPropertyDescriptor,r=Object.getOwnPropertyNames,i=Object.getPrototypeOf,a=Object.prototype.hasOwnProperty,o=(e,t)=>()=>(t||(e((t={exports:{}}).exports,t,t.exports),e=null),t.exports),s=(e,i,o,s)=>{if(i&&typeof i==`object`||typeof i==`functi
--`+me+e+he}var _e=!1;function ve(e,t){if(!e||_e)return``;_e=!0;var n=Error.prepareStackTrace;Error.prepareStackTrace=void 0;try{var r={DetermineComponentFrameRoot:function(){try{if(t){var n=function(){throw Error()};if(Object.defineProperty(n.prototype,`props`,{set:function(){throw Error()}}),typeof
-+`+ke+e+Ae}var Me=!1;function Ne(e,t){if(!e||Me)return``;Me=!0;var n=Error.prepareStackTrace;Error.prepareStackTrace=void 0;try{var r={DetermineComponentFrameRoot:function(){try{if(t){var n=function(){throw Error()};if(Object.defineProperty(n.prototype,"props",{set:function(){throw Error()}}),typeof
--`+c[r].replace(` at new `,` at `);return e.displayName&&u.includes(`<anonymous>`)&&(u=u.replace(`<anonymous>`,e.displayName)),u}while(1<=r&&0<=i);break}}}finally{_e=!1,Error.prepareStackTrace=n}return(n=e?e.displayName||e.name:``)?ge(n):``}function ye(e,t){switch(e.tag){case 26:case 27:case 5:retur
-+`+c[r].replace(` at new `,` at `);return e.displayName&&u.includes(`<anonymous>`)&&(u=u.replace(`<anonymous>`,e.displayName)),u}while(1<=r&&0<=i);break}}}finally{Me=!1,Error.prepareStackTrace=n}return(n=e?e.displayName||e.name:``)?je(n):``}function Pe(e,t){switch(e.tag){case 26:case 27:case 5:retur
--`+e.stack}}var xe=Object.prototype.hasOwnProperty,Se=t.unstable_scheduleCallback,Ce=t.unstable_cancelCallback,we=t.unstable_shouldYield,Te=t.unstable_requestPaint,Ee=t.unstable_now,De=t.unstable_getCurrentPriorityLevel,Oe=t.unstable_ImmediatePriority,ke=t.unstable_UserBlockingPriority,Ae=t.unstable
--`).replace(Md,``)}function Pd(e,t){return t=Nd(t),Nd(e)===t}function Z(e,t,n,r,a,o){switch(n){case`children`:typeof r==`string`?t===`body`||t===`textarea`&&r===``||Gt(e,r):(typeof r==`number`||typeof r==`bigint`)&&t!==`body`&&Gt(e,``+r);break;case`className`:kt(e,`class`,r);break;case`tabIndex`:kt(
--]`).replace(`lheading`,Xh).replace(`|table`,``).replace(`blockquote`,` {0,3}>`).replace(`|fences`,``).replace(`|list`,``).replace(`|html`,``).replace(`|tag`,``).getRegex()},dg=/^\\([!"#$%&'()*+,\-./:;<=>?@\[\]\\^_`{|}~])/,fg=/^(`+)([^`]|[^`][\s\S]*?[^`])\1(?!`)/,pg=/^( {2,}|\\)\n(?!\s*$)/,mg=/^(`+|
--`),n=t.length-1;for(;n>=0&&Hh.blankLine.test(t[n]);)n--;return t.length-n<=2?e:t.slice(0,n+1).join(`
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_ACIDPACKAGE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_ADVANCEDRIFLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_APPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTRIFLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTRIFLE_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTSHOTGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_ASSAULTSMG.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_AUTOSHOTGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BALL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BAT.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BATTLEAXE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BOTTLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BULLPUPRIFLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BULLPUPRIFLE_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BULLPUPSHOTGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_BZGAS.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_CANDYCANE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_CARBINERIFLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_CARBINERIFLE_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_CERAMICPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATMG.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATMG_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATPDW.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMBATSHOTGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMPACTLAUNCHER.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_COMPACTRIFLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_CROWBAR.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_DBSHOTGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_DIGISCANNER.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_DOUBLEACTION.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_EMPLAUNCHER.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_FERTILIZERCAN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_FIREEXTINGUISHER.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_FIREWORK.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_FLARE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_FLAREGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_FLASHLIGHT.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_GADGETPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_GOLFCLUB.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_GRENADE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_GRENADELAUNCHER.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_GUSENBERG.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_HAMMER.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_HATCHET.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_HAZARDCAN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYRIFLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYSHOTGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYSNIPER.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_HEAVYSNIPER_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_HOMINGLAUNCHER.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_KNIFE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_KNUCKLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MACHETE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MACHINEPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MARKSMANPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MARKSMANRIFLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MARKSMANRIFLE_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_METALDETECTOR.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MG.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MICROSMG.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MILITARYRIFLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MINIGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MINISMG.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MOLOTOV.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_MUSKET.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_NAVYREVOLVER.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_NIGHTSTICK.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_PETROLCAN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_PIPEBOMB.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOL50.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOLXM3.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_PISTOL_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_POOLCUE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_PRECISIONRIFLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_PROXMINE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_PUMPSHOTGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_PUMPSHOTGUN_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAILGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAILGUNXM3.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAYCARBINE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAYMINIGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_RAYPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_REVOLVER.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_REVOLVER_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_RPG.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SAWNOFFSHOTGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SMG.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SMG_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SMOKEGRENADE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNIPERRIFLE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNOWBALL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNSPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SNSPISTOL_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SPECIALCARBINE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SPECIALCARBINE_MK2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_STICKYBOMB.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_STONE_HATCHET.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_STUNGUN.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_SWITCHBLADE.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_TECPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_VINTAGEPISTOL.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/WEAPON_WRENCH.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/advancedkit.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/ammo-9.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/ammo-musket.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/ammo-rifle.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/ammo-rifle2.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/ammo-shotgun.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/armour.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/at_flashlight.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/bandage.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/black_money.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/burger.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/cigarette.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/cocaine.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/donut.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/fries.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/garbage.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/hookah_blackberry_tobacco.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/hookah_blueberry_tobacco.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/hookah_cherry_tobacco.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/hookah_raspberry_tobacco.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/lockpick.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/medikit.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/meth.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/money.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/mustard.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/panties.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/paperbag.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/parachute.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/phone.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/radio.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/readme.md`
-```diff
--- All files prefixed with _ammo-_, _at\__, and _WEAPON\__.
-+
-+- All files prefixed with _ammo-_, \_at\_\_, and \_WEAPON\_\_.
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/sprunk.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/trash_bread.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/trash_can.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/trash_chips.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/water.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/weed.png`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-11-29T17:01:27Z","categoryId":"1551161549018759170","webhooks":{"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","webhookId":"1570424984998912021","channelId":"1570424980183842916"},"staff":{"url":"https://discord.com/api/webhooks/1552971123233394708/**
-+{"categoryId":"1551161549018759170","updatedAt":"2026-11-29T20:44:54Z","webhooks":{"einreise":{"webhookId":"1552971088328392714","channelId":"1552971085937381431","url":"https://discord.com/api/webhooks/1552971088328392714/***"},"versicherung":{"webhookId":"1535733186921898004","channelId":"1535733
-```
-`− resources/[devcore]/devcore_smoke/LICENSE.md`
-```diff
-- Gelöscht
-```
-`− resources/[devcore]/devcore_smoke/README.md`
-```diff
-- Gelöscht
-```
-`− resources/[manuell_start]/ox_inventory/README.md`
-```diff
-- Gelöscht
 ```
