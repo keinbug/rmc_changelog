@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-06 00:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-05T17:01:21Z","webhooks":{"txadmin":{"channelId":"1552989823604756600","webhookId":"1552989826213617715","url":"https://discord.com/api/webhooks/1552989826213617715/***"},"faction":{"channelId":"1551161570439208960","webhookId":"1551161573194
++{"webhooks":{"joinleave":{"channelId":"1570427413605781594","url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415"},"hotdog":{"channelId":"1474547082076622979","url":"https://discord.com/api/webhooks/1474547103081566412/***","webhookId":"14745471030815664
+```
+
 ## 2026-12-05 23:23 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -2953,20 +2961,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"einreise":{"url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431","webhookId":"1552971088328392714"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602","webhookId":"153573318692
 +{"webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410","webhookId":"1551520460649406564"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602","webhookId":"1535733
-```
-
-## 2026-11-30 22:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
-+        {
-+            "receiver_name": "Fabi Huber",
-+            "sender_identifier": "bank",
-+            "sender_name": "Geldbörse",
-+            "date": "2026/11/30 - 22:03:26",
-+            "type": "deposit",
-+            "value": 300000,
-+            "reason": "Einzahlung auf Bankkonto",
-+            "receiver_identifier": "char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1"
-+        },
 ```
