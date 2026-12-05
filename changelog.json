@@ -93573,6 +93573,99 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-05T02:23:13+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 78262
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[okok]/okokBanking/transactions.json",
+        "resources/[selfcode]/rmc_core/data/sits.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[okok]/okokBanking/transactions.json",
+          "status": "M",
+          "lines": [
+            "-    \"char3:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\": [",
+            "-        {",
+            "-            \"date\": \"2026/12/04 - 22:25:42\",",
+            "-            \"reason\": \"Kartenkauf: Gold Card\",",
+            "-            \"sender_identifier\": \"char3:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\",",
+            "-            \"sender_name\": \"Noah Anderson\",",
+            "-            \"receiver_name\": \"Bank (Kartenkauf)\",",
+            "-            \"type\": \"card_purchase\",",
+            "-            \"value\": 300,",
+            "-            \"receiver_identifier\": \"bank\"",
+            "-        },",
+            "+    \"char4:dcdd8750773c33c2ce3ff658853fe0c909367dba\": [",
+            "-            \"date\": \"2026/12/04 - 22:25:34\",",
+            "-            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "-            \"sender_identifier\": \"char3:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\",",
+            "-            \"sender_name\": \"Noah Anderson\",",
+            "-            \"receiver_name\": \"Geldbörse\",",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"value\": 500,",
+            "+            \"sender_name\": \"Dr. Vincent Fischer\",",
+            "-            \"value\": 2500,",
+            "-            \"receiver_identifier\": \"bank\"",
+            "-        },",
+            "+            \"sender_identifier\": \"char4:dcdd8750773c33c2ce3ff658853fe0c909367dba\",",
+            "+            \"date\": \"2026/10/18 - 18:10:21\",",
+            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "+            \"receiver_name\": \"cd_garage\"",
+            "+        }",
+            "+    ],",
+            "+    \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\": [",
+            "-            \"reason\": \"Einzahlung auf Bankkonto\",",
+            "+            \"receiver_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
+            "+            \"value\": 472,",
+            "+            \"sender_name\": \"Savings Interest\",",
+            "+            \"type\": \"interest_savings\",",
+            "-            \"date\": \"2026/11/22 - 02:43:07\",",
+            "+            \"date\": \"2026/12/04 - 06:31:35\",",
+            "+            \"reason\": \"Savings account interest payment (Period 46)\",",
+            "+            \"receiver_name\": \"Savings Account\"",
+            "+        },",
+            "+        {",
+            "+            \"receiver_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
+            "+            \"value\": 300000,",
+            "-            \"receiver_name\": \"Kendrik Walker\",",
+            "+            \"reason\": \"Einzahlung auf Bankkonto\",",
+            "-            \"value\": 200000,",
+            "-            \"receiver_identifier\": \"char3:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\"",
+            "+            \"date\": \"2026/11/30 - 22:03:26\",",
+            "+            \"receiver_name\": \"Fabi Huber\",",
+            "+            \"sender_identifier\": \"bank\"",
+            "-            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "-            \"sender_identifier\": \"char3:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\",",
+            "-            \"date\": \"2026/11/22 - 02:42:31\",",
+            "-            \"sender_name\": \"Kendrik Walker\",",
+            "-            \"receiver_name\": \"Geldbörse\",",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"value\": 500,",
+            "+            \"sender_name\": \"Fabi Huber\",",
+            "-            \"value\": 25000,",
+            "-            \"receiver_identifier\": \"bank\""
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/sits.json",
+          "status": "M",
+          "lines": [
+            "-[{\"id\":\"sit_1791572244_8861\",\"x\":1225.8873,\"label\":\"Sit Chair 4\",\"z\":68.0417,\"anim\":\"base\",\"dict\":\"timetable@ron@ig_3_couch\",\"h\":255.6565,\"y\":-420.7482},{\"id\":\"sit_1791572300_6917\",\"x\":1226.4694,\"label\":\"Sit Chair 2\",\"z\":68.0817,\"anim\":\"ig_5_p3_base\",\"dict\":\"timetable@ron@ig_5_p3\",\"h\":271.1957,\"y\":",
+            "+[{\"id\":\"sit_1791572244_8861\",\"x\":1225.8873,\"label\":\"Sit Chair 4\",\"z\":68.0417,\"anim\":\"base\",\"dict\":\"timetable@ron@ig_3_couch\",\"h\":255.6565,\"y\":-420.7482},{\"id\":\"sit_1791572300_6917\",\"x\":1226.4694,\"label\":\"Sit Chair 2\",\"z\":68.0817,\"anim\":\"ig_5_p3_base\",\"dict\":\"timetable@ron@ig_5_p3\",\"h\":271.1957,\"y\":"
+          ]
+        }
+      ]
     }
   ]
 }
