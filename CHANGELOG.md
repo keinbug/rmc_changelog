@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-05 23:23 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-    "lastBackup": 1796420641,
+-            "backupFile": "banlist_22_28_30_11_2026.json",
+-            "backupDate": "22_28_30_11_2026",
+-            "backupTimestamp": 1796074112
+-        },
+-        {
+-            "backupFile": "banlist_22_30_30_11_2026.json",
+-            "backupDate": "22_30_30_11_2026",
+-            "id": 11,
+-            "backupTimestamp": 1796074237
+```
+
 ## 2026-12-05 18:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -2953,28 +2969,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +            "reason": "Einzahlung auf Bankkonto",
 +            "receiver_identifier": "char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1"
 +        },
-```
-
-## 2026-11-30 19:23 Uhr
-**+0** neu · **~1** geändert · **-2** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char4:95e98569cca18ee079f5fe27ab54152ede42f277": [
-+    "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
--            "reason": "Savings account interest payment (Period 45)",
--            "sender_identifier": "bank",
--            "type": "interest_savings",
--            "receiver_name": "Savings Account",
--            "value": 3016,
--            "date": "2026/11/26 - 10:01:09",
--            "receiver_identifier": "char4:95e98569cca18ee079f5fe27ab54152ede42f277",
--            "sender_name": "Savings Interest"
-```
-`− resources/[selfcode]/ox_inventory_discord_logs/fxmanifest.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/ox_inventory_discord_logs/server.lua`
-```diff
-- Gelöscht
 ```
