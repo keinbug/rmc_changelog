@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-05 18:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-05T09:01:12Z","categoryId":"1551161549018759170","webhooks":{"freecam_photo":{"webhookId":"1551520460649406564","channelId":"1551519788675768410","url":"https://discord.com/api/webhooks/1551520460649406564/***"},"sozialstunden":{"webhookId":"1552971083731181709","channelId":"1
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-05T17:01:21Z","webhooks":{"txadmin":{"channelId":"1552989823604756600","webhookId":"1552989826213617715","url":"https://discord.com/api/webhooks/1552989826213617715/***"},"faction":{"channelId":"1551161570439208960","webhookId":"1551161573194
+```
+
 ## 2026-12-05 10:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -2969,65 +2977,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[selfcode]/ox_inventory_discord_logs/server.lua`
 ```diff
 - Gelöscht
-```
-
-## 2026-11-30 17:22 Uhr
-**+12** neu · **~2** geändert · **-0** gelöscht
-`+ resources/[manuell_start]/ox_inventory/_backup/index.css.bak-20261130-163925`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/client.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/client_tree.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/config.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/fxmanifest.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/html/index.html`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/html/music.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/html/script.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/html/sounds/LIESMICH.txt`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/html/style.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/server.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_advent/server_tree.lua`
-```diff
-+ Neue Datei
-```
-`~ resources/[manuell_start]/ox_inventory/web/build/assets/index.css`
-```diff
--@import "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap";body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;user-select:none;height:100vh;margin:0;font-family:Inter,Segoe UI,Roboto,sans-serif;background:0 0!import
-+@import "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap";body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;user-select:none;height:100vh;margin:0;font-family:Inter,Segoe UI,Roboto,sans-serif;background:0 0!import
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-11-30T09:00:51Z","webhooks":{"doors":{"url":"https://discord.com/api/webhooks/1559665847771988080/***","webhookId":"1559665847771988080","channelId":"1559665845330907296"},"versicherung":{"url":"https://discord.com/api/webhooks/15357331869218980
-+{"webhooks":{"einreise":{"url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431","webhookId":"1552971088328392714"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602","webhookId":"153573318692
 ```
