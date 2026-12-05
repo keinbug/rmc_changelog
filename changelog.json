@@ -93547,6 +93547,32 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-05T01:23:14+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78262
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/sits.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/data/sits.json",
+          "status": "M",
+          "lines": [
+            "-[{\"x\":1225.8873,\"y\":-420.7482,\"z\":68.0417,\"label\":\"Sit Chair 4\",\"h\":255.6565,\"id\":\"sit_1791572244_8861\",\"dict\":\"timetable@ron@ig_3_couch\",\"anim\":\"base\"},{\"x\":1226.4694,\"y\":-419.3795,\"z\":68.0817,\"label\":\"Sit Chair 2\",\"h\":271.1957,\"id\":\"sit_1791572300_6917\",\"dict\":\"timetable@ron@ig_5_p3\",\"anim\":\"ig_5",
+            "+[{\"id\":\"sit_1791572244_8861\",\"x\":1225.8873,\"label\":\"Sit Chair 4\",\"z\":68.0417,\"anim\":\"base\",\"dict\":\"timetable@ron@ig_3_couch\",\"h\":255.6565,\"y\":-420.7482},{\"id\":\"sit_1791572300_6917\",\"x\":1226.4694,\"label\":\"Sit Chair 2\",\"z\":68.0817,\"anim\":\"ig_5_p3_base\",\"dict\":\"timetable@ron@ig_5_p3\",\"h\":271.1957,\"y\":"
+          ]
+        }
+      ]
     }
   ]
 }

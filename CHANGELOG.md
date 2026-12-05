@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-05 01:23 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/sits.json`
+```diff
+-[{"x":1225.8873,"y":-420.7482,"z":68.0417,"label":"Sit Chair 4","h":255.6565,"id":"sit_1791572244_8861","dict":"timetable@ron@ig_3_couch","anim":"base"},{"x":1226.4694,"y":-419.3795,"z":68.0817,"label":"Sit Chair 2","h":271.1957,"id":"sit_1791572300_6917","dict":"timetable@ron@ig_5_p3","anim":"ig_5
++[{"id":"sit_1791572244_8861","x":1225.8873,"label":"Sit Chair 4","z":68.0417,"anim":"base","dict":"timetable@ron@ig_3_couch","h":255.6565,"y":-420.7482},{"id":"sit_1791572300_6917","x":1226.4694,"label":"Sit Chair 2","z":68.0817,"anim":"ig_5_p3_base","dict":"timetable@ron@ig_5_p3","h":271.1957,"y":
+```
+
 ## 2026-12-05 00:22 Uhr
 **+168** neu · **~1** geändert · **-0** gelöscht
 `+ resources/[t1ger]/t1ger_lib/.fxap`
@@ -4003,102 +4011,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 +    <link rel="stylesheet" href="waffe.css" />
 +    <script src="waffe.js"></script>
-```
-
-## 2026-11-29 23:23 Uhr
-**+3** neu · **~7** geändert · **-0** gelöscht
-`+ resources/[devcore]/devcore_smoke/_backup/dc_hookahs-20261129-222743.sql`
-```diff
-+ Neue Datei
-```
-`+ resources/[devcore]/devcore_smoke/_backup/hookah.lua.vor-reset-20261129-224822`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/_backup/shops.lua.bak-20261129-231648`
-```diff
-+ Neue Datei
-```
-`~ resources/[devcore]/devcore_smoke/configs/config.lua`
-```diff
-+
-+-- ── ox_lib TextUI (Mode = 'oxlib') ───────────────────────────
-+-- Mehrere Menüs (z.B. MAIN + STATUS) können gleichzeitig aktiv sein,
-+-- ox_lib kann aber nur ein TextUI anzeigen → alle aktiven Menüs werden zusammengefasst.
-+local OxMenus, OxMenuOrder, OxLastText = {}, {}, nil
-+
-+local function OxBuildLines(keydata)
-+    local lines = {}
-+    if type(keydata) ~= 'table' then
-+        if keydata then lines[#lines + 1] = tostring(keydata) end
-```
-`~ resources/[devcore]/devcore_smoke/configs/hookah.lua`
-```diff
--        Scale    = 1.8,    -- vorher 0.2 (viel mehr Qualm)
--        Duration = 7000,   -- ms how long the exhale smoke lasts (vorher 2500)
-+        Scale    = 0.2,
-+        Duration = 2500,   -- ms how long the exhale smoke lasts
--        Scale = 1.5,   -- vorher 0.35 (viel mehr Qualm)
-+        Scale = 0.35,
--        grab_hose   = 'Grab Hose',
--        manage      = 'Manage Hookah',
-+        grab_hose   = 'Schlauch nehmen',
-+        manage      = 'Shisha verwalten',
-```
-`~ resources/[devcore]/devcore_smoke/configs/items.lua`
-```diff
--        label = 'Cigarette Redwood',
-+        label = 'Redwood Zigarette',
--        label = 'Marlboro Cigarette',
-+        label = 'Marlboro Zigarette',
--        label = 'Cuban Cigar',
-+        label = 'Kubanische Zigarre',
--        label = 'Redwood Cigar',
-+        label = 'Redwood Zigarre',
--              --['example_weed'] = { label = 'Example Weed'},
-+              --['example_weed'] = { label = 'Beispiel-Weed'},
-```
-`~ resources/[devcore]/devcore_smoke/configs/ui_config.lua`
-```diff
--    Mode = 'ui',
-+    -- 'oxlib'          → ox_lib TextUI (lib.showTextUI)
-+    Mode = 'oxlib',
-+
-+    -- Optionen für ox_lib TextUI (nur bei Mode = 'oxlib')
-+    -- position: 'left-center' | 'right-center' | 'top-center' | 'bottom-center'
-+    OxLib = {
-+        position  = 'left-center',
-+        icon      = 'smoking',      -- FontAwesome Icon, nil = kein Icon
-+        -- style  = { borderRadius = 4, backgroundColor = '#0d1117', color = '#f0f6fc' },
-```
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--    "lastBackup": 1795901072,
-+    "lastBackup": 1795987701,
--        {
--            "backupDate": "22_10_24_11_2026",
--            "backupFile": "banlist_22_10_24_11_2026.json",
--            "backupTimestamp": 1795554633,
--            "id": 11
--        },
--        {
--            "backupDate": "22_12_24_11_2026",
-```
-`~ resources/[manuell_start]/ox_inventory/data/shops.lua`
-```diff
-+			-- Shisha (devcore_smoke)
-+			{ name = 'classic_hookah', price = 450 },
-+			{ name = 'hookah_wooden_coals', price = 10 },
-+			{ name = 'hookah_coconut_coals', price = 15 },
-+			{ name = 'hookah_bamboo_coals', price = 20 },
-+			-- Shisha-Tabak (devcore_smoke)
-+			{ name = 'hookah_blueberry_tobacco', price = 25 },
-+			{ name = 'hookah_raspberry_tobacco', price = 25 },
-+			{ name = 'hookah_blackberry_tobacco', price = 25 },
-+			{ name = 'hookah_cherry_tobacco', price = 25 },
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-11-29T20:44:54Z","webhooks":{"einreise":{"webhookId":"1552971088328392714","channelId":"1552971085937381431","url":"https://discord.com/api/webhooks/1552971088328392714/***"},"versicherung":{"webhookId":"1535733186921898004","channelId":"1535733
-+{"categoryId":"1551161549018759170","updatedAt":"2026-11-29T21:29:14Z","webhooks":{"versicherung":{"webhookId":"1535733186921898004","url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602"},"default":{"webhookId":"1551161552537653269","url":"https://discor
 ```
