@@ -99312,6 +99312,864 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-06T20:23:29+01:00",
+      "initial": false,
+      "counts": {
+        "added": 78,
+        "modified": 0,
+        "deleted": 27,
+        "total": 78982
+      },
+      "truncated": false,
+      "added": [
+        "resources/[selfcode]/rmc_charsystem/bridge/client/appearance.lua",
+        "resources/[selfcode]/rmc_charsystem/bridge/client/custom.lua",
+        "resources/[selfcode]/rmc_charsystem/bridge/client/framework.lua",
+        "resources/[selfcode]/rmc_charsystem/bridge/server/esx.lua",
+        "resources/[selfcode]/rmc_charsystem/client/creator.lua",
+        "resources/[selfcode]/rmc_charsystem/client/execution.lua",
+        "resources/[selfcode]/rmc_charsystem/client/intro.lua",
+        "resources/[selfcode]/rmc_charsystem/client/main.lua",
+        "resources/[selfcode]/rmc_charsystem/client/register.lua",
+        "resources/[selfcode]/rmc_charsystem/config.lua",
+        "resources/[selfcode]/rmc_charsystem/config_server.lua",
+        "resources/[selfcode]/rmc_charsystem/data/nationalities.lua",
+        "resources/[selfcode]/rmc_charsystem/fxmanifest.lua",
+        "resources/[selfcode]/rmc_charsystem/html/css/creator.css",
+        "resources/[selfcode]/rmc_charsystem/html/css/execution.css",
+        "resources/[selfcode]/rmc_charsystem/html/css/fonts.css",
+        "resources/[selfcode]/rmc_charsystem/html/css/intro.css",
+        "resources/[selfcode]/rmc_charsystem/html/css/style.css",
+        "resources/[selfcode]/rmc_charsystem/html/index.html",
+        "resources/[selfcode]/rmc_charsystem/html/js/app.js",
+        "resources/[selfcode]/rmc_charsystem/html/js/creator.js",
+        "resources/[selfcode]/rmc_charsystem/html/js/execution.js",
+        "resources/[selfcode]/rmc_charsystem/html/js/intro.js",
+        "resources/[selfcode]/rmc_charsystem/html/music/README.txt",
+        "resources/[selfcode]/rmc_charsystem/html/music/music.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/LICENSE.txt",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/alarm.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/cabin.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/chime.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/engine.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/falling.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/heartbeat.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/hospital.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/impact.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/prison_buzzer.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/prison_gate.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/prison_gate_slam.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/prison_radio.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/prison_steps.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/prison_walk.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/prison_wind.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/screams.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/screams2.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/sounds/tinnitus.mp3",
+        "resources/[selfcode]/rmc_charsystem/html/voice/README.txt",
+        "resources/[selfcode]/rmc_charsystem/install/README.md",
+        "resources/[selfcode]/rmc_charsystem/locales/de.lua",
+        "resources/[selfcode]/rmc_charsystem/locales/en.lua",
+        "resources/[selfcode]/rmc_charsystem/server/logs.lua",
+        "resources/[selfcode]/rmc_charsystem/server/main.lua",
+        "resources/[selfcode]/rmc_charsystem/shared/framework.lua",
+        "resources/[selfcode]/rmc_charsystem/shared/locale.lua",
+        "resources/[selfcode]/tms-gym/README.md",
+        "resources/[selfcode]/tms-gym/client/boxing.lua",
+        "resources/[selfcode]/tms-gym/client/creator.lua",
+        "resources/[selfcode]/tms-gym/client/exercise.lua",
+        "resources/[selfcode]/tms-gym/client/lift.lua",
+        "resources/[selfcode]/tms-gym/client/main.lua",
+        "resources/[selfcode]/tms-gym/client/membership.lua",
+        "resources/[selfcode]/tms-gym/client/stats.lua",
+        "resources/[selfcode]/tms-gym/config/config.lua",
+        "resources/[selfcode]/tms-gym/config/creator.lua",
+        "resources/[selfcode]/tms-gym/config/locale_de.lua",
+        "resources/[selfcode]/tms-gym/config/locations.lua",
+        "resources/[selfcode]/tms-gym/config/machines.lua",
+        "resources/[selfcode]/tms-gym/config/membership.lua",
+        "resources/[selfcode]/tms-gym/config/stats.lua",
+        "resources/[selfcode]/tms-gym/fxmanifest.lua",
+        "resources/[selfcode]/tms-gym/html/app.js",
+        "resources/[selfcode]/tms-gym/html/index.html",
+        "resources/[selfcode]/tms-gym/html/style.css",
+        "resources/[selfcode]/tms-gym/install/tms_gym.sql",
+        "resources/[selfcode]/tms-gym/server/creator.lua",
+        "resources/[selfcode]/tms-gym/server/exports.lua",
+        "resources/[selfcode]/tms-gym/server/main.lua",
+        "resources/[selfcode]/tms-gym/server/membership.lua",
+        "resources/[selfcode]/tms-gym/server/stats.lua",
+        "resources/[selfcode]/tms-gym/shared/utils.lua"
+      ],
+      "modified": [],
+      "deleted": [
+        "resources/[esx_addons]/ks-multicharacter/.fxap",
+        "resources/[esx_addons]/ks-multicharacter/fxmanifest.lua",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-checker/ks-framework.lua",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-config.js",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-config.lua",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-open-client.lua",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-open-server.lua",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-sql-slots.lua",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-source/ks-client.lua",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-source/ks-server.lua",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-sql/ks-only-esx.sql",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksArrows.svg",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChDate.svg",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChEmpty.svg",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChGender.svg",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChLock.svg",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChPremium.svg",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChSel.svg",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChSelect.svg",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksDel.svg",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksFemale.png",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksMale.png",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksPlay.svg",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-interface.html",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-scripts/ks-script.js",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-styles/ks-style.css",
+        "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-styles/ks-style_px.css"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/bridge/client/appearance.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/bridge/client/custom.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/bridge/client/framework.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/bridge/server/esx.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/client/creator.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/client/execution.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/client/intro.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/client/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/client/register.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/config_server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/data/nationalities.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/css/creator.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/css/execution.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/css/fonts.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/css/intro.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/css/style.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/js/app.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/js/creator.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/js/execution.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/js/intro.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/music/README.txt",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/music/music.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/LICENSE.txt",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/alarm.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/cabin.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/chime.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/engine.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/falling.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/heartbeat.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/hospital.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/impact.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/prison_buzzer.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/prison_gate.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/prison_gate_slam.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/prison_radio.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/prison_steps.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/prison_walk.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/prison_wind.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/screams.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/screams2.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/sounds/tinnitus.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/voice/README.txt",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/install/README.md",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/locales/de.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/locales/en.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/server/logs.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/server/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/shared/framework.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/shared/locale.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/README.md",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/boxing.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/creator.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/exercise.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/lift.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/membership.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/stats.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/creator.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/locale_de.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/locations.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/machines.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/membership.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/stats.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/html/app.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/html/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/html/style.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/install/tms_gym.sql",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/server/creator.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/server/exports.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/server/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/server/membership.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/server/stats.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/shared/utils.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/.fxap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-checker/ks-framework.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-config.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-config.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-open-client.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-open-server.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-sql-slots.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-source/ks-client.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-source/ks-server.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-sql/ks-only-esx.sql",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksArrows.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChDate.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChEmpty.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChGender.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChLock.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChPremium.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChSel.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChSelect.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksDel.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksFemale.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksMale.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksPlay.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-interface.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-scripts/ks-script.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-styles/ks-style.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-styles/ks-style_px.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        }
+      ]
     }
   ]
 }

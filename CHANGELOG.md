@@ -2,6 +2,429 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-06 20:23 Uhr
+**+78** neu · **~0** geändert · **-27** gelöscht
+`+ resources/[selfcode]/rmc_charsystem/bridge/client/appearance.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/bridge/client/custom.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/bridge/client/framework.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/bridge/server/esx.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/client/creator.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/client/execution.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/client/intro.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/client/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/client/register.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/config_server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/data/nationalities.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/css/creator.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/css/execution.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/css/fonts.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/css/intro.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/css/style.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/js/app.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/js/creator.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/js/execution.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/js/intro.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/music/README.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/music/music.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/LICENSE.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/alarm.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/cabin.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/chime.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/engine.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/falling.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/heartbeat.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/hospital.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/impact.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_buzzer.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_gate.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_gate_slam.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_radio.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_steps.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_walk.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_wind.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/screams.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/screams2.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/sounds/tinnitus.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/voice/README.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/install/README.md`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/locales/de.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/locales/en.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/server/logs.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/server/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/shared/framework.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/shared/locale.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/README.md`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/client/boxing.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/client/creator.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/client/exercise.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/client/lift.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/client/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/client/membership.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/client/stats.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/config/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/config/creator.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/config/locale_de.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/config/locations.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/config/machines.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/config/membership.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/config/stats.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/html/app.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/html/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/html/style.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/install/tms_gym.sql`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/server/creator.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/server/exports.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/server/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/server/membership.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/server/stats.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/tms-gym/shared/utils.lua`
+```diff
++ Neue Datei
+```
+`− resources/[esx_addons]/ks-multicharacter/.fxap`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-checker/ks-framework.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-config.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-open-client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-open-server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-sql-slots.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-source/ks-client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-source/ks-server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-sql/ks-only-esx.sql`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksArrows.svg`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChDate.svg`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChEmpty.svg`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChGender.svg`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChLock.svg`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChPremium.svg`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChSel.svg`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChSelect.svg`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksDel.svg`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksFemale.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksMale.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksPlay.svg`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-interface.html`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-scripts/ks-script.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-styles/ks-style.css`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-styles/ks-style_px.css`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-06 18:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -5573,33 +5996,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"esx_paycheck":{"url":"https://discord.com/api/webhooks/1557386357381533816/***","webhookId":"1557386357381533816","channelId":"1557386352226598913"},"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","webhookId":"1552971096847028264","channelId":"1552971094267527
 +{"categoryId":"1551161549018759170","webhooks":{"minijobs":{"url":"https://discord.com/api/webhooks/1570426351809335326/***","webhookId":"1570426351809335326","channelId":"1570426349213188196"},"sperrzone":{"url":"https://discord.com/api/webhooks/1552971115209564220/***","webhookId":"15529711152095
-```
-
-## 2026-12-01 23:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--    "lastBackup": 1796074237,
-+    "lastBackup": 1796160804,
--            "backupFile": "banlist_22_16_26_11_2026.json",
--            "id": 11,
--            "backupTimestamp": 1795727801,
--            "backupDate": "22_16_26_11_2026"
--        },
--        {
--            "backupFile": "banlist_22_18_26_11_2026.json",
--            "id": 11,
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
-+    "char2:726b2e82f8613191a738a5158a2b2cd5c7dbeea1": [
--            "receiver_name": "cd_garage",
--            "sender_identifier": "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba",
--            "sender_name": "Jayden Anderson",
--            "receiver_identifier": "cd_garage",
--            "type": "withdraw",
--            "date": "2026/09/25 - 21:55:44",
--            "reason": "Fahrzeugrückgabegebühr",
--            "value": 500
 ```
