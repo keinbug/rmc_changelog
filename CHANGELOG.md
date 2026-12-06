@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-06 18:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-06T12:29:49Z","webhooks":{"esx_chat":{"webhookId":"1557386337580220497","channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***"},"adminjail":{"webhookId":"1551161578009796630","channelId":"1551161575
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-06T17:00:57Z","webhooks":{"einreise":{"webhookId":"1552971088328392714","url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431"},"staff":{"webhookId":"1552971123233394708","url":"https://discord.com/
+```
+
 ## 2026-12-06 14:23 Uhr
 **+83** neu · **~1** geändert · **-0** gelöscht
 `+ resources/[cd]/cd_garage/html/images/vehicles/aleutianxl.webp`
@@ -5594,20 +5602,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "date": "2026/09/25 - 21:55:44",
 -            "reason": "Fahrzeugrückgabegebühr",
 -            "value": 500
-```
-
-## 2026-12-01 22:18 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_advent/config.lua`
-```diff
--    [4]  = { label = '2x Reparaturset',          icon = 'star',  rewards = { { type = 'item', name = 'repairkit', amount = 2 } } },
--    [5]  = { label = 'Schutzweste',              icon = 'bell',  rewards = { { type = 'item', name = 'bulletproof', amount = 1 } } },
-+    [4]  = { label = '1x Zelt',          icon = 'star',  rewards = { { type = 'item', name = 'tent_1', amount = 1 } } },
-+    [5]  = { label = 'Schutzweste',              icon = 'bell',  rewards = { { type = 'item', name = 'bulletproof', amount = 10 } } },
--    [7]  = { label = '5x Kekse + Kindersekt',    icon = 'snow',  rewards = {
--                { type = 'item', name = 'kekse', amount = 5 },
--                { type = 'item', name = 'kindersekt', amount = 1 },
-+    [7]  = { label = '5x Einhorn Cupcake + Kindersekt',    icon = 'snow',  rewards = {
-+                { type = 'item', name = 'einhorncupcake', amount = 2 },
-+                { type = 'item', name = 'eiscaffee', amount = 2 },
 ```
