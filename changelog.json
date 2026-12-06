@@ -98595,6 +98595,697 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-06T14:23:26+01:00",
+      "initial": false,
+      "counts": {
+        "added": 83,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78931
+      },
+      "truncated": false,
+      "added": [
+        "resources/[cd]/cd_garage/html/images/vehicles/aleutianxl.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/batic.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/benefacgt.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/brkout.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/caracara6x6.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/comets2c.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/emsbuffalo4.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/emscara.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/emspmp.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/killereuros.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/killerr8.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/killersentinel5.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/komodai.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/kurumac.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/mxls.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/nkscout.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/onx_poldom.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/patriots.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/patriots2.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/senhart.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/severo.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/sp1.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/sp4.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/sp8.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/spb.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/spb1.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/sultanrsv8.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/t20gtr.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/tempestafr.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/tgrcara.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/toros2.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/trubuffalo2widebody.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/trubuffalowidebody.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/umkbuffalowidebody.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/vigerozxwb.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/vigremake.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/xls_grovados.webp",
+        "resources/[cd]/cd_garage/html/images/vehicles/zx10r.webp",
+        "resources/[selfcode]/rmc_carphotos/client/main.lua",
+        "resources/[selfcode]/rmc_carphotos/config.lua",
+        "resources/[selfcode]/rmc_carphotos/fxmanifest.lua",
+        "resources/[selfcode]/rmc_carphotos/html/app.js",
+        "resources/[selfcode]/rmc_carphotos/html/index.html",
+        "resources/[selfcode]/rmc_carphotos/output/aleutianxl.webp",
+        "resources/[selfcode]/rmc_carphotos/output/batic.webp",
+        "resources/[selfcode]/rmc_carphotos/output/benefacgt.webp",
+        "resources/[selfcode]/rmc_carphotos/output/brkout.webp",
+        "resources/[selfcode]/rmc_carphotos/output/caracara6x6.webp",
+        "resources/[selfcode]/rmc_carphotos/output/comets2c.webp",
+        "resources/[selfcode]/rmc_carphotos/output/emsbuffalo4.webp",
+        "resources/[selfcode]/rmc_carphotos/output/emscara.webp",
+        "resources/[selfcode]/rmc_carphotos/output/emspmp.webp",
+        "resources/[selfcode]/rmc_carphotos/output/killereuros.webp",
+        "resources/[selfcode]/rmc_carphotos/output/killerr8.webp",
+        "resources/[selfcode]/rmc_carphotos/output/killersentinel5.webp",
+        "resources/[selfcode]/rmc_carphotos/output/komodai.webp",
+        "resources/[selfcode]/rmc_carphotos/output/kurumac.webp",
+        "resources/[selfcode]/rmc_carphotos/output/mxls.webp",
+        "resources/[selfcode]/rmc_carphotos/output/nkscout.webp",
+        "resources/[selfcode]/rmc_carphotos/output/onx_poldom.webp",
+        "resources/[selfcode]/rmc_carphotos/output/patriots.webp",
+        "resources/[selfcode]/rmc_carphotos/output/patriots2.webp",
+        "resources/[selfcode]/rmc_carphotos/output/senhart.webp",
+        "resources/[selfcode]/rmc_carphotos/output/severo.webp",
+        "resources/[selfcode]/rmc_carphotos/output/sp1.webp",
+        "resources/[selfcode]/rmc_carphotos/output/sp4.webp",
+        "resources/[selfcode]/rmc_carphotos/output/sp8.webp",
+        "resources/[selfcode]/rmc_carphotos/output/spb.webp",
+        "resources/[selfcode]/rmc_carphotos/output/spb1.webp",
+        "resources/[selfcode]/rmc_carphotos/output/sultanrsv8.webp",
+        "resources/[selfcode]/rmc_carphotos/output/t20gtr.webp",
+        "resources/[selfcode]/rmc_carphotos/output/tempestafr.webp",
+        "resources/[selfcode]/rmc_carphotos/output/tgrcara.webp",
+        "resources/[selfcode]/rmc_carphotos/output/toros2.webp",
+        "resources/[selfcode]/rmc_carphotos/output/trubuffalo2widebody.webp",
+        "resources/[selfcode]/rmc_carphotos/output/trubuffalowidebody.webp",
+        "resources/[selfcode]/rmc_carphotos/output/umkbuffalowidebody.webp",
+        "resources/[selfcode]/rmc_carphotos/output/vigerozxwb.webp",
+        "resources/[selfcode]/rmc_carphotos/output/vigremake.webp",
+        "resources/[selfcode]/rmc_carphotos/output/xls_grovados.webp",
+        "resources/[selfcode]/rmc_carphotos/output/zx10r.webp",
+        "resources/[selfcode]/rmc_carphotos/server/files.js",
+        "resources/[selfcode]/rmc_carphotos/server/main.lua"
+      ],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/aleutianxl.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/batic.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/benefacgt.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/brkout.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/caracara6x6.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/comets2c.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/emsbuffalo4.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/emscara.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/emspmp.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/killereuros.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/killerr8.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/killersentinel5.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/komodai.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/kurumac.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/mxls.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/nkscout.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/onx_poldom.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/patriots.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/patriots2.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/senhart.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/severo.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/sp1.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/sp4.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/sp8.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/spb.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/spb1.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/sultanrsv8.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/t20gtr.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/tempestafr.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/tgrcara.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/toros2.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/trubuffalo2widebody.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/trubuffalowidebody.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/umkbuffalowidebody.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/vigerozxwb.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/vigremake.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/xls_grovados.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[cd]/cd_garage/html/images/vehicles/zx10r.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/client/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/html/app.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/html/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/aleutianxl.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/batic.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/benefacgt.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/brkout.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/caracara6x6.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/comets2c.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/emsbuffalo4.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/emscara.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/emspmp.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/killereuros.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/killerr8.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/killersentinel5.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/komodai.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/kurumac.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/mxls.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/nkscout.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/onx_poldom.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/patriots.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/patriots2.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/senhart.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/severo.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/sp1.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/sp4.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/sp8.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/spb.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/spb1.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/sultanrsv8.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/t20gtr.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/tempestafr.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/tgrcara.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/toros2.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/trubuffalo2widebody.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/trubuffalowidebody.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/umkbuffalowidebody.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/vigerozxwb.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/vigremake.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/xls_grovados.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/zx10r.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/server/files.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/server/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"joinleave\":{\"webhookId\":\"1570427416076091415\",\"url\":\"https://discord.com/api/webhooks/1570427416076091415/***\",\"channelId\":\"1570427413605781594\"},\"support\":{\"webhookId\":\"1552971101741654046\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-06T12:29:49Z\",\"webhooks\":{\"esx_chat\":{\"webhookId\":\"1557386337580220497\",\"channelId\":\"1557386335512305664\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\"},\"adminjail\":{\"webhookId\":\"1551161578009796630\",\"channelId\":\"1551161575"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -2,6 +2,346 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-06 14:23 Uhr
+**+83** neu · **~1** geändert · **-0** gelöscht
+`+ resources/[cd]/cd_garage/html/images/vehicles/aleutianxl.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/batic.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/benefacgt.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/brkout.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/caracara6x6.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/comets2c.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/emsbuffalo4.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/emscara.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/emspmp.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/killereuros.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/killerr8.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/killersentinel5.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/komodai.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/kurumac.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/mxls.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/nkscout.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/onx_poldom.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/patriots.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/patriots2.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/senhart.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/severo.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/sp1.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/sp4.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/sp8.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/spb.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/spb1.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/sultanrsv8.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/t20gtr.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/tempestafr.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/tgrcara.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/toros2.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/trubuffalo2widebody.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/trubuffalowidebody.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/umkbuffalowidebody.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/vigerozxwb.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/vigremake.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/xls_grovados.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_garage/html/images/vehicles/zx10r.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/client/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/html/app.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/html/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/aleutianxl.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/batic.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/benefacgt.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/brkout.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/caracara6x6.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/comets2c.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/emsbuffalo4.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/emscara.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/emspmp.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/killereuros.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/killerr8.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/killersentinel5.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/komodai.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/kurumac.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/mxls.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/nkscout.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/onx_poldom.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/patriots.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/patriots2.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/senhart.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/severo.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/sp1.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/sp4.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/sp8.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/spb.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/spb1.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/sultanrsv8.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/t20gtr.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/tempestafr.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/tgrcara.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/toros2.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/trubuffalo2widebody.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/trubuffalowidebody.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/umkbuffalowidebody.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/vigerozxwb.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/vigremake.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/xls_grovados.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/output/zx10r.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/server/files.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_carphotos/server/main.lua`
+```diff
++ Neue Datei
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***","channelId":"1570427413605781594"},"support":{"webhookId":"1552971101741654046","url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-06T12:29:49Z","webhooks":{"esx_chat":{"webhookId":"1557386337580220497","channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***"},"adminjail":{"webhookId":"1551161578009796630","channelId":"1551161575
+```
+
 ## 2026-12-06 10:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -5270,12 +5610,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +    [7]  = { label = '5x Einhorn Cupcake + Kindersekt',    icon = 'snow',  rewards = {
 +                { type = 'item', name = 'einhorncupcake', amount = 2 },
 +                { type = 'item', name = 'eiscaffee', amount = 2 },
-```
-
-## 2026-12-01 18:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-01T09:01:27Z","webhooks":{"join":{"url":"https://discord.com/api/webhooks/1552971091771924552/***","channelId":"1448120760391565352","webhookId":"1552971091771924552"},"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/***","channelId":"1551161550096699392"
-+{"webhooks":{"esx_paycheck":{"url":"https://discord.com/api/webhooks/1557386357381533816/***","webhookId":"1557386357381533816","channelId":"1557386352226598913"},"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","webhookId":"1552971096847028264","channelId":"1552971094267527
 ```
