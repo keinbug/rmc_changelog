@@ -2,6 +2,33 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-06 01:22 Uhr
+**+5** neu · **~1** geändert · **-0** gelöscht
+`+ resources/[manuell_start]/ox_inventory/web/images/blutabnahme_set.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/erstehilfe_set.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/kompresse.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/stabilisierungskit.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/verband.png`
+```diff
++ Neue Datei
+```
+`~ resources/[manuell_start]/ox_inventory/web/images/propofol.png`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+
 ## 2026-12-06 00:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -2927,38 +2954,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410","webhookId":"1551520460649406564"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602","webhookId":"1535733
 +{"updatedAt":"2026-11-30T23:03:00Z","webhooks":{"freecam_photo":{"channelId":"1551519788675768410","webhookId":"1551520460649406564","url":"https://discord.com/api/webhooks/1551520460649406564/***"},"ausbluten":{"channelId":"1552971076718297200","webhookId":"1552971079239077968","url":"https://disc
-```
-
-## 2026-11-30 23:22 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--    "lastBackup": 1795987701,
-+    "lastBackup": 1796074237,
--            "backupDate": "22_12_25_11_2026",
--            "backupFile": "banlist_22_12_25_11_2026.json",
--            "id": 11,
--            "backupTimestamp": 1795641174
--        },
--        {
--            "backupDate": "22_14_25_11_2026",
--            "backupFile": "banlist_22_14_25_11_2026.json",
-```
-`~ resources/[manuell_start]/ox_inventory/data/shops.lua`
-```diff
--	Ammunation = {
--		name = 'Waffenladen',
--		allowCard = true, -- Kartenzahlung (Bank) erlaubt; false/entfernen = nur Bar
--		blip = {
--			id = 110, colour = 69, scale = 0.8
--		}, inventory = {
--			{ name = 'ammo-9', price = 15, },
--			{ name = 'WEAPON_APPISTOL', price = 40, },
--			{ name = 'WEAPON_KNIFE', price = 2000 },
--            { name = 'bulletproof', price = 2000 },
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"einreise":{"url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431","webhookId":"1552971088328392714"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602","webhookId":"153573318692
-+{"webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410","webhookId":"1551520460649406564"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","channelId":"1535733166138990602","webhookId":"1535733
 ```

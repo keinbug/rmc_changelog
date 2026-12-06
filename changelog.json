@@ -93828,6 +93828,72 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-06T01:22:44+01:00",
+      "initial": false,
+      "counts": {
+        "added": 5,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78267
+      },
+      "truncated": false,
+      "added": [
+        "resources/[manuell_start]/ox_inventory/web/images/blutabnahme_set.png",
+        "resources/[manuell_start]/ox_inventory/web/images/erstehilfe_set.png",
+        "resources/[manuell_start]/ox_inventory/web/images/kompresse.png",
+        "resources/[manuell_start]/ox_inventory/web/images/stabilisierungskit.png",
+        "resources/[manuell_start]/ox_inventory/web/images/verband.png"
+      ],
+      "modified": [
+        "resources/[manuell_start]/ox_inventory/web/images/propofol.png"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/blutabnahme_set.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/erstehilfe_set.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/kompresse.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/stabilisierungskit.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/verband.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/propofol.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        }
+      ]
     }
   ]
 }
