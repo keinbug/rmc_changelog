@@ -2,6 +2,19 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-06 21:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[manuell_start]/es_extended/shared/config/main.lua`
+```diff
+-Config.Multichar = GetResourceState("ks-multicharacter") ~= "missing"
++Config.Multichar = GetResourceState("rmc_charsystem") ~= "missing"
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-06T17:00:57Z","webhooks":{"einreise":{"webhookId":"1552971088328392714","url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431"},"staff":{"webhookId":"1552971123233394708","url":"https://discord.com/
++{"webhooks":{"faction":{"webhookId":"1551161573194731652","channelId":"1551161570439208960","url":"https://discord.com/api/webhooks/1551161573194731652/***"},"chopshop":{"webhookId":"1552971074814218312","channelId":"1552971071882399744","url":"https://discord.com/api/webhooks/1552971074814218312/*
+```
+
 ## 2026-12-06 20:23 Uhr
 **+78** neu · **~0** geändert · **-27** gelöscht
 `+ resources/[selfcode]/rmc_charsystem/bridge/client/appearance.lua`
@@ -5988,12 +6001,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"minijobs":{"url":"https://discord.com/api/webhooks/1570426351809335326/***","webhookId":"1570426351809335326","channelId":"1570426349213188196"},"sperrzone":{"url":"https://discord.com/api/webhooks/1552971115209564220/***","webhookId":"15529711152095
 +{"webhooks":{"esx_useractions":{"url":"https://discord.com/api/webhooks/1557386342755991582/***","webhookId":"1557386342755991582","channelId":"1557386339866120252"},"sozialstunden":{"url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"1552971083731181709","channelId":"1552
-```
-
-## 2026-12-02 10:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"esx_paycheck":{"url":"https://discord.com/api/webhooks/1557386357381533816/***","webhookId":"1557386357381533816","channelId":"1557386352226598913"},"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","webhookId":"1552971096847028264","channelId":"1552971094267527
-+{"categoryId":"1551161549018759170","webhooks":{"minijobs":{"url":"https://discord.com/api/webhooks/1570426351809335326/***","webhookId":"1570426351809335326","channelId":"1570426349213188196"},"sperrzone":{"url":"https://discord.com/api/webhooks/1552971115209564220/***","webhookId":"15529711152095
 ```
