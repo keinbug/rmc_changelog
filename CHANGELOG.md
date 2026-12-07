@@ -2,6 +2,207 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-07 20:23 Uhr
+**+0** neu · **~18** geändert · **-4** gelöscht
+`~ resources/[selfcode]/rmc_charsystem/bridge/client/appearance.lua`
+```diff
++--  Open file: the look of the characters, through esx_skin + skinchanger.
++--  This resource has no creator of its own. New characters get the esx_skin menu
++--  right after the identity form, esx_skin saves the look (users.skin).
+-local BACKENDS = { 'fivem-appearance', 'esx_skin' }
+-
+-local function round(v) return math.floor((tonumber(v) or 0) + 0.5) end
+-
+-function Appearance.Backend()
+-    local want = Config.Appearance or 'auto'
+-    if want ~= 'auto' then return started(want) and want or nil end
+```
+`~ resources/[selfcode]/rmc_charsystem/bridge/client/custom.lua`
+```diff
++-- Weather / time scripts are paused while the selection, the esx_skin menu and the intro run,
++-- Your HUD: hide it while the selection / esx_skin menu / intro is open.
+```
+`~ resources/[selfcode]/rmc_charsystem/bridge/server/esx.lua`
+```diff
+-    if skin.model then return skin, skin.model end                    -- fivem-appearance
+-    if skin.sex ~= nil then                                           -- esx_skin / skinchanger
++    if skin.sex ~= nil then -- esx_skin / skinchanger
+-    if GetResourceState('esx_skin') == 'started' and GetResourceState('fivem-appearance') == 'started' then
+-        print('^3[rmc_charsystem] esx_skin runs next to fivem-appearance. Use one clothing script only (or set Config.Appearance).^0')
++    if GetResourceState('esx_skin') ~= 'started' then
++        print('^1[rmc_charsystem] esx_skin is not running. New characters cannot pick a look without esx_skin + skinchanger.^0')
+-function B.SaveSkin(src, model, skin)
+-    local xPlayer = ESX.GetPlayerFromId(src)
+-    if not xPlayer then return end
+```
+`~ resources/[selfcode]/rmc_charsystem/client/intro.lua`
+```diff
++-- Part 2 (after the esx_skin menu, third person): the character walks to the taxi into the city. Everything
++-- Part 2: into freedom (third person, after the esx_skin menu, the screen is black)
++-- Plays after the esx_skin menu while the screen is black and leaves it black again.
++-- before the esx_skin menu (screen is black): the people and cameras of the arrival go,
++-- so nobody stands in the picture and the camera of esx_skin is the only one
++function Intro.clear()
++    if not active then return end
++    clearScene()
++end
++
+```
+`~ resources/[selfcode]/rmc_charsystem/client/main.lua`
+```diff
++-- Framework specific parts live in bridge/client/*.lua, the look (esx_skin / skinchanger) in bridge/client/appearance.lua.
++-- always closes (the selection and the identity form use the same page)
+-            HideHudAndRadarThisFrame()
++            -- not while the esx_skin menu is open: it shows its camera keys as a help text
++            if not CharCreator.skinMenu then HideHudAndRadarThisFrame() end
++    local skin = lib.callback.await('rmc_charsystem:server:getPreview', false, slot)
++    -- the preview only dressed the ped: skinchanger has to know the look too, and must not keep
++    -- anything of the character played before
++    local character = characterByslot(slot)
++    local loaded, hasLook = pcall(Appearance.Load, skin, character and character.gender)
+```
+`~ resources/[selfcode]/rmc_charsystem/client/register.lua`
+```diff
++-- the form is closed by CharCreator.closeUi()
+```
+`~ resources/[selfcode]/rmc_charsystem/config.lua`
+```diff
++--  Multicharacter selection, identity registration and an optional airport
++--  arrival intro. The look is picked in esx_skin (skinchanger). For ESX Legacy.
+-    -- cr_done = 'Done, into the city',
++--  Look of new characters: esx_skin + skinchanger
++--  After the identity form the esx_skin menu opens at the selection spot (with the intro: in front
++--  of the airport terminal). esx_skin saves the look, there is no creator in this resource.
+-Config.Appearance = 'auto'
++Config.Skin = {
++    lockGender = true,           -- hide "sex" in the menu, the gender comes from the identity form
++    clockHour = 13,              -- in-game hour while the menu is open (good light on the face), nil = unchanged
+```
+`~ resources/[selfcode]/rmc_charsystem/config_server.lua`
+```diff
++--  This file is never sent to the players (identifiers stay private).
+-
+-ServerConfig.Logs = {
+-    webhook = '',                -- https://discord.com/api/webhooks/... (empty = no logs)
+-    username = 'Character System',
+-    avatar = '',                 -- image URL for the webhook avatar (optional)
+-    events = {
+-        created = true,          -- a new character was created
+-        deleted = true,          -- a character was deleted
+-        loaded = false,          -- a player picked a character (can be a lot of messages)
+```
+`~ resources/[selfcode]/rmc_charsystem/fxmanifest.lua`
+```diff
+-description 'Multicharacter, identity and appearance creator with an airport arrival intro (ESX Legacy)'
+-version '1.1.0'
++description 'Multicharacter and identity with an airport arrival intro, look through esx_skin (ESX Legacy)'
++version '1.2.0'
+-    'client/creator.lua',
++    'esx_skin',
++    'skinchanger',
+```
+`~ resources/[selfcode]/rmc_charsystem/html/index.html`
+```diff
+-    <link rel="stylesheet" href="css/creator.css?v=152">
+-        <!-- step 2: appearance creator, blurred background -->
+-        <section class="creator hidden" id="creator">
+-            <!-- free area: drag rotates the character, mouse wheel zooms -->
+-            <div class="cr-stage" id="crStage"></div>
+-
+-            <ol class="steps steps-top cr-steps">
+-                <li class="done"><b>✓</b><span data-i18n="step_identity"></span></li>
+-                <li class="active"><b>2</b><span data-i18n="step_look"></span></li>
+-                <li><b>3</b><span data-i18n="step_city"></span></li>
+```
+`~ resources/[selfcode]/rmc_charsystem/html/js/app.js`
+```diff
+-// The appearance creator lives in creator.js, the arrival intro overlay in intro.js.
++// The arrival intro overlay lives in intro.js, the delete cinematic in execution.js.
+```
+`~ resources/[selfcode]/rmc_charsystem/locales/de.lua`
+```diff
+-    -- Editor
+-    cr_done = 'Fertig, ab in die Stadt',
+-    cr_face = 'Gesicht',
+-    cr_body = 'Oberkörper',
+-    cr_full = 'Ganzkörper',
+-    cr_hint = 'Ziehen zum Drehen · Mausrad zum Zoomen',
+-    cr_rot_left = 'Nach links drehen',
+-    cr_rot_right = 'Nach rechts drehen',
+-    sec_heritage = 'Herkunft',
+-    sec_face = 'Gesicht',
+```
+`~ resources/[selfcode]/rmc_charsystem/locales/en.lua`
+```diff
+-    -- creator
+-    cr_done = 'Done, into the city',
+-    cr_face = 'Face',
+-    cr_body = 'Upper body',
+-    cr_full = 'Full body',
+-    cr_hint = 'Drag to rotate · Mouse wheel to zoom',
+-    cr_rot_left = 'Rotate left',
+-    cr_rot_right = 'Rotate right',
+-    sec_heritage = 'Heritage',
+-    sec_face = 'Face',
+```
+`~ resources/[selfcode]/rmc_charsystem/server/logs.lua`
+```diff
++-- Logs through rmc_core (Discord webhook + log API). The webhook URL stays in rmc_core
++-- (key 'charsystem', the channel is created by its Discord auto setup), nothing to configure here.
+-local COLORS = { created = 0x2ECC71, deleted = 0xE74C3C, loaded = 0x3498DB }
+-local TITLES = { created = 'Character created', deleted = 'Character deleted', loaded = 'Character loaded' }
++local WEBHOOK_KEY = 'charsystem'
+-local function identifier(src, kind)
+-    local id = GetPlayerIdentifierByType(src, kind)
+-    return id and id:gsub('^' .. kind .. ':', '') or nil
++local EVENTS = {
++    created = { title = 'Charakter erstellt', level = 'Success', text = '%s hat den Charakter **%s** erstellt.' },
+```
+`~ resources/[selfcode]/rmc_charsystem/server/main.lua`
+```diff
++-- the client spawned (after the esx_skin menu / at the last position): back to the shared world
+-local lastSkinSave = {}
+-RegisterNetEvent('rmc_charsystem:server:saveSkin', function(model, skin)
+-    local src = source --[[@as integer]]
+-    if type(skin) ~= 'table' or not ServerBridge.SaveSkin or not ServerBridge.IsLoggedIn(src) then return end
+-    local now = GetGameTimer()
+-    if lastSkinSave[src] and now - lastSkinSave[src] < 2000 then return end
+-    lastSkinSave[src] = now
+-
+-    local encoded = json.encode(skin)
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++            { key = 'charsystem',     name = 'charaktere',      topic = 'Charaktere: erstellt, gelöscht, geladen', label = 'Charaktere' },
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"txadmin":{"url":"https://discord.com/api/webhooks/1552989826213617715/***","channelId":"1552989823604756600","webhookId":"1552989826213617715"},"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211136","webhookId":"155297110174165404
++{"updatedAt":"2026-12-07T18:59:19Z","webhooks":{"esx_useractions":{"channelId":"1557386339866120252","webhookId":"1557386342755991582","url":"https://discord.com/api/webhooks/1557386342755991582/***"},"esx_jobs":{"channelId":"1557386361172918374","webhookId":"1557386364578955274","url":"https://dis
+```
+`~ resources/[selfcode]/rmc_core/server/webhook_links.lua`
+```diff
++
++    -- rmc_charsystem (leer = Auto-Setup legt #charaktere + Webhook an)
++    charsystem     = '',
+```
+`− resources/[selfcode]/rmc_charsystem/client/creator.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_charsystem/html/css/creator.css`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_charsystem/html/js/creator.js`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_charsystem/install/README.md`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-07 18:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -5625,12 +5826,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"hotdog":{"url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979","webhookId":"1474547103081566412"},"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","channelId":"1551161570439208960","webhookId":"1551161573194731652
 +{"categoryId":"1551161549018759170","webhooks":{"sperrzone":{"channelId":"1552971110457286766","webhookId":"1552971115209564220","url":"https://discord.com/api/webhooks/1552971115209564220/***"},"minijobs":{"channelId":"1570426349213188196","webhookId":"1570426351809335326","url":"https://discord.c
-```
-
-## 2026-12-03 07:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-02T23:01:24Z","categoryId":"1551161549018759170","webhooks":{"minijobs":{"url":"https://discord.com/api/webhooks/1570426351809335326/***","webhookId":"1570426351809335326","channelId":"1570426349213188196"},"basicneeds":{"url":"https://discord.com/api/webhooks/1552971931869777
-+{"webhooks":{"hotdog":{"url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979","webhookId":"1474547103081566412"},"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","channelId":"1551161570439208960","webhookId":"1551161573194731652
 ```
