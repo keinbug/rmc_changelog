@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-07 10:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"poster":{"channelId":"1560007812342489120","url":"https://discord.com/api/webhooks/1560007815156998144/***","webhookId":"1560007815156998144"},"esx_jobs":{"channelId":"1557386361172918374","url":"https://discord.com/api/webhooks/1557386364578955274/***","webhookId":"155738636457895527
++{"webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410","webhookId":"1551520460649406564"},"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","channelId":"1551161575690211428","webhookId":"1551161578
+```
+
 ## 2026-12-07 01:22 Uhr
 **+0** neu · **~1** geändert · **-26** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -5625,20 +5633,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"hotdog":{"url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979","webhookId":"1474547103081566412"},"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","channelId":"1570424980183842916","webhookId":"1570424984998912021
 +{"updatedAt":"2026-12-02T23:01:24Z","categoryId":"1551161549018759170","webhooks":{"minijobs":{"url":"https://discord.com/api/webhooks/1570426351809335326/***","webhookId":"1570426351809335326","channelId":"1570426349213188196"},"basicneeds":{"url":"https://discord.com/api/webhooks/1552971931869777
-```
-
-## 2026-12-02 23:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--    "lastBackup": 1796160804,
-+    "lastBackup": 1796247365,
--            "backupDate": "22_19_27_11_2026",
--            "backupFile": "banlist_22_19_27_11_2026.json",
--            "backupTimestamp": 1795814362,
--            "id": 11
--        },
--        {
--            "backupDate": "22_21_27_11_2026",
--            "backupFile": "banlist_22_21_27_11_2026.json",
 ```
