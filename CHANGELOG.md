@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-07 23:23 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-            "id": 11,
+-            "backupDate": "22_34_02_12_2026",
+-            "backupTimestamp": 1796247240,
+-            "backupFile": "banlist_22_34_02_12_2026.json"
+-        },
+-        {
+-            "id": 11,
+-            "backupDate": "22_36_02_12_2026",
+-            "backupTimestamp": 1796247365,
+-            "backupFile": "banlist_22_36_02_12_2026.json"
+```
+
 ## 2026-12-07 21:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[t1ger]/t1ger_mechanic/client/main.lua`
@@ -5829,12 +5845,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[stream]/[mlo]/[tstudio]/tstudio_zpatch_mrpark_reds/stream/ba_mpbattleipl_strm_0.ymap`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-03 18:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"sperrzone":{"channelId":"1552971110457286766","webhookId":"1552971115209564220","url":"https://discord.com/api/webhooks/1552971115209564220/***"},"minijobs":{"channelId":"1570426349213188196","webhookId":"1570426351809335326","url":"https://discord.c
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-03T17:00:36Z","webhooks":{"lager":{"channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879"},"join":{"channelId":"1448120760391565352","url":"https://discord.com/api/
 ```
