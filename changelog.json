@@ -100313,6 +100313,241 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-07T01:22:54+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 26,
+        "total": 78956
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [
+        "resources/[selfcode]/tms-gym/README.md",
+        "resources/[selfcode]/tms-gym/client/boxing.lua",
+        "resources/[selfcode]/tms-gym/client/creator.lua",
+        "resources/[selfcode]/tms-gym/client/exercise.lua",
+        "resources/[selfcode]/tms-gym/client/lift.lua",
+        "resources/[selfcode]/tms-gym/client/main.lua",
+        "resources/[selfcode]/tms-gym/client/membership.lua",
+        "resources/[selfcode]/tms-gym/client/stats.lua",
+        "resources/[selfcode]/tms-gym/config/config.lua",
+        "resources/[selfcode]/tms-gym/config/creator.lua",
+        "resources/[selfcode]/tms-gym/config/locale_de.lua",
+        "resources/[selfcode]/tms-gym/config/locations.lua",
+        "resources/[selfcode]/tms-gym/config/machines.lua",
+        "resources/[selfcode]/tms-gym/config/membership.lua",
+        "resources/[selfcode]/tms-gym/config/stats.lua",
+        "resources/[selfcode]/tms-gym/fxmanifest.lua",
+        "resources/[selfcode]/tms-gym/html/app.js",
+        "resources/[selfcode]/tms-gym/html/index.html",
+        "resources/[selfcode]/tms-gym/html/style.css",
+        "resources/[selfcode]/tms-gym/install/tms_gym.sql",
+        "resources/[selfcode]/tms-gym/server/creator.lua",
+        "resources/[selfcode]/tms-gym/server/exports.lua",
+        "resources/[selfcode]/tms-gym/server/main.lua",
+        "resources/[selfcode]/tms-gym/server/membership.lua",
+        "resources/[selfcode]/tms-gym/server/stats.lua",
+        "resources/[selfcode]/tms-gym/shared/utils.lua"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-06T23:01:05Z\",\"webhooks\":{\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\"},\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"channelId\":\"1420103430562910370\",\"w",
+            "+{\"webhooks\":{\"poster\":{\"channelId\":\"1560007812342489120\",\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"webhookId\":\"1560007815156998144\"},\"esx_jobs\":{\"channelId\":\"1557386361172918374\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"webhookId\":\"155738636457895527"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/README.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/boxing.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/creator.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/exercise.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/lift.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/main.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/membership.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/client/stats.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/config.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/creator.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/locale_de.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/locations.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/machines.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/membership.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/config/stats.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/html/app.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/html/index.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/html/style.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/install/tms_gym.sql",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/server/creator.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/server/exports.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/server/main.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/server/membership.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/server/stats.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/tms-gym/shared/utils.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        }
+      ]
     }
   ]
 }

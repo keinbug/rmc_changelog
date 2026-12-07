@@ -2,6 +2,118 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-07 01:22 Uhr
+**+0** neu · **~1** geändert · **-26** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-06T23:01:05Z","webhooks":{"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","channelId":"1552971103910236172","webhookId":"1552971107500433498"},"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","channelId":"1420103430562910370","w
++{"webhooks":{"poster":{"channelId":"1560007812342489120","url":"https://discord.com/api/webhooks/1560007815156998144/***","webhookId":"1560007815156998144"},"esx_jobs":{"channelId":"1557386361172918374","url":"https://discord.com/api/webhooks/1557386364578955274/***","webhookId":"155738636457895527
+```
+`− resources/[selfcode]/tms-gym/README.md`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/client/boxing.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/client/creator.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/client/exercise.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/client/lift.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/client/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/client/membership.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/client/stats.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/config/config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/config/creator.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/config/locale_de.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/config/locations.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/config/machines.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/config/membership.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/config/stats.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/html/app.js`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/html/index.html`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/html/style.css`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/install/tms_gym.sql`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/server/creator.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/server/exports.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/server/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/server/membership.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/server/stats.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/tms-gym/shared/utils.lua`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-07 00:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -5529,20 +5641,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -        {
 -            "backupDate": "22_21_27_11_2026",
 -            "backupFile": "banlist_22_21_27_11_2026.json",
-```
-
-## 2026-12-02 21:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
-+    "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5": [
-+        {
-+            "sender_identifier": "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5",
-+            "receiver_name": "Bank (Kartenkauf)",
-+            "type": "card_purchase",
-+            "receiver_identifier": "bank",
-+            "reason": "Kartenkauf: Gold Card",
-+            "value": 300,
-+            "date": "2026/11/11 - 21:03:10",
-+            "sender_name": "Ashley Brooks"
 ```
