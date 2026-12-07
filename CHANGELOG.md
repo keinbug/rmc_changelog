@@ -2,6 +2,25 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-07 21:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[t1ger]/t1ger_mechanic/client/main.lua`
+```diff
+-    CreateRepairStations()
++    -- CreateRepairStations() -- Repairstation deaktiviert
+-    RefreshRepairStations()
++    -- RefreshRepairStations() -- Repairstation deaktiviert
+```
+`~ resources/[t1ger]/t1ger_mechanic/shared/config.lua`
+```diff
+-		[1] = {coords = vector3(433.62, -1018.28, 28.84), jobs = {"police", "police2"}, blip = true, free = true},
+-		[2] = {coords = vector3(344.39, -553.79, 28.74), jobs = {"ambulance", "ems"}, blip = true, free = true},
+-		[3] = {coords = vector3(548.18, -206.17, 54.15), jobs = nil, blip = true},
++		-- [1] = {coords = vector3(433.62, -1018.28, 28.84), jobs = {"police", "police2"}, blip = true, free = true},
++		-- [2] = {coords = vector3(344.39, -553.79, 28.74), jobs = {"ambulance", "ems"}, blip = true, free = true},
++		-- [3] = {coords = vector3(548.18, -206.17, 54.15), jobs = nil, blip = true},
+```
+
 ## 2026-12-07 20:23 Uhr
 **+0** neu · **~18** geändert · **-4** gelöscht
 `~ resources/[selfcode]/rmc_charsystem/bridge/client/appearance.lua`
@@ -5818,12 +5837,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"sperrzone":{"channelId":"1552971110457286766","webhookId":"1552971115209564220","url":"https://discord.com/api/webhooks/1552971115209564220/***"},"minijobs":{"channelId":"1570426349213188196","webhookId":"1570426351809335326","url":"https://discord.c
 +{"categoryId":"1551161549018759170","updatedAt":"2026-12-03T17:00:36Z","webhooks":{"lager":{"channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879"},"join":{"channelId":"1448120760391565352","url":"https://discord.com/api/
-```
-
-## 2026-12-03 10:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"hotdog":{"url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979","webhookId":"1474547103081566412"},"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","channelId":"1551161570439208960","webhookId":"1551161573194731652
-+{"categoryId":"1551161549018759170","webhooks":{"sperrzone":{"channelId":"1552971110457286766","webhookId":"1552971115209564220","url":"https://discord.com/api/webhooks/1552971115209564220/***"},"minijobs":{"channelId":"1570426349213188196","webhookId":"1570426351809335326","url":"https://discord.c
 ```

@@ -101207,6 +101207,47 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-07T21:23:37+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 78952
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[t1ger]/t1ger_mechanic/client/main.lua",
+        "resources/[t1ger]/t1ger_mechanic/shared/config.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/client/main.lua",
+          "status": "M",
+          "lines": [
+            "-    CreateRepairStations()",
+            "+    -- CreateRepairStations() -- Repairstation deaktiviert",
+            "-    RefreshRepairStations()",
+            "+    -- RefreshRepairStations() -- Repairstation deaktiviert"
+          ]
+        },
+        {
+          "path": "resources/[t1ger]/t1ger_mechanic/shared/config.lua",
+          "status": "M",
+          "lines": [
+            "-\t\t[1] = {coords = vector3(433.62, -1018.28, 28.84), jobs = {\"police\", \"police2\"}, blip = true, free = true},",
+            "-\t\t[2] = {coords = vector3(344.39, -553.79, 28.74), jobs = {\"ambulance\", \"ems\"}, blip = true, free = true},",
+            "-\t\t[3] = {coords = vector3(548.18, -206.17, 54.15), jobs = nil, blip = true},",
+            "+\t\t-- [1] = {coords = vector3(433.62, -1018.28, 28.84), jobs = {\"police\", \"police2\"}, blip = true, free = true},",
+            "+\t\t-- [2] = {coords = vector3(344.39, -553.79, 28.74), jobs = {\"ambulance\", \"ems\"}, blip = true, free = true},",
+            "+\t\t-- [3] = {coords = vector3(548.18, -206.17, 54.15), jobs = nil, blip = true},"
+          ]
+        }
+      ]
     }
   ]
 }
