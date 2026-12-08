@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-08 23:23 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-        {
+-            "backupDate": "22_38_03_12_2026",
+-            "backupTimestamp": 1796333881,
+-            "backupFile": "banlist_22_38_03_12_2026.json",
+-            "id": 11
+-        },
+-        {
+-            "backupDate": "22_40_03_12_2026",
+-            "backupTimestamp": 1796334006,
+-            "backupFile": "banlist_22_40_03_12_2026.json",
+```
+
 ## 2026-12-08 22:23 Uhr
 **+1** neu · **~1** geändert · **-0** gelöscht
 `+ resources/[selfcode]/api_new/server/money.lua`
@@ -4508,12 +4524,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "value": 500,
 -            "sender_identifier": "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9",
 -            "reason": "Fahrzeugrückgabegebühr"
-```
-
-## 2026-12-04 18:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-04T09:00:42Z","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652","channelId":"1551161570439208960"},"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"157042741607609
-+{"webhooks":{"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/***","channelId":"1551161550096699392","webhookId":"1551161552537653269"},"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","channelId":"1570424980183842916","webhookId":"157042498499891202
 ```

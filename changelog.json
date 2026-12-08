@@ -101960,6 +101960,68 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-08T23:23:25+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78963
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-        {",
+            "-            \"backupDate\": \"22_38_03_12_2026\",",
+            "-            \"backupTimestamp\": 1796333881,",
+            "-            \"backupFile\": \"banlist_22_38_03_12_2026.json\",",
+            "-            \"id\": 11",
+            "-        },",
+            "-        {",
+            "-            \"backupDate\": \"22_40_03_12_2026\",",
+            "-            \"backupTimestamp\": 1796334006,",
+            "-            \"backupFile\": \"banlist_22_40_03_12_2026.json\",",
+            "-            \"id\": 11",
+            "-        },",
+            "-            \"backupTimestamp\": 1796420516,",
+            "+            \"backupTimestamp\": 1796420516,",
+            "-            \"backupTimestamp\": 1796420641,",
+            "+            \"backupTimestamp\": 1796420641,",
+            "-            \"backupTimestamp\": 1796507070,",
+            "+            \"backupTimestamp\": 1796507070,",
+            "-            \"backupTimestamp\": 1796507195,",
+            "+            \"backupTimestamp\": 1796507195,",
+            "-            \"backupTimestamp\": 1796593835,",
+            "+            \"backupTimestamp\": 1796593835,",
+            "-            \"backupTimestamp\": 1796680444,",
+            "+            \"backupTimestamp\": 1796680444,",
+            "+        },",
+            "+        {",
+            "+            \"backupDate\": \"22_55_08_12_2026\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1796766957,",
+            "+            \"backupFile\": \"banlist_22_55_08_12_2026.json\"",
+            "+        },",
+            "+        {",
+            "+            \"backupDate\": \"22_58_08_12_2026\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1796767082,",
+            "+            \"backupFile\": \"banlist_22_58_08_12_2026.json\"",
+            "-    \"lastBackup\": 1796680444",
+            "+    \"lastBackup\": 1796767082"
+          ]
+        }
+      ]
     }
   ]
 }
