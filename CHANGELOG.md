@@ -2,6 +2,96 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-08 19:23 Uhr
+**+0** neu · **~7** geändert · **-0** gelöscht
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
++    "char4:95e98569cca18ee079f5fe27ab54152ede42f277": [
++        {
++            "reason": "Savings account interest payment (Period 45)",
++            "date": "2026/11/26 - 10:01:09",
++            "type": "interest_savings",
++            "sender_identifier": "bank",
++            "sender_name": "Savings Interest",
++            "receiver_identifier": "char4:95e98569cca18ee079f5fe27ab54152ede42f277",
++            "receiver_name": "Savings Account",
++            "value": 3016
+```
+`~ resources/[selfcode]/rmc_jailsystem/README.md`
+```diff
+-   ESX-Gruppen `admin` und `superadmin` dürfen die Befehle ohnehin (siehe `server_config.lua`).
++   ESX-Gruppen `owner` und `admin` dürfen die Befehle ohnehin (siehe `server_config.lua` → `AdminGroups`).
++| Kamerafahrt des Intros (from / to / lookAt) | `config.lua` → `Locations.<ort>.intro` |
+-- **Gefängnisarbeit:** Häftlinge in Bolingbroke sehen gelbe Marker. Jede erledigte Aufgabe verkürzt die
+-  Haft; höchstens 50 % der Strafe lassen sich abarbeiten.
++- **Gefängnisarbeit:** Häftlinge in Bolingbroke sehen gelbe Marker und können dort arbeiten. Standardmäßig
++  (`Work.ReducesTime = false`) verkürzt Arbeit die Haftzeit **nicht**. Mit `ReducesTime = true` zieht jede
++  Aufgabe `ReductionSeconds` ab; höchstens `MaxReductionPercent` % der Strafe lassen sich abarbeiten.
++- **Intro:** Beim Einsperren nach Bolingbroke fährt ein Gefangenenbus mit Sheriff-Eskorte zum Tor
++  (Verfolgerkamera → Nahaufnahme durchs Fenster → Kamera am Tor), mit Kinobalken und Einblendung von
+```
+`~ resources/[selfcode]/rmc_jailsystem/client/main.lua`
+```diff
+-local function teleport(coords)
++-- keepFaded = true: Bildschirm bleibt schwarz (das Intro blendet selbst ein)
++local function teleport(coords, keepFaded)
+-    DoScreenFadeIn(600)
++    if not keepFaded then
++        DoScreenFadeIn(600)
++    end
++-- ============================================
++-- Intro beim Einsperren
++-- ============================================
+```
+`~ resources/[selfcode]/rmc_jailsystem/config.lua`
+```diff
++    -- ============================================
++    -- Intro beim Einsperren (Kamerafahrt + Einblendung)
++    -- ============================================
++    -- Läuft nur beim frischen Einsperren, nicht nach Relog/Neustart (außer ShowOnRestore).
++    -- Der Spieler steht während des Intros schon in der Zelle, die Haftzeit läuft also normal.
++    Intro = {
++        Enabled = true,
++        -- 'transport' = Fahrt im Gefangenentransporter (wenn beim Ort "transport" eingetragen ist),
++        -- 'flyover'   = nur Kameraflug über den Haftort ("intro" beim Ort)
++        Mode = 'transport',
+```
+`~ resources/[selfcode]/rmc_jailsystem/server/main.lua`
+```diff
++        officer = inmate.officer,
++-- /testjail [ort]: Admin sperrt sich selbst kurz ein (Intro, Zelle, Arbeit, Entlassung testen)
++if SCfg.Commands.testjail then
++    RegisterCommand(SCfg.Commands.testjail, function(src, args)
++        if src == 0 then return print('[rmc_jailsystem] /testjail geht nur im Spiel.') end
++        CreateThread(function()
++            local xPlayer = ESX.GetPlayerFromId(src)
++            local groups = SCfg.TestJailGroups or { owner = true }
++            if not xPlayer or groups[xPlayer.getGroup()] ~= true then
++                return notify(src, T.NoPermission, 'error')
+```
+`~ resources/[selfcode]/rmc_jailsystem/server/work.lua`
+```diff
+-    if creditLeft(inmate) <= 0 then
++    -- Deckel nur prüfen, wenn Arbeit überhaupt Haftzeit abzieht
++    if Work.ReducesTime and creditLeft(inmate) <= 0 then
+-    local credit = creditLeft(inmate)
++
++    -- Arbeit verkürzt die Haft nicht: Aufgabe zählt als erledigt, Restzeit bleibt unverändert
++    if not Work.ReducesTime then
++        return true, 'WorkDoneNoCredit'
++    end
++
+```
+`~ resources/[selfcode]/rmc_jailsystem/server_config.lua`
+```diff
+-    Commands = { jail = 'jail', unjail = 'unjail' },
++    Commands = { jail = 'jail', unjail = 'unjail', testjail = 'testjail', testintro = 'testintro' },
++    TestJailMinutes = 2,                 -- /testjail [ort]: sperrt sich selbst zum Testen ein
++    TestJailGroups = { owner = true },   -- ESX-Gruppen, die /testjail und /testintro nutzen dürfen
+-    AdminGroups = { admin = true, superadmin = true },   -- ESX-Gruppen mit Zugriff
++    AdminGroups = { owner = true, admin = true },   -- ESX-Gruppen mit Zugriff auf /jail und /unjail (wie Config.AdminGroups in es_extended)
+```
+
 ## 2026-12-08 18:23 Uhr
 **+10** neu · **~1** geändert · **-0** gelöscht
 `+ resources/[selfcode]/rmc_jailsystem/README.md`
@@ -4423,25 +4513,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","updatedAt":"2026-12-04T05:32:28Z","webhooks":{"lager":{"webhookId":"1551161582942158879","channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***"},"txadmin":{"webhookId":"1552989826213617715","channelId":"155298982360475
 +{"updatedAt":"2026-12-04T09:00:42Z","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652","channelId":"1551161570439208960"},"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"157042741607609
-```
-
-## 2026-12-04 07:22 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5": [
-+    "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9": [
--            "sender_identifier": "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5",
--            "receiver_name": "Bank (Kartenkauf)",
--            "type": "card_purchase",
--            "receiver_identifier": "bank",
--            "reason": "Kartenkauf: Gold Card",
--            "value": 300,
--            "date": "2026/11/11 - 21:03:10",
--            "sender_name": "Ashley Brooks"
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"doors":{"url":"https://discord.com/api/webhooks/1559665847771988080/***","channelId":"1559665845330907296","webhookId":"1559665847771988080"},"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","channelId":"1552971103910236172","webhookId":"1552971107500433498"},
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-04T05:32:28Z","webhooks":{"lager":{"webhookId":"1551161582942158879","channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***"},"txadmin":{"webhookId":"1552989826213617715","channelId":"155298982360475
 ```
