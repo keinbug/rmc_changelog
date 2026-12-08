@@ -101474,6 +101474,115 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-08T18:23:30+01:00",
+      "initial": false,
+      "counts": {
+        "added": 10,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78962
+      },
+      "truncated": false,
+      "added": [
+        "resources/[selfcode]/rmc_jailsystem/README.md",
+        "resources/[selfcode]/rmc_jailsystem/client/main.lua",
+        "resources/[selfcode]/rmc_jailsystem/client/work.lua",
+        "resources/[selfcode]/rmc_jailsystem/config.lua",
+        "resources/[selfcode]/rmc_jailsystem/fxmanifest.lua",
+        "resources/[selfcode]/rmc_jailsystem/server/main.lua",
+        "resources/[selfcode]/rmc_jailsystem/server/security.lua",
+        "resources/[selfcode]/rmc_jailsystem/server/work.lua",
+        "resources/[selfcode]/rmc_jailsystem/server_config.lua",
+        "resources/[selfcode]/rmc_jailsystem/shared/utils.lua"
+      ],
+      "modified": [
+        "resources/[p_scripte]/p_policejob/shared/config.jail.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/README.md",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/client/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/client/work.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/server/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/server/security.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/server/work.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/server_config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/shared/utils.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[p_scripte]/p_policejob/shared/config.jail.lua",
+          "status": "M",
+          "lines": [
+            "-Config.Jail.EnableJail = true -- enable jail system\r",
+            "+Config.Jail.EnableJail = false -- enable jail system\r",
+            "-    enabled = true, -- enable hospital system?\r",
+            "+    enabled = false, -- enable hospital system?\r"
+          ]
+        }
+      ]
     }
   ]
 }
