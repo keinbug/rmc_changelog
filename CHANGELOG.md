@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-08 01:23 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
++        {
++            "date": "2026/12/08 - 00:39:30",
++            "type": "withdraw",
++            "value": 500,
++            "reason": "Fahrzeugrückgabegebühr",
++            "receiver_name": "cd_garage",
++            "sender_name": "Sophia Milano",
++            "sender_identifier": "char4:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c",
++            "receiver_identifier": "cd_garage"
++        },
+```
+
 ## 2026-12-08 00:23 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[okok]/okokBanking/transactions.json`
@@ -4573,191 +4589,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `~ resources/[selfcode]/rmc_core/fxmanifest.lua`
 ```diff
 -    'IsVehicleWrecked',
-```
-
-## 2026-12-03 22:23 Uhr
-**+4** neu · **~14** geändert · **-0** gelöscht
-`+ resources/[selfcode]/rmc_doors/_backup_1.2.0.tar.gz`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_doors/client/debug.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_doors/server/extras.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_doors/server/schedule.lua`
-```diff
-+ Neue Datei
-```
-`~ resources/[manuell_start]/ox_inventory/data/items.lua`
-```diff
-+	-- rmc_doors: Schlüssel mit Metadata (doorKey = Schließung der Tür). Nicht stapelbar, damit jeder Schlüssel seine Schließung behält.
-+	-- Benutzen = Fernbedienung für Türen, bei denen das im Tür-Editor eingeschaltet ist. consume = 0: wird nicht verbraucht.
-+	["doorkey"] = {
-+		label = "Schlüssel",
-+		weight = 20,
-+		stack = false,
-+		close = true,
-+		consume = 0,
-+		description = "Ein Türschlüssel.",
-+		client = {
-```
-`~ resources/[selfcode]/rmc_advent/client.lua`
-```diff
--RegisterCommand(Config.Command, function()
--    if isOpen then closeCalendar() else OpenAdventCalendar() end
--end, false)
--
--if Config.OpenKey and Config.OpenKey ~= '' then
--    RegisterKeyMapping(Config.Command, 'Adventskalender öffnen', 'keyboard', Config.OpenKey)
--end
--
-```
-`~ resources/[selfcode]/rmc_advent/config.lua`
-```diff
--Config.Command    = 'advent'
--Config.OpenKey    = 'F7'        -- Spieler können die Taste in den GTA-Einstellungen ändern ('' = keine Taste)
--
-```
-`~ resources/[selfcode]/rmc_doors/client/creator.lua`
-```diff
-+local outlinedTone = nil
-+local editingId = nil
-+local highlightToken = 0
-+
-+local TONES = {
-+    free = { 224, 177, 92, 220 },
-+    taken = { 235, 87, 87, 230 },
-+    show = { 134, 239, 172, 230 },
-+}
-+    outlinedTone = nil
-```
-`~ resources/[selfcode]/rmc_doors/client/main.lua`
-```diff
-+    -- für client/creator.lua und client/debug.lua (gleiche Tabellen, keine Kopien)
-+    doors = doors,
-+    active = active,
-+    'broken', 'bell',
-+    if door.state ~= 1 and door.broken then
-+        return Locale('broken_hint')
-+    end
--    if door.hasPasscode then
--        openPasscode(door.id)
--        return
-```
-`~ resources/[selfcode]/rmc_doors/config.lua`
-```diff
-+--- Admin-Overlay: zeigt ID/Name/Status an Türen in der Nähe und markiert Türen ohne Eintrag.
-+Config.DebugCommand = 'doordebug'
-+--- true = Admins dürfen jede Tür schalten, egal was bei der Tür eingetragen ist.
-+Config.AdminBypass = false
-+
-+--- Eigene Taste, die die nächste Tür / das nächste Tor schaltet. Funktioniert auch im Fahrzeug und mit ox_target.
-+--- Default ist nur die Vorbelegung: jeder Spieler kann sie unter Einstellungen > Tastenbelegung > FiveM ändern.
-+Config.UseKey = {
-+    Enabled = true,
-+    Default = 'O',
-```
-`~ resources/[selfcode]/rmc_doors/fxmanifest.lua`
-```diff
--version '1.2.0'
-+version '1.3.0'
-+    'client/debug.lua',
-+    'server/extras.lua',
-+    'server/schedule.lua',
-```
-`~ resources/[selfcode]/rmc_doors/html/app.js`
-```diff
--const app = document.getElementById('app');
--const passcode = document.getElementById('passcode');
--const listView = document.getElementById('list-view');
--const formView = document.getElementById('form-view');
--const listEl = document.getElementById('list');
--const emptyEl = document.getElementById('empty');
--const searchEl = document.getElementById('search');
--const jobsEl = document.getElementById('jobs');
--const itemsEl = document.getElementById('items');
--const leavesEl = document.getElementById('leaves');
-```
-`~ resources/[selfcode]/rmc_doors/html/index.html`
-```diff
--                            <svg viewBox="0 0 24 24" aria-hidden="true">
-+                            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none">
-+                        <select id="sort" class="pick" aria-label="Sortierung">
-+                            <option value="name" data-i18n="ui_sort_name">Name</option>
-+                            <option value="dist" data-i18n="ui_sort_dist">Entfernung</option>
-+                            <option value="id" data-i18n="ui_sort_id">Neueste</option>
-+                        </select>
-+                        <select id="tag-filter" class="pick" aria-label="Gebäude"></select>
-+
-+                    <div class="filterbar">
-```
-`~ resources/[selfcode]/rmc_doors/html/style.css`
-```diff
--    width: min(840px, 92vw);
--    height: min(680px, 88vh);
-+    width: min(980px, 94vw);
-+    height: min(740px, 90vh);
-+/* ---------- 1.3.0: Filter, Sammelleiste, neue Formularteile ---------- */
-+
-+.pick {
-+    height: 36px;
-+    padding: 0 10px;
-+    border-radius: 8px;
-```
-`~ resources/[selfcode]/rmc_doors/locales/de.lua`
-```diff
--    ui_characters_hint = 'Ein Identifier pro Zeile',
-+    ui_characters_hint = 'Identifier',
-+    -- 1.3.0 -----------------------------------------------------------------
-+    door_broken = 'Das Schloss ist aufgebrochen. Abschließen geht erst nach einer Reparatur (noch ca. %d Min.).',
-+    broken_hint = 'Schloss aufgebrochen',
-+    passcode_locked = 'Zu viele falsche Codes. Eingabe gesperrt für %d Sekunden.',
-+    lockpick_no_police = 'Gerade ist es zu ruhig in der Stadt. Versuch es später.',
-+    target_bell = 'Klingeln',
-+    target_repair = 'Schloss reparieren',
-+    key_use = 'Tür / Tor in der Nähe schalten',
-```
-`~ resources/[selfcode]/rmc_doors/locales/en.lua`
-```diff
--    ui_characters_hint = 'One identifier per line',
-+    ui_characters_hint = 'Identifier',
-+    -- 1.3.0 -----------------------------------------------------------------
-+    door_broken = 'The lock has been forced. It cannot be locked until it is repaired (about %d min left).',
-+    broken_hint = 'Lock forced open',
-+    passcode_locked = 'Too many wrong codes. Entry locked for %d seconds.',
-+    lockpick_no_police = 'The city is too quiet right now. Try again later.',
-+    target_bell = 'Ring bell',
-+    target_repair = 'Repair lock',
-+    key_use = 'Toggle nearby door / gate',
-```
-`~ resources/[selfcode]/rmc_doors/server/lockpick_skill.lua`
-```diff
-+-- Online-Spieler der angegebenen Jobs zählen (Mindest-Polizei).
-+local function jobsOnline(jobs)
-+    local count = 0
-+    if type(jobs) ~= 'table' then return count end
-+    for i = 1, #jobs do
-+        local ok, list = pcall(ESX.GetExtendedPlayers, 'job', jobs[i])
-+        if ok and type(list) == 'table' then
-+            for _ in pairs(list) do count = count + 1 end
-+        end
-+    end
-```
-`~ resources/[selfcode]/rmc_doors/server/main.lua`
-```diff
-+local brokenTokens = {}
-+local codeFails = {}   -- 'türId:identifier' -> { count, last, untilAt }
-+local ringing = {}     -- türId -> os.time() des letzten Klingelns
-+local setDoorState, scheduleSave
-+
-+-- Codes einer Tür: { code, label?, expires? (Unix-Zeit), uses? (Rest-Nutzungen, 0 = verbraucht) }.
-+-- Abgelaufene und verbrauchte Codes bleiben in der Liste: so wird eine Tür, die nur einen Gast-Code hatte,
-+-- nach dessen Ablauf nicht plötzlich für alle offen. legacy = altes Einzelfeld `passcode`.
-+local function sanitizeCodes(raw, legacy)
-+    local codes, seen = {}, {}
 ```
