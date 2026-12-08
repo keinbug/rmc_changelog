@@ -2,6 +2,17 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-08 22:23 Uhr
+**+1** neu · **~1** geändert · **-0** gelöscht
+`+ resources/[selfcode]/api_new/server/money.lua`
+```diff
++ Neue Datei
+```
+`~ resources/[selfcode]/api_new/fxmanifest.lua`
+```diff
++    'server/money.lua',
+```
+
 ## 2026-12-08 19:23 Uhr
 **+0** neu · **~7** geändert · **-0** gelöscht
 `~ resources/[okok]/okokBanking/transactions.json`
@@ -4505,12 +4516,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-12-04T09:00:42Z","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652","channelId":"1551161570439208960"},"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"157042741607609
 +{"webhooks":{"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/***","channelId":"1551161550096699392","webhookId":"1551161552537653269"},"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","channelId":"1570424980183842916","webhookId":"157042498499891202
-```
-
-## 2026-12-04 10:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-04T05:32:28Z","webhooks":{"lager":{"webhookId":"1551161582942158879","channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***"},"txadmin":{"webhookId":"1552989826213617715","channelId":"155298982360475
-+{"updatedAt":"2026-12-04T09:00:42Z","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652","channelId":"1551161570439208960"},"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"157042741607609
 ```

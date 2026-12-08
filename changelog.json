@@ -101926,6 +101926,40 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-08T22:23:30+01:00",
+      "initial": false,
+      "counts": {
+        "added": 1,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78963
+      },
+      "truncated": false,
+      "added": [
+        "resources/[selfcode]/api_new/server/money.lua"
+      ],
+      "modified": [
+        "resources/[selfcode]/api_new/fxmanifest.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/api_new/server/money.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/api_new/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'server/money.lua',"
+          ]
+        }
+      ]
     }
   ]
 }
