@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-09 02:23 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"minijobs":{"channelId":"1570426349213188196","url":"https://discord.com/api/webhooks/1570426351809335326/***","webhookId":"1570426351809335326"},"adminjail":{"channelId":"1551161575690211428","url":"https://discord.com/api/webhooks/155116157800979663
++{"webhooks":{"esx_useractions":{"channelId":"1557386339866120252","url":"https://discord.com/api/webhooks/1557386342755991582/***","webhookId":"1557386342755991582"},"pepperspray":{"channelId":"1578547769025503283","url":"https://discord.com/api/webhooks/1578547771214921769/***","webhookId":"157854
+```
+
 ## 2026-12-08 23:23 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -4495,33 +4503,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/***","channelId":"1551161550096699392","webhookId":"1551161552537653269"},"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","channelId":"1570424980183842916","webhookId":"157042498499891202
 +{"categoryId":"1551161549018759170","webhooks":{"sozialstunden":{"url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"1552971083731181709","channelId":"1552971081491419187"},"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"155116157
-```
-
-## 2026-12-04 23:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
-+    "lastBackup": 1796420641,
--        {
--            "backupFile": "banlist_22_26_29_11_2026.json",
--            "id": 11,
--            "backupDate": "22_26_29_11_2026",
--            "backupTimestamp": 1795987576
--        },
--        {
--            "backupFile": "banlist_22_28_29_11_2026.json",
--            "id": 11,
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9": [
-+    "char3:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
--            "type": "withdraw",
--            "receiver_identifier": "cd_garage",
--            "sender_name": "Jayden Anderson",
--            "receiver_name": "cd_garage",
--            "date": "2026/09/16 - 20:15:27",
--            "value": 500,
--            "sender_identifier": "char1:ed00a18aa373b82fda2a51a5f23d0c0567f13db9",
--            "reason": "Fahrzeugrückgabegebühr"
 ```
