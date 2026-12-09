@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-09 06:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"esx_useractions":{"channelId":"1557386339866120252","url":"https://discord.com/api/webhooks/1557386342755991582/***","webhookId":"1557386342755991582"},"pepperspray":{"channelId":"1578547769025503283","url":"https://discord.com/api/webhooks/1578547771214921769/***","webhookId":"157854
++{"webhooks":{"poster":{"url":"https://discord.com/api/webhooks/1560007815156998144/***","channelId":"1560007812342489120","webhookId":"1560007815156998144"},"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","channelId":"1551161580324921455","webhookId":"1551161582942158879"}
+```
+
 ## 2026-12-09 03:23 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[okok]/okokBanking/transactions.json`
@@ -3830,13 +3838,5 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `~ resources/[selfcode]/rmc_core/data/sits.json`
 ```diff
 -[{"id":"sit_1791572244_8861","x":1225.8873,"label":"Sit Chair 4","z":68.0417,"anim":"base","dict":"timetable@ron@ig_3_couch","h":255.6565,"y":-420.7482},{"id":"sit_1791572300_6917","x":1226.4694,"label":"Sit Chair 2","z":68.0817,"anim":"ig_5_p3_base","dict":"timetable@ron@ig_5_p3","h":271.1957,"y":
-+[{"id":"sit_1791572244_8861","x":1225.8873,"label":"Sit Chair 4","z":68.0417,"anim":"base","dict":"timetable@ron@ig_3_couch","h":255.6565,"y":-420.7482},{"id":"sit_1791572300_6917","x":1226.4694,"label":"Sit Chair 2","z":68.0817,"anim":"ig_5_p3_base","dict":"timetable@ron@ig_5_p3","h":271.1957,"y":
-```
-
-## 2026-12-05 01:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/sits.json`
-```diff
--[{"x":1225.8873,"y":-420.7482,"z":68.0417,"label":"Sit Chair 4","h":255.6565,"id":"sit_1791572244_8861","dict":"timetable@ron@ig_3_couch","anim":"base"},{"x":1226.4694,"y":-419.3795,"z":68.0817,"label":"Sit Chair 2","h":271.1957,"id":"sit_1791572300_6917","dict":"timetable@ron@ig_5_p3","anim":"ig_5
 +[{"id":"sit_1791572244_8861","x":1225.8873,"label":"Sit Chair 4","z":68.0417,"anim":"base","dict":"timetable@ron@ig_3_couch","h":255.6565,"y":-420.7482},{"id":"sit_1791572300_6917","x":1226.4694,"label":"Sit Chair 2","z":68.0817,"anim":"ig_5_p3_base","dict":"timetable@ron@ig_5_p3","h":271.1957,"y":
 ```
