@@ -2,24 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-01T23:26:08+02:00",
-      "initial": false,
-      "counts": {
-        "added": 1,
-        "modified": 1,
-        "deleted": 0,
-        "total": 79472
-      },
-      "truncated": false,
-      "added": [
-        "resources/sync_test2.tmp"
-      ],
-      "modified": [
-        "cfg/scripte.cfg"
-      ],
-      "deleted": []
-    },
-    {
       "time": "2026-10-01T23:26:17+02:00",
       "initial": false,
       "counts": {
@@ -102330,6 +102312,116 @@
             "+    local last = Housing.getLastInside(x.identifier)",
             "+    Housing.setLastInside(x.identifier, nil)",
             "-    local pid = LastInside[x.identifier]"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-09T21:23:29+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 2,
+        "total": 78961
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [
+        "resources/[selfcode]/rmc_core/client/flatbed.lua",
+        "resources/[selfcode]/rmc_core/server/flatbed.lua"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "-Config.Flatbed = {",
+            "-    Enabled = true,",
+            "-    Jobs = { mechanic = true },",
+            "-    LoadDurationMs = 0,         -- 0 = direkt in den Alpha-Modus",
+            "-    UnloadDurationMs = 2800,",
+            "-    MaxLoadDist = 12.0,",
+            "-    TargetDistance = 3.5,",
+            "-    -- Fahrzeugklassen die NICHT geladen werden (Helis, Boote, Flugzeuge, Züge)",
+            "-    BlockedClasses = { [13] = false, [14] = true, [15] = true, [16] = true, [21] = true },",
+            "-    Default = { bone = 'bodyshell', offset = { x = 0.0, y = -2.2, z = 0.55 }, rot = { x = 0.0, y = 0.0, z = 0.0 }, loadFromY = -7.8 },",
+            "-    Models = {",
+            "-        flatbed = { bone = 'bodyshell', offset = { x = 0.0, y = -2.2, z = 0.55 }, rot = { x = 0.0, y = 0.0, z = 0.0 }, loadFromY = -7.8 },",
+            "-        slamtruck = { bone = 'bodyshell', offset = { x = 0.0, y = -1.55, z = 0.28 }, rot = { x = 0.0, y = 0.0, z = 0.0 }, loadFromY = -6.2 },",
+            "-        flatbed3 = { bone = 'bodyshell', offset = { x = 0.0, y = -2.4, z = 0.4 }, rot = { x = 0.0, y = 0.0, z = 0.0 }, loadFromY = -8.2 },",
+            "-    },",
+            "-    -- Addon-Namen die \"flatbed\" enthalten, nutzen Default-Offset",
+            "-    NameMatch = 'flatbed',",
+            "-    Place = {",
+            "-        Alpha = 155,            -- Durchsichtigkeit im Setz-Modus (0-255)",
+            "-        MoveStep = 0.03,        -- Meter pro Tick (WASD)",
+            "-        HeightStep = 0.025,     -- Meter Höhe (R/F)",
+            "-        RotateStep = 2.0,       -- Grad (Q/E)",
+            "-        FineMult = 0.25,        -- STRG = feiner",
+            "-        FastMult = 2.8,         -- SHIFT = schneller",
+            "-        CamDistance = 8.0,",
+            "-        CamMin = 3.2,",
+            "-        CamMax = 14.0,",
+            "-        SnapPad = 0.04,         -- Abstand zur Pritsche beim Snap",
+            "-        Limit = { x = 1.7, yMin = -6.8, yMax = 1.4, zMin = 0.02, zMax = 2.9 },",
+            "-    },",
+            "-    Locale = {",
+            "-        Load = 'Auf Flatbed laden',",
+            "-        LoadOnto = 'Fahrzeug auf Flatbed ziehen',",
+            "-        Unload = 'Vom Flatbed absetzen',",
+            "-        Reposition = 'Position anpassen',",
+            "-        Loading = 'Fahrzeug auf den Flatbed ziehen …',",
+            "-        Unloading = 'Fahrzeug absetzen …',",
+            "-        Loaded = 'Fahrzeug sitzt fest auf dem Flatbed.',",
+            "-        Unloaded = 'Fahrzeug abgesetzt.',",
+            "-        PlaceHelp = '[Enter] Platzieren   [Backspace] Abbrechen   WASD bewegen   Q/E drehen   R/F Höhe   G auf Pritsche   H Reset   C 90°   Maus Kamera   Mausrad Zoom',",
+            "-        PlaceConfirm = 'Platzieren',",
+            "-        PlaceCancel = 'Abbrechen',",
+            "-        PlaceMove = 'Bewegen',",
+            "-        PlaceTurn = 'Drehen',",
+            "-        PlaceHeight = 'Höhe',",
+            "-        PlaceSnap = 'Auf Pritsche',",
+            "-        PlaceReset = 'Reset',",
+            "-        NoJob = 'Nur Rising Sun Customs kann den Flatbed nutzen.',",
+            "-        NoBed = 'Kein leerer Flatbed in der Nähe.',",
+            "-        NoCargo = 'Kein Fahrzeug hinter dem Flatbed.',",
+            "-        Occupied = 'Auf diesem Flatbed liegt schon ein Fahrzeug.',",
+            "-        TooFar = 'Fahrzeug ist zu weit vom Flatbed entfernt.',",
+            "-        Blocked = 'Dieses Fahrzeug passt nicht auf den Flatbed.',",
+            "-        Busy = 'Flatbed ist gerade beschäftigt.',",
+            "-        Cancelled = 'Abgebrochen.',",
+            "-        InVehicle = 'Steig zuerst aus.',",
+            "-    },",
+            "-}",
+            "-",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-09T17:01:16Z\",\"webhooks\":{\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\"},\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/",
+            "+{\"webhooks\":{\"join\":{\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"channelId\":\"1448120760391565352\"},\"afk\":{\"webhookId\":\"1512475306554953789\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"channelId\":\"1512475286229356617\"},\"fr"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/flatbed.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/flatbed.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]

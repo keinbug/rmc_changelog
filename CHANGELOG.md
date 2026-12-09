@@ -2,6 +2,35 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-09 21:23 Uhr
+**+0** neu · **~2** geändert · **-2** gelöscht
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
+-Config.Flatbed = {
+-    Enabled = true,
+-    Jobs = { mechanic = true },
+-    LoadDurationMs = 0,         -- 0 = direkt in den Alpha-Modus
+-    UnloadDurationMs = 2800,
+-    MaxLoadDist = 12.0,
+-    TargetDistance = 3.5,
+-    -- Fahrzeugklassen die NICHT geladen werden (Helis, Boote, Flugzeuge, Züge)
+-    BlockedClasses = { [13] = false, [14] = true, [15] = true, [16] = true, [21] = true },
+-    Default = { bone = 'bodyshell', offset = { x = 0.0, y = -2.2, z = 0.55 }, rot = { x = 0.0, y = 0.0, z = 0.0 }, loadFromY = -7.8 },
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-09T17:01:16Z","webhooks":{"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211136","webhookId":"1552971101741654046"},"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/
++{"webhooks":{"join":{"webhookId":"1552971091771924552","url":"https://discord.com/api/webhooks/1552971091771924552/***","channelId":"1448120760391565352"},"afk":{"webhookId":"1512475306554953789","url":"https://discord.com/api/webhooks/1512475306554953789/***","channelId":"1512475286229356617"},"fr
+```
+`− resources/[selfcode]/rmc_core/client/flatbed.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_core/server/flatbed.lua`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-09 20:23 Uhr
 **+0** neu · **~4** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_housing/client/garage.lua`
@@ -3857,20 +3886,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","updatedAt":"2026-12-05T17:01:21Z","webhooks":{"txadmin":{"channelId":"1552989823604756600","webhookId":"1552989826213617715","url":"https://discord.com/api/webhooks/1552989826213617715/***"},"faction":{"channelId":"1551161570439208960","webhookId":"1551161573194
 +{"webhooks":{"joinleave":{"channelId":"1570427413605781594","url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415"},"hotdog":{"channelId":"1474547082076622979","url":"https://discord.com/api/webhooks/1474547103081566412/***","webhookId":"14745471030815664
-```
-
-## 2026-12-05 23:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--    "lastBackup": 1796420641,
--            "backupFile": "banlist_22_28_30_11_2026.json",
--            "backupDate": "22_28_30_11_2026",
--            "backupTimestamp": 1796074112
--        },
--        {
--            "backupFile": "banlist_22_30_30_11_2026.json",
--            "backupDate": "22_30_30_11_2026",
--            "id": 11,
--            "backupTimestamp": 1796074237
 ```
