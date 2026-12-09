@@ -2,6 +2,35 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-09 23:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-            "backupDate": "22_41_04_12_2026",
+-            "backupFile": "banlist_22_41_04_12_2026.json",
+-            "backupTimestamp": 1796420516,
+-            "id": 11
+-        },
+-        {
+-            "backupDate": "22_44_04_12_2026",
+-            "backupFile": "banlist_22_44_04_12_2026.json",
+-            "backupTimestamp": 1796420641,
+-            "id": 11
+```
+`~ resources/[manuell_start]/es_extended/server/modules/onesync.lua`
+```diff
++    local modelName = tostring(vehicleModel) -- für die Fehlermeldung (nach joaat nur noch der Hash)
++    local invoker = GetInvokingResource() or GetCurrentResourceName()
++        local anyPlayer = true
++            else
++                anyPlayer = false
+-            return reject("No players found nearby to check vehicle type! Alternatively, you can specify the vehicle type manually.")
++            if not anyPlayer then
++                return reject(("Fahrzeugtyp kann nicht geprüft werden: kein Spieler online (Modell: %s, Resource: %s)"):format(modelName, invoker))
++            end
++            -- Client meldet: Modell existiert nicht (falscher Name oder Addon-Fahrzeug nicht gestreamt)
+```
+
 ## 2026-12-09 21:23 Uhr
 **+0** neu · **~2** geändert · **-2** gelöscht
 `~ resources/[selfcode]/rmc_core/config.lua`
@@ -3878,12 +3907,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `~ resources/[manuell_start]/ox_inventory/web/images/propofol.png`
 ```diff
 (Binärdatei / kein Text-Diff)
-```
-
-## 2026-12-06 00:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-05T17:01:21Z","webhooks":{"txadmin":{"channelId":"1552989823604756600","webhookId":"1552989826213617715","url":"https://discord.com/api/webhooks/1552989826213617715/***"},"faction":{"channelId":"1551161570439208960","webhookId":"1551161573194
-+{"webhooks":{"joinleave":{"channelId":"1570427413605781594","url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415"},"hotdog":{"channelId":"1474547082076622979","url":"https://discord.com/api/webhooks/1474547103081566412/***","webhookId":"14745471030815664
 ```

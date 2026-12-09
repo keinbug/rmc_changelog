@@ -2,22 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-01T23:26:17+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 0,
-        "deleted": 1,
-        "total": 79471
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [],
-      "deleted": [
-        "resources/sync_test2.tmp"
-      ]
-    },
-    {
       "time": "2026-10-01T23:29:02+02:00",
       "initial": false,
       "counts": {
@@ -102422,6 +102406,108 @@
           "status": "D",
           "lines": [
             "- Gelöscht"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-09T23:23:24+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 78961
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+        "resources/[manuell_start]/es_extended/server/modules/onesync.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-            \"backupDate\": \"22_41_04_12_2026\",",
+            "-            \"backupFile\": \"banlist_22_41_04_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796420516,",
+            "-            \"id\": 11",
+            "-        },",
+            "-        {",
+            "-            \"backupDate\": \"22_44_04_12_2026\",",
+            "-            \"backupFile\": \"banlist_22_44_04_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796420641,",
+            "-            \"id\": 11",
+            "-        },",
+            "-        {",
+            "-            \"backupDate\": \"22_44_05_12_2026\",",
+            "-            \"backupTimestamp\": 1796507070,",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"22_44_05_12_2026\",",
+            "+            \"backupTimestamp\": 1796507070",
+            "-            \"backupDate\": \"22_46_05_12_2026\",",
+            "-            \"backupTimestamp\": 1796507195,",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"22_46_05_12_2026\",",
+            "+            \"backupTimestamp\": 1796507195",
+            "-            \"backupDate\": \"22_48_06_12_2026\",",
+            "-            \"backupTimestamp\": 1796593710,",
+            "-            \"backupFile\": \"banlist_22_48_06_12_2026.json\"",
+            "+            \"backupFile\": \"banlist_22_48_06_12_2026.json\",",
+            "+            \"backupDate\": \"22_48_06_12_2026\",",
+            "+            \"backupTimestamp\": 1796593710",
+            "-            \"backupDate\": \"22_50_06_12_2026\",",
+            "-            \"backupTimestamp\": 1796593835,",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"22_50_06_12_2026\",",
+            "+            \"backupTimestamp\": 1796593835",
+            "-            \"backupDate\": \"22_51_07_12_2026\",",
+            "-            \"backupTimestamp\": 1796680319,",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"22_51_07_12_2026\",",
+            "+            \"backupTimestamp\": 1796680319",
+            "-            \"backupDate\": \"22_54_07_12_2026\",",
+            "-            \"backupTimestamp\": 1796680444,",
+            "-            \"backupFile\": \"banlist_22_54_07_12_2026.json\"",
+            "+            \"backupFile\": \"banlist_22_54_07_12_2026.json\",",
+            "+            \"backupDate\": \"22_54_07_12_2026\",",
+            "+            \"backupTimestamp\": 1796680444",
+            "-            \"backupDate\": \"22_55_08_12_2026\",",
+            "-            \"backupTimestamp\": 1796766957,",
+            "-            \"backupFile\": \"banlist_22_55_08_12_2026.json\"",
+            "+            \"backupFile\": \"banlist_22_55_08_12_2026.json\",",
+            "+            \"backupDate\": \"22_55_08_12_2026\",",
+            "+            \"backupTimestamp\": 1796766957",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_22_58_08_12_2026.json\",",
+            "+            \"backupTimestamp\": 1796767082",
+            "+        },",
+            "+        {",
+            "-            \"backupTimestamp\": 1796767082,"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/es_extended/server/modules/onesync.lua",
+          "status": "M",
+          "lines": [
+            "+    local modelName = tostring(vehicleModel) -- für die Fehlermeldung (nach joaat nur noch der Hash)",
+            "+    local invoker = GetInvokingResource() or GetCurrentResourceName()",
+            "+        local anyPlayer = true",
+            "+            else",
+            "+                anyPlayer = false",
+            "-            return reject(\"No players found nearby to check vehicle type! Alternatively, you can specify the vehicle type manually.\")",
+            "+            if not anyPlayer then",
+            "+                return reject((\"Fahrzeugtyp kann nicht geprüft werden: kein Spieler online (Modell: %s, Resource: %s)\"):format(modelName, invoker))",
+            "+            end",
+            "+            -- Client meldet: Modell existiert nicht (falscher Name oder Addon-Fahrzeug nicht gestreamt)",
+            "+            return reject((\"Fahrzeugmodell nicht gefunden: %s (Resource: %s)\"):format(modelName, invoker))"
           ]
         }
       ]
