@@ -2,6 +2,61 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-09 20:23 Uhr
+**+0** neu · **~4** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_housing/client/garage.lua`
+```diff
++-- Charakterwechsel (Logout ohne Disconnect): lokal aufräumen, den Merker aber behalten,
++-- damit derselbe Charakter beim nächsten Einloggen erkannt wird
++function Garage.logout()
++    if not Garage.current then return end
++    clearCars()
++    if exitPoint then exitPoint:remove(); exitPoint = nil end
++    setText(nil)
++    Garage.current = nil
++    Garage.busy = false
++    RestoreMinimap()
+```
+`~ resources/[selfcode]/rmc_housing/client/main.lua`
+```diff
++---------------------------------------------------------------------
++-- Login: erst den Spawn abwarten, dann erkennen, ob der Spieler im Haus war
++---------------------------------------------------------------------
++-- Der Spawn kommt NACH esx:playerLoaded (rmc_charsystem: spawnAt, ESX ohne Multichar: ESX.SpawnPlayer).
++-- Vorher steht der Ped noch in der Charakterauswahl, Position und Routing-Bucket stimmen dann nicht.
++local spawnedAt = -1
++AddEventHandler('rmc_charsystem:client:spawned', function() spawnedAt = GetGameTimer() end)
++AddEventHandler('esx:onPlayerSpawn', function() spawnedAt = GetGameTimer() end)
++
++local function waitForSpawn(loadedAt)
+```
+`~ resources/[selfcode]/rmc_housing/server/garage.lua`
+```diff
+-    if x then LastInside[x.identifier] = nil end
++    if x then Housing.setLastInside(x.identifier, nil) end
++-- Charakterwechsel (Logout ohne Disconnect): Garage-Zustand aufräumen, der Merker bleibt für den nächsten Login
++AddEventHandler('esx:playerLogout', function(src)
++    src = tonumber(src)
++    if src then GarageInside[src] = nil end
++end)
++
+-    if x then LastInside[x.identifier] = pid end
++    if x then Housing.setLastInside(x.identifier, pid, true) end
+```
+`~ resources/[selfcode]/rmc_housing/server/main.lua`
+```diff
++-- "Zuletzt drinnen" je Charakter: im Speicher und zusätzlich als Server-KVP, damit es auch einen
++-- Server-Neustart übersteht und ohne Merker auf dem Client funktioniert (anderer PC, Cache gelöscht).
++local LAST_KVP = 'rmch_last:'
++
++function Housing.setLastInside(identifier, pid, garage)
++    if not identifier then return end
++    if pid then
++        LastInside[identifier] = { pid = pid, garage = garage == true }
++        SetResourceKvp(LAST_KVP .. identifier, json.encode(LastInside[identifier]))
++    else
+```
+
 ## 2026-12-09 18:23 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -3818,12 +3873,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "backupDate": "22_30_30_11_2026",
 -            "id": 11,
 -            "backupTimestamp": 1796074237
-```
-
-## 2026-12-05 18:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-05T09:01:12Z","categoryId":"1551161549018759170","webhooks":{"freecam_photo":{"webhookId":"1551520460649406564","channelId":"1551519788675768410","url":"https://discord.com/api/webhooks/1551520460649406564/***"},"sozialstunden":{"webhookId":"1552971083731181709","channelId":"1
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-05T17:01:21Z","webhooks":{"txadmin":{"channelId":"1552989823604756600","webhookId":"1552989826213617715","url":"https://discord.com/api/webhooks/1552989826213617715/***"},"faction":{"channelId":"1551161570439208960","webhookId":"1551161573194
 ```
