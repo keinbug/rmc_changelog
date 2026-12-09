@@ -102048,6 +102048,90 @@
           ]
         }
       ]
+    },
+    {
+      "time": "2026-12-09T03:23:28+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78963
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[okok]/okokBanking/transactions.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[okok]/okokBanking/transactions.json",
+          "status": "M",
+          "lines": [
+            "-    \"char4:95e98569cca18ee079f5fe27ab54152ede42f277\": [",
+            "+    \"char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\": [",
+            "-            \"reason\": \"Savings account interest payment (Period 45)\",",
+            "-            \"date\": \"2026/11/26 - 10:01:09\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"sender_name\": \"Savings Interest\",",
+            "-            \"receiver_identifier\": \"char4:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"value\": 3016",
+            "+            \"type\": \"withdraw\",",
+            "+            \"value\": 100000,",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"receiver_name\": \"Geldbörse\",",
+            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "+            \"sender_name\": \"Timo Anderson\",",
+            "+            \"date\": \"2026/11/19 - 20:46:03\",",
+            "+            \"sender_identifier\": \"char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\"",
+            "-            \"reason\": \"Savings account interest payment (Period 44)\",",
+            "-            \"date\": \"2026/11/18 - 10:00:25\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"sender_name\": \"Savings Interest\",",
+            "-            \"receiver_identifier\": \"char4:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"value\": 2943",
+            "+            \"type\": \"withdraw\",",
+            "+            \"value\": 500,",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"receiver_name\": \"cd_garage\",",
+            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "+            \"sender_name\": \"Timo Anderson\",",
+            "+            \"date\": \"2026/10/06 - 21:19:34\",",
+            "+            \"sender_identifier\": \"char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\"",
+            "-            \"reason\": \"Savings account interest payment (Period 43)\",",
+            "-            \"date\": \"2026/11/10 - 10:00:58\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"sender_name\": \"Savings Interest\",",
+            "-            \"receiver_identifier\": \"char4:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"value\": 2871",
+            "+            \"type\": \"withdraw\",",
+            "+            \"value\": 500,",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"receiver_name\": \"cd_garage\",",
+            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "+            \"sender_name\": \"Timo Anderson\",",
+            "+            \"date\": \"2026/09/13 - 23:00:28\",",
+            "+            \"sender_identifier\": \"char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\"",
+            "-            \"reason\": \"Savings account interest payment (Period 42)\",",
+            "-            \"date\": \"2026/11/02 - 10:01:02\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"sender_name\": \"Savings Interest\",",
+            "-            \"receiver_identifier\": \"char4:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"value\": 2801",
+            "+            \"type\": \"withdraw\",",
+            "+            \"value\": 105000,"
+          ]
+        }
+      ]
     }
   ]
 }
