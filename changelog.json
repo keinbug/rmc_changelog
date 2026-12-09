@@ -2,24 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-01T23:21:21+02:00",
-      "initial": false,
-      "counts": {
-        "added": 1,
-        "modified": 1,
-        "deleted": 0,
-        "total": 79472
-      },
-      "truncated": false,
-      "added": [
-        "resources/sync_test.tmp"
-      ],
-      "modified": [
-        "cfg/scripte.cfg"
-      ],
-      "deleted": []
-    },
-    {
       "time": "2026-10-01T23:21:38+02:00",
       "initial": false,
       "counts": {
@@ -102141,6 +102123,32 @@
           "lines": [
             "-{\"webhooks\":{\"esx_useractions\":{\"channelId\":\"1557386339866120252\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"webhookId\":\"1557386342755991582\"},\"pepperspray\":{\"channelId\":\"1578547769025503283\",\"url\":\"https://discord.com/api/webhooks/1578547771214921769/***\",\"webhookId\":\"157854",
             "+{\"webhooks\":{\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"channelId\":\"1560007812342489120\",\"webhookId\":\"1560007815156998144\"},\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"channelId\":\"1551161580324921455\",\"webhookId\":\"1551161582942158879\"}"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-09T10:22:56+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78963
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"channelId\":\"1560007812342489120\",\"webhookId\":\"1560007815156998144\"},\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"channelId\":\"1551161580324921455\",\"webhookId\":\"1551161582942158879\"}",
+            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"channelId\":\"1560007812342489120\",\"webhookId\":\"1560007815156998144\"},\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"channelId\":\"1559665845330907296\""
           ]
         }
       ]

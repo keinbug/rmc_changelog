@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-09 10:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"poster":{"url":"https://discord.com/api/webhooks/1560007815156998144/***","channelId":"1560007812342489120","webhookId":"1560007815156998144"},"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","channelId":"1551161580324921455","webhookId":"1551161582942158879"}
++{"categoryId":"1551161549018759170","webhooks":{"poster":{"url":"https://discord.com/api/webhooks/1560007815156998144/***","channelId":"1560007812342489120","webhookId":"1560007815156998144"},"doors":{"url":"https://discord.com/api/webhooks/1559665847771988080/***","channelId":"1559665845330907296"
+```
+
 ## 2026-12-09 06:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -3818,25 +3826,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"sozialstunden":{"url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"1552971083731181709","channelId":"1552971081491419187"},"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"155116157
 +{"updatedAt":"2026-12-05T09:01:12Z","categoryId":"1551161549018759170","webhooks":{"freecam_photo":{"webhookId":"1551520460649406564","channelId":"1551519788675768410","url":"https://discord.com/api/webhooks/1551520460649406564/***"},"sozialstunden":{"webhookId":"1552971083731181709","channelId":"1
-```
-
-## 2026-12-05 02:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char3:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
--        {
--            "date": "2026/12/04 - 22:25:42",
--            "reason": "Kartenkauf: Gold Card",
--            "sender_identifier": "char3:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c",
--            "sender_name": "Noah Anderson",
--            "receiver_name": "Bank (Kartenkauf)",
--            "type": "card_purchase",
--            "value": 300,
--            "receiver_identifier": "bank"
-```
-`~ resources/[selfcode]/rmc_core/data/sits.json`
-```diff
--[{"id":"sit_1791572244_8861","x":1225.8873,"label":"Sit Chair 4","z":68.0417,"anim":"base","dict":"timetable@ron@ig_3_couch","h":255.6565,"y":-420.7482},{"id":"sit_1791572300_6917","x":1226.4694,"label":"Sit Chair 2","z":68.0817,"anim":"ig_5_p3_base","dict":"timetable@ron@ig_5_p3","h":271.1957,"y":
-+[{"id":"sit_1791572244_8861","x":1225.8873,"label":"Sit Chair 4","z":68.0417,"anim":"base","dict":"timetable@ron@ig_3_couch","h":255.6565,"y":-420.7482},{"id":"sit_1791572300_6917","x":1226.4694,"label":"Sit Chair 2","z":68.0817,"anim":"ig_5_p3_base","dict":"timetable@ron@ig_5_p3","h":271.1957,"y":
 ```
