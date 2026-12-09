@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-10 00:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"join":{"webhookId":"1552971091771924552","url":"https://discord.com/api/webhooks/1552971091771924552/***","channelId":"1448120760391565352"},"afk":{"webhookId":"1512475306554953789","url":"https://discord.com/api/webhooks/1512475306554953789/***","channelId":"1512475286229356617"},"fr
++{"webhooks":{"me":{"webhookId":"1513950212480307490","channelId":"1513950191936344245","url":"https://discord.com/api/webhooks/1513950212480307490/***"},"versicherung":{"webhookId":"1535733186921898004","channelId":"1535733166138990602","url":"https://discord.com/api/webhooks/1535733186921898004/**
+```
+
 ## 2026-12-09 23:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -3880,31 +3888,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"joinleave":{"channelId":"1570427413605781594","url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415"},"hotdog":{"channelId":"1474547082076622979","url":"https://discord.com/api/webhooks/1474547103081566412/***","webhookId":"14745471030815664
 +{"updatedAt":"2026-12-06T01:29:27Z","categoryId":"1551161549018759170","webhooks":{"support":{"channelId":"1552971099317211136","webhookId":"1552971101741654046","url":"https://discord.com/api/webhooks/1552971101741654046/***"},"joinleave":{"channelId":"1570427413605781594","webhookId":"15704274160
-```
-
-## 2026-12-06 01:22 Uhr
-**+5** neu · **~1** geändert · **-0** gelöscht
-`+ resources/[manuell_start]/ox_inventory/web/images/blutabnahme_set.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/erstehilfe_set.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/kompresse.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/stabilisierungskit.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/ox_inventory/web/images/verband.png`
-```diff
-+ Neue Datei
-```
-`~ resources/[manuell_start]/ox_inventory/web/images/propofol.png`
-```diff
-(Binärdatei / kein Text-Diff)
 ```

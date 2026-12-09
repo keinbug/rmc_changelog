@@ -2,23 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-01T23:29:02+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 2,
-        "deleted": 0,
-        "total": 79471
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-        "resources/[selfcode]/rmc_core/config.lua"
-      ],
-      "deleted": []
-    },
-    {
       "time": "2026-10-02T00:19:27+02:00",
       "initial": false,
       "counts": {
@@ -102508,6 +102491,32 @@
             "+            end",
             "+            -- Client meldet: Modell existiert nicht (falscher Name oder Addon-Fahrzeug nicht gestreamt)",
             "+            return reject((\"Fahrzeugmodell nicht gefunden: %s (Resource: %s)\"):format(modelName, invoker))"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-10T00:22:50+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78961
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"join\":{\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"channelId\":\"1448120760391565352\"},\"afk\":{\"webhookId\":\"1512475306554953789\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"channelId\":\"1512475286229356617\"},\"fr",
+            "+{\"webhooks\":{\"me\":{\"webhookId\":\"1513950212480307490\",\"channelId\":\"1513950191936344245\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\"},\"versicherung\":{\"webhookId\":\"1535733186921898004\",\"channelId\":\"1535733166138990602\",\"url\":\"https://discord.com/api/webhooks/1535733186921898004/**"
           ]
         }
       ]
