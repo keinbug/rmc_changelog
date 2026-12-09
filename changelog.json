@@ -2,22 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-01T23:21:38+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 0,
-        "deleted": 1,
-        "total": 79471
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [],
-      "deleted": [
-        "resources/sync_test.tmp"
-      ]
-    },
-    {
       "time": "2026-10-01T23:25:14+02:00",
       "initial": false,
       "counts": {
@@ -102149,6 +102133,32 @@
           "lines": [
             "-{\"webhooks\":{\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"channelId\":\"1560007812342489120\",\"webhookId\":\"1560007815156998144\"},\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"channelId\":\"1551161580324921455\",\"webhookId\":\"1551161582942158879\"}",
             "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"channelId\":\"1560007812342489120\",\"webhookId\":\"1560007815156998144\"},\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"channelId\":\"1559665845330907296\""
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-09T18:23:31+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78963
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"channelId\":\"1560007812342489120\",\"webhookId\":\"1560007815156998144\"},\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"channelId\":\"1559665845330907296\"",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-09T17:01:16Z\",\"webhooks\":{\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\"},\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/"
           ]
         }
       ]
