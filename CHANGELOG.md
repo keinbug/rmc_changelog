@@ -2,6 +2,160 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-10 22:23 Uhr
+**+16** neu · **~8** geändert · **-1** gelöscht
+`+ backups/rmc_advent-before-music-removal-20261210/client.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_advent-before-music-removal-20261210/client_tree.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_advent-before-music-removal-20261210/config.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_advent-before-music-removal-20261210/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_advent-before-music-removal-20261210/html/index.html`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_advent-before-music-removal-20261210/html/script.js`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_advent-before-music-removal-20261210/html/style.css`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_advent-before-music-removal-20261210/server.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_advent-before-music-removal-20261210/server_tree.lua`
+```diff
++ Neue Datei
+```
+`+ backups/vehicles_keys-20261210/cl_integrations-before-gps.lua`
+```diff
++ Neue Datei
+```
+`+ backups/vehicles_keys-20261210/cl_integrations.lua`
+```diff
++ Neue Datei
+```
+`+ backups/vehicles_keys-20261210/lockpick.lua`
+```diff
++ Neue Datei
+```
+`+ backups/vehicles_keys-20261210/sv_integrations-before-gps.lua`
+```diff
++ Neue Datei
+```
+`+ backups/vehicles_keys-20261210/sv_integrations.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/basketball.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/basketball.lua`
+```diff
++ Neue Datei
+```
+`~ resources/[jaksam_scripte]/vehicles_keys/client/lockpick.lua`
+```diff
+-local LOCKPICK_ATTEMPTS = 5
+-
+-local function getClosestEntityType()
+-    local scriptName = Utils.getScriptName("doors_creator")
+-    local hasScript = GetResourceState(scriptName) == "started"
+-
+-	local vehicle = Framework.getClosestVehicle(3.0)
+-    if vehicle and not hasScript then return "vehicle" end -- Vehicle found but Doors Creator not started
+-
+-    local plyPed = PlayerPedId()
+```
+`~ resources/[jaksam_scripte]/vehicles_keys/integrations/cl_integrations.lua`
+```diff
+-EXTERNAL_EVENTS_NAMES = {
+-    ["esx:getSharedObject"] = nil, -- This is nil because it will be found automatically, change it to your one ONLY in the case it can't be found
+-}
+-
+-KEY_TO_BREAK_GLASS = 38
+-
+-KEY_TO_HOTWIRE = 74
+-
+-TEMPORARY_VEHICLE_BLIP = {
+-    active = true,
+```
+`~ resources/[jaksam_scripte]/vehicles_keys/integrations/sv_integrations.lua`
+```diff
+-
+-EXTERNAL_EVENTS_NAMES = {
+-    ["esx:getSharedObject"] = nil, -- This is nil because it will be found automatically, change it to your one ONLY in the case it can't be found
+-}
+-
+-SKIP_ITEM_EXISTS_CHECK = false
+-
+-POLICE_JOBS_NAMES = {
+-    ["police"] = true,
+-    ["sheriff"] = true,
+```
+`~ resources/[selfcode]/rmc_advent/client_tree.lua`
+```diff
+-local musicMuted = GetResourceKvpInt('xmas_music_muted') == 1
+-local lastVolume = -1.0
+-local M = T.Music
+-if M and M.Enabled then
+-    local function setVolume(vol)
+-        if math.abs(vol - lastVolume) < 0.01 then return end
+-        lastVolume = vol
+-        SendNUIMessage({ action = 'music', volume = vol })
+-    end
+-
+```
+`~ resources/[selfcode]/rmc_advent/config.lua`
+```diff
+-    Music = {
+-        Enabled   = true,
+-        Radius    = 40.0,  -- in diesem Umkreis hört man die Musik (leiser je weiter weg)
+-        MaxVolume = 0.35,  -- 0.0 – 1.0
+-
+-        -- 'synth' = eingebaute Glockenspiel-Weihnachtslieder (keine Dateien nötig)
+-        -- 'file'  = eigene Musikdateien aus html/sounds/ (z.B. { 'sounds/song1.ogg', 'sounds/song2.ogg' })
+-        Mode      = 'synth',
+-        Files     = { },
+-
+```
+`~ resources/[selfcode]/rmc_advent/fxmanifest.lua`
+```diff
+-description 'Adventskalender (24 Türchen) + Weihnachtsbaum mit Musik für ESX'
++description 'Adventskalender (24 Türchen) + Weihnachtsbaum für ESX'
+-    'html/script.js',
+-    'html/music.js',
+-    'html/sounds/*'
++    'html/script.js'
+```
+`~ resources/[selfcode]/rmc_advent/html/index.html`
+```diff
+-    <script src="music.js"></script>
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"txadmin":{"channelId":"1552989823604756600","webhookId":"1552989826213617715","url":"https://discord.com/api/webhooks/1552989826213617715/***"},"pepperspray":{"channelId":"1578547769025503283","webhookId":"1578547771214921769","url":"https://discord.
++{"webhooks":{"hotdog":{"webhookId":"1474547103081566412","url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979"},"charsystem":{"webhookId":"1579573034908393602","url":"https://discord.com/api/webhooks/1579573034908393602/***","channelId":"1579573031792148
+```
+`− resources/[selfcode]/rmc_housing/README.md`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-10 21:23 Uhr
 **+0** neu · **~4** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -3932,12 +4086,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[selfcode]/rmc_charsystem/install/README.md`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-07 18:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410","webhookId":"1551520460649406564"},"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","channelId":"1551161575690211428","webhookId":"1551161578
-+{"webhooks":{"txadmin":{"url":"https://discord.com/api/webhooks/1552989826213617715/***","channelId":"1552989823604756600","webhookId":"1552989826213617715"},"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211136","webhookId":"155297110174165404
 ```

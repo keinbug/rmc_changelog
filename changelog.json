@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-03T10:23:28+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80127
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"webhooks\":{\"adminjail\":{\"webhookId\":\"1551161578009796630\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"channelId\":\"1551161575690211428\"},\"willkommen\":{\"webhookId\":\"1551161597853049005\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"channelId\":\"1551161595436990575\"},\"versicherung\":{\"webhookId\":\"1457180941750632469\",\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"channelId\":\"1457180906816012401\"},\"hotdog\":{\"webhookId\":\"1474547103081566412\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"channelId\":\"1474547082076622979\"},\"sperrzone\":{\"webhookId\":\"1552971115209564220\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"channelId\":\"1552971110457286766\"},\"me\":{\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"channelId\":\"1513950191936344245\"},\"einreise\":{\"webhookId\":\"1552971088328392714\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"channelId\":\"1552971085937381431\"},\"lager\":{\"webhookId\":\"1551161582942158879\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"channelId\":\"1551161580324921455\"},\"ausbluten\":{\"webhookId\":\"1552971079239077968\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"channelId\":\"1552971076718297200\"},\"expose\":{\"webhookId\":\"1551624352477225113\",\"url\":\"https://discord.com/api/webhooks/1551624352477225113/***\",\"channelId\":\"1551624348660531240\"},\"faction\":{\"webhookId\":\"1551161573194731652\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"channelId\":\"1551161570439208960\"},\"support\":{\"webhookId\":\"1552971101741654046\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211136\"},\"bell\":{\"webhookId\":\"1471556835994767400\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"channelId\":\"1471556817061544068\"},\"frak\":{\"webhookId\":\"1552971096847028264\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"channelId\":\"1552971094267527169\"},\"default\":{\"webhookId\":\"1551161552537653269\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"channelId\":\"1551161550096699392\"},\"marriage\":{\"webhookId\":\"1467556382038429901\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"channelId\":\"1467556343492640830\"},\"sozialstunden\":{\"webhookId\":\"1552971083731181709\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"channelId\":\"1552971081491419187\"},\"clothing_strip\":{\"webhookId\":\"1551161592467423353\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"channelId\":\"1551161585614061618\"},\"staff\":{\"webhookId\":\"1552971123233394708\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"channelId\":\"1552971120460828763\"},\"basicneeds\":{\"webhookId\":\"1552971931869777932\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"channelId\":\"1417917687723724872\"},\"troll\":{\"webhookId\":\"1552971107500433498\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"channelId\":\"1552971103910236172\"},\"chopshop\":{\"webhookId\":\"1552971074814218312\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"channelId\":\"1552971071882399744\"},\"freecam_photo\":{\"webhookId\":\"1551520132319412284\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"channelId\":\"1551520126367572008\"},\"txadmin\":{\"webhookId\":\"1552989826213617715\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"channelId\":\"1552989823604756600\"},\"join\":{\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"channelId\":\"1448120760391565352\"},\"afk\":{\"webhookId\":\"1512475306554953789\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"channelId\":\"1512475286229356617\"}},\"updatedAt\":\"2026-10-02T23:45:14Z\",\"categoryId\":\"1551161549018759170\"}",
-            "+{\"webhooks\":{\"adminjail\":{\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"webhookId\":\"1551161578009796630\",\"channelId\":\"1551161575690211428\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"webhookId\":\"1552971079239077968\",\"channelId\":\"1552971076718297200\"},\"sperrzone\":{\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"1552971115209564220\",\"channelId\":\"1552971110457286766\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"webhookId\":\"1551520132319412284\",\"channelId\":\"1551520126367572008\"},\"basicneeds\":{\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"webhookId\":\"1552971931869777932\",\"channelId\":\"1417917687723724872\"},\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"webhookId\":\"1457180941750632469\",\"channelId\":\"1457180906816012401\"},\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"webhookId\":\"1552971101741654046\",\"channelId\":\"1552971099317211136\"},\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"webhookId\":\"1474547103081566412\",\"channelId\":\"1474547082076622979\"},\"afk\":{\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\",\"channelId\":\"1512475286229356617\"},\"marriage\":{\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"webhookId\":\"1467556382038429901\",\"channelId\":\"1467556343492640830\"},\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"webhookId\":\"1551161552537653269\",\"channelId\":\"1551161550096699392\"},\"join\":{\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"webhookId\":\"1552971091771924552\",\"channelId\":\"1448120760391565352\"},\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"webhookId\":\"1552971107500433498\",\"channelId\":\"1552971103910236172\"},\"txadmin\":{\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"webhookId\":\"1552989826213617715\",\"channelId\":\"1552989823604756600\"},\"chopshop\":{\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"webhookId\":\"1552971074814218312\",\"channelId\":\"1552971071882399744\"},\"expose\":{\"url\":\"https://discord.com/api/webhooks/1551624352477225113/***\",\"webhookId\":\"1551624352477225113\",\"channelId\":\"1551624348660531240\"},\"staff\":{\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"webhookId\":\"1552971123233394708\",\"channelId\":\"1552971120460828763\"},\"clothing_strip\":{\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"webhookId\":\"1551161592467423353\",\"channelId\":\"1551161585614061618\"},\"sozialstunden\":{\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"1552971083731181709\",\"channelId\":\"1552971081491419187\"},\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\",\"channelId\":\"1513950191936344245\"},\"faction\":{\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\",\"channelId\":\"1551161570439208960\"},\"frak\":{\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"webhookId\":\"1552971096847028264\",\"channelId\":\"1552971094267527169\"},\"willkommen\":{\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"webhookId\":\"1551161597853049005\",\"channelId\":\"1551161595436990575\"},\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"webhookId\":\"1552971088328392714\",\"channelId\":\"1552971085937381431\"},\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"webhookId\":\"1551161582942158879\",\"channelId\":\"1551161580324921455\"},\"bell\":{\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"webhookId\":\"1471556835994767400\",\"channelId\":\"1471556817061544068\"}},\"updatedAt\":\"2026-10-03T08:00:55Z\",\"categoryId\":\"1551161549018759170\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-03T11:23:52+02:00",
       "initial": false,
       "counts": {
@@ -110603,6 +110577,459 @@
             "+            \"type\": \"withdraw\",",
             "+            \"sender_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\"",
             "+        },"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-10T22:23:32+01:00",
+      "initial": false,
+      "counts": {
+        "added": 16,
+        "modified": 8,
+        "deleted": 1,
+        "total": 78991
+      },
+      "truncated": false,
+      "added": [
+        "backups/rmc_advent-before-music-removal-20261210/client.lua",
+        "backups/rmc_advent-before-music-removal-20261210/client_tree.lua",
+        "backups/rmc_advent-before-music-removal-20261210/config.lua",
+        "backups/rmc_advent-before-music-removal-20261210/fxmanifest.lua",
+        "backups/rmc_advent-before-music-removal-20261210/html/index.html",
+        "backups/rmc_advent-before-music-removal-20261210/html/script.js",
+        "backups/rmc_advent-before-music-removal-20261210/html/style.css",
+        "backups/rmc_advent-before-music-removal-20261210/server.lua",
+        "backups/rmc_advent-before-music-removal-20261210/server_tree.lua",
+        "backups/vehicles_keys-20261210/cl_integrations-before-gps.lua",
+        "backups/vehicles_keys-20261210/cl_integrations.lua",
+        "backups/vehicles_keys-20261210/lockpick.lua",
+        "backups/vehicles_keys-20261210/sv_integrations-before-gps.lua",
+        "backups/vehicles_keys-20261210/sv_integrations.lua",
+        "resources/[selfcode]/rmc_core/client/basketball.lua",
+        "resources/[selfcode]/rmc_core/server/basketball.lua"
+      ],
+      "modified": [
+        "resources/[jaksam_scripte]/vehicles_keys/client/lockpick.lua",
+        "resources/[jaksam_scripte]/vehicles_keys/integrations/cl_integrations.lua",
+        "resources/[jaksam_scripte]/vehicles_keys/integrations/sv_integrations.lua",
+        "resources/[selfcode]/rmc_advent/client_tree.lua",
+        "resources/[selfcode]/rmc_advent/config.lua",
+        "resources/[selfcode]/rmc_advent/fxmanifest.lua",
+        "resources/[selfcode]/rmc_advent/html/index.html",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [
+        "resources/[selfcode]/rmc_housing/README.md"
+      ],
+      "diffs": [
+        {
+          "path": "backups/rmc_advent-before-music-removal-20261210/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_advent-before-music-removal-20261210/client_tree.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_advent-before-music-removal-20261210/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_advent-before-music-removal-20261210/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_advent-before-music-removal-20261210/html/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_advent-before-music-removal-20261210/html/script.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_advent-before-music-removal-20261210/html/style.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_advent-before-music-removal-20261210/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_advent-before-music-removal-20261210/server_tree.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/vehicles_keys-20261210/cl_integrations-before-gps.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/vehicles_keys-20261210/cl_integrations.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/vehicles_keys-20261210/lockpick.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/vehicles_keys-20261210/sv_integrations-before-gps.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/vehicles_keys-20261210/sv_integrations.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/basketball.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/basketball.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/vehicles_keys/client/lockpick.lua",
+          "status": "M",
+          "lines": [
+            "-local LOCKPICK_ATTEMPTS = 5\r",
+            "-\r",
+            "-local function getClosestEntityType()\r",
+            "-    local scriptName = Utils.getScriptName(\"doors_creator\")\r",
+            "-    local hasScript = GetResourceState(scriptName) == \"started\"\r",
+            "-\r",
+            "-\tlocal vehicle = Framework.getClosestVehicle(3.0)\r",
+            "-    if vehicle and not hasScript then return \"vehicle\" end -- Vehicle found but Doors Creator not started\r",
+            "-\r",
+            "-    local plyPed = PlayerPedId()\r",
+            "-    local plyCoords = GetEntityCoords(plyPed)\r",
+            "-\r",
+            "-\tlocal doorData, doorDistance = exports[scriptName]:getClosestActiveDoor()\r",
+            "-\r",
+            "-\tif not vehicle and (not doorData or doorDistance > 5.0) then return nil end -- No entity found\r",
+            "-\tif not vehicle then return \"door\" end -- Only door found\r",
+            "-\tif not doorData or doorDistance > 5.0 then return \"vehicle\" end -- Only vehicle found\r",
+            "-\r",
+            "-    local vehicleDistance = #(GetEntityCoords(vehicle) - plyCoords)\r",
+            "-\treturn vehicleDistance < doorDistance and \"vehicle\" or \"door\"\r",
+            "-end\r",
+            "-\r",
+            "-RegisterNetEvent(Utils.eventsPrefix .. \":useLockpick\", function()\r",
+            "-    local closestEntityType = getClosestEntityType()\r",
+            "-    if closestEntityType ~= \"vehicle\" then\r",
+            "-        TriggerEvent(\"doors_creator:startLockpick\", true)\r",
+            "-        return\r",
+            "-    end\r",
+            "-\r",
+            "-    local vehicle = Framework.getClosestVehicle(3.0)\r",
+            "-    if(not vehicle) then notifyClient(getLocalizedText(\"no_vehicles_available\")) return end\r",
+            "-\r",
+            "-    if GetResourceState(\"rmc_core\") == \"started\" then\r",
+            "-        local wrecked = false\r",
+            "-        pcall(function()\r",
+            "-            wrecked = exports[\"rmc_core\"]:IsVehicleWrecked(vehicle)\r",
+            "-        end)\r",
+            "-        if wrecked then\r",
+            "-            notifyClient(\"Das Fahrzeug ist Schrott und lässt sich nicht mehr öffnen.\")\r",
+            "-            return\r",
+            "-        end\r",
+            "-    end\r",
+            "-\r",
+            "-    if(GetVehicleDoorLockStatus(vehicle) ~= 2) then notifyClient(getLocalizedText(\"not_locked\")) return end\r",
+            "-\r",
+            "-    local canDo = TriggerServerPromise(Utils.eventsPrefix .. \":useLockpick\")\r",
+            "-    if(not canDo) then return end\r",
+            "-\r",
+            "-    local plyPed = PlayerPedId()\r",
+            "-\r",
+            "-    TaskTurnPedToFaceEntity(plyPed, vehicle, 2000)\r",
+            "-\r",
+            "-    Citizen.Wait(2000)\r",
+            "-\r",
+            "-    local animDict = \"anim@amb@clubhouse@tutorial@bkr_tut_ig3@\"\r",
+            "-    local animName = \"machinic_loop_mechandplayer\"\r",
+            "-\r",
+            "-    RequestAnimDict(animDict)\r",
+            "-    while not HasAnimDictLoaded(animDict) do\r",
+            "-        Citizen.Wait(10)\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/vehicles_keys/integrations/cl_integrations.lua",
+          "status": "M",
+          "lines": [
+            "-EXTERNAL_EVENTS_NAMES = {\r",
+            "-    [\"esx:getSharedObject\"] = nil, -- This is nil because it will be found automatically, change it to your one ONLY in the case it can't be found\r",
+            "-}\r",
+            "-\r",
+            "-KEY_TO_BREAK_GLASS = 38\r",
+            "-\r",
+            "-KEY_TO_HOTWIRE = 74\r",
+            "-\r",
+            "-TEMPORARY_VEHICLE_BLIP = {\r",
+            "-    active = true,\r",
+            "-    sprite = 225,\r",
+            "-    color = 5,\r",
+            "-    scale = 0.8,\r",
+            "-    duration = 4000, -- ms to display the blip\r",
+            "-}\r",
+            "-\r",
+            "-BLIP_TIME_AFTER_POLICE_ALERT = 120\r",
+            "-\r",
+            "-    You can edit this function if you want to add second jobs or anything like that (editing this function is down to you)\r",
+            "-    If you edit this, you WILL have also to edit the function in sv_integrations.lua file\r",
+            "-]]\r",
+            "-function isAllowedForJobs(allowedJobs)\r",
+            "-    if(not allowedJobs) then return true end\r",
+            "-\r",
+            "-    local playerJob = Framework.getPlayerJob()\r",
+            "-\r",
+            "-    if(allowedJobs[playerJob] == true) then\r",
+            "-        return true\r",
+            "-    elseif(allowedJobs[playerJob]) then\r",
+            "-        local playerJobGrade = tostring( Framework.getPlayerJobGrade() )\r",
+            "-\r",
+            "-        return allowedJobs[playerJob] and allowedJobs[playerJob][playerJobGrade]\r",
+            "-    else\r",
+            "-        return false\r",
+            "-    end\r",
+            "-end\r",
+            "-\r",
+            "-FONT_FOR_3D_TEXT = 4\r",
+            "-\r",
+            "-    Default progressbar color (must be a hex code). Examples:\r",
+            "-    \"#0fffef\" - Light blue\r",
+            "-    \"#ff0f0f\" - Red\r",
+            "-    \"#0f0fff\" - Blue\r",
+            "-]]\r",
+            "-DEFAULT_PROGRESSBAR_COLOR = \"#47ff33\"\r",
+            "-\r",
+            "-function DoesVehicleRequireHotwire(vehicle)\r",
+            "-    local excludedClasses = {\r",
+            "-        [8] = true, -- Motorcycles\r",
+            "-        [13] = true, -- Cycles\r",
+            "-        [21] = true, -- Trains? Who even uses them but why not\r",
+            "-    }\r",
+            "-\r",
+            "-    local vehicleClass = GetVehicleClass(vehicle)\r",
+            "-    if excludedClasses[vehicleClass] then\r",
+            "-        return false\r",
+            "-    end\r",
+            "-\r",
+            "-    return true\r",
+            "-end\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/vehicles_keys/integrations/sv_integrations.lua",
+          "status": "M",
+          "lines": [
+            "-\r",
+            "-EXTERNAL_EVENTS_NAMES = {\r",
+            "-    [\"esx:getSharedObject\"] = nil, -- This is nil because it will be found automatically, change it to your one ONLY in the case it can't be found\r",
+            "-}\r",
+            "-\r",
+            "-SKIP_ITEM_EXISTS_CHECK = false\r",
+            "-\r",
+            "-POLICE_JOBS_NAMES = {\r",
+            "-    [\"police\"] = true,\r",
+            "-    [\"sheriff\"] = true,\r",
+            "-}\r",
+            "-\r",
+            "-\r",
+            "-    If you set this to true, the script will retrieve all the online players vehicles from the database each X seconds (defined below)\r",
+            "-    If you set this to false, the script will need you to use the exports and the events in the Vehicles Keys documentation to manually refresh the vehicles\r",
+            "-]]\r",
+            "-CONTINUOUSLY_REFRESH_PLAYERS_OWNED_VEHICLES = true\r",
+            "-REFRESH_PLAYERS_OWNED_VEHICLES_TIME = 10 -- in seconds (only used if USE_OLD_REFRESH_METHOD is true)\r",
+            "-\r",
+            "-USE_OLD_REFRESH_METHOD = false\r",
+            "-\r",
+            "-VEHICLE_TRANSFER_ACCOUNT = \"bank\"\r",
+            "-\r",
+            "-    You can edit this function if you want to add second jobs or anything like that (editing this function is down to you)\r",
+            "-    If you edit this, you WILL have also to edit the function in cl_integrations.lua file\r",
+            "-]]\r",
+            "-function isPlayerAllowedForJobs(playerId, allowedJobs)\r",
+            "-    if(not allowedJobs) then return true end\r",
+            "-    \r",
+            "-    local playerJob = Framework.getPlayerJobName(playerId)\r",
+            "-\r",
+            "-    if(allowedJobs[playerJob] == true) then\r",
+            "-        return true\r",
+            "-    elseif(allowedJobs[playerJob]) then\r",
+            "-        local playerJobGrade = tostring( Framework.getPlayerJobGrade(playerId) )\r",
+            "-\r",
+            "-        return allowedJobs[playerJob] and allowedJobs[playerJob][playerJobGrade]\r",
+            "-    else\r",
+            "-        return false\r",
+            "-    end\r",
+            "-end\r",
+            "+-- You can edit the events on the right side if you for any reason don't use the default event name",
+            "+",
+            "+EXTERNAL_EVENTS_NAMES = {",
+            "+    [\"esx:getSharedObject\"] = nil, -- This is nil because it will be found automatically, change it to your one ONLY in the case it can't be found",
+            "+}",
+            "+",
+            "+-- Skips or not if an item exists (useful with inventories that doesn't save items in database or in ESX.Items table, example ox_inventory)",
+            "+SKIP_ITEM_EXISTS_CHECK = false",
+            "+",
+            "+-- Edit here your police jobs",
+            "+POLICE_JOBS_NAMES = {",
+            "+    [\"police\"] = true,",
+            "+    [\"sheriff\"] = true,",
+            "+}",
+            "+",
+            "+",
+            "+--[[",
+            "+    If you set this to true, the script will retrieve all the online players vehicles from the database each X seconds (defined below)",
+            "+    If you set this to false, the script will need you to use the exports and the events in the Vehicles Keys documentation to manually refresh the vehicles"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/client_tree.lua",
+          "status": "M",
+          "lines": [
+            "-local musicMuted = GetResourceKvpInt('xmas_music_muted') == 1",
+            "-local lastVolume = -1.0",
+            "-local M = T.Music",
+            "-if M and M.Enabled then",
+            "-    local function setVolume(vol)",
+            "-        if math.abs(vol - lastVolume) < 0.01 then return end",
+            "-        lastVolume = vol",
+            "-        SendNUIMessage({ action = 'music', volume = vol })",
+            "-    end",
+            "-",
+            "-    CreateThread(function()",
+            "-        Wait(1500)",
+            "-        SendNUIMessage({ action = 'musicInit', mode = M.Mode, files = M.Files or {} })",
+            "-",
+            "-        while true do",
+            "-            local sleep = 1000",
+            "-            local vol = 0.0",
+            "-            if not musicMuted then",
+            "-                local dist = #(GetEntityCoords(PlayerPedId()) - getPos().xyz)",
+            "-                if dist < M.Radius + 30.0 then sleep = 200 end",
+            "-                if dist < M.Radius then",
+            "-                    local f = 1.0 - (dist / M.Radius)",
+            "-                    vol = M.MaxVolume * f * f",
+            "-                    -- im Pausemenü leiser",
+            "-                    if IsPauseMenuActive() then vol = vol * 0.2 end",
+            "-                end",
+            "-            end",
+            "-            setVolume(vol)",
+            "-            Wait(sleep)",
+            "-        end",
+            "-    end)",
+            "-",
+            "-    if M.MuteCommand and M.MuteCommand ~= '' then",
+            "-        RegisterCommand(M.MuteCommand, function()",
+            "-            musicMuted = not musicMuted",
+            "-            SetResourceKvpInt('xmas_music_muted', musicMuted and 1 or 0)",
+            "-            ESX.ShowNotification(musicMuted and 'Weihnachtsmusik ausgeschaltet.' or 'Weihnachtsmusik eingeschaltet.')",
+            "-        end, false)",
+            "-    end",
+            "-end",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/config.lua",
+          "status": "M",
+          "lines": [
+            "-    Music = {",
+            "-        Enabled   = true,",
+            "-        Radius    = 40.0,  -- in diesem Umkreis hört man die Musik (leiser je weiter weg)",
+            "-        MaxVolume = 0.35,  -- 0.0 – 1.0",
+            "-",
+            "-        -- 'synth' = eingebaute Glockenspiel-Weihnachtslieder (keine Dateien nötig)",
+            "-        -- 'file'  = eigene Musikdateien aus html/sounds/ (z.B. { 'sounds/song1.ogg', 'sounds/song2.ogg' })",
+            "-        Mode      = 'synth',",
+            "-        Files     = { },",
+            "-",
+            "-        MuteCommand = 'xmasmusik', -- Spieler können die Musik für sich an/aus schalten",
+            "-    },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-description 'Adventskalender (24 Türchen) + Weihnachtsbaum mit Musik für ESX'",
+            "+description 'Adventskalender (24 Türchen) + Weihnachtsbaum für ESX'",
+            "-    'html/script.js',",
+            "-    'html/music.js',",
+            "-    'html/sounds/*'",
+            "+    'html/script.js'"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/html/index.html",
+          "status": "M",
+          "lines": [
+            "-    <script src=\"music.js\"></script>"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"txadmin\":{\"channelId\":\"1552989823604756600\",\"webhookId\":\"1552989826213617715\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\"},\"pepperspray\":{\"channelId\":\"1578547769025503283\",\"webhookId\":\"1578547771214921769\",\"url\":\"https://discord.",
+            "+{\"webhooks\":{\"hotdog\":{\"webhookId\":\"1474547103081566412\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"channelId\":\"1474547082076622979\"},\"charsystem\":{\"webhookId\":\"1579573034908393602\",\"url\":\"https://discord.com/api/webhooks/1579573034908393602/***\",\"channelId\":\"1579573031792148"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_housing/README.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]
