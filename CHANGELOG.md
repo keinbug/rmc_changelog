@@ -2,6 +2,1213 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-10 16:23 Uhr
+**+34** neu · **~107** geändert · **-8** gelöscht
+`+ ox.db`
+```diff
++ Neue Datei
+```
+`+ ox.db-shm`
+```diff
++ Neue Datei
+```
+`+ ox.db-wal`
+```diff
++ Neue Datei
+```
+`+ resources/[cd]/cd_bridge/client/integrations/voip.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/cfxlua-require/.github/FUNDING.yml`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/cfxlua-require/.gitignore`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/cfxlua-require/.luarc.default.jsonc`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/cfxlua-require/LICENSE`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/cfxlua-require/README.md`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/cfxlua-require/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/cfxlua-require/init.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/dist/client.js`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/dist/config.json`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/dist/dummy.js`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/dist/server/Entity-EyEvSWOK.js`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/dist/server/Ped-y3ROqPc4.js`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/dist/server/callback-Ii_aLvpi.js`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/dist/server/remote-class-D9jSi8j1.js`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/dist/server/server.js`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/dist/server/streaming-Cuw7nJ2T.js`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/dist/server/utils-FqvtmpKf.js`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/modules/Character.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/modules/Game/Entity.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/modules/Game/Ped.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/modules/Game/Player.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/modules/Game/Prop.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/modules/Game/Vehicle.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/modules/Logger.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/modules/RemoteClassConsumer.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/modules/SemVer.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/modules/User.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/resource/db.sql`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/resource/logger/fivemanage.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_lib/resource/logger/server.lua`
+```diff
++ Neue Datei
+```
+`~ cfg/scripte.cfg`
+```diff
+-
+-ensure testresource2
+```
+`~ resources/[cd]/cd_bridge/.fxap`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_bridge/client/core/callbacks.lua`
+```diff
+-                error_message = 'timed_out_after_5000ms',
++                error_message = 'timed_out_after_10000ms',
+```
+`~ resources/[cd]/cd_bridge/client/core/coords.lua`
+```diff
++end
++
++-- ┌──────────────────────────────────────────────────────────────────┐
++-- │                           CHECK COORDS                           │
++-- └──────────────────────────────────────────────────────────────────┘
++
++if Cfg.BridgeDebug then
++    local checkCoordsList, checkCoordsIndex = {}, 0
++
++    local function teleportToCheckCoords(index)
+```
+`~ resources/[cd]/cd_bridge/client/core/freecam.lua`
+```diff
+-function stopFreecam()
++function stopFreecam(stayInPlace)
+-        TeleportEntity(ped, coords, rot.z, {fade = false, skipGroundCheck = false})
++        TeleportEntity(ped, coords, rot.z, {fade = false, skipGroundCheck = stayInPlace == true})
++        local pressStart = nil
+-                    stopFreecam()
++                    pressStart = GetGameTimer()
++
++            if pressStart then
++                if not freecamCam then
+```
+`~ resources/[cd]/cd_bridge/client/core/functions.lua`
+```diff
+-function PlayAnimation(animDict, animName, duration, loop)
++local animationId = 0
++function PlayAnimation(animDict, animName, duration, loop, flag)
++-- Shows/hides a persistent on-screen prompt.
++-- Uses the configured DrawTextUI; when none is configured, falls back to the standard GTA help text (top-left).
++-- Example: PromptText('show', '[E] Open'), PromptText('hide'). Calling 'show' again just swaps the text.
++local promptTextActive = nil
++function PromptText(action, text)
++    if HasDrawTextUI and HasDrawTextUI() then
++        return DrawTextUI(action, text)
+```
+`~ resources/[cd]/cd_bridge/client/core/street_names.lua`
+```diff
+-    local localeKey = streetNames[streetHash]
++    local localeKey = streetNames[streetHash % 0x100000000]
+-    local localeKey = zoneNames[GetHashKey(zone)]
++    local localeKey = zoneNames[GetHashKey(zone) % 0x100000000]
+-    return ''
++    return GetLabelText(zone)
++end
++
++function GetStreetNameKey(coords)
++    coords = coords or GetEntityCoords(PlayerPedId())
+```
+`~ resources/[cd]/cd_bridge/client/core/vehicle_functions.lua`
+```diff
+-local function NormalizeModelHash(hash)
+-    hash = math.floor(hash)
+-    if hash > 2147483647 then
+-        hash = hash - 4294967296
+-    elseif hash < -2147483648 then
+-        hash = hash + 4294967296
+-    end
+-    return hash
+-end
+-
+```
+`~ resources/[cd]/cd_bridge/client/framework/esx.lua`
+```diff
+-    if not Player then return end
+-    TBL(Player)
++    if not Player or not Player.accounts then return end
++end
++
++-- ┌──────────────────────────────────────────────────────────────────┐
++-- │                              STATUS                              │
++-- └──────────────────────────────────────────────────────────────────┘
++
++local statusValues = {hunger = 100, thirst = 100, stress = 0}
+```
+`~ resources/[cd]/cd_bridge/client/framework/other.lua`
+```diff
++end
++
++-- ┌──────────────────────────────────────────────────────────────────┐
++-- │                              STATUS                              │
++-- └──────────────────────────────────────────────────────────────────┘
++
++function GetPlayerStatus()
++    return {hunger = 100, thirst = 100, stress = 0}
+```
+`~ resources/[cd]/cd_bridge/client/framework/qbcore.lua`
+```diff
+-    if not Player then return end
++    if not Player or not Player.money then return end
++end
++
++-- ┌──────────────────────────────────────────────────────────────────┐
++-- │                              STATUS                              │
++-- └──────────────────────────────────────────────────────────────────┘
++
++function GetPlayerStatus()
++    local player = GetPlayer()
+```
+`~ resources/[cd]/cd_bridge/client/framework/qbox.lua`
+```diff
+-    if not Player then return end
++    if not Player or not Player.money then return end
++end
++
++-- ┌──────────────────────────────────────────────────────────────────┐
++-- │                              STATUS                              │
++-- └──────────────────────────────────────────────────────────────────┘
++
++function GetPlayerStatus()
++    local player = QBX.PlayerData
+```
+`~ resources/[cd]/cd_bridge/client/framework/standalone.lua`
+```diff
++end
++
++-- ┌──────────────────────────────────────────────────────────────────┐
++-- │                              STATUS                              │
++-- └──────────────────────────────────────────────────────────────────┘
++
++function GetPlayerStatus()
++    return {hunger = 100, thirst = 100, stress = 0}
+```
+`~ resources/[cd]/cd_bridge/client/framework/vrp.lua`
+```diff
++end
++
++-- ┌──────────────────────────────────────────────────────────────────┐
++-- │                              STATUS                              │
++-- └──────────────────────────────────────────────────────────────────┘
++
++function GetPlayerStatus()
++    return {hunger = 100, thirst = 100, stress = 0}
+```
+`~ resources/[cd]/cd_bridge/client/init.lua`
+```diff
++Include('client/integrations/voip.lua')
+```
+`~ resources/[cd]/cd_bridge/client/integrations/drawtextui.lua`
+```diff
++-- Returns true when a supported DrawTextUI resource is configured (not 'none').
++function HasDrawTextUI()
++    return drawTextUIHandler ~= drawTextUIHandlers.none
++end
++
+```
+`~ resources/[cd]/cd_bridge/client/integrations/hud.lua`
+```diff
++    if GetResourceState('cd_hud') == 'started' then
++        if state then
++            TriggerEvent('cd_hud:Player:ShowHud')
++            TriggerEvent('cd_hud:Vehicle:ShowHud')
++        else
++            TriggerEvent('cd_hud:Player:HideHud')
++            TriggerEvent('cd_hud:Vehicle:HideHud')
++        end
++    end
+```
+`~ resources/[cd]/cd_bridge/client/integrations/vehicle_fuel.lua`
+```diff
++
++    return fuel
+```
+`~ resources/[cd]/cd_bridge/fxmanifest.lua`
+```diff
+-version '1.5.0'
++version '1.5.1'
+```
+`~ resources/[cd]/cd_bridge/locales/lua/AR.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['AR'] = { -- arabic
+-    -- Codesign Scripts
+-    ['title'] = 'العنوان',
+-    ['cd_dispatch3d'] = 'الإرسال',
+-    ['cd_doorlock'] = 'قفل الأبواب',
+-    ['cd_eventcalendar'] = 'تقويم الفعاليات',
+-    ['cd_garage'] = 'مرآب',
+-    ['cd_mechanic'] = 'ميكانيكي',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/CZ.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['CZ'] = { -- czech
+-    -- Codesign Scripts
+-    ['title'] = 'Název',
+-    ['cd_dispatch3d'] = 'Dispečink',
+-    ['cd_doorlock'] = 'Zámek dveří',
+-    ['cd_eventcalendar'] = 'Kalendář událostí',
+-    ['cd_garage'] = 'Garáž',
+-    ['cd_mechanic'] = 'Mechanik',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/DE.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['DE'] = { -- german
+-    -- Codesign Scripts
+-    ['title'] = 'Titel',
+-    ['cd_dispatch3d'] = 'Dispatch',
+-    ['cd_doorlock'] = 'Türschloss',
+-    ['cd_eventcalendar'] = 'Veranstaltungskalender',
+-    ['cd_garage'] = 'Garage',
+-    ['cd_mechanic'] = 'Mechaniker',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/DK.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['DK'] = { -- danish
+-    -- Codesign Scripts
+-    ['title'] = 'Titel',
+-    ['cd_dispatch3d'] = 'Dispatch',
+-    ['cd_doorlock'] = 'Dørlås',
+-    ['cd_eventcalendar'] = 'Begivenhedskalender',
+-    ['cd_garage'] = 'Garage',
+-    ['cd_mechanic'] = 'Mekaniker',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/EN.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['EN'] = { -- english
+-    -- Codesign Scripts
+-    ['title'] = 'Title',
+-    ['cd_dispatch3d'] = 'Dispatch',
+-    ['cd_doorlock'] = 'Doorlock',
+-    ['cd_eventcalendar'] = 'Event Calendar',
+-    ['cd_garage'] = 'Garage',
+-    ['cd_mechanic'] = 'Mechanic',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/ES.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['ES'] = { -- spanish
+-    -- Codesign Scripts
+-    ['title'] = 'Título',
+-    ['cd_dispatch3d'] = 'Despacho',
+-    ['cd_doorlock'] = 'Cerraduras',
+-    ['cd_eventcalendar'] = 'Calendario de Eventos',
+-    ['cd_garage'] = 'Garaje',
+-    ['cd_mechanic'] = 'Mecánico',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/FR.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['FR'] = { -- french
+-    -- Codesign Scripts
+-    ['title'] = 'Titre',
+-    ['cd_dispatch3d'] = 'Dispatch',
+-    ['cd_doorlock'] = 'Verrouillage',
+-    ['cd_eventcalendar'] = 'Calendrier des Événements',
+-    ['cd_garage'] = 'Garage',
+-    ['cd_mechanic'] = 'Mécanicien',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/HI.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['HI'] = { -- hindi
+-    -- Codesign Scripts
+-    ['title'] = 'शीर्षक',
+-    ['cd_dispatch3d'] = 'डिस्पैच',
+-    ['cd_doorlock'] = 'दरवाज़ा लॉक',
+-    ['cd_eventcalendar'] = 'इवेंट कैलेंडर',
+-    ['cd_garage'] = 'गैरेज',
+-    ['cd_mechanic'] = 'मैकेनिक',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/IT.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['IT'] = { -- italian
+-    -- Codesign Scripts
+-    ['title'] = 'Titolo',
+-    ['cd_dispatch3d'] = 'Centrale',
+-    ['cd_doorlock'] = 'Blocco Porte',
+-    ['cd_eventcalendar'] = 'Calendario Eventi',
+-    ['cd_garage'] = 'Garage',
+-    ['cd_mechanic'] = 'Meccanico',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/JA.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['JA'] = { -- japanese
+-    -- Codesign Scripts
+-    ['title'] = 'タイトル',
+-    ['cd_dispatch3d'] = 'ディスパッチ',
+-    ['cd_doorlock'] = 'ドアロック',
+-    ['cd_eventcalendar'] = 'イベントカレンダー',
+-    ['cd_garage'] = 'ガレージ',
+-    ['cd_mechanic'] = '整備士',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/KR.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['KR'] = { -- korean
+-    -- Codesign Scripts
+-    ['title'] = '제목',
+-    ['cd_dispatch3d'] = 'Dispatch',
+-    ['cd_doorlock'] = '문 잠금',
+-    ['cd_eventcalendar'] = '이벤트 달력',
+-    ['cd_garage'] = '차고',
+-    ['cd_mechanic'] = '정비사',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/NL.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['NL'] = { -- dutch
+-    -- Codesign Scripts
+-    ['title'] = 'Titel',
+-    ['cd_dispatch3d'] = 'Meldkamer',
+-    ['cd_doorlock'] = 'Deurslot',
+-    ['cd_eventcalendar'] = 'Evenementenkalender',
+-    ['cd_garage'] = 'Garage',
+-    ['cd_mechanic'] = 'Monteur',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/NO.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['NO'] = { -- norwegian
+-    -- Codesign Scripts
+-    ['title'] = 'Tittel',
+-    ['cd_dispatch3d'] = 'Dispatch',
+-    ['cd_doorlock'] = 'Dørlås',
+-    ['cd_eventcalendar'] = 'Hendelseskalender',
+-    ['cd_garage'] = 'Garasje',
+-    ['cd_mechanic'] = 'Mekaniker',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/PL.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['PL'] = { -- polish
+-    -- Codesign Scripts
+-    ['title'] = 'Tytuł',
+-    ['cd_dispatch3d'] = 'Dyspozytornia',
+-    ['cd_doorlock'] = 'Zamek drzwi',
+-    ['cd_eventcalendar'] = 'Kalendarz Wydarzeń',
+-    ['cd_garage'] = 'Garaż',
+-    ['cd_mechanic'] = 'Mechanik',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/PT-BR.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['PT-BR'] = { -- brazilian portuguese
+-    -- Codesign Scripts
+-    ['title'] = 'Título',
+-    ['cd_dispatch3d'] = 'Despacho',
+-    ['cd_doorlock'] = 'Fechadura',
+-    ['cd_eventcalendar'] = 'Calendário de Eventos',
+-    ['cd_garage'] = 'Garagem',
+-    ['cd_mechanic'] = 'Mecânico',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/PT.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['PT'] = { -- portuguese (eu)
+-    -- Codesign Scripts
+-    ['title'] = 'Título',
+-    ['cd_dispatch3d'] = 'Despacho',
+-    ['cd_doorlock'] = 'Tranca de Porta',
+-    ['cd_eventcalendar'] = 'Calendário de Eventos',
+-    ['cd_garage'] = 'Garagem',
+-    ['cd_mechanic'] = 'Mecânico',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/RU.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['RU'] = { -- russian
+-    -- Codesign Scripts
+-    ['title'] = 'Название',
+-    ['cd_dispatch3d'] = 'Диспетчер',
+-    ['cd_doorlock'] = 'Замки дверей',
+-    ['cd_eventcalendar'] = 'Календарь событий',
+-    ['cd_garage'] = 'Гараж',
+-    ['cd_mechanic'] = 'Механик',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/SE.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['SE'] = { -- swedish
+-    -- Codesign Scripts
+-    ['title'] = 'Titel',
+-    ['cd_dispatch3d'] = 'Dispatch',
+-    ['cd_doorlock'] = 'Dörrlås',
+-    ['cd_eventcalendar'] = 'Evenemangskalender',
+-    ['cd_garage'] = 'Garage',
+-    ['cd_mechanic'] = 'Mekaniker',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/TR.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['TR'] = { -- turkish
+-    -- Codesign Scripts
+-    ['title'] = 'Başlık',
+-    ['cd_dispatch3d'] = 'Merkez',
+-    ['cd_doorlock'] = 'Kapı Kilidi',
+-    ['cd_eventcalendar'] = 'Etkinlik Takvimi',
+-    ['cd_garage'] = 'Garaj',
+-    ['cd_mechanic'] = 'Tamirci',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/UA.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['UA'] = { -- ukrainian
+-    -- Codesign Scripts
+-    ['title'] = 'Заголовок',
+-    ['cd_dispatch3d'] = 'Диспетчер',
+-    ['cd_doorlock'] = 'Замки дверей',
+-    ['cd_eventcalendar'] = 'Календар подій',
+-    ['cd_garage'] = 'Гараж',
+-    ['cd_mechanic'] = 'Механік',
+```
+`~ resources/[cd]/cd_bridge/locales/lua/ZH.lua`
+```diff
+-BridgeLocalesTable = BridgeLocalesTable or {}
+-
+-BridgeLocalesTable['ZH'] = { -- chinese (simplified)
+-    -- Codesign Scripts
+-    ['title'] = '标题',
+-    ['cd_dispatch3d'] = '调度',
+-    ['cd_doorlock'] = '门锁',
+-    ['cd_eventcalendar'] = '活动日历',
+-    ['cd_garage'] = '车库',
+-    ['cd_mechanic'] = '技工',
+```
+`~ resources/[cd]/cd_bridge/server/core/callbacks.lua`
+```diff
+-local ROUTES = {}
+-
+-local function sendClientEvent(eventName, source, ...)
+-    local args = {...}
+-    local payload = msgpack.pack(args)
+-
+-    if #payload >= 100000 then
+-        TriggerLatentClientEvent(eventName, source, 500000, table.unpack(args))
+-    else
+-        TriggerClientEvent(eventName, source, table.unpack(args))
+```
+`~ resources/[cd]/cd_bridge/server/core/debug.lua`
+```diff
+-local runtimeSide = IsDuplicityVersion() and 'server' or 'client'
+-
+-local function getFrameworkVersion()
+-    if Cfg.Framework == 'esx' then
+-        return GetResourceState('es_extended') == 'started' and  GetResourceMetadata('es_extended', 'version', 0) or 'unknown'
+-    elseif Cfg.Framework == 'qbcore' then
+-        return GetResourceState('qb-core') == 'started' and GetResourceMetadata('qb-core', 'version', 0) or 'unknown'
+-    elseif Cfg.Framework == 'qbox' then
+-        return GetResourceState('qbx_core') == 'started' and GetResourceMetadata('qbx_core', 'version', 0) or 'unknown'
+-    elseif Cfg.Framework == 'vrp' then
+```
+`~ resources/[cd]/cd_bridge/server/core/startup_config_validation.lua`
+```diff
+-function GetMissingPreStartItems(resource)
+-    while not PreStartItemsChecked[resource] do Wait(100) end
++function GetMissingPreStartItems(resource, timeout)
++    if Cfg.Inventory == 'none' then return {} end
++
++    timeout = GetGameTimer() + (timeout or 60000)
++    while not PreStartItemsChecked[resource] do
++        Wait(100)
++        if GetGameTimer() > timeout then
++            WARN('6283', '[GetMissingPreStartItems] Timed out waiting for the pre start item check of '..tostring(resource)..', skipping missing item checks.')
+```
+`~ resources/[cd]/cd_bridge/server/framework/esx.lua`
+```diff
++
++    elseif money_type == 'black_money' then
++        return Player.getAccount('black_money').money
++
++    elseif money_type == 'black_money' then
++        Player.addAccountMoney('black_money', amount, reason)
++
++    elseif money_type == 'black_money' then
++        Player.removeAccountMoney('black_money', amount, reason)
++        return true
+```
+`~ resources/[cd]/cd_bridge/server/framework/other.lua`
+```diff
++
++    elseif money_type == 'black_money' then
++        return 0
+```
+`~ resources/[cd]/cd_bridge/server/framework/qbcore.lua`
+```diff
++
++    elseif money_type == 'black_money' then
++        return Player.PlayerData.money['black_money'] or 0
++
++    elseif money_type == 'black_money' then
++        Player.Functions.AddMoney('black_money', amount, reason)
++
++    elseif money_type == 'black_money' then
++        Player.Functions.RemoveMoney('black_money', amount, reason)
++        return true
+```
+`~ resources/[cd]/cd_bridge/server/framework/qbox.lua`
+```diff
++
++    elseif money_type == 'black_money' then
++        return exports.qbx_core:GetMoney(source, 'black_money') or 0
++
++    elseif money_type == 'black_money' then
++        exports.qbx_core:AddMoney(source, 'black_money', amount, reason)
++
++    elseif money_type == 'black_money' then
++        exports.qbx_core:RemoveMoney(source, 'black_money', amount, reason)
++        return true
+```
+`~ resources/[cd]/cd_bridge/server/framework/vrp.lua`
+```diff
++
++    elseif money_type == 'black_money' then
++        return 0
+```
+`~ resources/[cd]/cd_bridge/shared/auto_detect.lua`
+```diff
++    },
++    Voip = {
++        'pma-voice',
++        'mumble-voip',
++        'saltychat',
++    Voip = Cfg.Voip,
++    if Cfg.Voip == 'auto_detect' or (Cfg.Voip == 'none' and ConfigBeforeAutoDetect.Voip == 'auto_detect') then
++        Cfg.Voip = detect(AutoDetectResources.Voip, 'none')
++        if RefreshVoipHandler then
++            RefreshVoipHandler()
+```
+`~ resources/[cd]/cd_bridge/shared/config.lua`
+```diff
+-Cfg = {}
+-
+-
+-Cfg.Framework = 'auto_detect'
+-
+-Cfg.Database = 'auto_detect'
+-
+-Cfg.Language = 'DE'
+-
+-Cfg.BridgeDebug = false -- General debug prints, plus debug commands for all players. Turn off on a live server.
+```
+`~ resources/[cd]/cd_bridge/shared/debug.lua`
+```diff
+-local SIDE = IsDuplicityVersion() and 'server' or 'client'
+-
+-function PrintDebugErrorCommands()
+-    local title = Locale('debug_error_commands')
+-    local serverOnly = Locale('command_list_server_only')
+-    local serverClient = Locale('command_list_server_client')
+-    local clientOnly = Locale('command_list_client_only')
+-
+-    local sections = {
+-        {
+```
+`~ resources/[cd]/cd_bridge/shared/file_loader.lua`
+```diff
++    'client/integrations/voip.lua',
+```
+`~ resources/[cd]/cd_bridge/shared/functions.lua`
+```diff
+-    if state == 'missing' or state == 'unknown' then
++    if state == 'missing' then
+```
+`~ resources/[cd]/cd_garage/.fxap`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/client/garage/inside_garage.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/client/garage/quick_garage.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/client/garage/return_vehicle.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/client/garage/sort_vehicle_data.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/client/garage/store_vehicle.lua`
+```diff
++    local plate = data.vehicle and GetPlate(data.vehicle)
+-    if storedSuccessfully then
+-        local plate = GetPlate(data.vehicle)
+-        local vehicleData, vehicleDataIndex = GetVehicleDataFromVehiclePlate(plate)
+-        PlayerVehicles[vehicleDataIndex].in_garage = 1
++    if storedSuccessfully and plate then
++        local _, vehicleDataIndex = GetVehicleDataFromVehiclePlate(plate)
++        if not vehicleDataIndex then
++            local cleanPlate = plate:gsub('%s+', '')
++            for index, v in pairs(PlayerVehicles or {}) do
+```
+`~ resources/[cd]/cd_garage/client/garage/transfer_garage.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/client/main/admin_setup.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/client/main/client.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/compatibility/server/vehicle_keys.lua`
+```diff
++    local src = source
++    if not vehicle or not GetPlayerName(src) then return end
++
+-    TriggerClientEvent('cd_garage:VehicleKeys:SetVehicleHotwired', source, netId, plate)
++    TriggerClientEvent('cd_garage:VehicleKeys:SetVehicleHotwired', src, netId, plate)
++    local src = source
++    if not vehicle or not GetPlayerName(src) then return end
++
+-    TriggerClientEvent('cd_garage:RemoveKeys', source, plate, vehicle)
++    TriggerClientEvent('cd_garage:RemoveKeys', src, plate, vehicle)
+```
+`~ resources/[cd]/cd_garage/fxmanifest.lua`
+```diff
+-version '6.3.5'
++version '6.3.7'
+```
+`~ resources/[cd]/cd_garage/server/features/impound.lua`
+```diff
+-end)
+-
+-exports('ApiUnimpound', function(plate, spawnVehicle)
+-    local okRun, err = pcall(removeVehicleFromImpound, 0, plate, spawnVehicle == true)
+-    if not okRun then print('^3[cd_garage] ApiUnimpound: ' .. tostring(err) .. '^7') end
+-    return true
+-end)
++end)
+```
+`~ resources/[cd]/cd_garage/server/features/property_garages.lua`
+```diff
+-RegisterServerEvent('cd_garage:PropertyGarage:Create', function(newGarageData)
+-    CreatePropertyGarage(source, newGarageData)
+-end)
+-
+-function CreatePropertyGarage(src, newGarageData)
+-    if not TypeCheck(newGarageData, 'table', '6545', 'data nil or not a table in cd_garage:PropertyGarage:Create') then
+-        return
+-    end
+-
+-    local garageId = GenerateUniqueId(12)
+```
+`~ resources/[cd]/cd_garage/server/features/vehicle_functions.lua`
+```diff
+-local VehicleSpawnLocks = {}
+-function CanVehicleSpawnFromThisGarage(plate, shellCoords, persistantSpawn, garageRaideSpawn)
+-    if persistantSpawn then
+-        return {
+-            result = true
+-        }
+-    end
+-
+-    local fakeData = FakePlateTable and FakePlateTable[plate]
+-    if fakeData and fakeData.originalplate then
+```
+`~ resources/[cd]/cd_garage/server/garage/get_vehicles.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/server/garage/return_vehicle.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/server/garage/store_vehicle.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/server/garage/transfer_garage.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/server/main/admin_setup.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[cd]/cd_garage/server/main/server.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[manuell_start]/ox_lib/README.md`
+```diff
+-# ox_lib
++# Ox Framework
+-A comprehensive FiveM development library that streamlines resource creation through shared utilities, UI components, and common framework abstractions.
++A development framework for FiveM, providing Lua and TypeScript developers with a modular runtime, reusable APIs, and UI components.
++
++Unlike traditional FiveM frameworks, Ox is designed to work alongside your existing resources and frameworks, including ESX and QBCore, rather than replace or conflict with them. Build secure, maintainable resources with less boilerplate, without locking your code into a particular framework.
+-For guidelines to contributing to the project, and to see our Contributor License Agreement, see [CONTRIBUTING.md](./CONTRIBUTING.md)\
++</div>
++
++For guidelines to contributing to the project, and to see our Contributor License Agreement, see [CONTRIBUTING.md](./CONTRIBUTING.md).
+```
+`~ resources/[manuell_start]/ox_lib/fxmanifest.lua`
+```diff
++name 'ox_lib'
++author 'Overextended'
++version '3.43.1'
++license 'LGPL-3.0-or-later'
+-lua54 'yes'
+-name 'ox_lib'
+-author 'Overextended'
+-version '3.40.3'
+-license 'LGPL-3.0-or-later'
+-repository 'https://github.com/overextended/ox_lib'
+```
+`~ resources/[manuell_start]/ox_lib/imports/callback/client.lua`
+```diff
+-    if promise then
+-        SetTimeout(callbackTimeout, function() promise:reject(("callback event '%s' timed out"):format(key)) end)
++    SetTimeout(callbackTimeout, function()
++        if not pendingCallbacks[key] then return end
++
++        local err = ("callback event '%s' timed out"):format(key)
++        pendingCallbacks[key] = nil
++        if promise then promise:reject(err) else error(err, 2) end
++    end)
++
+```
+`~ resources/[manuell_start]/ox_lib/imports/callback/server.lua`
+```diff
+-    if promise then
+-        SetTimeout(callbackTimeout, function() promise:reject(("callback event '%s' timed out"):format(key)) end)
++    SetTimeout(callbackTimeout, function()
++        if not pendingCallbacks[key] then return end
++
++        local err = ("callback event '%s' timed out"):format(key)
++        pendingCallbacks[key] = nil
++        if promise then promise:reject(err) else error(err, 2) end
++    end)
++
+```
+`~ resources/[manuell_start]/ox_lib/imports/class/shared.lua`
+```diff
++---@diagnostic disable
+-
++---@deprecated
+```
+`~ resources/[manuell_start]/ox_lib/imports/gameEntity/shared.lua`
+```diff
+-    https://github.com/overextended/ox_lib
+-
+-    This file is licensed under LGPL-3.0 or higher <https://www.gnu.org/licenses/lgpl-3.0.en.html>
+-
+-    Copyright © 2025 Linden <https://github.com/thelindat>
+-]]
+-
+-local isServer = lib.context == 'server'
+-local allowStateBagReplication = isServer or not GetConvarBool('sv_stateBagStrictMode', false)
+-
+```
+`~ resources/[manuell_start]/ox_lib/imports/hook/shared.lua`
+```diff
++    self.nextHookId = 0
++    self.nextHookId = self.nextHookId + 1
++
+-    hook.hookId = ('%s:%s:%s'):format(hook.resource, self.event, idx)
++    hook.hookId = ('%s:%s:%s'):format(hook.resource, self.event, self.nextHookId)
+```
+`~ resources/[manuell_start]/ox_lib/imports/ped/shared.lua`
+```diff
+-    https://github.com/overextended/ox_lib
+-
+-    This file is licensed under LGPL-3.0 or higher <https://www.gnu.org/licenses/lgpl-3.0.en.html>
+-
+-    Copyright © 2025 Linden <https://github.com/thelindat>
+-]]
+-
+-lib.ped = Class('Ped', lib.gameEntity)
+-lib.ped.type = lib.ped.__name
+-
+```
+`~ resources/[manuell_start]/ox_lib/imports/player/shared.lua`
+```diff
+-    https://github.com/overextended/ox_lib
+-
+-    This file is licensed under LGPL-3.0 or higher <https://www.gnu.org/licenses/lgpl-3.0.en.html>
+-
+-    Copyright © 2025 Linden <https://github.com/thelindat>
+-]]
+-
+-local isServer = lib.context == 'server'
+-
+-lib.player = Class('Player', lib.ped)
+```
+`~ resources/[manuell_start]/ox_lib/imports/prop/shared.lua`
+```diff
+-    https://github.com/overextended/ox_lib
++---@see Prop
++---@deprecated
++lib.prop = require 'Ox.Game.Prop'
+-    This file is licensed under LGPL-3.0 or higher <https://www.gnu.org/licenses/lgpl-3.0.en.html>
+-
+-    Copyright © 2025 Linden <https://github.com/thelindat>
+-]]
+-
+-lib.prop = Class('Prop', lib.gameEntity)
+```
+`~ resources/[manuell_start]/ox_lib/imports/timer/shared.lua`
+```diff
+-    if self.private.triggerOnEnd then
++    if self.private.triggerOnEnd and self.onEnd then
+```
+`~ resources/[manuell_start]/ox_lib/imports/uuid/shared.lua`
+```diff
+-    return version == 7 and (variant & 0x8) == 0x8
++    return version == 7 and (variant & 0xc) == 0x8
+```
+`~ resources/[manuell_start]/ox_lib/imports/vehicle/shared.lua`
+```diff
+-    https://github.com/overextended/ox_lib
+-
+-    This file is licensed under LGPL-3.0 or higher <https://www.gnu.org/licenses/lgpl-3.0.en.html>
+-
+-    Copyright © 2025 Linden <https://github.com/thelindat>
+-]]
+-
+-
+-lib.vehicle = Class('Vehicle', lib.gameEntity)
+-lib.vehicle.type = lib.vehicle.__name
+```
+`~ resources/[manuell_start]/ox_lib/init.lua`
+```diff
++    isEnhanced = IsGameEnhancedVersion and IsGameEnhancedVersion() or GetConvar('gamename', '') == 'gta5enhanced'
+-if status ~= true then error(status, 2) end
++if status ~= true then error(status, 1) end
++_ENV.lib = lib
+-load(LoadResourceFile(lib.name, 'require.lua'), 'require')(lib)
+-
+-_ENV.lib = lib
+-require 'Ox.Class'
++---https://github.com/citizenfx/fivem/pull/3590 (:
++if lib.context == 'client' and cache.game == 'fivem' and (not GetEntitiesInRadius or GetEntitiesInRadius(0.0, 0.0, 0.0, 0.0, 1, false, {}) == nil) then
+```
+`~ resources/[manuell_start]/ox_lib/locales/cs.json`
+```diff
+-}
++}
+```
+`~ resources/[manuell_start]/ox_lib/locales/da.json`
+```diff
+-}
++}
+```
+`~ resources/[manuell_start]/ox_lib/locales/el.json`
+```diff
+-    "language": "Ελληνικά",
+-    "settings": "Ρυθμίσεις",
+-    "ui": {
+-      "cancel": "Ακύρωση",
+-      "close": "Κλείσιμο",
+-      "confirm": "Επιβεβαίωση",
+-      "more": "Περισσότερα...",
+-      "settings": {
+-        "locale": "Αλλαγή γλώσσας",
+-        "locale_description": "Τρέχουσα γλώσσα: ${language} (%s)",
+```
+`~ resources/[manuell_start]/ox_lib/locales/en.json`
+```diff
++  "session": {
++    "verification_failed": "Unable to verify your account. Please try again.",
++    "verification_error": "Failed to check the connection for %s [%d]."
++  },
++  "ban": {
++    "notice": "You have been banned.",
++    "issued_on": "Ban issued on %s UTC.",
++    "issued": "${ban.notice}\n${ban.issued_on}",
++    "multiple": "You have %d active bans.\n${ban.issued_on}",
++    "permanent": "Your ban is permanent.",
+```
+`~ resources/[manuell_start]/ox_lib/locales/ro.json`
+```diff
+-    "language": "Română",
+-    "settings": "Setări",
+-    "ui": {
+-      "cancel": "Anulează",
+-      "close": "Închide",
+-      "confirm": "Confirmă",
+-      "more": "Mai multe...",
+-      "settings": {
+-        "locale": "Schimbă limba",
+-        "locale_description": "Limba actuală: ${language} (%s)",
+```
+`~ resources/[manuell_start]/ox_lib/modules/Class.lua`
+```diff
+-function Class(name, super)
++local function Class(name, super)
++_ENV.Class = Class
++
+```
+`~ resources/[manuell_start]/ox_lib/require.lua`
+```diff
+-    https://github.com/overextended/ox_lib
++-- See https://github.com/overextended/cfxlua-require
+-    This file is licensed under LGPL-3.0 or higher <https://www.gnu.org/licenses/lgpl-3.0.en.html>
+-
+-    Copyright © 2025 Linden <https://github.com/thelindat>
+-]]
+-
+-local lib = lib or ...
+-local loaded = {}
+-local _require = require
+```
+`~ resources/[manuell_start]/ox_lib/resource/client.lua`
+```diff
++local Vehicle = require 'Ox.Game.Vehicle'
++local Prop = require 'Ox.Game.Prop'
++local GameEntity = require 'Ox.Game.Entity'
+-
+-    local entity = IsEntityAVehicle(handle) and lib.vehicle:new(handle) or lib.object:new(handle)
++    local entity = GameEntity.fromHandle(handle) --[[@as Prop | Vehicle]]
+```
+`~ resources/[manuell_start]/ox_lib/resource/init.lua`
+```diff
++local loadStatus = 'ox_lib has not yet loaded.'
+-lib = setmetatable({
++lib = {
+-}, {
++}
++
++lib = setmetatable(lib, {
+-            exports(key, fn)
++            AddEventHandler(('__cfx_export_ox_lib_%s'):format(key), function(setCB)
++                setCB(fn)
+```
+`~ resources/[manuell_start]/ox_lib/resource/interface/client/context.lua`
+```diff
++---@field position? 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'
++            position = data.position,
+```
+`~ resources/[manuell_start]/ox_lib/resource/interface/client/radial.lua`
+```diff
+-    local menuResource = currentRadial and currentRadial.resource or item.resource
++    local menuResource = item.resource or currentRadial and currentRadial.resource
+```
+`~ resources/[manuell_start]/ox_lib/resource/server.lua`
+```diff
+-
+-local ignoreSecurityAdvisory = lib.array.reduce(json.decode(GetConvar('ox:ignoreSecurityAdvisory', "")) or {}, function(acc, value)
+-    acc[value] = true
+-    return acc
+-end, {})
+-
+-if GetResourceState('qb-core') ~= 'missing' then
+-    ignoreSecurityAdvisory.stateBagStrictMode = true
+-end
+-
+```
+`~ resources/[manuell_start]/ox_lib/resource/state/server.lua`
+```diff
++local Vehicle = require 'Ox.Game.Vehicle'
+-    local vehicle = lib.vehicle:new(payload.entityId)
++    local vehicle = Vehicle.fromHandle(payload.entityId)
+```
+`~ resources/[manuell_start]/ox_lib/resource/vehicleProperties/client.lua`
+```diff
++local Vehicle = require 'Ox.Game.Vehicle'
+-    local vehicle = lib.vehicle:new(entity)
++    local vehicle = Vehicle.fromHandle(entity)
+```
+`~ resources/[manuell_start]/oxmysql/dist/build.js`
+```diff
++function splitOnce(str, separator) {
++  const index = str.indexOf(separator);
++  return index === -1 ? [str, void 0] : [str.slice(0, index), str.slice(index + 1)];
++}
++__name(splitOnce, "splitOnce");
++function decodeUriComponent(str) {
++  if (!str) return str;
++  try {
++    return decodeURIComponent(str);
++  } catch {
+```
+`~ resources/[manuell_start]/oxmysql/fxmanifest.lua`
+```diff
+-version '2.14.3'
++version '2.14.4'
+```
+`~ resources/[manuell_start]/oxmysql/logger/fivemanage.js`
+```diff
+-if (!apiKey) return console.warning(`convar "FIVEMANAGE_LOGS_API_KEY" has not been set`);
++if (!apiKey) return console.warn(`convar "FIVEMANAGE_LOGS_API_KEY" has not been set`);
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-10T13:50:09Z","categoryId":"1551161549018759170","webhooks":{"afk":{"url":"https://discord.com/api/webhooks/1512475306554953789/***","channelId":"1512475286229356617","webhookId":"1512475306554953789"},"minijobs":{"url":"https://discord.com/api/webhooks/1570426351809335326/***
++{"webhooks":{"esx_chat":{"webhookId":"1557386337580220497","url":"https://discord.com/api/webhooks/1557386337580220497/***","channelId":"1557386335512305664"},"freecam_photo":{"webhookId":"1551520460649406564","url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"15515197886
+```
+`~ server.cfg`
+```diff
+(Secrets — Inhalt unterdrückt)
+```
+`~ server.cfg.bkp`
+```diff
+(Secrets — Inhalt unterdrückt)
+```
+`− resources/[manuell_start]/ox_lib/imports/ped/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[manuell_start]/ox_lib/imports/ped/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[manuell_start]/ox_lib/imports/prop/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[manuell_start]/ox_lib/imports/prop/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[manuell_start]/ox_lib/imports/vehicle/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[manuell_start]/ox_lib/imports/vehicle/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[manuell_start]/oxmysql/LICENSE`
+```diff
+- Gelöscht
+```
+`− resources/[manuell_start]/oxmysql/README.md`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-10 15:24 Uhr
 **+30** neu · **~134** geändert · **-32** gelöscht
 `+ resources/[lb]/lb-phone/lib/server/events.lua`
@@ -1953,427 +3160,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","updatedAt":"2026-12-06T17:00:57Z","webhooks":{"einreise":{"webhookId":"1552971088328392714","url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431"},"staff":{"webhookId":"1552971123233394708","url":"https://discord.com/
 +{"webhooks":{"faction":{"webhookId":"1551161573194731652","channelId":"1551161570439208960","url":"https://discord.com/api/webhooks/1551161573194731652/***"},"chopshop":{"webhookId":"1552971074814218312","channelId":"1552971071882399744","url":"https://discord.com/api/webhooks/1552971074814218312/*
-```
-
-## 2026-12-06 20:23 Uhr
-**+78** neu · **~0** geändert · **-27** gelöscht
-`+ resources/[selfcode]/rmc_charsystem/bridge/client/appearance.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/bridge/client/custom.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/bridge/client/framework.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/bridge/server/esx.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/client/creator.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/client/execution.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/client/intro.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/client/main.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/client/register.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/config.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/config_server.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/data/nationalities.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/fxmanifest.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/css/creator.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/css/execution.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/css/fonts.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/css/intro.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/css/style.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/index.html`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/js/app.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/js/creator.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/js/execution.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/js/intro.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/music/README.txt`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/music/music.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/LICENSE.txt`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/alarm.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/cabin.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/chime.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/engine.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/falling.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/heartbeat.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/hospital.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/impact.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_buzzer.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_gate.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_gate_slam.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_radio.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_steps.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_walk.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/prison_wind.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/screams.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/screams2.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/sounds/tinnitus.mp3`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/voice/README.txt`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/install/README.md`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/locales/de.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/locales/en.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/server/logs.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/server/main.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/shared/framework.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/shared/locale.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/README.md`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/client/boxing.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/client/creator.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/client/exercise.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/client/lift.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/client/main.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/client/membership.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/client/stats.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/config/config.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/config/creator.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/config/locale_de.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/config/locations.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/config/machines.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/config/membership.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/config/stats.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/fxmanifest.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/html/app.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/html/index.html`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/html/style.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/install/tms_gym.sql`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/server/creator.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/server/exports.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/server/main.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/server/membership.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/server/stats.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/tms-gym/shared/utils.lua`
-```diff
-+ Neue Datei
-```
-`− resources/[esx_addons]/ks-multicharacter/.fxap`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/fxmanifest.lua`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-checker/ks-framework.lua`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-config.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-config.lua`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-open-client.lua`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-open-server.lua`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-configs/ks-sql-slots.lua`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-source/ks-client.lua`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-source/ks-server.lua`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-sql/ks-only-esx.sql`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksArrows.svg`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChDate.svg`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChEmpty.svg`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChGender.svg`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChLock.svg`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChPremium.svg`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChSel.svg`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksChSelect.svg`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksDel.svg`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksFemale.png`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksMale.png`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-files/ksPlay.svg`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-interface.html`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-scripts/ks-script.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-styles/ks-style.css`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-styles/ks-style_px.css`
-```diff
-- Gelöscht
 ```
