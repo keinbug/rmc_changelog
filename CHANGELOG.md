@@ -2,6 +2,855 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-10 17:23 Uhr
+**+39** neu · **~99** geändert · **-48** gelöscht
+`+ backups/rmc_jailsystem-20261210/README.md`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_jailsystem-20261210/client/main.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_jailsystem-20261210/client/work.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_jailsystem-20261210/config.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_jailsystem-20261210/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_jailsystem-20261210/server/main.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_jailsystem-20261210/server/security.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_jailsystem-20261210/server/work.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_jailsystem-20261210/server_config.lua`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_jailsystem-20261210/shared/utils.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/inventoryitem.png`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/AppProvider-BtpfTua4.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Camera-DaVAM_gj.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Clock-C15zV4bF.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Crypto-BHSQWPG7.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Garage-xW1fB-AO.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Home-CYNoaALU.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Instagram-CSCwiqmT.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/LoadingLabel-Bw7BBHj6.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Marketplace-BGi0r95E.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Messages-fhlFLCXl.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Music-Z_hyYTfO.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/NoService-i9Q5Klcx.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Phone-hjODL4Z5.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Services-Bffz4s4T.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Settings-Cy4oVAGs.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Slider-BRVlUnXi.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Switch-Df6ubncc.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Tiktok-CKqI3io7.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Tiktok-CwAg7oHC.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Tinder-BR8SR1nN.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Twitter-2eCUor8k.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/VoiceMemo-By1zKwX8.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Wallet-84uVpAKf.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Weather-ClcFAt9A.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/YellowPages-CHBYkf6N.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/index-BSqV6Koy.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_jailsystem/client/interactions.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_jailsystem/shared/callbacks.lua`
+```diff
++ Neue Datei
+```
+`~ cfg/inventar.cfg`
+```diff
+- 
+-setr ox_inv_log:webhook "https://discord.com/api/webhooks/1493370117948444894/***"
+-setr ox_inv_log:server_name "RedMoon City"
+-setr ox_inv_log:level "2"
+```
+`~ cfg/scripte.cfg`
+```diff
+-ensure [paspel]
+-ensure [electus]
+-ensure [rm]
+-ensure [drc]
+-ensure [neox]
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/.fxap`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/custom.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/appstore.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/camera.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/clock.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/mail.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/maps.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/messages.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/notes.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/phone.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/voicememo.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/other/crypto.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/other/darkchat.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/other/marketplace.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/other/music.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/other/pages.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/social/instagram.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/social/tiktok.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/social/tinder.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/social/twitter.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/client.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/accountSwitcher.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/airshare.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/backup.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/battery.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/controllerCompatibility.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/customApp.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/errors.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/exports.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/flashlight.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/hearNearby.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/notifications.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/realtime.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/recordNearbyVoices.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/security.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/sound.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/spatialAudio.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/tray/livetray.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/tray/musictray.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/walkableCam.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/webrtc.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/fxmanifest.lua`
+```diff
+-version "2.9.2"
++version "2.9.3"
+```
+`~ resources/[lb]/lb-phone/server/apiKeys.lua`
+```diff
+-INSTAPIC_WEBHOOK = "https://discord.com/api/webhooks/1475576188255867021/***"
++INSTAPIC_WEBHOOK = "https://discord.com/api/webhooks/"
+-BIRDY_WEBHOOK = "https://discord.com/api/webhooks/1475576440115433586/***"
++BIRDY_WEBHOOK = "https://discord.com/api/webhooks/"
++-- We recommend Fivemanage for logs
++-- Use code "LBPHONE25" at https://refer.fivemanage.com/lb for 25% off forever
++-- Affiliate link - purchases made through this link will give us a commission at no extra cost to you
+-    Default = "https://discord.com/api/webhooks/1417628615243468811/***", -- set to false to disable
+-    Calls = "https://discord.com/api/webhooks/1417628615243468811/***",
+-    Messages = "https://discord.com/api/webhooks/1417628615243468811/***",
+```
+`~ resources/[lb]/lb-phone/server/apps/custom.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/appstore.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/camera.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/clock.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/mail.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/maps.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/messages.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/notes.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/phone.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/voicememo.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/other/crypto.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/other/darkchat.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/other/marketplace.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/other/music.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/other/pages.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/social/instagram.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/social/tiktok.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/social/tinder.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/social/twitter.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/accountSwitcher.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/airshare.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/autoDeleteNotifications.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/backup.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/battery.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/bcrypt.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/errors.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/exports.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/notifications.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/realtime.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/security.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/sound.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/speakerphone.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/webrtc.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/server.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/versionCheck.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/shared/escrowed/defaultConfig.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/ui/dist/index.html`
+```diff
+-      <script type="module" crossorigin src="/ui/dist/assets/index-q_3e6kBS.js"></script>
++      <script type="module" crossorigin src="/ui/dist/assets/index-BSqV6Koy.js"></script>
+-      <link rel="modulepreload" crossorigin href="/ui/dist/assets/AppProvider-Bcn_GI4r.js">
++      <link rel="modulepreload" crossorigin href="/ui/dist/assets/AppProvider-BtpfTua4.js">
+```
+`~ resources/[rcore]/rcore_addon_tattoos_sons-of-anarchy/fxmanifest.lua`
+```diff
+-
+-
+-
+-
+```
+`~ resources/[rcore]/rcore_addon_tattoos_valentine/fxmanifest.lua`
+```diff
+-
+-
+-
+-
+```
+`~ resources/[rcore]/rcore_addon_tattoos_viking-tattoo/fxmanifest.lua`
+```diff
+-
+-
+-
+-
+-dependency '/assetpacks'
+-
++dependency '/assetpacks'
+```
+`~ resources/[rcore]/rcore_addon_tattoos_yakuza-fb/fxmanifest.lua`
+```diff
+-dependency '/assetpacks'
+-
+-shared_scripts {
+-    'temp/webpack_bundle.js'
+-}
++dependency '/assetpacks'
+```
+`~ resources/[rcore]/rcore_spray/fxmanifest.lua`
+```diff
+-
+-
+-
+-
+```
+`~ resources/[rcore]/rcore_spray_assets/fxmanifest.lua`
+```diff
+-
+-
+-
+-
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"esx_chat":{"webhookId":"1557386337580220497","url":"https://discord.com/api/webhooks/1557386337580220497/***","channelId":"1557386335512305664"},"freecam_photo":{"webhookId":"1551520460649406564","url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"15515197886
++{"categoryId":"1551161549018759170","webhooks":{"txadmin":{"channelId":"1552989823604756600","webhookId":"1552989826213617715","url":"https://discord.com/api/webhooks/1552989826213617715/***"},"pepperspray":{"channelId":"1578547769025503283","webhookId":"1578547771214921769","url":"https://discord.
+```
+`~ resources/[selfcode]/rmc_jailsystem/README.md`
+```diff
+-Polizei-Jail für ESX mit ox_target: Zellen im PD und Bolingbroke, Gefängnisarbeit,
++Polizei-Jail für ESX mit interact: Zellen im PD und Bolingbroke, Gefängnisarbeit,
+-   ensure ox_lib
+-   ensure ox_target
++   ensure interact
+-Gefängnis-MLO passen sie nicht. `Debug = true` in der `config.lua` zeigt die ox_target-Zonen an.
++Gefängnis-MLO passen sie nicht. `Debug` ist für spätere Positionsprüfungen reserviert.
+-- **Einsperren:** als Polizist mit ox_target auf einen Spieler zielen → „Einsperren“ → Ort, Minuten, Grund.
+-- **Am Häftling:** mit ox_target auf einen Häftling zielen → „Haftzeit prüfen“ (Restzeit, Ort, Grund,
++- **Einsperren:** als Polizist mit [E] neben einem Spieler interagieren → „Einsperren“ → Ort, Minuten, Grund.
+```
+`~ resources/[selfcode]/rmc_jailsystem/client/main.lua`
+```diff
+-    ox_target (Einsperren, Terminal), Dialoge, Haft-Zustand, Anzeige, Kleidung.
++    Interaktionen über die vorhandene interact-Ressource, Haft-Zustand, Anzeige und Kleidung.
+-    if Cfg.Notify == 'ox' then
+-        lib.notify({ title = T.Title, description = message, type = typ })
+-    else
+-        -- ESX kennt nur info / success / error
+-        ESX.ShowNotification(message, typ == 'warning' and 'info' or typ)
+-    end
++    ESX.ShowNotification(message, typ == 'warning' and 'info' or typ)
++-- Job-Zugriff: Mindest-Rang. action: 'jail' | 'unjail'
+```
+`~ resources/[selfcode]/rmc_jailsystem/client/work.lua`
+```diff
+-    local ok, key, value = lib.callback.await('rmc_jail:workStart', false, spotIndex)
++    local ok, key, value = RMC.Callback.Await('rmc_jail:workStart', spotIndex)
+-    local finished = lib.progressCircle({
+-        duration = Work.Duration,
+-        label = T.WorkProgress,
+-        position = 'bottom',
+-        useWhileDead = false,
+-        canCancel = true,
+-        disable = { move = true, car = true, combat = true },
+-    })
+```
+`~ resources/[selfcode]/rmc_jailsystem/config.lua`
+```diff
+-    Debug = false,                       -- zeigt die ox_target-Zonen farbig an
+-
+-    Notify = 'esx',                       -- 'ox' (lib.notify) | 'esx' (ESX.ShowNotification)
++    Debug = false,
+-                coords = vec3(441.2, -978.9, 30.69),
++                coords = vec3(1839.4873, 2581.7344, 45.8905),
+-        -- ox_target
++        -- Interaktionshinweise
+-        -- ox_target am Häftling: "Haftzeit prüfen"
++        -- Aktionen am Häftling
+```
+`~ resources/[selfcode]/rmc_jailsystem/fxmanifest.lua`
+```diff
+-description 'Polizei-Jail mit ox_target: PD-Zellen + Bolingbroke, Gefängnisarbeit, Häftlingskleidung, Ausbruch-Schutz, Anti-Cheat mit EasyAdmin-Ban (ESX)'
++description 'Polizei-Jail mit interact: PD-Zellen + Bolingbroke, Gefängnisarbeit, Häftlingskleidung, Ausbruch-Schutz (ESX)'
+-    '@ox_lib/init.lua',
++    'shared/callbacks.lua',
++    'client/interactions.lua',
+-    'ox_lib',
+-    'ox_target',
++    'interact',
+```
+`~ resources/[selfcode]/rmc_jailsystem/server/main.lua`
+```diff
++-- Das steuert nur, welche Interaktionsoptionen angezeigt werden. Ob eine Aktion erlaubt ist,
+-lib.callback.register('rmc_jail:jail', function(src, targetId, minutes, reason, locationKey)
++RMC.Callback.Register('rmc_jail:jail', function(src, targetId, minutes, reason, locationKey)
+-lib.callback.register('rmc_jail:getInmates', function(src)
++RMC.Callback.Register('rmc_jail:getInmates', function(src)
+-lib.callback.register('rmc_jail:unjail', function(src, sentenceId)
++RMC.Callback.Register('rmc_jail:unjail', function(src, sentenceId)
++-- Polizei: Interaktionen direkt am Häftling (Haftzeit prüfen, Entlassen)
+-lib.callback.register('rmc_jail:inmateInfo', function(src, targetId)
++RMC.Callback.Register('rmc_jail:inmateInfo', function(src, targetId)
+```
+`~ resources/[selfcode]/rmc_jailsystem/server/work.lua`
+```diff
+-lib.callback.register('rmc_jail:workStart', function(src, spot)
++RMC.Callback.Register('rmc_jail:workStart', function(src, spot)
+-lib.callback.register('rmc_jail:workFinish', function(src, spot)
++RMC.Callback.Register('rmc_jail:workFinish', function(src, spot)
+```
+`~ resources/[vms]/interact/fxmanifest.lua`
+```diff
+-
+-
+-
+-
+```
+`− backups/fahrzeugschaden-entfernt-20261203/owned_vehicles.sql`
+```diff
+- Gelöscht
+```
+`− backups/fahrzeugschaden-entfernt-20261203/rmc_core/client/mechanic_shop.lua`
+```diff
+- Gelöscht
+```
+`− backups/fahrzeugschaden-entfernt-20261203/rmc_core/client/vehicledamage.lua`
+```diff
+- Gelöscht
+```
+`− backups/fahrzeugschaden-entfernt-20261203/rmc_core/config.lua`
+```diff
+- Gelöscht
+```
+`− backups/fahrzeugschaden-entfernt-20261203/rmc_core/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− backups/fahrzeugschaden-entfernt-20261203/rmc_core/server/mechanic_shop.lua`
+```diff
+- Gelöscht
+```
+`− backups/fahrzeugschaden-entfernt-20261203/rmc_core/server/vehicledamage.lua`
+```diff
+- Gelöscht
+```
+`− backups/insurance-abrechnung-20261015-111539/client/versicherung.lua`
+```diff
+- Gelöscht
+```
+`− backups/insurance-abrechnung-20261015-111539/config.lua`
+```diff
+- Gelöscht
+```
+`− backups/insurance-abrechnung-20261015-111539/server/versicherung.lua`
+```diff
+- Gelöscht
+```
+`− backups/insurance-collation-20261015-105453/rmc_insurance_tables.sql`
+```diff
+- Gelöscht
+```
+`− backups/insurance-collation-20261015-105453/versicherung.lua`
+```diff
+- Gelöscht
+```
+`− backups/insurance-rework-20261015-101318.tar.gz`
+```diff
+- Gelöscht
+```
+`− backups/okokNotify-orig-2026-11-21/config.lua`
+```diff
+- Gelöscht
+```
+`− backups/okokNotify-orig-2026-11-21/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− backups/okokNotify-orig-2026-11-21/web/scripts.js`
+```diff
+- Gelöscht
+```
+`− backups/okokNotify-orig-2026-11-21/web/sound.mp3`
+```diff
+- Gelöscht
+```
+`− backups/okokNotify-orig-2026-11-21/web/styles.css`
+```diff
+- Gelöscht
+```
+`− backups/okokNotify-orig-2026-11-21/web/ui.html`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/client/abschleppen.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/client/bell.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/client/changelog.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/client/erdbeben.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/client/force_emote.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/client/jammer.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/client/naturkatastrophen.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/config.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/data/discord_webhooks.json`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/html/photo/index.html`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/html/photo/jammer.js`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/ox_inventory/items.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/server/abschleppen.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/server/bell.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/server/changelog.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/server/erdbeben.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/server/force_emote.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/server/jammer.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/server/naturkatastrophen.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/server/webhook_links.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_core-module-entfernt-20261203/tabellen_bell_changelog.sql`
+```diff
+- Gelöscht
+```
+`− backups/rmc_doors-fix-20261015-092611.tar.gz`
+```diff
+- Gelöscht
+```
+`− backups/rmc_doors-skill-20261015-140323.tar.gz`
+```diff
+- Gelöscht
+```
+`− backups/webhook-versicherung-20261015-103034/discord_webhooks.json`
+```diff
+- Gelöscht
+```
+`− backups/webhook-versicherung-20261015-103034/webhook_links.lua`
+```diff
+- Gelöscht
+```
+`− cfg/rechte.cfg.bak-rolesync`
+```diff
+- Gelöscht
+```
+`− resources/.claude/settings.local.json`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_core/.claude/settings.local.json`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-10 16:23 Uhr
 **+34** neu · **~107** geändert · **-8** gelöscht
 `+ ox.db`
@@ -3147,17 +3996,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "id": 11,
 -            "backupDate": "22_33_01_12_2026",
 -            "backupFile": "banlist_22_33_01_12_2026.json",
-```
-
-## 2026-12-06 21:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[manuell_start]/es_extended/shared/config/main.lua`
-```diff
--Config.Multichar = GetResourceState("ks-multicharacter") ~= "missing"
-+Config.Multichar = GetResourceState("rmc_charsystem") ~= "missing"
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-06T17:00:57Z","webhooks":{"einreise":{"webhookId":"1552971088328392714","url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431"},"staff":{"webhookId":"1552971123233394708","url":"https://discord.com/
-+{"webhooks":{"faction":{"webhookId":"1551161573194731652","channelId":"1551161570439208960","url":"https://discord.com/api/webhooks/1551161573194731652/***"},"chopshop":{"webhookId":"1552971074814218312","channelId":"1552971071882399744","url":"https://discord.com/api/webhooks/1552971074814218312/*
 ```
