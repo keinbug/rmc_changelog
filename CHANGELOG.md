@@ -2,6 +2,17 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-10 18:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+
 ## 2026-12-10 17:23 Uhr
 **+39** neu · **~99** geändert · **-48** gelöscht
 `+ backups/rmc_jailsystem-20261210/README.md`
@@ -3980,20 +3991,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"faction":{"webhookId":"1551161573194731652","channelId":"1551161570439208960","url":"https://discord.com/api/webhooks/1551161573194731652/***"},"chopshop":{"webhookId":"1552971074814218312","channelId":"1552971071882399744","url":"https://discord.com/api/webhooks/1552971074814218312/*
 +{"updatedAt":"2026-12-06T23:01:05Z","webhooks":{"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","channelId":"1552971103910236172","webhookId":"1552971107500433498"},"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","channelId":"1420103430562910370","w
-```
-
-## 2026-12-06 23:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--        {
--            "id": 11,
--            "backupDate": "22_31_01_12_2026",
--            "backupFile": "banlist_22_31_01_12_2026.json",
--            "backupTimestamp": 1796160679
--        },
--        {
--            "id": 11,
--            "backupDate": "22_33_01_12_2026",
--            "backupFile": "banlist_22_33_01_12_2026.json",
 ```
