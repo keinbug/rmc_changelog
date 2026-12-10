@@ -2,6 +2,43 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-10 20:23 Uhr
+**+0** neu · **~4** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
++    "char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
++        {
++            "receiver_identifier": "char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c",
++            "sender_identifier": "bank",
++            "receiver_name": "Coco Milano",
++            "sender_name": "Geldbörse",
++            "value": 145000,
++            "reason": "Einzahlung auf Bankkonto",
++            "type": "deposit",
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
+-        { coords = vector3(181.38,  -1000.05,  29.29), task = "gardening" },
+-        { coords = vector3(188.43,  -1000.38,  29.29), task = "gardening" },
+-        { coords = vector3(194.81,  -1002.0,   29.29), task = "gardening" },
+-        { coords = vector3(198.97,  -1006.85,  29.29), task = "gardening" },
+-        { coords = vector3(201.47,  -1004.37,  29.29), task = "gardening" },
++        { coords = vector3(163.84, -994.15, 30.97), task = "gardening" },
++        { coords = vector3(165.62, -997.97, 30.61), task = "gardening" },
++        { coords = vector3(184.36, -1000.78, 30.43), task = "gardening" },
++        { coords = vector3(194.22, -1005.53, 30.45), task = "gardening" },
++        { coords = vector3(191.57, -1007.14, 30.19), task = "gardening" },
+```
+
 ## 2026-12-10 19:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -3882,116 +3919,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"poster":{"channelId":"1560007812342489120","url":"https://discord.com/api/webhooks/1560007815156998144/***","webhookId":"1560007815156998144"},"esx_jobs":{"channelId":"1557386361172918374","url":"https://discord.com/api/webhooks/1557386364578955274/***","webhookId":"155738636457895527
 +{"webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410","webhookId":"1551520460649406564"},"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","channelId":"1551161575690211428","webhookId":"1551161578
-```
-
-## 2026-12-07 01:22 Uhr
-**+0** neu · **~1** geändert · **-26** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-06T23:01:05Z","webhooks":{"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","channelId":"1552971103910236172","webhookId":"1552971107500433498"},"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","channelId":"1420103430562910370","w
-+{"webhooks":{"poster":{"channelId":"1560007812342489120","url":"https://discord.com/api/webhooks/1560007815156998144/***","webhookId":"1560007815156998144"},"esx_jobs":{"channelId":"1557386361172918374","url":"https://discord.com/api/webhooks/1557386364578955274/***","webhookId":"155738636457895527
-```
-`− resources/[selfcode]/tms-gym/README.md`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/client/boxing.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/client/creator.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/client/exercise.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/client/lift.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/client/main.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/client/membership.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/client/stats.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/config/config.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/config/creator.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/config/locale_de.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/config/locations.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/config/machines.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/config/membership.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/config/stats.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/fxmanifest.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/html/app.js`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/html/index.html`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/html/style.css`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/install/tms_gym.sql`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/server/creator.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/server/exports.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/server/main.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/server/membership.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/server/stats.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/tms-gym/shared/utils.lua`
-```diff
-- Gelöscht
 ```
