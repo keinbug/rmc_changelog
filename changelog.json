@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-02T18:23:47+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 79479
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-10-02T08:01:18Z\",\"webhooks\":{\"versicherung\":{\"channelId\":\"1457180906816012401\",\"webhookId\":\"1457180941750632469\",\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\"},\"marriage\":{\"channelId\":\"1467556343492640830\",\"webhookId\":\"1467556382038429901\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\"},\"default\":{\"channelId\":\"1551161550096699392\",\"webhookId\":\"1551161552537653269\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\"},\"frak\":{\"channelId\":\"1552971094267527169\",\"webhookId\":\"1552971096847028264\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\"},\"basicneeds\":{\"channelId\":\"1417917687723724872\",\"webhookId\":\"1552971931869777932\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\"},\"troll\":{\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\"},\"afk\":{\"channelId\":\"1512475286229356617\",\"webhookId\":\"1512475306554953789\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\"},\"freecam_photo\":{\"channelId\":\"1551520126367572008\",\"webhookId\":\"1551520132319412284\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\"},\"staff\":{\"channelId\":\"1552971120460828763\",\"webhookId\":\"1552971123233394708\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\"},\"willkommen\":{\"channelId\":\"1551161595436990575\",\"webhookId\":\"1551161597853049005\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\"},\"me\":{\"channelId\":\"1513950191936344245\",\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\"},\"sozialstunden\":{\"channelId\":\"1552971081491419187\",\"webhookId\":\"1552971083731181709\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\"},\"sperrzone\":{\"channelId\":\"1552971110457286766\",\"webhookId\":\"1552971115209564220\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\"},\"bell\":{\"channelId\":\"1471556817061544068\",\"webhookId\":\"1471556835994767400\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\"},\"expose\":{\"channelId\":\"1551624348660531240\",\"webhookId\":\"1551624352477225113\",\"url\":\"https://discord.com/api/webhooks/1551624352477225113/***\"},\"txadmin\":{\"channelId\":\"1552989823604756600\",\"webhookId\":\"1552989826213617715\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\"},\"faction\":{\"channelId\":\"1551161570439208960\",\"webhookId\":\"1551161573194731652\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\"},\"hotdog\":{\"channelId\":\"1474547082076622979\",\"webhookId\":\"1474547103081566412\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\"},\"chopshop\":{\"channelId\":\"1552971071882399744\",\"webhookId\":\"1552971074814218312\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\"},\"lager\":{\"channelId\":\"1551161580324921455\",\"webhookId\":\"1551161582942158879\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\"},\"ausbluten\":{\"channelId\":\"1552971076718297200\",\"webhookId\":\"1552971079239077968\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\"},\"join\":{\"channelId\":\"1448120760391565352\",\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\"},\"support\":{\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\"},\"adminjail\":{\"channelId\":\"1551161575690211428\",\"webhookId\":\"1551161578009796630\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\"},\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"webhookId\":\"1551161592467423353\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\"}}}",
-            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"basicneeds\":{\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"webhookId\":\"1552971931869777932\",\"channelId\":\"1417917687723724872\"},\"txadmin\":{\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"webhookId\":\"1552989826213617715\",\"channelId\":\"1552989823604756600\"},\"bell\":{\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"webhookId\":\"1471556835994767400\",\"channelId\":\"1471556817061544068\"},\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"webhookId\":\"1474547103081566412\",\"channelId\":\"1474547082076622979\"},\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"webhookId\":\"1552971107500433498\",\"channelId\":\"1552971103910236172\"},\"sperrzone\":{\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"1552971115209564220\",\"channelId\":\"1552971110457286766\"},\"faction\":{\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\",\"channelId\":\"1551161570439208960\"},\"join\":{\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"webhookId\":\"1552971091771924552\",\"channelId\":\"1448120760391565352\"},\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\",\"channelId\":\"1513950191936344245\"},\"staff\":{\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"webhookId\":\"1552971123233394708\",\"channelId\":\"1552971120460828763\"},\"frak\":{\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"webhookId\":\"1552971096847028264\",\"channelId\":\"1552971094267527169\"},\"adminjail\":{\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"webhookId\":\"1551161578009796630\",\"channelId\":\"1551161575690211428\"},\"clothing_strip\":{\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"webhookId\":\"1551161592467423353\",\"channelId\":\"1551161585614061618\"},\"marriage\":{\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"webhookId\":\"1467556382038429901\",\"channelId\":\"1467556343492640830\"},\"afk\":{\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\",\"channelId\":\"1512475286229356617\"},\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"webhookId\":\"1551161582942158879\",\"channelId\":\"1551161580324921455\"},\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"webhookId\":\"1552971088328392714\",\"channelId\":\"1552971085937381431\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"webhookId\":\"1552971079239077968\",\"channelId\":\"1552971076718297200\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"webhookId\":\"1551520132319412284\",\"channelId\":\"1551520126367572008\"},\"expose\":{\"url\":\"https://discord.com/api/webhooks/1551624352477225113/***\",\"webhookId\":\"1551624352477225113\",\"channelId\":\"1551624348660531240\"},\"chopshop\":{\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"webhookId\":\"1552971074814218312\",\"channelId\":\"1552971071882399744\"},\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"webhookId\":\"1551161552537653269\",\"channelId\":\"1551161550096699392\"},\"sozialstunden\":{\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"1552971083731181709\",\"channelId\":\"1552971081491419187\"},\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"webhookId\":\"1552971101741654046\",\"channelId\":\"1552971099317211136\"},\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"webhookId\":\"1457180941750632469\",\"channelId\":\"1457180906816012401\"},\"willkommen\":{\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"webhookId\":\"1551161597853049005\",\"channelId\":\"1551161595436990575\"}},\"updatedAt\":\"2026-10-02T16:00:32Z\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-02T20:23:41+02:00",
       "initial": false,
       "counts": {
@@ -102308,6 +102282,2773 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-10T05:22:44Z\",\"webhooks\":{\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\",\"channelId\":\"1513950191936344245\"},\"minijobs\":{\"url\":\"https://discord.com/api/webhooks/1570426351809335326/***\"",
             "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"afk\":{\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\"},\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"url\":\"https://discord.com/api/webhooks/155116159246742335"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-10T15:24:02+01:00",
+      "initial": false,
+      "counts": {
+        "added": 30,
+        "modified": 134,
+        "deleted": 32,
+        "total": 78959
+      },
+      "truncated": false,
+      "added": [
+        "resources/[lb]/lb-phone/lib/server/events.lua",
+        "resources/[lb]/lb-phone/qbxlint.toml",
+        "resources/[lb]/lb-phone/ui/dist/assets/AppProvider-Bcn_GI4r.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/AppProvider-CpRv32qy.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/Camera-pJAORPSQ.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Clock-CBikiqfB.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Crypto-CzUIJFMX.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Garage-qgrjRKex.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Home-CG0ZAkCj.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Instagram-B6ADVaZE.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/LoadingLabel-Ct0vdN0C.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/LoadingLabel-D714m5Ct.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/Marketplace-CSFjyGFY.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Messages-BIw6M_RP.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Messages-CTd7E2JJ.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/Music-EGiKPMLW.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Phone-CZeefEkf.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Services-3qcmrld5.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/Services-BWLYq4gV.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Settings-CdoKFfdx.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Switch-r8bnNmkc.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Tiktok-DLKF7PYu.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Tiktok-YOcEejWc.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Tinder-DAzMn9I6.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Twitter-BsZ_lIdM.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Twitter-CGoBbQoR.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/VoiceMemo-Dx2UkU6I.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/YellowPages-B3hBV9jA.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/index-B115Cu3T.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/index-q_3e6kBS.js"
+      ],
+      "modified": [
+        "resources/[lb]/lb-phone/.fxap",
+        "resources/[lb]/lb-phone/client/apps/custom.lua",
+        "resources/[lb]/lb-phone/client/apps/default/appstore.lua",
+        "resources/[lb]/lb-phone/client/apps/default/camera.lua",
+        "resources/[lb]/lb-phone/client/apps/default/clock.lua",
+        "resources/[lb]/lb-phone/client/apps/default/mail.lua",
+        "resources/[lb]/lb-phone/client/apps/default/maps.lua",
+        "resources/[lb]/lb-phone/client/apps/default/messages.lua",
+        "resources/[lb]/lb-phone/client/apps/default/notes.lua",
+        "resources/[lb]/lb-phone/client/apps/default/phone.lua",
+        "resources/[lb]/lb-phone/client/apps/default/voicememo.lua",
+        "resources/[lb]/lb-phone/client/apps/default/weather.lua",
+        "resources/[lb]/lb-phone/client/apps/framework/home/rtx_housing.lua",
+        "resources/[lb]/lb-phone/client/apps/framework/services.lua",
+        "resources/[lb]/lb-phone/client/apps/other/crypto.lua",
+        "resources/[lb]/lb-phone/client/apps/other/darkchat.lua",
+        "resources/[lb]/lb-phone/client/apps/other/marketplace.lua",
+        "resources/[lb]/lb-phone/client/apps/other/music.lua",
+        "resources/[lb]/lb-phone/client/apps/other/pages.lua",
+        "resources/[lb]/lb-phone/client/apps/social/instagram.lua",
+        "resources/[lb]/lb-phone/client/apps/social/tiktok.lua",
+        "resources/[lb]/lb-phone/client/apps/social/tinder.lua",
+        "resources/[lb]/lb-phone/client/apps/social/twitter.lua",
+        "resources/[lb]/lb-phone/client/client.lua",
+        "resources/[lb]/lb-phone/client/custom/frameworks/esx/esx.lua",
+        "resources/[lb]/lb-phone/client/custom/frameworks/esx/item.lua",
+        "resources/[lb]/lb-phone/client/custom/frameworks/ox.lua",
+        "resources/[lb]/lb-phone/client/custom/frameworks/qb/services.lua",
+        "resources/[lb]/lb-phone/client/custom/frameworks/qbox/services.lua",
+        "resources/[lb]/lb-phone/client/custom/frameworks/vrp2.lua",
+        "resources/[lb]/lb-phone/client/custom/functions/animations.lua",
+        "resources/[lb]/lb-phone/client/custom/functions/cellTowers.lua",
+        "resources/[lb]/lb-phone/client/custom/functions/entities.lua",
+        "resources/[lb]/lb-phone/client/misc/accountSwitcher.lua",
+        "resources/[lb]/lb-phone/client/misc/airshare.lua",
+        "resources/[lb]/lb-phone/client/misc/backup.lua",
+        "resources/[lb]/lb-phone/client/misc/battery.lua",
+        "resources/[lb]/lb-phone/client/misc/controllerCompatibility.lua",
+        "resources/[lb]/lb-phone/client/misc/customApp.lua",
+        "resources/[lb]/lb-phone/client/misc/errors.lua",
+        "resources/[lb]/lb-phone/client/misc/exports.lua",
+        "resources/[lb]/lb-phone/client/misc/flashlight.lua",
+        "resources/[lb]/lb-phone/client/misc/hearNearby.lua",
+        "resources/[lb]/lb-phone/client/misc/notifications.lua",
+        "resources/[lb]/lb-phone/client/misc/realtime.lua",
+        "resources/[lb]/lb-phone/client/misc/recordNearbyVoices.lua",
+        "resources/[lb]/lb-phone/client/misc/security.lua",
+        "resources/[lb]/lb-phone/client/misc/sound.lua",
+        "resources/[lb]/lb-phone/client/misc/spatialAudio.lua",
+        "resources/[lb]/lb-phone/client/misc/tray/livetray.lua",
+        "resources/[lb]/lb-phone/client/misc/tray/musictray.lua",
+        "resources/[lb]/lb-phone/client/misc/walkableCam.lua",
+        "resources/[lb]/lb-phone/client/misc/webrtc.lua",
+        "resources/[lb]/lb-phone/config/config.lua",
+        "resources/[lb]/lb-phone/config/locales/README.md",
+        "resources/[lb]/lb-phone/config/locales/de.json",
+        "resources/[lb]/lb-phone/config/locales/en.json",
+        "resources/[lb]/lb-phone/config/locales/hu.json",
+        "resources/[lb]/lb-phone/config/locales/it.json",
+        "resources/[lb]/lb-phone/config/locales/ja.json",
+        "resources/[lb]/lb-phone/fxmanifest.lua",
+        "resources/[lb]/lb-phone/lib/client/triggerCallbacks.lua",
+        "resources/[lb]/lb-phone/lib/server/registerCallbacks.lua",
+        "resources/[lb]/lb-phone/phone.sql",
+        "resources/[lb]/lb-phone/server/apps/custom.lua",
+        "resources/[lb]/lb-phone/server/apps/default/appstore.lua",
+        "resources/[lb]/lb-phone/server/apps/default/camera.lua",
+        "resources/[lb]/lb-phone/server/apps/default/clock.lua",
+        "resources/[lb]/lb-phone/server/apps/default/mail.lua",
+        "resources/[lb]/lb-phone/server/apps/default/maps.lua",
+        "resources/[lb]/lb-phone/server/apps/default/messages.lua",
+        "resources/[lb]/lb-phone/server/apps/default/notes.lua",
+        "resources/[lb]/lb-phone/server/apps/default/phone.lua",
+        "resources/[lb]/lb-phone/server/apps/default/voicememo.lua",
+        "resources/[lb]/lb-phone/server/apps/framework/garage.lua",
+        "resources/[lb]/lb-phone/server/apps/framework/services.lua",
+        "resources/[lb]/lb-phone/server/apps/framework/wallet.lua",
+        "resources/[lb]/lb-phone/server/apps/other/crypto.lua",
+        "resources/[lb]/lb-phone/server/apps/other/darkchat.lua",
+        "resources/[lb]/lb-phone/server/apps/other/marketplace.lua",
+        "resources/[lb]/lb-phone/server/apps/other/music.lua",
+        "resources/[lb]/lb-phone/server/apps/other/pages.lua",
+        "resources/[lb]/lb-phone/server/apps/social/instagram.lua",
+        "resources/[lb]/lb-phone/server/apps/social/tiktok.lua",
+        "resources/[lb]/lb-phone/server/apps/social/tinder.lua",
+        "resources/[lb]/lb-phone/server/apps/social/twitter.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/esx/money.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/esx/services.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/esx/vehicles.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/ox.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/qb/commands.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/qb/mail.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/qb/money.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/qb/services.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/qb/vehicles.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/qbox/mail.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/qbox/money.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/qbox/services.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/qbox/vehicles.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/standalone/services.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/standalone/standalone.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/standalone/vehicles.lua",
+        "resources/[lb]/lb-phone/server/custom/frameworks/vrp2.lua",
+        "resources/[lb]/lb-phone/server/custom/functions/entities.lua",
+        "resources/[lb]/lb-phone/server/custom/functions/functions.lua",
+        "resources/[lb]/lb-phone/server/custom/uniquePhones/ox_inventory.lua",
+        "resources/[lb]/lb-phone/server/misc/accountSwitcher.lua",
+        "resources/[lb]/lb-phone/server/misc/airshare.lua",
+        "resources/[lb]/lb-phone/server/misc/autoDeleteNotifications.lua",
+        "resources/[lb]/lb-phone/server/misc/backup.lua",
+        "resources/[lb]/lb-phone/server/misc/battery.lua",
+        "resources/[lb]/lb-phone/server/misc/bcrypt.lua",
+        "resources/[lb]/lb-phone/server/misc/databaseChecker/databaseChecker.lua",
+        "resources/[lb]/lb-phone/server/misc/databaseChecker/defaultTables.lua",
+        "resources/[lb]/lb-phone/server/misc/errors.lua",
+        "resources/[lb]/lb-phone/server/misc/exports.lua",
+        "resources/[lb]/lb-phone/server/misc/notifications.lua",
+        "resources/[lb]/lb-phone/server/misc/realtime.lua",
+        "resources/[lb]/lb-phone/server/misc/security.lua",
+        "resources/[lb]/lb-phone/server/misc/sound.lua",
+        "resources/[lb]/lb-phone/server/misc/speakerphone.lua",
+        "resources/[lb]/lb-phone/server/misc/webrtc.lua",
+        "resources/[lb]/lb-phone/server/server.lua",
+        "resources/[lb]/lb-phone/server/versionCheck.lua",
+        "resources/[lb]/lb-phone/shared/checks.lua",
+        "resources/[lb]/lb-phone/shared/escrowed/defaultConfig.lua",
+        "resources/[lb]/lb-phone/shared/functions.lua",
+        "resources/[lb]/lb-phone/shared/media.lua",
+        "resources/[lb]/lb-phone/ui/dist/assets/img/cryptogradient.png",
+        "resources/[lb]/lb-phone/ui/dist/index.html",
+        "resources/[manuell_start]/ox_inventory/web/images/phone.png",
+        "resources/[selfcode]/rmc_autopilot_taxi/client/taxi.lua",
+        "resources/[selfcode]/rmc_autopilot_taxi/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [
+        "resources/[lb]/lb-phone/migrate_fixed_numbers.sql",
+        "resources/[lb]/lb-phone/server/custom/frameworks/esx/nameNumbers.lua",
+        "resources/[lb]/lb-phone/ui/dist/assets/AppProvider-CO75zul6.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/AppProvider-DidzJ1zj.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Camera-BNqctqx5.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Clock-Bh_xi_TR.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Crypto-CALxdl_s.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Garage-PktzeUcg.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Home-Be_oJwSF.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Instagram-DuxKYAhK.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Maps-BSJeb_rv.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Maps-DEROcpeG.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/Maps-geik6FTA.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Marketplace-DMP4jr-5.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Messages-B2OmiHqh.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Messages-CuBpoGEw.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/Music-DTOq_mgC.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Phone-BX1IJsxM.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Services-B-ZwBTBx.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Services-XV47HNSg.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/Settings-BTLDlR0K.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Switch-CDoikyUH.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Tiktok-BFg-wlb7.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Tiktok-Dzp1OZUv.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Tinder-CETeSOa2.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/Twitter-BFBJFJbJ.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/Twitter-BWrYhLFh.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/VoiceMemo-DSP_ePC0.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/YellowPages-ZaM89hq8.js",
+        "resources/[lb]/lb-phone/ui/dist/assets/index-9_3D4AwP.css",
+        "resources/[lb]/lb-phone/ui/dist/assets/index-BfKSJiRD.js",
+        "resources/[lb]/lb-phone/ui/dist/gsearch.html"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[lb]/lb-phone/lib/server/events.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/qbxlint.toml",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/AppProvider-Bcn_GI4r.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/AppProvider-CpRv32qy.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Camera-pJAORPSQ.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Clock-CBikiqfB.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Crypto-CzUIJFMX.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Garage-qgrjRKex.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Home-CG0ZAkCj.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Instagram-B6ADVaZE.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/LoadingLabel-Ct0vdN0C.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/LoadingLabel-D714m5Ct.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Marketplace-CSFjyGFY.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Messages-BIw6M_RP.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Messages-CTd7E2JJ.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Music-EGiKPMLW.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Phone-CZeefEkf.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Services-3qcmrld5.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Services-BWLYq4gV.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Settings-CdoKFfdx.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Switch-r8bnNmkc.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Tiktok-DLKF7PYu.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Tiktok-YOcEejWc.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Tinder-DAzMn9I6.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Twitter-BsZ_lIdM.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Twitter-CGoBbQoR.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/VoiceMemo-Dx2UkU6I.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/YellowPages-B3hBV9jA.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/index-B115Cu3T.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/index-q_3e6kBS.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/.fxap",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/custom.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/default/appstore.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/default/camera.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/default/clock.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/default/mail.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/default/maps.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/default/messages.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/default/notes.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/default/phone.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/default/voicememo.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/default/weather.lua",
+          "status": "M",
+          "lines": [
+            "-        local currentWeather, nextWeather, nextWeatherPercent = GetWeatherTypeTransition()",
+            "+        local currentWeather, _, _ = GetWeatherTypeTransition()"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/framework/home/rtx_housing.lua",
+          "status": "M",
+          "lines": [
+            "-\t\tCitizen.Wait(500)",
+            "+\t\tWait(500)",
+            "-\t\tCitizen.Wait(500)",
+            "+\t\tWait(500)",
+            "-\t\tCitizen.Wait(1000)",
+            "+\t\tWait(1000)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/framework/services.lua",
+          "status": "M",
+          "lines": [
+            "-local function GetCompany(company)",
+            "-    for i = 1, #Config.Companies.Services do",
+            "-        local jobData = Config.Companies.Services[i]",
+            "+---@return ServiceCompany[]",
+            "+function FormatServicesForUI()",
+            "+    local services = table.deep_clone(Config.Companies.Services)",
+            "-        if jobData.job == company then",
+            "-            return jobData",
+            "-        end",
+            "+    for i = 1, #services do",
+            "+        services[i].onCustomIconClick = nil",
+            "+",
+            "+    return services",
+            "+local function SendCompaniesToUI()",
+            "+    local companies = table.clone(Config.Companies)",
+            "+",
+            "+    companies.Services = FormatServicesForUI()",
+            "+",
+            "+    SendNUIAction(\"updateConfigValue\", { config = { Companies = companies }, shallow = true })",
+            "+end",
+            "+",
+            "+---@param addedCompanies ServiceCompany[]",
+            "+TriggerCallback(\"services:getAddedCompanies\", function(addedCompanies)",
+            "+    for i = 1, #addedCompanies do",
+            "+        local company = addedCompanies[i]",
+            "+",
+            "+        if not GetServiceCompany(company.job) then",
+            "+            Config.Companies.Services[#Config.Companies.Services + 1] = company",
+            "+        end",
+            "+    end",
+            "+",
+            "+    SendCompaniesToUI()",
+            "+end)",
+            "+",
+            "+---@param company ServiceCompany",
+            "+RegisterNetEvent(\"phone:services:companyAdded\", function(company)",
+            "+    Config.Companies.Services[#Config.Companies.Services + 1] = company",
+            "+",
+            "+    SendCompaniesToUI()",
+            "+end)",
+            "+",
+            "+---@param job string",
+            "+RegisterNetEvent(\"phone:services:companyRemoved\", function(job)",
+            "+    local services = Config.Companies.Services",
+            "+",
+            "+    for i = 1, #services do",
+            "+        if services[i].job == job then",
+            "+            table.remove(services, i)",
+            "+",
+            "+            break",
+            "+        end",
+            "+    end",
+            "+",
+            "+    SendCompaniesToUI()",
+            "+end)",
+            "+",
+            "-        local jobData = GetCompany(message.company)",
+            "+        local jobData = GetServiceCompany(message.company)",
+            "-        return",
+            "+        return cb(false)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/other/crypto.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/other/darkchat.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/other/marketplace.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/other/music.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/other/pages.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/social/instagram.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/social/tiktok.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/social/tinder.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/apps/social/twitter.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/client.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/custom/frameworks/esx/esx.lua",
+          "status": "M",
+          "lines": [
+            "-        if not Config.Item.Unique then",
+            "-            AwaitCallback(\"nameNumber:sync\")",
+            "-        end",
+            "-",
+            "-if not Config.Item.Unique then",
+            "-    AwaitCallback(\"nameNumber:sync\") -- hand over the number of a deleted character with the same name before the phone loads",
+            "-end",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/custom/frameworks/esx/item.lua",
+          "status": "M",
+          "lines": [
+            "-if Config.Item.Require and not Config.Item.Unique then",
+            "-    local hadPhoneItem",
+            "-    local reloading = false",
+            "-",
+            "-    CreateThread(function()",
+            "-        while not FrameworkLoaded do",
+            "-            Wait(500)",
+            "-        end",
+            "-",
+            "-        Wait(2000)",
+            "-        hadPhoneItem = HasPhoneItem()",
+            "-    end)",
+            "-",
+            "-    AddEventHandler(\"ox_inventory:itemCount\", function(itemName)",
+            "-        if hadPhoneItem == nil or reloading or not IsItemAPhone(itemName) then",
+            "-            return",
+            "-        end",
+            "-",
+            "-        reloading = true",
+            "-        Wait(500)",
+            "-",
+            "-        local hasPhoneItem = HasPhoneItem()",
+            "-",
+            "-        if hasPhoneItem and not hadPhoneItem then",
+            "-            debugprint(\"Phone item received, reloading phone\")",
+            "-            ReloadPhone()",
+            "-        end",
+            "-",
+            "-        hadPhoneItem = hasPhoneItem",
+            "-        reloading = false",
+            "-    end)",
+            "-end",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/custom/frameworks/ox.lua",
+          "status": "M",
+          "lines": [
+            "-    return AwaitCallback(\"services:depositMoney\", amount)",
+            "+    return AwaitCallback(\"services:depositMoney\", amount) or false",
+            "-    return AwaitCallback(\"services:withdrawMoney\", amount)",
+            "+    return AwaitCallback(\"services:withdrawMoney\", amount) or false"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/custom/frameworks/qb/services.lua",
+          "status": "M",
+          "lines": [
+            "-        return AwaitCallback(\"services:addMoney\", amount)",
+            "+        return AwaitCallback(\"services:addMoney\", amount) or false",
+            "-        return AwaitCallback(\"services:removeMoney\", amount)",
+            "+        return AwaitCallback(\"services:removeMoney\", amount) or false"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/custom/frameworks/qbox/services.lua",
+          "status": "M",
+          "lines": [
+            "-    return AwaitCallback(\"qbx:services:addMoney\", amount)",
+            "+    return AwaitCallback(\"qbx:services:addMoney\", amount) or false",
+            "-    return AwaitCallback(\"qbx:services:removeMoney\", amount)",
+            "+    return AwaitCallback(\"qbx:services:removeMoney\", amount) or false"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/custom/frameworks/vrp2.lua",
+          "status": "M",
+          "lines": [
+            "-if Config.Framework ~= \"vrp\" then",
+            "+if Config.Framework ~= \"vrp2\" then",
+            "-    loaded = true",
+            "+    FrameworkLoaded = true"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/custom/functions/animations.lua",
+          "status": "M",
+          "lines": [
+            "+    if LocalPlayer.state.lbTabletOpen then",
+            "+        return",
+            "+    end",
+            "+",
+            "-    TaskPlayAnim(playerPed, dict, anim, animData.blendInSpeed or 8.0, animData.blendOutSpeed or -8.0, -1, flag | 8 | 32768 | 1048576, 0, false, false, false)",
+            "+    if not LocalPlayer.state.lbTabletOpen then",
+            "+        TaskPlayAnim(playerPed, dict, anim, animData.blendInSpeed or 8.0, animData.blendOutSpeed or -8.0, -1, flag | 8 | 32768 | 1048576, 0, false, false, false)",
+            "+    end",
+            "-    if IsInCall() or InExportCall or (not cameraOpen and IsWalkingCamEnabled()) or not currentAction then",
+            "+    if (IsInCall() and not InExportCall) or (not cameraOpen and IsWalkingCamEnabled()) or not currentAction then",
+            "-    if animData then",
+            "+    if animData and not LocalPlayer.state.lbTabletOpen then",
+            "-    if (action == currentAction and not phoneOpen) or (action ~= \"call\" and not phoneOpen) or not animationsConfig[action] or InExportCall then",
+            "+    if (action ~= \"call\" and not phoneOpen) or not animationsConfig[action] or InExportCall then",
+            "-    LocalPlayer.state:set(\"lbPhoneVariation\", variation, true)",
+            "+    TriggerServerEvent(\"phone:setVariation\", variation)",
+            "+---@param animations PhoneAnimationConfig"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/custom/functions/cellTowers.lua",
+          "status": "M",
+          "lines": [
+            "-        SendNUIAction(\"updateService\", currentService)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/custom/functions/entities.lua",
+          "status": "M",
+          "lines": [
+            "-    if phoneObjects[source] then",
+            "-        debugprint(\"Phone entity already exists for source \" .. source)",
+            "-        return",
+            "-    end",
+            "-",
+            "+    if phoneObjects[source] then",
+            "+        debugprint(\"Phone entity already exists for source \" .. source)",
+            "+        SetModelAsNoLongerNeeded(phoneModel)",
+            "+        return",
+            "+    end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/accountSwitcher.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/airshare.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/backup.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/battery.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/controllerCompatibility.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/customApp.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/errors.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/exports.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/flashlight.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/hearNearby.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/notifications.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/realtime.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/recordNearbyVoices.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/security.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/sound.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/spatialAudio.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/tray/livetray.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/tray/musictray.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/walkableCam.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/client/misc/webrtc.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/config/config.lua",
+          "status": "M",
+          "lines": [
+            "-Config.Logs.Enabled = true",
+            "+Config.Logs.Enabled = false",
+            "-Config.Logs.Avatar = true -- attempt to get the player's avatar for discord logging?",
+            "+Config.Logs.Avatar = false -- attempt to get the player's avatar for discord logging?",
+            "-Config.Item.Unique = false -- should each phone be unique? https://docs.lbscripts.com/phone/configuration/#unique-phones",
+            "+Config.Item.Unique = true -- should each phone be unique? https://docs.lbscripts.com/phone/configuration/#unique-phones",
+            "-Config.Companies.MessageOffline = true -- if true, players can message companies even if no one in the company is online",
+            "+Config.Companies.MessageOffline = false -- if true, players can message companies even if no one in the company is online",
+            "-Config.Companies.SeeEmployees = \"none\" -- tap a service to see who is on duty. options: \"everyone\", \"employees\" or \"none\"",
+            "-Config.Companies.DeleteConversations = true -- allow employees to delete conversations?",
+            "-Config.Companies.AllowNoService = false -- allow players to call & message companies even if they have no phone service (reception)?",
+            "+Config.Companies.SeeEmployees = \"everyone\" -- who should be able to see employees? they will see name, online status & phone number. options are: \"everyone\", \"employees\" or \"none\"",
+            "+Config.Companies.DeleteConversations = false -- allow employees to delete conversations?",
+            "+Config.Companies.AllowNoService = true -- allow players to call & message companies even if they have no phone service (reception)?",
+            "-    }",
+            "+    },",
+            "+    -- {",
+            "+    --     job = \"taxi\",",
+            "+    --     name = \"Taxi\",",
+            "+    --     icon = \"https://cdn-icons-png.flaticon.com/128/433/433449.png\",",
+            "+    --     canCall = true, -- if true, players can call the company",
+            "+    --     canMessage = true, -- if true, players can message the company",
+            "+    --     bossRanks = {\"boss\", \"driver\"}, -- ranks that can manage the company",
+            "+    --     location = {",
+            "+    --         name = \"Taxi HQ\",",
+            "+    --         coords = {",
+            "+    --             x =984.2,",
+            "+    --             y = -219.0",
+            "+    --         }",
+            "+    --     }",
+            "+    -- },",
+            "-Config.Valet.Price = 100 -- price to get your vehicle",
+            "+Config.Valet.Price = 1000 -- price to get your vehicle",
+            "-Config.DefaultLocale = \"de\"",
+            "+Config.DefaultLocale = \"en\"",
+            "-Config.EmailDomain = \"rmc-rp.de\"",
+            "+Config.EmailDomain = \"lbscripts.com\"",
+            "+    \"files.arksercdn.com\",",
+            "-    \"fivemanage.com\"",
+            "+    \"fivemanage.com\",",
+            "+    \"files.arksercdn.com\"",
+            "+Config.BirdyMaxAttachments = 4",
+            "-Config.VideoStream.RealtimeSFU = false -- use Cloudflare Realtime's SFU for live streams? requires credentials in server/apiKeys.lua",
+            "+Config.VideoStream.RealtimeSFU = \"auto\" -- use Cloudflare Realtime's SFU for live streams? requires that you set CLOUDFLARE_REALTIME_SFU_APP_ID & CLOUDFLARE_REALTIME_SFU_APP_SECRET, or CLOUDFLARE_REALTIME in server/apiKeys.lua",
+            "-        name = \"RMC Coin\",",
+            "+        name = \"LB Coin\",",
+            "-Config.Browser.CX = \"32dca7fc9f06341d2\" -- The CX id used to search with Google. You can get your own id from https://cse.google.com/cse/all",
+            "+Config.Browser.SearchUrls = { -- The search engines to use, in order of priority. If one fails to load, the next one is used. {query} will be replaced with the search query.",
+            "+    \"https://www.bing.com/search?mobile=1&q={query}\",",
+            "+    \"https://www.google.com/search?igu=1&q={query}\"",
+            "+}"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/config/locales/README.md",
+          "status": "M",
+          "lines": [
+            "-*8/25 locales up to date*",
+            "+*10/25 locales up to date*",
+            "-- ❌ **it.json**",
+            "-- ❌ **ja.json**",
+            "+- ✅ **it.json**",
+            "+- ✅ **ja.json**"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/config/locales/de.json",
+          "status": "M",
+          "lines": [
+            "-            \"AVAILABLE\": \"Im Dienst\",",
+            "-            \"ON_DUTY\": \"im Dienst\",",
+            "-            \"NOBODY_ON_DUTY\": \"Niemand im Dienst\",",
+            "+            \"AVAILABLE\": \"Verfügbar\","
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/config/locales/en.json",
+          "status": "M",
+          "lines": [
+            "+            \"SENDING\": \"Sending...\",",
+            "+            \"RETRY\": \"Retry\",",
+            "+            \"UNKNOWN_ERROR\": {",
+            "+                \"TITLE\": \"Unknown Error\",",
+            "+                \"DESCRIPTION\": \"An unknown error occurred\"",
+            "+            },",
+            "-            \"AVAILABLE\": \"On Duty\",",
+            "-            \"ON_DUTY\": \"on duty\",",
+            "-            \"NOBODY_ON_DUTY\": \"Nobody is on duty\",",
+            "+            \"AVAILABLE\": \"Available\",",
+            "-            \"FAILED_LOAD_PAGE_DESCRIPTION\": \"This website does not allow iframing. This is not a bug.\"",
+            "+            \"FAILED_LOAD_PAGE_DESCRIPTION\": \"This website does not allow iframing. This is not a bug.\",",
+            "+            \"GO_BACK\": \"Go Back\",",
+            "+            \"CLOSE_TAB\": \"Close Tab\""
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/config/locales/hu.json",
+          "status": "M",
+          "lines": [
+            "-            \"SEARCH\": \"Keresés a KLIPY-on\",",
+            "+            \"SEARCH\": \"Keresés a KLIPY-n\","
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/config/locales/it.json",
+          "status": "M",
+          "lines": [
+            "-    \"D\": \"d\",",
+            "-    \"H\": \"h\",",
+            "+    \"D\": \"g\",",
+            "+    \"H\": \"o\",",
+            "+    \"SECONDS\": \"secondi\",",
+            "+    \"MINUTES\": \"minuti\",",
+            "+    \"HOURS\": \"ore\",",
+            "-        \"Camera\": \"Camera\",",
+            "+        \"Camera\": \"Fotocamera\",",
+            "-        \"AppStore\": \"AppStore\",",
+            "+        \"AppStore\": \"App\",",
+            "-        \"MarketPlace\": \"MarketPlace\",",
+            "-        \"Wallet\": \"Wallet\",",
+            "-        \"Home\": \"Home\",",
+            "+        \"MarketPlace\": \"Marketplace\",",
+            "+        \"Wallet\": \"Portafoglio\",",
+            "+        \"Home\": \"Casa\",",
+            "-        \"VoiceMemo\": \"Memo Vocali\",",
+            "+        \"VoiceMemo\": \"Memo vocali\",",
+            "-            \"DONE\": \"Fatto\",",
+            "+            \"DONE\": \"Fine\",",
+            "-            \"AIRPLANE_MODE\": \"Modalita aereo\",",
+            "-            \"AIRPLANE_MODE_DESCRIPTION\": \"Disattiva chiamate, dati cellulare etc..\",",
+            "-            \"STREAMER_MODE\": \"Modalita streamer\",",
+            "-            \"STREAMER_MODE_DESCRIPTION\": \"Sfoca informazioni sensibili\",",
+            "+            \"AIRPLANE_MODE\": \"Modalità aereo\",",
+            "+            \"AIRPLANE_MODE_DESCRIPTION\": \"Disattiva chiamate, dati cellulare ecc.\",",
+            "+            \"STREAMER_MODE\": \"Modalità streamer\",",
+            "+            \"STREAMER_MODE_DESCRIPTION\": \"Sfoca le informazioni sensibili\",",
+            "-            \"MODEL_NAME\": \"Nome Modello\",",
+            "+            \"MODEL_NAME\": \"Nome modello\",",
+            "-            \"PURCHASE_AT\": \"Acquistato da\",",
+            "-            \"SONGS\": \"Musica\",",
+            "+            \"PURCHASE_AT\": \"Acquistato presso\",",
+            "+            \"SONGS\": \"Brani\",",
+            "-            \"CAPACITY\": \"Capacita\",",
+            "+            \"CAPACITY\": \"Capacità\",",
+            "-            \"SOFTWARE_UPDATE\": \"Aggiornamento SW\",",
+            "-            \"AUTOMATIC_UPDATES\": \"Aggiornamento Automatico\",",
+            "-            \"DATE_TIME\": \"Data & Ora\",",
+            "-            \"24_HOUR_TIME\": \"24 Ore\",",
+            "+            \"SOFTWARE_UPDATE\": \"Aggiornamento software\",",
+            "+            \"AUTOMATIC_UPDATES\": \"Aggiornamenti automatici\",",
+            "+            \"DATE_TIME\": \"Data e ora\",",
+            "+            \"24_HOUR_TIME\": \"Formato 24 ore\",",
+            "-            \"LANGUAGE_REGION\": \"Lingua & Paese\",",
+            "+            \"LANGUAGE_REGION\": \"Lingua e zona\",",
+            "+            \"LANGUAGE_RESTART_POPUP\": {",
+            "+                \"TITLE\": \"Cambia lingua\",",
+            "+                \"TEXT\": \"La modifica della lingua riavvierà il telefono. Vuoi continuare?\",",
+            "+                \"CANCEL\": \"Annulla\",",
+            "+                \"CONFIRM\": \"Cambia\"",
+            "+            },",
+            "-            \"BATTERY_DESCRIPTION\": \"Guarda info sulla batteria e uso\",",
+            "-            \"SOUND_HAPTICS\": \"Suoni & Vibrazione\",",
+            "-            \"SOUND_HAPTICS_DESCRIPTION\": \"Cambia suonerie e vibrazione\",",
+            "-            \"SOUND_HAPTICS_PATTERNS\": \"Pattern Suoni e vibrazione\",",
+            "+            \"BATTERY_DESCRIPTION\": \"Visualizza autonomia e utilizzo della batteria\",",
+            "+            \"SOUND_HAPTICS\": \"Suoni e aptica\",",
+            "+            \"SOUND_HAPTICS_DESCRIPTION\": \"Modifica suoni e vibrazioni\","
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/config/locales/ja.json",
+          "status": "M",
+          "lines": [
+            "+            \"ADD_PHOTO\": \"写真を追加\",",
+            "+            \"REMOVE_PHOTO\": \"写真を削除\",",
+            "+            \"FAILED_SEND\": {",
+            "+                \"TITLE\": \"メッセージの送信に失敗しました\",",
+            "+                \"DESCRIPTION\": \"メッセージの送信に失敗しました\",",
+            "+                \"OK\": \"OK\"",
+            "+            },",
+            "-            \"FAILED_SEND\": {",
+            "-                \"TITLE\": \"メッセージの送信に失敗しました\",",
+            "-                \"DESCRIPTION\": \"メッセージの送信に失敗しました\",",
+            "-                \"OK\": \"OK\"",
+            "-            },",
+            "+            \"UNKNOWN_ERROR\": {",
+            "+                \"TITLE\": \"不明なエラー\",",
+            "+                \"DESCRIPTION\": \"不明なエラーが発生しました\"",
+            "+            },",
+            "-            \"AMOUNT_OF_TOTAL\": \"{total}件中{amount}件\",",
+            "+            \"AMOUNT_OF_TOTAL\": \"{amount}件 / 全{total}件\",",
+            "-                \"DESCRIPTION\": \"@{name}の通知を{action}してもよろしいですか？\",",
+            "+                \"DESCRIPTION\": \"通知を{action}にしますか？（対象: @{name}）\",",
+            "-                \"DESCRIPTION\": \"この投稿を{views}ビューのために{price}で宣伝しますか？\",",
+            "+                \"DESCRIPTION\": \"この投稿を{price}で宣伝して、{views}ビューを獲得しますか？\",",
+            "-            \"ATLEAST_ONE_COIN\": \"少なくとも{currency}を1つ{action}する必要があります\",",
+            "+            \"ATLEAST_ONE_COIN\": \"{action}するには少なくとも1 {currency}が必要です\",",
+            "-                \"DESCRIPTION\": \"{coin}の${amount}を{number}に正常に送金しました\",",
+            "+                \"DESCRIPTION\": \"${amount}分の{coin}を{number}に正常に送金しました\",",
+            "+        \"NO_CONNECTION\": {",
+            "+            \"TITLE\": \"接続なし\",",
+            "+            \"DESCRIPTION\": \"このアプリを使用するにはインターネット接続が必要です。\"",
+            "+        },",
+            "-            \"DESCRIPTION\": \"{app}の{type}パスワードを入力してください\",",
+            "+            \"DESCRIPTION\": \"{type}{app}パスワードを入力してください\",",
+            "-            \"RECEIVED_TRANSFER_DESCRIPTION\": \"{coin}を{amount}受け取り、${value}の価値があります\"",
+            "+            \"RECEIVED_TRANSFER_DESCRIPTION\": \"{amount} {coin}（${value}相当）を受け取りました\"",
+            "-            \"TRANSACTION\": \"{number}が{company}に${amount}のトランザクションを行いました\",",
+            "+            \"TRANSACTION\": \"{number}が${amount}の取引を{company}に対して行いました\",",
+            "-            \"UPLOADED_MEDIA_DESCRIPTION\": \"ID{id}の{type}を撮影しました\\n{link}\",",
+            "+            \"UPLOADED_MEDIA_DESCRIPTION\": \"{type}を撮影しました（ID: {id}）\\n{link}\",",
+            "-                \"DESCRIPTION\": \"{number}が{app}の{username}アカウントのパスワードを変更しました。\"",
+            "+                \"DESCRIPTION\": \"{number}がアカウント{username}（{app}）のパスワードを変更しました。\"",
+            "-                \"DESCRIPTION\": \"{number}が{app}の{username}アカウントを削除しました。\"",
+            "+                \"DESCRIPTION\": \"{number}がアカウント{username}（{app}）を削除しました。\""
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-version \"2.9.0\"",
+            "+version \"2.9.2\""
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/lib/client/triggerCallbacks.lua",
+          "status": "M",
+          "lines": [
+            "-        local success, errorMessage = pcall(callback.cb, ...)",
+            "+        ---@type boolean, string?",
+            "+        local success, errorMessage",
+            "+",
+            "+        if select(\"#\", ...) == 0 then",
+            "+            -- NUI callbacks require exactly one argument",
+            "+            success, errorMessage = pcall(callback.cb, nil)",
+            "+        else",
+            "+            success, errorMessage = pcall(callback.cb, ...)",
+            "+        end"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/lib/server/registerCallbacks.lua",
+          "status": "M",
+          "lines": [
+            "-            TriggerClientEvent(\"lb-phone:cb:response\", src, requestId, options and options.defaultReturn or nil)",
+            "+            TriggerClientEvent(\"lb-phone:cb:response\", src, requestId, options and options.defaultReturn)",
+            "-            TriggerClientEvent(\"lb-phone:cb:response\", src, requestId, options and options.defaultReturn or nil)",
+            "+            TriggerClientEvent(\"lb-phone:cb:response\", src, requestId, options and options.defaultReturn)",
+            "-    if options and options.defaultReturn and defaultReturn == nil then",
+            "+    if options and defaultReturn == nil then",
+            "+    elseif options and options.defaultReturn == nil then",
+            "+        options = table.clone(options)",
+            "+        options.defaultReturn = defaultReturn"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/phone.sql",
+          "status": "M",
+          "lines": [
+            "-    `title` VARCHAR(50) DEFAULT NULL,",
+            "+    `title` VARCHAR(100) DEFAULT NULL,",
+            "-    `bio` VARCHAR(100) DEFAULT NULL,",
+            "+    `bio` VARCHAR(160) DEFAULT NULL,",
+            "-    `content` VARCHAR(1000),",
+            "+    `content` VARCHAR(4000),",
+            "-    `email` VARCHAR(50) DEFAULT NULL,",
+            "+    `email` VARCHAR(100) DEFAULT NULL,",
+            "-    `content` VARCHAR(1000),",
+            "+    `content` VARCHAR(4000),",
+            "-    `latest_message` VARCHAR(1000) DEFAULT NULL, -- the latest message sent between the two people",
+            "+    `latest_message` VARCHAR(4000) DEFAULT NULL, -- the latest message sent between the two people",
+            "-    `content` VARCHAR(1000),",
+            "+    `content` VARCHAR(4000),",
+            "-    `content` VARCHAR(1000),",
+            "+    `content` VARCHAR(4000),",
+            "-    `content` VARCHAR(1000),",
+            "+    `content` VARCHAR(4000),",
+            "-    `logo` VARCHAR(200) DEFAULT NULL,",
+            "+    `logo` VARCHAR(500) DEFAULT NULL,",
+            "-    `message` VARCHAR(1000) NOT NULL,",
+            "+    `message` VARCHAR(4000) NOT NULL,",
+            "+CREATE INDEX IF NOT EXISTS idx_logged_in_app_username ON phone_logged_in_accounts (`app`, `username`, `active`);",
+            "+",
+            "-    `bio` VARCHAR(100) DEFAULT NULL,",
+            "+    `bio` VARCHAR(150) DEFAULT NULL,",
+            "-    `content` VARCHAR(500) NOT NULL,",
+            "+    `content` VARCHAR(4000) NOT NULL,"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/custom.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/default/appstore.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/default/camera.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/default/clock.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/default/mail.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/default/maps.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/default/messages.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/default/notes.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/default/phone.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/default/voicememo.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/framework/garage.lua",
+          "status": "M",
+          "lines": [
+            "+    if type(plate) ~= \"string\" or not DoesPlayerOwnVehicle(source, plate) then",
+            "+        return false",
+            "+    end",
+            "+",
+            "-end)",
+            "+end, nil, {",
+            "+    preventSpam = true",
+            "+})"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/framework/services.lua",
+          "status": "M",
+          "lines": [
+            "-local function GetEmployeeMatchKey(employee)",
+            "-    if employee.number then",
+            "-        return \"n:\" .. tostring(employee.number)",
+            "+RegisterLegacyCallback(\"services:getOnline\", function(_, cb)",
+            "+    if (lastRefresh + refreshInterval) < os.time() and RefreshCompanies then",
+            "+        RefreshCompanies()",
+            "+        lastRefresh = os.time()",
+            "-    return \"name:\" .. (employee.firstname or \"\") .. \" \" .. (employee.lastname or \"\")",
+            "-end",
+            "-",
+            "-local function GetLiveEmployeeData(src)",
+            "-    local firstname, lastname = GetCharacterName(src)",
+            "-    local number = GetEquippedPhoneNumber(src)",
+            "-    local grade, gradeLabel = 0, \"\"",
+            "+    cb(Config.Companies.Services)",
+            "+end)",
+            "-    if QB and QB.Functions and QB.Functions.GetPlayer then",
+            "-        local player = QB.Functions.GetPlayer(tonumber(src))",
+            "-        local job = player and player.PlayerData and player.PlayerData.job",
+            "+---@return ServiceCompany[]",
+            "+RegisterCallback(\"services:getAddedCompanies\", function()",
+            "+    local addedCompanies = {}",
+            "-        if job then",
+            "-            grade = job.grade and (job.grade.level or job.grade) or 0",
+            "-            gradeLabel = (job.grade and job.grade.name) or job.label or \"\"",
+            "-        end",
+            "-    elseif ESX and ESX.GetPlayerFromId then",
+            "-        local player = ESX.GetPlayerFromId(src)",
+            "-        local job = player and player.job",
+            "+    for i = 1, #Config.Companies.Services do",
+            "+        local company = Config.Companies.Services[i]",
+            "-        if job then",
+            "-            grade = job.grade or 0",
+            "-            gradeLabel = job.grade_label or job.label or \"\"",
+            "+        if company.resource then",
+            "+            addedCompanies[#addedCompanies + 1] = company",
+            "-    return {",
+            "-        firstname = firstname or GetPlayerName(src) or \"\",",
+            "-        lastname = lastname or \"\",",
+            "-        grade = tonumber(grade) or 0,",
+            "-        gradeLabel = gradeLabel,",
+            "-        number = number,",
+            "-        online = true,",
+            "-        duty = true",
+            "-    }",
+            "-end",
+            "+    return addedCompanies",
+            "+end)",
+            "-local function GetLiveOnDutyEmployees(company)",
+            "-    if not GetEmployees then",
+            "-        return {}",
+            "+---@param company ServiceCompany",
+            "+---@return boolean success",
+            "+---@return string? errorMessage",
+            "+exports(\"AddCompany\", function(company)",
+            "+    if type(company?.job) ~= \"string\" then",
+            "+        return false, \"No job provided\"",
+            "-    local sources = GetEmployees(company)",
+            "+    if type(company.name) ~= \"string\" then",
+            "+        return false, \"No name provided\""
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/framework/wallet.lua",
+          "status": "M",
+          "lines": [
+            "-    if #title > 50 then",
+            "-        title = title:sub(1, 47) .. \"...\"",
+            "+    title = LimitStringLength(title, 50)",
+            "+",
+            "+    if logo and not IsTextWithinLimit(logo, 500) then",
+            "+        logo = nil",
+            "-    amount = tonumber(data.amount)",
+            "+    local amount = math.floor(tonumber(data.amount) or 0)",
+            "-    if not amount or amount <= 0 then",
+            "+    if not IsValidAmount(amount) then",
+            "-    local added = false",
+            "+    ---@type string?",
+            "+    local sendToIdentifier",
+            "-    if sendToSource then",
+            "-        if sendToSource ~= source then",
+            "-            added = AddMoney(sendToSource, amount)",
+            "-        else",
+            "-            debugprint(\"Can't send money to yourself (source).\", source, sendToSource)",
+            "-        end",
+            "-    elseif Config.TransferOffline then",
+            "+    if not sendToSource and Config.TransferOffline and AddMoneyOffline then",
+            "-        local sendToIdentifier = MySQL.scalar.await(\"SELECT owner_id FROM phone_phones WHERE phone_number = ?\", { data.phoneNumber })",
+            "-        if sendToIdentifier and sendToIdentifier ~= identifier then",
+            "-            added = AddMoneyOffline and AddMoneyOffline(sendToIdentifier, amount)",
+            "-        elseif sendToIdentifier == identifier then",
+            "+        sendToIdentifier = MySQL.scalar.await(\"SELECT owner_id FROM phone_phones WHERE phone_number = ?\", { data.phoneNumber })",
+            "+",
+            "+        if sendToIdentifier == identifier then",
+            "+",
+            "+            return { success = false, reason = \"FAILED_ADD\" }",
+            "+",
+            "+        sendToSource = sendToIdentifier and GetSourceFromIdentifier and GetSourceFromIdentifier(sendToIdentifier) or false",
+            "+    end",
+            "+",
+            "+    if sendToSource == source then",
+            "+        debugprint(\"Can't send money to yourself (source).\", source, sendToSource)",
+            "+",
+            "+        return { success = false, reason = \"FAILED_ADD\" }",
+            "+    end",
+            "+",
+            "+    if not sendToSource and not sendToIdentifier then",
+            "+        return { success = false, reason = \"FAILED_ADD\" }",
+            "+    end",
+            "+",
+            "+    if not RemoveMoney(source, amount) then",
+            "+        return { success = false, reason = \"INSUFFICIENT_FUNDS\" }",
+            "+    end",
+            "+",
+            "+    local added = false",
+            "+",
+            "+    if sendToSource then",
+            "+        added = AddMoney(sendToSource, amount)",
+            "+    elseif sendToIdentifier then",
+            "+        added = AddMoneyOffline(sendToIdentifier, amount)",
+            "+        AddMoney(source, amount)",
+            "+",
+            "-    RemoveMoney(source, amount)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/other/crypto.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/other/darkchat.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/other/marketplace.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/other/music.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/other/pages.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/social/instagram.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/social/tiktok.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/social/tinder.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/apps/social/twitter.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/esx/money.lua",
+          "status": "M",
+          "lines": [
+            "+---@param amount number",
+            "+    amount = math.floor(amount)",
+            "+",
+            "+    amount = math.floor(amount)",
+            "+",
+            "-    amount = math.floor(amount + 0.5)",
+            "-",
+            "+---@param amount number",
+            "+    amount = math.floor(amount)",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/esx/services.lua",
+          "status": "M",
+          "lines": [
+            "-        local count = jobCounts[jobData.job] and jobCounts[jobData.job].onDuty or 0",
+            "-        jobData.open = count > 0",
+            "-        jobData.onDutyCount = count",
+            "+        jobData.open = jobCounts[jobData.job] and jobCounts[jobData.job].onDuty > 0 or false",
+            "-            local job = ESX.GetPlayerFromId(source).job.name",
+            "+            local job = ESX.GetPlayerFromId(source).job",
+            "-        TriggerClientEvent(\"phone:services:updateOpen\", -1, job.name, onDuty > 0, onDuty)",
+            "-        shouldRefresh = true",
+            "+        if onDuty == 0 or onDuty == 1 then",
+            "+            shouldRefresh = true",
+            "+",
+            "+            TriggerClientEvent(\"phone:services:updateOpen\", -1, job.name, onDuty == 1)",
+            "+        end",
+            "-            TriggerClientEvent(\"phone:services:updateOpen\", -1, lastJob.name, lastJobCount.onDuty > 0, lastJobCount.onDuty)",
+            "-            shouldRefresh = true",
+            "+            if lastJobCount.onDuty == 0 then",
+            "+                shouldRefresh = true",
+            "+",
+            "+                TriggerClientEvent(\"phone:services:updateOpen\", -1, lastJob.name, false)",
+            "+            end",
+            "-        TriggerClientEvent(\"phone:services:updateOpen\", -1, job.name, onDuty > 0, onDuty)",
+            "-        shouldRefresh = true",
+            "+        if onDuty == 0 or onDuty == 1 then",
+            "+            shouldRefresh = true",
+            "+",
+            "+            TriggerClientEvent(\"phone:services:updateOpen\", -1, job.name, onDuty == 1)",
+            "+        end",
+            "+    playerJobs[source] = nil",
+            "+",
+            "-    end",
+            "-    TriggerClientEvent(\"phone:services:updateOpen\", -1, jobName, jobCount.onDuty > 0, jobCount.onDuty)",
+            "-    RefreshCompanies()",
+            "+        if jobCount.onDuty == 0 then",
+            "+            TriggerClientEvent(\"phone:services:updateOpen\", -1, jobName, false)",
+            "+        end",
+            "+",
+            "+        RefreshCompanies()",
+            "+    end"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/esx/vehicles.lua",
+          "status": "M",
+          "lines": [
+            "+---@param source number",
+            "+---@param plate string",
+            "+---@return boolean",
+            "+function DoesPlayerOwnVehicle(source, plate)",
+            "+    return MySQL.scalar.await(\"SELECT 1 FROM owned_vehicles WHERE owner = ? AND plate = ?\", { GetIdentifier(source), plate }) ~= nil",
+            "+end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/ox.lua",
+          "status": "M",
+          "lines": [
+            "-local function GetSourceFromCharacterId(charId)",
+            "-    local players = GetPlayers()",
+            "-",
+            "-    for i = 1, #players do",
+            "-        local player = tonumber(players[i])",
+            "-",
+            "-        if player and GetIdentifier(player) == charId then",
+            "-            return player",
+            "-        end",
+            "-    end",
+            "-end",
+            "-",
+            "+---@param identifier string | number",
+            "+---@return number?",
+            "+function GetSourceFromIdentifier(identifier)",
+            "+    local players = GetPlayers()",
+            "+",
+            "+    for i = 1, #players do",
+            "+        local player = tonumber(players[i])",
+            "+",
+            "+        if player and tostring(GetIdentifier(player)) == tostring(identifier) then",
+            "+            return player",
+            "+        end",
+            "+    end",
+            "+end",
+            "+",
+            "+---@param amount number",
+            "-        amount = amount,",
+            "+        amount = math.floor(amount),",
+            "+---@param amount number",
+            "-        amount = amount,",
+            "+        amount = math.floor(amount),",
+            "+---@param _source number",
+            "+---@param _plate string",
+            "+---@return boolean",
+            "+function DoesPlayerOwnVehicle(_source, _plate)",
+            "+    return false",
+            "+end",
+            "+",
+            "+    amount = math.floor(tonumber(amount) or 0)",
+            "+",
+            "-    if not jobData then",
+            "+    if not Config.Companies.Management.Deposit or not jobData then",
+            "-    if not accountId then",
+            "-        return 0",
+            "-    end",
+            "-",
+            "-    if not RemoveMoney(source, amount) then",
+            "+    if not accountId or not IsValidAmount(amount) or not RemoveMoney(source, amount) then",
+            "+",
+            "+        AddMoney(source, amount)",
+            "-end)",
+            "+end, 0, {",
+            "+    defaultReturn = 0,",
+            "+    preventSpam = true",
+            "+})",
+            "+    amount = math.floor(tonumber(amount) or 0)",
+            "+",
+            "-    if not jobData then",
+            "+    if not Config.Companies.Management.Withdraw or not jobData then"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/qb/commands.lua",
+          "status": "M",
+          "lines": [
+            "-    ToggleVerified(app, username, verified)",
+            "+    ToggleVerified(app, username, verified or false)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/qb/mail.lua",
+          "status": "M",
+          "lines": [
+            "-RegisterNetEvent(\"qb-phone:server:sendNewMailToOffline\", function(citizenid, data)",
+            "-    local phoneNumber = GetEquippedPhoneNumber(citizenid)",
+            "+---@param citizenid string",
+            "+local function SendQBMailToOffline(citizenid, data)",
+            "+    local src = GetSourceFromIdentifier(citizenid)",
+            "+    local phoneNumber = src and GetEquippedPhoneNumber(src)",
+            "+",
+            "+    if not phoneNumber and Config.Item.Unique then",
+            "+        phoneNumber = MySQL.scalar.await(\"SELECT phone_number FROM phone_last_phone WHERE id = ?\", { citizenid })",
+            "+    elseif not phoneNumber then",
+            "+        phoneNumber = MySQL.scalar.await(\"SELECT phone_number FROM phone_phones WHERE id = ?\", { citizenid })",
+            "+    end",
+            "-end)",
+            "+end",
+            "-AddEventHandler(\"__cfx_export_qb-phone_sendNewMailToOffline\", function(citizenid, data)",
+            "-    local phoneNumber = GetEquippedPhoneNumber(citizenid)",
+            "+RegisterNetEvent(\"qb-phone:server:sendNewMailToOffline\", SendQBMailToOffline)",
+            "-    SendQBMail(phoneNumber, data)",
+            "+AddEventHandler(\"__cfx_export_qb-phone_sendNewMailToOffline\", function(setCB)",
+            "+    setCB(SendQBMailToOffline)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/qb/money.lua",
+          "status": "M",
+          "lines": [
+            "+---@param amount number",
+            "+    amount = math.floor(amount)",
+            "+",
+            "-    qPlayer.Functions.AddMoney(\"bank\", math.floor(amount + 0.5), \"lb-phone\")",
+            "+    qPlayer.Functions.AddMoney(\"bank\", amount, \"lb-phone\")",
+            "+",
+            "+    amount = math.floor(amount)",
+            "+",
+            "-    amount = math.floor(amount + 0.5)",
+            "-",
+            "+---@param amount number",
+            "+    amount = math.floor(amount)",
+            "+",
+            "-    qPlayer.Functions.RemoveMoney(\"bank\", math.floor(amount + 0.5), \"lb-phone\")",
+            "+    qPlayer.Functions.RemoveMoney(\"bank\", amount, \"lb-phone\")"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/qb/services.lua",
+          "status": "M",
+          "lines": [
+            "-            openJobs[job] = (openJobs[job] or 0) + 1",
+            "+            if not openJobs[job] then",
+            "+                openJobs[job] = true",
+            "+            end",
+            "-            local count = openJobs[jobData.job] or 0",
+            "-            jobData.open = count > 0",
+            "-            jobData.onDutyCount = count",
+            "+            jobData.open = openJobs[jobData.job] or false",
+            "-        local count = jobDutyCounts[jobData.job] or 0",
+            "-        jobData.open = count > 0",
+            "-        jobData.onDutyCount = count",
+            "+        jobData.open = (jobDutyCounts[jobData.job] or 0) > 0",
+            "-            TriggerClientEvent(\"phone:services:updateOpen\", -1, lastName, oldCount > 0, oldCount)",
+            "-            shouldRefresh = true",
+            "+            if oldCount == 0 or oldCount == 1 then",
+            "+                TriggerClientEvent(\"phone:services:updateOpen\", -1, lastName, oldCount == 1)",
+            "+                shouldRefresh = true",
+            "+            end",
+            "-    TriggerClientEvent(\"phone:services:updateOpen\", -1, jobName, newCount > 0, newCount)",
+            "-    shouldRefresh = true",
+            "+    if newCount == 0 or newCount == 1 then",
+            "+        TriggerClientEvent(\"phone:services:updateOpen\", -1, jobName, newCount == 1)",
+            "+        shouldRefresh = true",
+            "+    end",
+            "-    local count = jobDutyCounts[lastJob.name] or 0",
+            "-",
+            "-    TriggerClientEvent(\"phone:services:updateOpen\", -1, lastJob.name, count > 0, count)",
+            "-    RefreshCompanies()",
+            "-",
+            "-    if amount < 0 or GetBalance(source) < amount then",
+            "+    amount = math.floor(tonumber(amount) or 0)",
+            "+",
+            "+    if not Config.Companies.Management.Deposit or not IsValidAmount(amount) or not RemoveMoney(source, amount) then",
+            "-    local success, _ = pcall(function()",
+            "+    local success = pcall(function()",
+            "-    if success or exports[\"qb-banking\"]:AddMoney(job, amount) then",
+            "-        RemoveMoney(source, amount)",
+            "+    if not success and not exports[\"qb-banking\"]:AddMoney(job, amount) then",
+            "+        AddMoney(source, amount)",
+            "-end)",
+            "+end, {",
+            "+    defaultReturn = false,",
+            "+    preventSpam = true",
+            "+})",
+            "+    local qPlayer = QB.Functions.GetPlayer(source)",
+            "-    if amount < 0 or GetSocietyMoney(job) < amount then",
+            "-        return",
+            "+    amount = math.floor(tonumber(amount) or 0)",
+            "+",
+            "+    if not Config.Companies.Management.Withdraw or not qPlayer?.PlayerData.job.isboss or not IsValidAmount(amount) or GetSocietyMoney(job) < amount then",
+            "+        return cb(false)",
+            "-end)",
+            "+end, {",
+            "+    defaultReturn = false,",
+            "+    preventSpam = true",
+            "+})"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/qb/vehicles.lua",
+          "status": "M",
+          "lines": [
+            "+---@param source number",
+            "+---@param plate string",
+            "+---@return boolean",
+            "+function DoesPlayerOwnVehicle(source, plate)",
+            "+    return MySQL.scalar.await(\"SELECT 1 FROM player_vehicles WHERE citizenid = ? AND plate = ?\", { GetIdentifier(source), plate }) ~= nil",
+            "+end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/qbox/mail.lua",
+          "status": "M",
+          "lines": [
+            "-RegisterNetEvent(\"qb-phone:server:sendNewMailToOffline\", function(citizenid, data)",
+            "-    local phoneNumber = GetEquippedPhoneNumber(citizenid)",
+            "+---@param citizenid string",
+            "+local function SendQBMailToOffline(citizenid, data)",
+            "+    local src = GetSourceFromIdentifier(citizenid)",
+            "+    local phoneNumber = src and GetEquippedPhoneNumber(src)",
+            "+",
+            "+    if not phoneNumber and Config.Item.Unique then",
+            "+        phoneNumber = MySQL.scalar.await(\"SELECT phone_number FROM phone_last_phone WHERE id = ?\", { citizenid })",
+            "+    elseif not phoneNumber then",
+            "+        phoneNumber = MySQL.scalar.await(\"SELECT phone_number FROM phone_phones WHERE id = ?\", { citizenid })",
+            "+    end",
+            "-end)",
+            "+end",
+            "-AddEventHandler(\"__cfx_export_qb-phone_sendNewMailToOffline\", function(citizenid, data)",
+            "-    local phoneNumber = GetEquippedPhoneNumber(citizenid)",
+            "+RegisterNetEvent(\"qb-phone:server:sendNewMailToOffline\", SendQBMailToOffline)",
+            "-    SendQBMail(phoneNumber, data)",
+            "+AddEventHandler(\"__cfx_export_qb-phone_sendNewMailToOffline\", function(setCB)",
+            "+    setCB(SendQBMailToOffline)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/qbox/money.lua",
+          "status": "M",
+          "lines": [
+            "+---@param amount number",
+            "+    amount = math.floor(amount)",
+            "+",
+            "-    qPlayer.Functions.AddMoney(\"bank\", math.floor(amount + 0.5), \"lb-phone\")",
+            "+    qPlayer.Functions.AddMoney(\"bank\", amount, \"lb-phone\")",
+            "+",
+            "+    amount = math.floor(amount)",
+            "+",
+            "-    amount = math.floor(amount + 0.5)",
+            "-",
+            "+---@param amount number",
+            "+    amount = math.floor(amount)",
+            "+",
+            "-    qPlayer.Functions.RemoveMoney(\"bank\", math.floor(amount + 0.5), \"lb-phone\")",
+            "+    qPlayer.Functions.RemoveMoney(\"bank\", amount, \"lb-phone\")"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/qbox/services.lua",
+          "status": "M",
+          "lines": [
+            "-            openJobs[job] = (openJobs[job] or 0) + 1",
+            "+            if not openJobs[job] then",
+            "+                openJobs[job] = true",
+            "+            end",
+            "-            local count = openJobs[jobData.job] or 0",
+            "-            jobData.open = count > 0",
+            "-            jobData.onDutyCount = count",
+            "+            jobData.open = openJobs[jobData.job] or false",
+            "-        local count = jobDutyCounts[jobData.job] or 0",
+            "-        jobData.open = count > 0",
+            "-        jobData.onDutyCount = count",
+            "+        jobData.open = (jobDutyCounts[jobData.job] or 0) > 0",
+            "-            TriggerClientEvent(\"phone:services:updateOpen\", -1, lastName, oldCount > 0, oldCount)",
+            "-            shouldRefresh = true",
+            "+            if oldCount == 0 or oldCount == 1 then",
+            "+                TriggerClientEvent(\"phone:services:updateOpen\", -1, lastName, oldCount == 1)",
+            "+                shouldRefresh = true",
+            "+            end",
+            "-    TriggerClientEvent(\"phone:services:updateOpen\", -1, jobName, newCount > 0, newCount)",
+            "-    shouldRefresh = true",
+            "+    if newCount == 0 or newCount == 1 then",
+            "+        TriggerClientEvent(\"phone:services:updateOpen\", -1, jobName, newCount == 1)",
+            "+        shouldRefresh = true",
+            "+    end",
+            "-    local count = jobDutyCounts[lastJob.name] or 0",
+            "-",
+            "-    TriggerClientEvent(\"phone:services:updateOpen\", -1, lastJob.name, count > 0, count)",
+            "-    RefreshCompanies()",
+            "-",
+            "-    if amount < 0 or GetBalance(source) < amount then",
+            "+    amount = math.floor(tonumber(amount) or 0)",
+            "+",
+            "+    if not Config.Companies.Management.Deposit or not IsValidAmount(amount) or not RemoveMoney(source, amount) then",
+            "+        AddMoney(source, amount)",
+            "+",
+            "-    RemoveMoney(source, amount)",
+            "-",
+            "-end)",
+            "+end, {",
+            "+    defaultReturn = false,",
+            "+    preventSpam = true",
+            "+})",
+            "-    if not job.isboss or amount < 0 or GetSocietyMoney(jobName) < amount then",
+            "+    amount = math.floor(tonumber(amount) or 0)",
+            "+",
+            "+    if not Config.Companies.Management.Withdraw or not job.isboss or not IsValidAmount(amount) or GetSocietyMoney(jobName) < amount then",
+            "-end)",
+            "+end, {",
+            "+    defaultReturn = false,",
+            "+    preventSpam = true",
+            "+})"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/qbox/vehicles.lua",
+          "status": "M",
+          "lines": [
+            "+---@param source number",
+            "+---@param plate string",
+            "+---@return boolean",
+            "+function DoesPlayerOwnVehicle(source, plate)",
+            "+    return MySQL.scalar.await(\"SELECT 1 FROM player_vehicles WHERE citizenid = ? AND plate = ?\", { GetIdentifier(source), plate }) ~= nil",
+            "+end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/standalone/services.lua",
+          "status": "M",
+          "lines": [
+            "-        jobData.onDutyCount = 0"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/standalone/standalone.lua",
+          "status": "M",
+          "lines": [
+            "-            ---@diagnostic disable-next-line: return-type-mismatch",
+            "-            return players[i]",
+            "+            return tonumber(players[i])",
+            "-        return (exports.ox_inventory:Search(source, \"count\", Config.Item.Name) or 0) > 0",
+            "+        return (exports.ox_inventory:Search(source, \"count\", itemName) or 0) > 0"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/standalone/vehicles.lua",
+          "status": "M",
+          "lines": [
+            "+---@param _source number",
+            "+---@param _plate string",
+            "+---@return boolean",
+            "+function DoesPlayerOwnVehicle(_source, _plate)",
+            "+    return false",
+            "+end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/vrp2.lua",
+          "status": "M",
+          "lines": [
+            "+    function lbphone.proxy:getSourceFromIdentifier(identifier)",
+            "+        for source, user in pairs(vRP.users_by_source) do",
+            "+            if user.cid and \"vrp_\" .. user.cid == identifier then",
+            "+                return source",
+            "+            end",
+            "+        end",
+            "+    end",
+            "+",
+            "+---@param identifier string",
+            "+---@return number?",
+            "+function GetSourceFromIdentifier(identifier)",
+            "+    return lbphone.getSourceFromIdentifier(identifier)",
+            "+end",
+            "+",
+            "+---@param amount number",
+            "-    return lbphone.giveBank(source, amount)",
+            "+    return lbphone.giveBank(source, math.floor(amount))",
+            "+---@param amount number",
+            "-    return lbphone.removeBank(source, amount)",
+            "+    return lbphone.removeBank(source, math.floor(amount))",
+            "-        local count = #lbphone.getEmployees(jobData.job)",
+            "-        jobData.open = count > 0",
+            "-        jobData.onDutyCount = count",
+            "+        jobData.open = #lbphone.getEmployees(jobData.job) > 0",
+            "+---@param source number",
+            "+---@param plate string",
+            "+---@return boolean",
+            "+function DoesPlayerOwnVehicle(source, plate)",
+            "+    local vehicles = GetPlayerVehicles(source)",
+            "+",
+            "+    for i = 1, #vehicles do",
+            "+        if vehicles[i].plate == plate then",
+            "+            return true",
+            "+        end",
+            "+    end",
+            "+",
+            "+    return false",
+            "+end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/functions/entities.lua",
+          "status": "M",
+          "lines": [
+            "+---@param variation? number",
+            "+RegisterNetEvent(\"phone:setVariation\", function(variation)",
+            "+    local src = source",
+            "+",
+            "+    if not Config.Item.Names?[variation] then",
+            "+        return",
+            "+    end",
+            "+",
+            "+    Player(src).state.lbPhoneVariation = variation",
+            "+end)",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/functions/functions.lua",
+          "status": "M",
+          "lines": [
+            "-    if #username < 3 or #username > 20 then",
+            "+    if not IsTextWithinLimit(username, 20, 3) then",
+            "+local MAX_PROXIMITY_DISTANCE <const> = 20.0",
+            "+",
+            "+---@param source number",
+            "+---@param target number",
+            "+---@return boolean",
+            "+function ArePlayersNearby(source, target)",
+            "+    if type(target) ~= \"number\" then",
+            "+        return false",
+            "+    end",
+            "+",
+            "+    local ped = GetPlayerPed(source)",
+            "+    local targetPed = GetPlayerPed(target)",
+            "+",
+            "+    if ped == 0 or targetPed == 0 then",
+            "+        return false",
+            "+    end",
+            "+",
+            "+    return #(GetEntityCoords(ped) - GetEntityCoords(targetPed)) <= MAX_PROXIMITY_DISTANCE",
+            "+end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/uniquePhones/ox_inventory.lua",
+          "status": "M",
+          "lines": [
+            "-    local phones = exports.ox_inventory:Search(source, \"slots\", Config.Item.Name)",
+            "-",
+            "-    if not phones then",
+            "-        return false",
+            "-    end",
+            "+    local phones = GetPhonesInInventory(source)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/accountSwitcher.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/airshare.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/autoDeleteNotifications.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/backup.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/battery.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/bcrypt.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/databaseChecker/databaseChecker.lua",
+          "status": "M",
+          "lines": [
+            "-local major, minor, patch = databaseVersion:match(\"(%d+)%.(%d+)%.(%d+)\")",
+            "+local majorText, minorText = databaseVersion:match(\"(%d+)%.(%d+)%.%d+\")",
+            "+local major, minor = tonumber(majorText), tonumber(minorText)",
+            "-major = major and tonumber(major)",
+            "-minor = minor and tonumber(minor)",
+            "-patch = patch and tonumber(patch)",
+            "-",
+            "-if not major or not minor or not patch then",
+            "+if not major or not minor then",
+            "-for tableName, columns in pairs(defaultTables) do",
+            "-    if not tables[tableName] then",
+            "-        infoprint(\"warning\", (\"The table ^5%s^7 is missing in the database. Automatically running the sql file.\"):format(tableName))",
+            "-        RunPhoneSQL()",
+            "-        FetchTables()",
+            "-",
+            "-        break",
+            "-    end",
+            "-end",
+            "-",
+            "-        missingTables[#missingTables+1] = \"phone_photos\"",
+            "-    if idColumn.type == \"VARCHAR\" then",
+            "+    if idColumn?.type == \"VARCHAR\" then",
+            "-    if not tables.phone_mail_deleted then",
+            "+    if not tables.phone_mail_deleted and tables.phone_mail_messages and tables.phone_mail_messages.id.type ~= \"INT\" then",
+            "+        -- qbx-lint: disable-next-line security/sql-concatenation",
+            "+        -- qbx-lint: disable-next-line security/sql-concatenation",
+            "-    if tables.phone_marketplace_posts.id.type ~= \"INT\" then",
+            "+    if tables.phone_marketplace_posts and tables.phone_marketplace_posts.id.type ~= \"INT\" then",
+            "-    if not tables.phone_logged_in_accounts.active then",
+            "+    if tables.phone_logged_in_accounts and not tables.phone_logged_in_accounts.active then",
+            "-    if tables.phone_darkchat_channels.last_message then",
+            "+    if tables.phone_darkchat_channels?.last_message then",
+            "-    if not tables.phone_darkchat_accounts.password then",
+            "+    if tables.phone_darkchat_accounts and not tables.phone_darkchat_accounts.password then",
+            "-    if not tables.phone_tinder_accounts.active then",
+            "+    if tables.phone_tinder_accounts and not tables.phone_tinder_accounts.active then",
+            "-    if tables.phone_tinder_messages.id.type ~= \"INT\" then",
+            "+    if tables.phone_tinder_messages and tables.phone_tinder_messages.id.type ~= \"INT\" then",
+            "-    if tables.phone_backups.phone_number.keyType ~= \"PRI\" then",
+            "+    if tables.phone_backups and tables.phone_backups.phone_number.keyType ~= \"PRI\" then",
+            "-    if tables.phone_voice_memos_recordings.id.type ~= \"INT\" then",
+            "+    if tables.phone_voice_memos_recordings and tables.phone_voice_memos_recordings.id.type ~= \"INT\" then",
+            "-    if tables.phone_notes.id.type ~= \"INT\" then",
+            "+    if tables.phone_notes and tables.phone_notes.id.type ~= \"INT\" then",
+            "-    if tables.phone_phone_calls.id.type ~= \"INT\" then",
+            "+    if tables.phone_phone_calls and tables.phone_phone_calls.id.type ~= \"INT\" then",
+            "-    if tables.phone_phone_voicemail.id.type ~= \"INT\" then",
+            "+    if tables.phone_phone_voicemail and tables.phone_phone_voicemail.id.type ~= \"INT\" then",
+            "-    if tables.phone_clock_alarms.id.type ~= \"INT\" then",
+            "+    if tables.phone_clock_alarms and tables.phone_clock_alarms.id.type ~= \"INT\" then",
+            "-    if tables.phone_maps_locations.id.type ~= \"INT\" then",
+            "+    if tables.phone_maps_locations and tables.phone_maps_locations.id.type ~= \"INT\" then",
+            "-    if tables.phone_yellow_pages_posts.id.type ~= \"INT\" then",
+            "+    if tables.phone_yellow_pages_posts and tables.phone_yellow_pages_posts.id.type ~= \"INT\" then",
+            "-    if tables.phone_services_channels.id.type ~= \"INT\" then",
+            "+    if tables.phone_services_channels and tables.phone_services_channels.id.type ~= \"INT\" then",
+            "+            -- qbx-lint: disable-next-line security/sql-concatenation",
+            "-    if tables.phone_services_messages.id.type ~= \"INT\" then",
+            "+    if tables.phone_services_messages and tables.phone_services_messages.id.type ~= \"INT\" then",
+            "-    if tables.phone_mail_messages.id.type ~= \"INT\" then"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/databaseChecker/defaultTables.lua",
+          "status": "M",
+          "lines": [
+            "-\t\t\tcolumnType = \"varchar(500)\",",
+            "+\t\t\tcolumnType = \"varchar(4000)\",",
+            "-\t\t\tlength = 500,",
+            "+\t\t\tlength = 4000,",
+            "-\t\t\tcolumnType = \"varchar(1000)\",",
+            "+\t\t\tcolumnType = \"varchar(4000)\",",
+            "-\t\t\tlength = 1000,",
+            "+\t\t\tlength = 4000,",
+            "-\t\t\tcolumnType = \"varchar(1000)\",",
+            "+\t\t\tcolumnType = \"varchar(4000)\",",
+            "-\t\t\tlength = 1000,",
+            "+\t\t\tlength = 4000,",
+            "-\t\t\tcolumnType = \"varchar(100)\",",
+            "+\t\t\tcolumnType = \"varchar(160)\",",
+            "-\t\t\tlength = 100,",
+            "+\t\t\tlength = 160,",
+            "-\t\t\tcolumnType = \"varchar(50)\",",
+            "+\t\t\tcolumnType = \"varchar(100)\",",
+            "-\t\t\tlength = 50,",
+            "+\t\t\tlength = 100,",
+            "-\t\t\tcolumnType = \"varchar(50)\",",
+            "+\t\t\tcolumnType = \"varchar(100)\",",
+            "-\t\t\tlength = 50,",
+            "+\t\t\tlength = 100,",
+            "-\t\t\tcolumnType = \"varchar(1000)\",",
+            "+\t\t\tcolumnType = \"varchar(4000)\",",
+            "-\t\t\tlength = 1000,",
+            "+\t\t\tlength = 4000,",
+            "-\t\t\tcolumnType = \"varchar(1000)\",",
+            "+\t\t\tcolumnType = \"varchar(4000)\",",
+            "-\t\t\tlength = 1000,",
+            "+\t\t\tlength = 4000,",
+            "-\t\t\tcolumnType = \"varchar(1000)\",",
+            "+\t\t\tcolumnType = \"varchar(4000)\",",
+            "-\t\t\tlength = 1000,",
+            "+\t\t\tlength = 4000,",
+            "-\t\t\tcolumnType = \"varchar(1000)\",",
+            "+\t\t\tcolumnType = \"varchar(4000)\",",
+            "-\t\t\tlength = 1000,",
+            "+\t\t\tlength = 4000,",
+            "-\t\t\tcolumnType = \"varchar(1000)\",",
+            "+\t\t\tcolumnType = \"varchar(4000)\",",
+            "-\t\t\tlength = 1000,",
+            "+\t\t\tlength = 4000,",
+            "-\t\t\tcolumnType = \"varchar(200)\",",
+            "+\t\t\tcolumnType = \"varchar(500)\",",
+            "-\t\t\tlength = 200,",
+            "+\t\t\tlength = 500,",
+            "-\t\t\tcolumnType = \"varchar(100)\",",
+            "+\t\t\tcolumnType = \"varchar(150)\",",
+            "-\t\t\tlength = 100,",
+            "+\t\t\tlength = 150,"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/errors.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/exports.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/notifications.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/realtime.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/security.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/sound.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/speakerphone.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/misc/webrtc.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/server.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/versionCheck.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/shared/checks.lua",
+          "status": "M",
+          "lines": [
+            "-AddEventHandler(\"onResourceStop\", function()",
+            "-    local resource = GetInvokingResource()",
+            "-",
+            "+AddEventHandler(\"onResourceStop\", function(resource)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/shared/escrowed/defaultConfig.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/shared/functions.lua",
+          "status": "M",
+          "lines": [
+            "+---@param value any",
+            "+---@return boolean",
+            "+function IsValidAmount(value)",
+            "+    return type(value) == \"number\" and value > 0 and value < math.huge",
+            "+end",
+            "+",
+            "+---@param text unknown",
+            "+---@param maxLength integer",
+            "+---@param minLength? integer",
+            "+---@return boolean",
+            "+function IsTextWithinLimit(text, maxLength, minLength)",
+            "+    if type(text) ~= \"string\" then",
+            "+        return false",
+            "+    end",
+            "+",
+            "+    local length = utf8.len(text)",
+            "+",
+            "+    return length ~= nil and length >= (minLength or 0) and length <= maxLength",
+            "+end",
+            "+",
+            "+---@param password unknown",
+            "+---@return boolean",
+            "+function IsPasswordValid(password)",
+            "+    return type(password) == \"string\" and #password >= 3",
+            "+end",
+            "+",
+            "+---@param urls unknown",
+            "+---@param maxCount integer",
+            "+---@param minCount? integer",
+            "+---@return boolean",
+            "+function IsUrlListValid(urls, maxCount, minCount)",
+            "+    if type(urls) ~= \"table\" then",
+            "+        return false",
+            "+    end",
+            "+",
+            "+    local tableType = table.type(urls)",
+            "+    local count = #urls",
+            "+",
+            "+    if (tableType ~= \"array\" and tableType ~= \"empty\") or count < (minCount or 0) or count > maxCount then",
+            "+        return false",
+            "+    end",
+            "+",
+            "+    for i = 1, count do",
+            "+        if not IsTextWithinLimit(urls[i], 500, 1) then",
+            "+            return false",
+            "+        end",
+            "+    end",
+            "+",
+            "+    return true",
+            "+end",
+            "+",
+            "+---@param length integer",
+            "-    if #text > length then",
+            "-        return text:sub(1, length - 3) .. \"...\"",
+            "+    if (utf8.len(text) or 0) <= length then",
+            "+        return text",
+            "+    end",
+            "+",
+            "+    return text:sub(1, utf8.offset(text, length - 2) - 1) .. \"...\"",
+            "+end"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/shared/media.lua",
+          "status": "M",
+          "lines": [
+            "+---@class PhotoRow",
+            "+---@field id number",
+            "+---@field link string",
+            "+---@field is_video boolean | number",
+            "+---@field size number",
+            "+---@field metadata? string",
+            "+---@field is_favourite boolean | number",
+            "+---@field timestamp number",
+            "+",
+            "+---@class PhotoCursor",
+            "+---@field timestamp number",
+            "+---@field id number",
+            "+",
+            "+---@class PhotoAlbumData",
+            "+---@field id number",
+            "+---@field title string",
+            "+---@field shared boolean",
+            "+---@field cover? string",
+            "+---@field photoCount number",
+            "+---@field videoCount number",
+            "+---@field count number",
+            "+---@field removable? boolean",
+            "+---@field isOwner? boolean",
+            "+",
+            "+---@class PhotoAlbumChanges",
+            "+---@field added? PhotoRow[]",
+            "+---@field removed? number[]",
+            "+---@field updated? PhotoRow[]",
+            "+",
+            "+---@class PhotoAlbumUpdate : PhotoAlbumChanges",
+            "+---@field album PhotoAlbumData",
+            "+",
+            "+---@class GalleryPhoto",
+            "+---@field id number",
+            "+---@field src string",
+            "+---@field isVideo boolean",
+            "+---@field type? string",
+            "+---@field favourite boolean",
+            "+---@field timestamp number",
+            "+---@field size number",
+            "+",
+            "+---@param photos? PhotoRow[]",
+            "+---@return GalleryPhoto[]?",
+            "+function FormatPhotos(photos)",
+            "+    if not photos then",
+            "+        return",
+            "+    end",
+            "+",
+            "+    ---@type GalleryPhoto[]",
+            "+    local formatted = {}",
+            "+",
+            "+    for i = 1, #photos do",
+            "+        local photo = photos[i]",
+            "+",
+            "+        formatted[i] = {",
+            "+            id = photo.id,",
+            "+",
+            "+            src = photo.link,",
+            "+            isVideo = photo.is_video == true or photo.is_video == 1,",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/img/cryptogradient.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/index.html",
+          "status": "M",
+          "lines": [
+            "-      <script type=\"module\" crossorigin src=\"/ui/dist/assets/index-BfKSJiRD.js\"></script>",
+            "+      <script type=\"module\" crossorigin src=\"/ui/dist/assets/index-q_3e6kBS.js\"></script>",
+            "-      <link rel=\"modulepreload\" crossorigin href=\"/ui/dist/assets/AppProvider-DidzJ1zj.js\">",
+            "-      <link rel=\"stylesheet\" crossorigin href=\"/ui/dist/assets/AppProvider-CO75zul6.css\">",
+            "-      <link rel=\"stylesheet\" crossorigin href=\"/ui/dist/assets/index-9_3D4AwP.css\">",
+            "+      <link rel=\"modulepreload\" crossorigin href=\"/ui/dist/assets/AppProvider-Bcn_GI4r.js\">",
+            "+      <link rel=\"stylesheet\" crossorigin href=\"/ui/dist/assets/AppProvider-CpRv32qy.css\">",
+            "+      <link rel=\"stylesheet\" crossorigin href=\"/ui/dist/assets/index-B115Cu3T.css\">"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/phone.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_autopilot_taxi/client/taxi.lua",
+          "status": "M",
+          "lines": [
+            "-    local style = DF.stopForPeds | DF.steerAroundStationaryCars | DF.steerAroundPeds",
+            "+    -- StopForCars ist IMMER gesetzt: ohne das fährt die KI nur Ausweich-Manöver und rammt, wenn die nicht klappen",
+            "+    local style = DF.stopForCars | DF.stopForPeds | DF.steerAroundStationaryCars | DF.steerAroundPeds",
+            "-    style = style | (Config.Drive.overtake and DF.swerveAroundCars or DF.stopForCars)",
+            "+    if Config.Drive.overtake then style = style | DF.swerveAroundCars end",
+            "+    Taxi.cruise = nil -- der Abstandsregler setzt sein Tempo gleich neu",
+            "-    if #(pos - Taxi.lastMove.pos) > 3.0 then",
+            "+    -- Warten an der Ampel oder hinter einem Auto ist kein Festhängen (holdUntil setzt der Abstandsregler)",
+            "+    if #(pos - Taxi.lastMove.pos) > 3.0 or (Taxi.holdUntil and now < Taxi.holdUntil) then",
+            "+-- ==============================",
+            "+--  Abstandsregler + Tempo nach Straßentyp",
+            "+-- ==============================",
+            "+-- Die GTA-KI reagiert bei 200 km/h viel zu spät. Darum regelt dieser Thread das Wunschtempo des Fahrauftrags",
+            "+-- (SetDriveTaskCruiseSpeed) laufend herunter: in der Stadt, vor Autos/Fußgängern in der eigenen Spur und an Ampeln.",
+            "+-- Anhalten, Ausweichen und Überholen macht weiterhin die KI selbst.",
+            "+",
+            "+local HIGHWAY_WORDS = { 'fwy', 'freeway', 'hwy', 'highway', 'route 68' }",
+            "+",
+            "+local function isHighway(pos)",
+            "+    local hash = GetStreetNameAtCoord(pos.x, pos.y, pos.z)",
+            "+    local name = (GetStreetNameFromHashKey(hash) or ''):lower()",
+            "+    for _, word in ipairs(HIGHWAY_WORDS) do",
+            "+        if name:find(word, 1, true) then return true end",
+            "+    end",
+            "+    return false",
+            "+end",
+            "+",
+            "+-- Erstes Auto/Fußgänger in Fahrtrichtung: Abstand, Entity, Fahrtrichtung",
+            "+local function obstacleAhead(veh, speed)",
+            "+    local S = Config.Drive.safety",
+            "+    local range = math.min(S.lookAheadMax, math.max(S.lookAheadMin, speed * S.lookAheadTime))",
+            "+    local dir",
+            "+    if speed > 3.0 then",
+            "+        local v = GetEntityVelocity(veh)",
+            "+        dir = vector3(v.x, v.y, v.z) / speed",
+            "+    else",
+            "+        dir = GetEntityForwardVector(veh)",
+            "+    end",
+            "+    local _, max = GetModelDimensions(GetEntityModel(veh))",
+            "+    local front = GetOffsetFromEntityInWorldCoords(veh, 0.0, max.y + 0.5, 0.3)",
+            "+    local to = front + dir * range",
+            "+",
+            "+    -- 2 = Fahrzeuge, 4 + 8 = Fußgänger",
+            "+    local handle = StartShapeTestCapsule(front.x, front.y, front.z, to.x, to.y, to.z, S.width, 2 | 4 | 8, veh, 7)",
+            "+    local status, hit, endPos, _normal, entity",
+            "+    local timeout = GetGameTimer() + 500",
+            "+    repeat",
+            "+        Wait(0)",
+            "+        status, hit, endPos, _normal, entity = GetShapeTestResult(handle)",
+            "+    until status ~= 1 or GetGameTimer() > timeout",
+            "+    if status ~= 2 or not (hit == true or hit == 1) or not entity or entity == 0 or entity == Taxi.driver then",
+            "+        return nil",
+            "+    end",
+            "+    return #(endPos - front), entity, dir",
+            "+end",
+            "+",
+            "+-- Höchsttempo, mit dem man bei Abstand d noch vor dem Hindernis zum Stehen kommt",
+            "+local function brakeSpeed(d)",
+            "+    local S = Config.Drive.safety",
+            "+    return math.sqrt(2.0 * S.decel * math.max(0.0, d - S.gap))"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_autopilot_taxi/config.lua",
+          "status": "M",
+          "lines": [
+            "-    speedToPickup  = 55.6,   -- m/s (~200 km/h)",
+            "-    speedRide      = 55.6,   -- m/s (~200 km/h)",
+            "+    speedToPickup  = 55.6,   -- m/s (~200 km/h) Höchsttempo auf Freeway/Highway",
+            "+    speedRide      = 55.6,   -- m/s (~200 km/h) Höchsttempo auf Freeway/Highway",
+            "+    speedCity      = 30.0,   -- m/s (~110 km/h) Höchsttempo auf allen anderen Straßen (Stadt, Landstraße)",
+            "-    aggressiveness = 0.8,    -- 0.0 - 1.0, höher = beschleunigt härter, trödelt weniger",
+            "-    overtake       = true,   -- true = fährt um langsame Autos herum statt dahinter zu warten",
+            "+    aggressiveness = 0.4,    -- 0.0 - 1.0, höher = beschleunigt härter, fährt dichter auf (über 0.5 wird es rempelig)",
+            "+    overtake       = true,   -- true = überholt langsame Autos (Spurwechsel/Ausweichen), hält aber trotzdem für Autos",
+            "-    ignoreTrafficLights = true, -- true = fährt über rote Ampeln (bremst trotzdem für Autos/Fußgänger)",
+            "+    ignoreTrafficLights = false, -- true = fährt über rote Ampeln (Querverkehr hält dafür nicht -> Unfälle an Kreuzungen)",
+            "+",
+            "+    -- Abstandsregler: schaut nach vorne und bremst rechtzeitig für Autos/Fußgänger in der eigenen Spur",
+            "+    safety = {",
+            "+        enabled       = true,",
+            "+        lookAheadTime = 2.5,   -- s: so weit voraus wird geschaut (Tempo * Zeit) ...",
+            "+        lookAheadMin  = 20.0,  -- m: ... mindestens",
+            "+        lookAheadMax  = 140.0, -- m: ... höchstens",
+            "+        width         = 1.4,   -- m: Breite des Suchbereichs (Radius, ~ eine Fahrspur)",
+            "+        decel         = 6.0,   -- m/s²: angenommene Bremsverzögerung (kleiner = bremst früher)",
+            "+        gap           = 8.0,   -- m: Sicherheitsabstand zum Vordermann",
+            "+        minCrawl      = 7.0,   -- m/s: stehendes Hindernis -> nur bis hierhin bremsen, den Rest macht die KI (anhalten/umfahren)",
+            "+    },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"afk\":{\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\"},\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"url\":\"https://discord.com/api/webhooks/155116159246742335",
+            "+{\"updatedAt\":\"2026-12-10T13:50:09Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"afk\":{\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"channelId\":\"1512475286229356617\",\"webhookId\":\"1512475306554953789\"},\"minijobs\":{\"url\":\"https://discord.com/api/webhooks/1570426351809335326/***"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/migrate_fixed_numbers.sql",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/server/custom/frameworks/esx/nameNumbers.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/AppProvider-CO75zul6.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/AppProvider-DidzJ1zj.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Camera-BNqctqx5.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Clock-Bh_xi_TR.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Crypto-CALxdl_s.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Garage-PktzeUcg.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Home-Be_oJwSF.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Instagram-DuxKYAhK.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Maps-BSJeb_rv.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Maps-DEROcpeG.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Maps-geik6FTA.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Marketplace-DMP4jr-5.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Messages-B2OmiHqh.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Messages-CuBpoGEw.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Music-DTOq_mgC.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Phone-BX1IJsxM.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Services-B-ZwBTBx.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Services-XV47HNSg.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Settings-BTLDlR0K.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Switch-CDoikyUH.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Tiktok-BFg-wlb7.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Tiktok-Dzp1OZUv.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Tinder-CETeSOa2.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Twitter-BFBJFJbJ.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/Twitter-BWrYhLFh.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/VoiceMemo-DSP_ePC0.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/YellowPages-ZaM89hq8.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/index-9_3D4AwP.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/assets/index-BfKSJiRD.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[lb]/lb-phone/ui/dist/gsearch.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]

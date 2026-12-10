@@ -2,6 +2,1158 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-10 15:24 Uhr
+**+30** neu · **~134** geändert · **-32** gelöscht
+`+ resources/[lb]/lb-phone/lib/server/events.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/qbxlint.toml`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/AppProvider-Bcn_GI4r.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/AppProvider-CpRv32qy.css`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Camera-pJAORPSQ.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Clock-CBikiqfB.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Crypto-CzUIJFMX.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Garage-qgrjRKex.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Home-CG0ZAkCj.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Instagram-B6ADVaZE.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/LoadingLabel-Ct0vdN0C.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/LoadingLabel-D714m5Ct.css`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Marketplace-CSFjyGFY.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Messages-BIw6M_RP.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Messages-CTd7E2JJ.css`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Music-EGiKPMLW.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Phone-CZeefEkf.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Services-3qcmrld5.css`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Services-BWLYq4gV.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Settings-CdoKFfdx.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Switch-r8bnNmkc.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Tiktok-DLKF7PYu.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Tiktok-YOcEejWc.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Tinder-DAzMn9I6.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Twitter-BsZ_lIdM.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/Twitter-CGoBbQoR.css`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/VoiceMemo-Dx2UkU6I.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/YellowPages-B3hBV9jA.js`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/index-B115Cu3T.css`
+```diff
++ Neue Datei
+```
+`+ resources/[lb]/lb-phone/ui/dist/assets/index-q_3e6kBS.js`
+```diff
++ Neue Datei
+```
+`~ resources/[lb]/lb-phone/.fxap`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/custom.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/appstore.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/camera.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/clock.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/mail.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/maps.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/messages.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/notes.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/phone.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/voicememo.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/default/weather.lua`
+```diff
+-        local currentWeather, nextWeather, nextWeatherPercent = GetWeatherTypeTransition()
++        local currentWeather, _, _ = GetWeatherTypeTransition()
+```
+`~ resources/[lb]/lb-phone/client/apps/framework/home/rtx_housing.lua`
+```diff
+-		Citizen.Wait(500)
++		Wait(500)
+-		Citizen.Wait(500)
++		Wait(500)
+-		Citizen.Wait(1000)
++		Wait(1000)
+```
+`~ resources/[lb]/lb-phone/client/apps/framework/services.lua`
+```diff
+-local function GetCompany(company)
+-    for i = 1, #Config.Companies.Services do
+-        local jobData = Config.Companies.Services[i]
++---@return ServiceCompany[]
++function FormatServicesForUI()
++    local services = table.deep_clone(Config.Companies.Services)
+-        if jobData.job == company then
+-            return jobData
+-        end
++    for i = 1, #services do
+```
+`~ resources/[lb]/lb-phone/client/apps/other/crypto.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/other/darkchat.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/other/marketplace.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/other/music.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/other/pages.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/social/instagram.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/social/tiktok.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/social/tinder.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/apps/social/twitter.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/client.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/custom/frameworks/esx/esx.lua`
+```diff
+-        if not Config.Item.Unique then
+-            AwaitCallback("nameNumber:sync")
+-        end
+-
+-if not Config.Item.Unique then
+-    AwaitCallback("nameNumber:sync") -- hand over the number of a deleted character with the same name before the phone loads
+-end
+-
+```
+`~ resources/[lb]/lb-phone/client/custom/frameworks/esx/item.lua`
+```diff
+-if Config.Item.Require and not Config.Item.Unique then
+-    local hadPhoneItem
+-    local reloading = false
+-
+-    CreateThread(function()
+-        while not FrameworkLoaded do
+-            Wait(500)
+-        end
+-
+-        Wait(2000)
+```
+`~ resources/[lb]/lb-phone/client/custom/frameworks/ox.lua`
+```diff
+-    return AwaitCallback("services:depositMoney", amount)
++    return AwaitCallback("services:depositMoney", amount) or false
+-    return AwaitCallback("services:withdrawMoney", amount)
++    return AwaitCallback("services:withdrawMoney", amount) or false
+```
+`~ resources/[lb]/lb-phone/client/custom/frameworks/qb/services.lua`
+```diff
+-        return AwaitCallback("services:addMoney", amount)
++        return AwaitCallback("services:addMoney", amount) or false
+-        return AwaitCallback("services:removeMoney", amount)
++        return AwaitCallback("services:removeMoney", amount) or false
+```
+`~ resources/[lb]/lb-phone/client/custom/frameworks/qbox/services.lua`
+```diff
+-    return AwaitCallback("qbx:services:addMoney", amount)
++    return AwaitCallback("qbx:services:addMoney", amount) or false
+-    return AwaitCallback("qbx:services:removeMoney", amount)
++    return AwaitCallback("qbx:services:removeMoney", amount) or false
+```
+`~ resources/[lb]/lb-phone/client/custom/frameworks/vrp2.lua`
+```diff
+-if Config.Framework ~= "vrp" then
++if Config.Framework ~= "vrp2" then
+-    loaded = true
++    FrameworkLoaded = true
+```
+`~ resources/[lb]/lb-phone/client/custom/functions/animations.lua`
+```diff
++    if LocalPlayer.state.lbTabletOpen then
++        return
++    end
++
+-    TaskPlayAnim(playerPed, dict, anim, animData.blendInSpeed or 8.0, animData.blendOutSpeed or -8.0, -1, flag | 8 | 32768 | 1048576, 0, false, false, false)
++    if not LocalPlayer.state.lbTabletOpen then
++        TaskPlayAnim(playerPed, dict, anim, animData.blendInSpeed or 8.0, animData.blendOutSpeed or -8.0, -1, flag | 8 | 32768 | 1048576, 0, false, false, false)
++    end
+-    if IsInCall() or InExportCall or (not cameraOpen and IsWalkingCamEnabled()) or not currentAction then
++    if (IsInCall() and not InExportCall) or (not cameraOpen and IsWalkingCamEnabled()) or not currentAction then
+```
+`~ resources/[lb]/lb-phone/client/custom/functions/cellTowers.lua`
+```diff
+-        SendNUIAction("updateService", currentService)
+```
+`~ resources/[lb]/lb-phone/client/custom/functions/entities.lua`
+```diff
+-    if phoneObjects[source] then
+-        debugprint("Phone entity already exists for source " .. source)
+-        return
+-    end
+-
++    if phoneObjects[source] then
++        debugprint("Phone entity already exists for source " .. source)
++        SetModelAsNoLongerNeeded(phoneModel)
++        return
++    end
+```
+`~ resources/[lb]/lb-phone/client/misc/accountSwitcher.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/airshare.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/backup.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/battery.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/controllerCompatibility.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/customApp.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/errors.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/exports.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/flashlight.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/hearNearby.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/notifications.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/realtime.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/recordNearbyVoices.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/security.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/sound.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/spatialAudio.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/tray/livetray.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/tray/musictray.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/walkableCam.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/client/misc/webrtc.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/config/config.lua`
+```diff
+-Config.Logs.Enabled = true
++Config.Logs.Enabled = false
+-Config.Logs.Avatar = true -- attempt to get the player's avatar for discord logging?
++Config.Logs.Avatar = false -- attempt to get the player's avatar for discord logging?
+-Config.Item.Unique = false -- should each phone be unique? https://docs.lbscripts.com/phone/configuration/#unique-phones
++Config.Item.Unique = true -- should each phone be unique? https://docs.lbscripts.com/phone/configuration/#unique-phones
+-Config.Companies.MessageOffline = true -- if true, players can message companies even if no one in the company is online
++Config.Companies.MessageOffline = false -- if true, players can message companies even if no one in the company is online
+-Config.Companies.SeeEmployees = "none" -- tap a service to see who is on duty. options: "everyone", "employees" or "none"
+-Config.Companies.DeleteConversations = true -- allow employees to delete conversations?
+```
+`~ resources/[lb]/lb-phone/config/locales/README.md`
+```diff
+-*8/25 locales up to date*
++*10/25 locales up to date*
+-- ❌ **it.json**
+-- ❌ **ja.json**
++- ✅ **it.json**
++- ✅ **ja.json**
+```
+`~ resources/[lb]/lb-phone/config/locales/de.json`
+```diff
+-            "AVAILABLE": "Im Dienst",
+-            "ON_DUTY": "im Dienst",
+-            "NOBODY_ON_DUTY": "Niemand im Dienst",
++            "AVAILABLE": "Verfügbar",
+```
+`~ resources/[lb]/lb-phone/config/locales/en.json`
+```diff
++            "SENDING": "Sending...",
++            "RETRY": "Retry",
++            "UNKNOWN_ERROR": {
++                "TITLE": "Unknown Error",
++                "DESCRIPTION": "An unknown error occurred"
++            },
+-            "AVAILABLE": "On Duty",
+-            "ON_DUTY": "on duty",
+-            "NOBODY_ON_DUTY": "Nobody is on duty",
++            "AVAILABLE": "Available",
+```
+`~ resources/[lb]/lb-phone/config/locales/hu.json`
+```diff
+-            "SEARCH": "Keresés a KLIPY-on",
++            "SEARCH": "Keresés a KLIPY-n",
+```
+`~ resources/[lb]/lb-phone/config/locales/it.json`
+```diff
+-    "D": "d",
+-    "H": "h",
++    "D": "g",
++    "H": "o",
++    "SECONDS": "secondi",
++    "MINUTES": "minuti",
++    "HOURS": "ore",
+-        "Camera": "Camera",
++        "Camera": "Fotocamera",
+-        "AppStore": "AppStore",
+```
+`~ resources/[lb]/lb-phone/config/locales/ja.json`
+```diff
++            "ADD_PHOTO": "写真を追加",
++            "REMOVE_PHOTO": "写真を削除",
++            "FAILED_SEND": {
++                "TITLE": "メッセージの送信に失敗しました",
++                "DESCRIPTION": "メッセージの送信に失敗しました",
++                "OK": "OK"
++            },
+-            "FAILED_SEND": {
+-                "TITLE": "メッセージの送信に失敗しました",
+-                "DESCRIPTION": "メッセージの送信に失敗しました",
+```
+`~ resources/[lb]/lb-phone/fxmanifest.lua`
+```diff
+-version "2.9.0"
++version "2.9.2"
+```
+`~ resources/[lb]/lb-phone/lib/client/triggerCallbacks.lua`
+```diff
+-        local success, errorMessage = pcall(callback.cb, ...)
++        ---@type boolean, string?
++        local success, errorMessage
++
++        if select("#", ...) == 0 then
++            -- NUI callbacks require exactly one argument
++            success, errorMessage = pcall(callback.cb, nil)
++        else
++            success, errorMessage = pcall(callback.cb, ...)
++        end
+```
+`~ resources/[lb]/lb-phone/lib/server/registerCallbacks.lua`
+```diff
+-            TriggerClientEvent("lb-phone:cb:response", src, requestId, options and options.defaultReturn or nil)
++            TriggerClientEvent("lb-phone:cb:response", src, requestId, options and options.defaultReturn)
+-            TriggerClientEvent("lb-phone:cb:response", src, requestId, options and options.defaultReturn or nil)
++            TriggerClientEvent("lb-phone:cb:response", src, requestId, options and options.defaultReturn)
+-    if options and options.defaultReturn and defaultReturn == nil then
++    if options and defaultReturn == nil then
++    elseif options and options.defaultReturn == nil then
++        options = table.clone(options)
++        options.defaultReturn = defaultReturn
+```
+`~ resources/[lb]/lb-phone/phone.sql`
+```diff
+-    `title` VARCHAR(50) DEFAULT NULL,
++    `title` VARCHAR(100) DEFAULT NULL,
+-    `bio` VARCHAR(100) DEFAULT NULL,
++    `bio` VARCHAR(160) DEFAULT NULL,
+-    `content` VARCHAR(1000),
++    `content` VARCHAR(4000),
+-    `email` VARCHAR(50) DEFAULT NULL,
++    `email` VARCHAR(100) DEFAULT NULL,
+-    `content` VARCHAR(1000),
++    `content` VARCHAR(4000),
+```
+`~ resources/[lb]/lb-phone/server/apps/custom.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/appstore.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/camera.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/clock.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/mail.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/maps.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/messages.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/notes.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/phone.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/default/voicememo.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/framework/garage.lua`
+```diff
++    if type(plate) ~= "string" or not DoesPlayerOwnVehicle(source, plate) then
++        return false
++    end
++
+-end)
++end, nil, {
++    preventSpam = true
++})
+```
+`~ resources/[lb]/lb-phone/server/apps/framework/services.lua`
+```diff
+-local function GetEmployeeMatchKey(employee)
+-    if employee.number then
+-        return "n:" .. tostring(employee.number)
++RegisterLegacyCallback("services:getOnline", function(_, cb)
++    if (lastRefresh + refreshInterval) < os.time() and RefreshCompanies then
++        RefreshCompanies()
++        lastRefresh = os.time()
+-    return "name:" .. (employee.firstname or "") .. " " .. (employee.lastname or "")
+-end
+-
+```
+`~ resources/[lb]/lb-phone/server/apps/framework/wallet.lua`
+```diff
+-    if #title > 50 then
+-        title = title:sub(1, 47) .. "..."
++    title = LimitStringLength(title, 50)
++
++    if logo and not IsTextWithinLimit(logo, 500) then
++        logo = nil
+-    amount = tonumber(data.amount)
++    local amount = math.floor(tonumber(data.amount) or 0)
+-    if not amount or amount <= 0 then
++    if not IsValidAmount(amount) then
+```
+`~ resources/[lb]/lb-phone/server/apps/other/crypto.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/other/darkchat.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/other/marketplace.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/other/music.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/other/pages.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/social/instagram.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/social/tiktok.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/social/tinder.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/apps/social/twitter.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/esx/money.lua`
+```diff
++---@param amount number
++    amount = math.floor(amount)
++
++    amount = math.floor(amount)
++
+-    amount = math.floor(amount + 0.5)
+-
++---@param amount number
++    amount = math.floor(amount)
++
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/esx/services.lua`
+```diff
+-        local count = jobCounts[jobData.job] and jobCounts[jobData.job].onDuty or 0
+-        jobData.open = count > 0
+-        jobData.onDutyCount = count
++        jobData.open = jobCounts[jobData.job] and jobCounts[jobData.job].onDuty > 0 or false
+-            local job = ESX.GetPlayerFromId(source).job.name
++            local job = ESX.GetPlayerFromId(source).job
+-        TriggerClientEvent("phone:services:updateOpen", -1, job.name, onDuty > 0, onDuty)
+-        shouldRefresh = true
++        if onDuty == 0 or onDuty == 1 then
++            shouldRefresh = true
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/esx/vehicles.lua`
+```diff
++---@param source number
++---@param plate string
++---@return boolean
++function DoesPlayerOwnVehicle(source, plate)
++    return MySQL.scalar.await("SELECT 1 FROM owned_vehicles WHERE owner = ? AND plate = ?", { GetIdentifier(source), plate }) ~= nil
++end
++
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/ox.lua`
+```diff
+-local function GetSourceFromCharacterId(charId)
+-    local players = GetPlayers()
+-
+-    for i = 1, #players do
+-        local player = tonumber(players[i])
+-
+-        if player and GetIdentifier(player) == charId then
+-            return player
+-        end
+-    end
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/qb/commands.lua`
+```diff
+-    ToggleVerified(app, username, verified)
++    ToggleVerified(app, username, verified or false)
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/qb/mail.lua`
+```diff
+-RegisterNetEvent("qb-phone:server:sendNewMailToOffline", function(citizenid, data)
+-    local phoneNumber = GetEquippedPhoneNumber(citizenid)
++---@param citizenid string
++local function SendQBMailToOffline(citizenid, data)
++    local src = GetSourceFromIdentifier(citizenid)
++    local phoneNumber = src and GetEquippedPhoneNumber(src)
++
++    if not phoneNumber and Config.Item.Unique then
++        phoneNumber = MySQL.scalar.await("SELECT phone_number FROM phone_last_phone WHERE id = ?", { citizenid })
++    elseif not phoneNumber then
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/qb/money.lua`
+```diff
++---@param amount number
++    amount = math.floor(amount)
++
+-    qPlayer.Functions.AddMoney("bank", math.floor(amount + 0.5), "lb-phone")
++    qPlayer.Functions.AddMoney("bank", amount, "lb-phone")
++
++    amount = math.floor(amount)
++
+-    amount = math.floor(amount + 0.5)
+-
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/qb/services.lua`
+```diff
+-            openJobs[job] = (openJobs[job] or 0) + 1
++            if not openJobs[job] then
++                openJobs[job] = true
++            end
+-            local count = openJobs[jobData.job] or 0
+-            jobData.open = count > 0
+-            jobData.onDutyCount = count
++            jobData.open = openJobs[jobData.job] or false
+-        local count = jobDutyCounts[jobData.job] or 0
+-        jobData.open = count > 0
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/qb/vehicles.lua`
+```diff
++---@param source number
++---@param plate string
++---@return boolean
++function DoesPlayerOwnVehicle(source, plate)
++    return MySQL.scalar.await("SELECT 1 FROM player_vehicles WHERE citizenid = ? AND plate = ?", { GetIdentifier(source), plate }) ~= nil
++end
++
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/qbox/mail.lua`
+```diff
+-RegisterNetEvent("qb-phone:server:sendNewMailToOffline", function(citizenid, data)
+-    local phoneNumber = GetEquippedPhoneNumber(citizenid)
++---@param citizenid string
++local function SendQBMailToOffline(citizenid, data)
++    local src = GetSourceFromIdentifier(citizenid)
++    local phoneNumber = src and GetEquippedPhoneNumber(src)
++
++    if not phoneNumber and Config.Item.Unique then
++        phoneNumber = MySQL.scalar.await("SELECT phone_number FROM phone_last_phone WHERE id = ?", { citizenid })
++    elseif not phoneNumber then
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/qbox/money.lua`
+```diff
++---@param amount number
++    amount = math.floor(amount)
++
+-    qPlayer.Functions.AddMoney("bank", math.floor(amount + 0.5), "lb-phone")
++    qPlayer.Functions.AddMoney("bank", amount, "lb-phone")
++
++    amount = math.floor(amount)
++
+-    amount = math.floor(amount + 0.5)
+-
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/qbox/services.lua`
+```diff
+-            openJobs[job] = (openJobs[job] or 0) + 1
++            if not openJobs[job] then
++                openJobs[job] = true
++            end
+-            local count = openJobs[jobData.job] or 0
+-            jobData.open = count > 0
+-            jobData.onDutyCount = count
++            jobData.open = openJobs[jobData.job] or false
+-        local count = jobDutyCounts[jobData.job] or 0
+-        jobData.open = count > 0
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/qbox/vehicles.lua`
+```diff
++---@param source number
++---@param plate string
++---@return boolean
++function DoesPlayerOwnVehicle(source, plate)
++    return MySQL.scalar.await("SELECT 1 FROM player_vehicles WHERE citizenid = ? AND plate = ?", { GetIdentifier(source), plate }) ~= nil
++end
++
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/standalone/services.lua`
+```diff
+-        jobData.onDutyCount = 0
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/standalone/standalone.lua`
+```diff
+-            ---@diagnostic disable-next-line: return-type-mismatch
+-            return players[i]
++            return tonumber(players[i])
+-        return (exports.ox_inventory:Search(source, "count", Config.Item.Name) or 0) > 0
++        return (exports.ox_inventory:Search(source, "count", itemName) or 0) > 0
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/standalone/vehicles.lua`
+```diff
++---@param _source number
++---@param _plate string
++---@return boolean
++function DoesPlayerOwnVehicle(_source, _plate)
++    return false
++end
++
+```
+`~ resources/[lb]/lb-phone/server/custom/frameworks/vrp2.lua`
+```diff
++    function lbphone.proxy:getSourceFromIdentifier(identifier)
++        for source, user in pairs(vRP.users_by_source) do
++            if user.cid and "vrp_" .. user.cid == identifier then
++                return source
++            end
++        end
++    end
++
++---@param identifier string
++---@return number?
+```
+`~ resources/[lb]/lb-phone/server/custom/functions/entities.lua`
+```diff
++---@param variation? number
++RegisterNetEvent("phone:setVariation", function(variation)
++    local src = source
++
++    if not Config.Item.Names?[variation] then
++        return
++    end
++
++    Player(src).state.lbPhoneVariation = variation
++end)
+```
+`~ resources/[lb]/lb-phone/server/custom/functions/functions.lua`
+```diff
+-    if #username < 3 or #username > 20 then
++    if not IsTextWithinLimit(username, 20, 3) then
++local MAX_PROXIMITY_DISTANCE <const> = 20.0
++
++---@param source number
++---@param target number
++---@return boolean
++function ArePlayersNearby(source, target)
++    if type(target) ~= "number" then
++        return false
+```
+`~ resources/[lb]/lb-phone/server/custom/uniquePhones/ox_inventory.lua`
+```diff
+-    local phones = exports.ox_inventory:Search(source, "slots", Config.Item.Name)
+-
+-    if not phones then
+-        return false
+-    end
++    local phones = GetPhonesInInventory(source)
+```
+`~ resources/[lb]/lb-phone/server/misc/accountSwitcher.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/airshare.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/autoDeleteNotifications.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/backup.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/battery.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/bcrypt.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/databaseChecker/databaseChecker.lua`
+```diff
+-local major, minor, patch = databaseVersion:match("(%d+)%.(%d+)%.(%d+)")
++local majorText, minorText = databaseVersion:match("(%d+)%.(%d+)%.%d+")
++local major, minor = tonumber(majorText), tonumber(minorText)
+-major = major and tonumber(major)
+-minor = minor and tonumber(minor)
+-patch = patch and tonumber(patch)
+-
+-if not major or not minor or not patch then
++if not major or not minor then
+-for tableName, columns in pairs(defaultTables) do
+```
+`~ resources/[lb]/lb-phone/server/misc/databaseChecker/defaultTables.lua`
+```diff
+-			columnType = "varchar(500)",
++			columnType = "varchar(4000)",
+-			length = 500,
++			length = 4000,
+-			columnType = "varchar(1000)",
++			columnType = "varchar(4000)",
+-			length = 1000,
++			length = 4000,
+-			columnType = "varchar(1000)",
++			columnType = "varchar(4000)",
+```
+`~ resources/[lb]/lb-phone/server/misc/errors.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/exports.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/notifications.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/realtime.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/security.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/sound.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/speakerphone.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/misc/webrtc.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/server.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/server/versionCheck.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/shared/checks.lua`
+```diff
+-AddEventHandler("onResourceStop", function()
+-    local resource = GetInvokingResource()
+-
++AddEventHandler("onResourceStop", function(resource)
+```
+`~ resources/[lb]/lb-phone/shared/escrowed/defaultConfig.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/shared/functions.lua`
+```diff
++---@param value any
++---@return boolean
++function IsValidAmount(value)
++    return type(value) == "number" and value > 0 and value < math.huge
++end
++
++---@param text unknown
++---@param maxLength integer
++---@param minLength? integer
++---@return boolean
+```
+`~ resources/[lb]/lb-phone/shared/media.lua`
+```diff
++---@class PhotoRow
++---@field id number
++---@field link string
++---@field is_video boolean | number
++---@field size number
++---@field metadata? string
++---@field is_favourite boolean | number
++---@field timestamp number
++
++---@class PhotoCursor
+```
+`~ resources/[lb]/lb-phone/ui/dist/assets/img/cryptogradient.png`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[lb]/lb-phone/ui/dist/index.html`
+```diff
+-      <script type="module" crossorigin src="/ui/dist/assets/index-BfKSJiRD.js"></script>
++      <script type="module" crossorigin src="/ui/dist/assets/index-q_3e6kBS.js"></script>
+-      <link rel="modulepreload" crossorigin href="/ui/dist/assets/AppProvider-DidzJ1zj.js">
+-      <link rel="stylesheet" crossorigin href="/ui/dist/assets/AppProvider-CO75zul6.css">
+-      <link rel="stylesheet" crossorigin href="/ui/dist/assets/index-9_3D4AwP.css">
++      <link rel="modulepreload" crossorigin href="/ui/dist/assets/AppProvider-Bcn_GI4r.js">
++      <link rel="stylesheet" crossorigin href="/ui/dist/assets/AppProvider-CpRv32qy.css">
++      <link rel="stylesheet" crossorigin href="/ui/dist/assets/index-B115Cu3T.css">
+```
+`~ resources/[manuell_start]/ox_inventory/web/images/phone.png`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_autopilot_taxi/client/taxi.lua`
+```diff
+-    local style = DF.stopForPeds | DF.steerAroundStationaryCars | DF.steerAroundPeds
++    -- StopForCars ist IMMER gesetzt: ohne das fährt die KI nur Ausweich-Manöver und rammt, wenn die nicht klappen
++    local style = DF.stopForCars | DF.stopForPeds | DF.steerAroundStationaryCars | DF.steerAroundPeds
+-    style = style | (Config.Drive.overtake and DF.swerveAroundCars or DF.stopForCars)
++    if Config.Drive.overtake then style = style | DF.swerveAroundCars end
++    Taxi.cruise = nil -- der Abstandsregler setzt sein Tempo gleich neu
+-    if #(pos - Taxi.lastMove.pos) > 3.0 then
++    -- Warten an der Ampel oder hinter einem Auto ist kein Festhängen (holdUntil setzt der Abstandsregler)
++    if #(pos - Taxi.lastMove.pos) > 3.0 or (Taxi.holdUntil and now < Taxi.holdUntil) then
++-- ==============================
+```
+`~ resources/[selfcode]/rmc_autopilot_taxi/config.lua`
+```diff
+-    speedToPickup  = 55.6,   -- m/s (~200 km/h)
+-    speedRide      = 55.6,   -- m/s (~200 km/h)
++    speedToPickup  = 55.6,   -- m/s (~200 km/h) Höchsttempo auf Freeway/Highway
++    speedRide      = 55.6,   -- m/s (~200 km/h) Höchsttempo auf Freeway/Highway
++    speedCity      = 30.0,   -- m/s (~110 km/h) Höchsttempo auf allen anderen Straßen (Stadt, Landstraße)
+-    aggressiveness = 0.8,    -- 0.0 - 1.0, höher = beschleunigt härter, trödelt weniger
+-    overtake       = true,   -- true = fährt um langsame Autos herum statt dahinter zu warten
++    aggressiveness = 0.4,    -- 0.0 - 1.0, höher = beschleunigt härter, fährt dichter auf (über 0.5 wird es rempelig)
++    overtake       = true,   -- true = überholt langsame Autos (Spurwechsel/Ausweichen), hält aber trotzdem für Autos
+-    ignoreTrafficLights = true, -- true = fährt über rote Ampeln (bremst trotzdem für Autos/Fußgänger)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"afk":{"channelId":"1512475286229356617","url":"https://discord.com/api/webhooks/1512475306554953789/***","webhookId":"1512475306554953789"},"clothing_strip":{"channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/155116159246742335
++{"updatedAt":"2026-12-10T13:50:09Z","categoryId":"1551161549018759170","webhooks":{"afk":{"url":"https://discord.com/api/webhooks/1512475306554953789/***","channelId":"1512475286229356617","webhookId":"1512475306554953789"},"minijobs":{"url":"https://discord.com/api/webhooks/1570426351809335326/***
+```
+`− resources/[lb]/lb-phone/migrate_fixed_numbers.sql`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/server/custom/frameworks/esx/nameNumbers.lua`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/AppProvider-CO75zul6.css`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/AppProvider-DidzJ1zj.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Camera-BNqctqx5.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Clock-Bh_xi_TR.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Crypto-CALxdl_s.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Garage-PktzeUcg.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Home-Be_oJwSF.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Instagram-DuxKYAhK.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Maps-BSJeb_rv.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Maps-DEROcpeG.css`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Maps-geik6FTA.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Marketplace-DMP4jr-5.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Messages-B2OmiHqh.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Messages-CuBpoGEw.css`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Music-DTOq_mgC.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Phone-BX1IJsxM.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Services-B-ZwBTBx.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Services-XV47HNSg.css`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Settings-BTLDlR0K.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Switch-CDoikyUH.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Tiktok-BFg-wlb7.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Tiktok-Dzp1OZUv.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Tinder-CETeSOa2.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Twitter-BFBJFJbJ.css`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/Twitter-BWrYhLFh.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/VoiceMemo-DSP_ePC0.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/YellowPages-ZaM89hq8.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/index-9_3D4AwP.css`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/assets/index-BfKSJiRD.js`
+```diff
+- Gelöscht
+```
+`− resources/[lb]/lb-phone/ui/dist/gsearch.html`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-10 10:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -1224,12 +2376,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[esx_addons]/ks-multicharacter/ks-libs-web/ks-styles/ks-style_px.css`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-06 18:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-06T12:29:49Z","webhooks":{"esx_chat":{"webhookId":"1557386337580220497","channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***"},"adminjail":{"webhookId":"1551161578009796630","channelId":"1551161575
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-06T17:00:57Z","webhooks":{"einreise":{"webhookId":"1552971088328392714","url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431"},"staff":{"webhookId":"1552971123233394708","url":"https://discord.com/
 ```
