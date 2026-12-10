@@ -2,90 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-03T11:23:52+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80127
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[okok]/okokBanking/transactions.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[okok]/okokBanking/transactions.json",
-          "status": "M",
-          "lines": [
-            "-    \"char3:95e98569cca18ee079f5fe27ab54152ede42f277\": [",
-            "+    \"char3:f6a7d1d68111745581e11c74b2f45c0a9822fca5\": [",
-            "-            \"value\": 2453,",
-            "-            \"sender_name\": \"Savings Interest\",",
-            "-            \"type\": \"interest_savings\",",
-            "-            \"receiver_identifier\": \"char3:95e98569cca18ee079f5fe27ab54152ede42f277\",",
-            "-            \"reason\": \"Savings account interest payment (Period 38)\",",
-            "+            \"value\": 8347,",
-            "-            \"sender_identifier\": \"bank\"",
-            "+            \"sender_identifier\": \"bank\",",
-            "+            \"receiver_identifier\": \"char3:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
-            "+            \"sender_name\": \"Savings Interest\",",
-            "+            \"type\": \"interest_savings\",",
-            "+            \"reason\": \"Savings account interest payment (Period 38)\"",
-            "-            \"value\": 500,",
-            "-            \"sender_name\": \"Salome Blackwood\",",
-            "-            \"date\": \"2026/09/29 - 22:01:51\",",
-            "+            \"sender_identifier\": \"char3:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
-            "+            \"date\": \"2026/09/24 - 21:36:24\",",
-            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
-            "+            \"sender_name\": \"Mai Anderson\",",
-            "-            \"sender_identifier\": \"char3:95e98569cca18ee079f5fe27ab54152ede42f277\",",
-            "-            \"reason\": \"Fahrzeugrückgabegebühr\"",
-            "+            \"value\": 500",
-            "-            \"value\": 2000,",
-            "-            \"sender_name\": \"Salome Blackwood\",",
-            "-            \"date\": \"2026/09/29 - 21:00:33\",",
-            "-            \"receiver_name\": \"Geldbörse\",",
-            "-            \"receiver_identifier\": \"bank\",",
-            "+            \"receiver_name\": \"cd_garage\",",
-            "+            \"sender_identifier\": \"char3:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
-            "+            \"date\": \"2026/09/24 - 21:32:14\",",
-            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
-            "+            \"receiver_identifier\": \"cd_garage\",",
-            "+            \"sender_name\": \"Mai Anderson\",",
-            "-            \"sender_identifier\": \"char3:95e98569cca18ee079f5fe27ab54152ede42f277\",",
-            "-            \"reason\": \"Auszahlung vom Bankkonto\"",
-            "+            \"value\": 500",
-            "-            \"sender_name\": \"Savings Interest\",",
-            "+            \"receiver_name\": \"Savings Account\",",
-            "+            \"reason\": \"Savings account interest payment (Period 37)\",",
-            "+            \"receiver_identifier\": \"char3:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
-            "+            \"sender_name\": \"Savings Interest\",",
-            "+            \"type\": \"interest_savings\",",
-            "+            \"value\": 8144",
-            "+        },",
-            "+        {",
-            "-            \"receiver_identifier\": \"char3:95e98569cca18ee079f5fe27ab54152ede42f277\",",
-            "+            \"sender_identifier\": \"bank\",",
-            "+            \"date\": \"2026/09/15 - 10:00:45\",",
-            "+            \"reason\": \"Savings account interest payment (Period 36)\",",
-            "+            \"receiver_identifier\": \"char3:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
-            "+            \"sender_name\": \"Savings Interest\",",
-            "-            \"value\": 2393,",
-            "-            \"reason\": \"Savings account interest payment (Period 37)\"",
-            "+            \"value\": 7946",
-            "-            \"sender_name\": \"Salome Blackwood\",",
-            "-            \"sender_identifier\": \"char3:95e98569cca18ee079f5fe27ab54152ede42f277\",",
-            "-            \"date\": \"2026/09/22 - 22:28:50\",",
-            "-            \"receiver_name\": \"Geldbörse\","
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-03T12:23:43+02:00",
       "initial": false,
       "counts": {
@@ -111027,6 +110943,141 @@
         },
         {
           "path": "resources/[selfcode]/rmc_housing/README.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-10T23:22:51+01:00",
+      "initial": false,
+      "counts": {
+        "added": 2,
+        "modified": 3,
+        "deleted": 2,
+        "total": 78991
+      },
+      "truncated": false,
+      "added": [
+        "resources/[selfcode]/rmc_core/client/tennis.lua",
+        "resources/[selfcode]/rmc_core/server/tennis.lua"
+      ],
+      "modified": [
+        "ox.db-shm",
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [
+        "resources/[selfcode]/rmc_core/client/basketball.lua",
+        "resources/[selfcode]/rmc_core/server/basketball.lua"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/client/tennis.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/tennis.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "+    \"lastBackup\": 1796940201,",
+            "-            \"backupFile\": \"banlist_22_44_05_12_2026.json\",",
+            "-            \"backupDate\": \"22_44_05_12_2026\",",
+            "-            \"backupTimestamp\": 1796507070",
+            "-        },",
+            "-        {",
+            "-            \"backupFile\": \"banlist_22_46_05_12_2026.json\",",
+            "-            \"id\": 11,",
+            "-            \"backupDate\": \"22_46_05_12_2026\",",
+            "-            \"backupTimestamp\": 1796507195",
+            "-        },",
+            "-        {",
+            "-            \"id\": 11,",
+            "-            \"backupFile\": \"banlist_22_48_06_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796593710",
+            "+            \"backupTimestamp\": 1796593710,",
+            "+            \"backupFile\": \"banlist_22_48_06_12_2026.json\"",
+            "-            \"backupFile\": \"banlist_22_50_06_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796593835",
+            "+            \"backupTimestamp\": 1796593835,",
+            "+            \"backupFile\": \"banlist_22_50_06_12_2026.json\"",
+            "-            \"backupFile\": \"banlist_22_51_07_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796680319",
+            "+            \"backupTimestamp\": 1796680319,",
+            "+            \"backupFile\": \"banlist_22_51_07_12_2026.json\"",
+            "-            \"backupFile\": \"banlist_22_54_07_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796680444",
+            "+            \"backupTimestamp\": 1796680444,",
+            "+            \"backupFile\": \"banlist_22_54_07_12_2026.json\"",
+            "-            \"backupFile\": \"banlist_22_55_08_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796766957",
+            "+            \"backupTimestamp\": 1796766957,",
+            "+            \"backupFile\": \"banlist_22_55_08_12_2026.json\"",
+            "-            \"backupFile\": \"banlist_22_58_08_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796767082",
+            "+            \"backupTimestamp\": 1796767082,",
+            "+            \"backupFile\": \"banlist_22_58_08_12_2026.json\"",
+            "-            \"backupFile\": \"banlist_22_58_09_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796853537",
+            "+            \"backupTimestamp\": 1796853537,",
+            "+            \"backupFile\": \"banlist_22_58_09_12_2026.json\"",
+            "-            \"backupFile\": \"banlist_23_01_09_12_2026.json\",",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_23_01_09_12_2026.json\"",
+            "+        },",
+            "+        {",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"23_01_10_12_2026\",",
+            "+            \"backupTimestamp\": 1796940076,",
+            "+            \"backupFile\": \"banlist_23_01_10_12_2026.json\"",
+            "+        },",
+            "+        {",
+            "+            \"backupTimestamp\": 1796940201,",
+            "+            \"backupDate\": \"23_03_10_12_2026\",",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_23_03_10_12_2026.json\"",
+            "-    ],",
+            "-    \"lastBackup\": 1796853662",
+            "+    ]"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"hotdog\":{\"webhookId\":\"1474547103081566412\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"channelId\":\"1474547082076622979\"},\"charsystem\":{\"webhookId\":\"1579573034908393602\",\"url\":\"https://discord.com/api/webhooks/1579573034908393602/***\",\"channelId\":\"1579573031792148",
+            "+{\"updatedAt\":\"2026-12-10T21:51:09Z\",\"webhooks\":{\"ausbluten\":{\"webhookId\":\"1552971079239077968\",\"channelId\":\"1552971076718297200\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\"},\"default\":{\"webhookId\":\"1551161552537653269\",\"channelId\":\"1551161550096699392\",\"url\":\"https://discord.co"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/basketball.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/basketball.lua",
           "status": "D",
           "lines": [
             "- Gelöscht"
