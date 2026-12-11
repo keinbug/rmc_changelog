@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-11 17:23 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-11T09:01:30Z","webhooks":{"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"1552971076718297200"},"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","webhookId":"155152046
++{"categoryId":"1551161549018759170","webhooks":{"afk":{"channelId":"1512475286229356617","webhookId":"1512475306554953789","url":"https://discord.com/api/webhooks/1512475306554953789/***"},"ausbluten":{"channelId":"1552971076718297200","webhookId":"1552971079239077968","url":"https://discord.com/ap
+```
+
 ## 2026-12-11 16:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -3894,20 +3910,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +            "sender_identifier": "char4:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c",
 +            "receiver_identifier": "cd_garage"
 +        },
-```
-
-## 2026-12-08 00:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char4:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
-+    "char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9": [
--            "receiver_identifier": "cd_garage",
--            "value": 500,
--            "sender_name": "Dr. Vincent Fischer",
--            "type": "withdraw",
--            "sender_identifier": "char4:dcdd8750773c33c2ce3ff658853fe0c909367dba",
--            "date": "2026/10/18 - 18:10:21",
--            "reason": "Fahrzeugrückgabegebühr",
--            "receiver_name": "cd_garage"
 ```
