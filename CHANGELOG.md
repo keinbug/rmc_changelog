@@ -2,6 +2,17 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-11 16:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+
 ## 2026-12-11 10:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -3899,20 +3910,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "date": "2026/10/18 - 18:10:21",
 -            "reason": "Fahrzeugrückgabegebühr",
 -            "receiver_name": "cd_garage"
-```
-
-## 2026-12-07 23:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--            "id": 11,
--            "backupDate": "22_34_02_12_2026",
--            "backupTimestamp": 1796247240,
--            "backupFile": "banlist_22_34_02_12_2026.json"
--        },
--        {
--            "id": 11,
--            "backupDate": "22_36_02_12_2026",
--            "backupTimestamp": 1796247365,
--            "backupFile": "banlist_22_36_02_12_2026.json"
 ```

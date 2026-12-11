@@ -2,98 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-03T13:24:01+02:00",
-      "initial": false,
-      "counts": {
-        "added": 7,
-        "modified": 2,
-        "deleted": 0,
-        "total": 80134
-      },
-      "truncated": false,
-      "added": [
-        "resources/[selfcode]/rmc_helfer/README.md",
-        "resources/[selfcode]/rmc_helfer/client/main.lua",
-        "resources/[selfcode]/rmc_helfer/config.lua",
-        "resources/[selfcode]/rmc_helfer/fxmanifest.lua",
-        "resources/[selfcode]/rmc_helfer/locales/de.lua",
-        "resources/[selfcode]/rmc_helfer/locales/en.lua",
-        "resources/[selfcode]/rmc_helfer/server/main.lua"
-      ],
-      "modified": [
-        "resources/[esx_addons]/esx_basicneeds/locales/de.lua",
-        "resources/[esx_addons]/esx_basicneeds/server/main.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_helfer/README.md",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_helfer/client/main.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_helfer/config.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_helfer/fxmanifest.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_helfer/locales/de.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_helfer/locales/en.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_helfer/server/main.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[esx_addons]/esx_basicneeds/locales/de.lua",
-          "status": "M",
-          "lines": [
-            "-  ['got_healed_by'] = 'Du wurdest von %s geheilt.'",
-            "+  ['got_healed_by'] = 'Du wurdest von einem Teammitglied geheilt! Alles wieder Rogger!'"
-          ]
-        },
-        {
-          "path": "resources/[esx_addons]/esx_basicneeds/server/main.lua",
-          "status": "M",
-          "lines": [
-            "-    help = 'Heal a player, or yourself - restores thirst, hunger, and health.',",
-            "+    help = 'Heile einen Spieler und stelle dessen Gesundheit, Hunger und Durst wieder her.',"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-03T14:24:01+02:00",
       "initial": false,
       "counts": {
@@ -111073,6 +110981,39 @@
           "lines": [
             "-{\"updatedAt\":\"2026-12-10T21:51:09Z\",\"webhooks\":{\"ausbluten\":{\"webhookId\":\"1552971079239077968\",\"channelId\":\"1552971076718297200\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\"},\"default\":{\"webhookId\":\"1551161552537653269\",\"channelId\":\"1551161550096699392\",\"url\":\"https://discord.co",
             "+{\"updatedAt\":\"2026-12-11T09:01:30Z\",\"webhooks\":{\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"webhookId\":\"1552971079239077968\",\"channelId\":\"1552971076718297200\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"webhookId\":\"155152046"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-11T16:23:05+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 78991
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
           ]
         }
       ]
