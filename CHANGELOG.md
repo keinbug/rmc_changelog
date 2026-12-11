@@ -2,6 +2,93 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-11 23:23 Uhr
+**+2** neu · **~5** geändert · **-4** gelöscht
+`+ resources/[selfcode]/rmc_jailsystem/client/activities.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_jailsystem/server/activities.lua`
+```diff
++ Neue Datei
+```
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-    "lastBackup": 1796940201,
++            "backupTimestamp": 1796680319,
+-            "backupDate": "22_48_06_12_2026",
+-            "backupTimestamp": 1796593710,
+-            "backupFile": "banlist_22_48_06_12_2026.json"
++            "backupFile": "banlist_22_51_07_12_2026.json",
++            "backupDate": "22_51_07_12_2026"
++            "backupTimestamp": 1796680444,
+-            "backupDate": "22_50_06_12_2026",
+-            "backupTimestamp": 1796593835,
+```
+`~ resources/[selfcode]/rmc_jailsystem/client/main.lua`
+```diff
+-RegisterNetEvent('rmc_jail:client:released', function(location, late)
++RegisterNetEvent('rmc_jail:client:released', function(location, late, customMessage)
+-        notify(T.Released, 'success')
++        notify(customMessage or T.Released, 'success')
++        TriggerEvent('rmc_jail:onReleased', location)
++    end)
++end)
++
++RegisterNetEvent('rmc_jail:client:escaped', function(location, exitCoords)
++    clearJail()
+```
+`~ resources/[selfcode]/rmc_jailsystem/config.lua`
+```diff
++    JailDialog = {
++        DefaultMinutes = 10,              -- vorausgewählte Haftdauer im ox_lib-Dialog
++    },
++            -- Minigame-Flucht: Punkte mit ox_target, Belohnung/Strafe werden vom Server entschieden.
++            escapePoints = {
++                { coords = vec3(1805.0, 2583.0, 45.7), radius = 2.0, label = 'Zaun inspizieren', exitCoords = vec4(1855.0, 2590.0, 45.7, 90.0) },
++            },
++            bribePoint = { coords = vec3(1836.4, 2585.3, 45.9), radius = 2.0, label = 'Wärter bestechen' },
++            visitorPoint = { coords = vec3(1834.0, 2587.0, 45.7), radius = 12.0, label = 'Besuchspunkt' },
++            phonePoint = { coords = vec3(1775.0, 2550.0, 45.7), radius = 2.0, label = 'Telefon benutzen' },
+```
+`~ resources/[selfcode]/rmc_jailsystem/fxmanifest.lua`
+```diff
++    '@ox_lib/init.lua',
++    'server/activities.lua',
++    'client/activities.lua',
++    'ox_target',
++    'ox_lib',
+```
+`~ resources/[selfcode]/rmc_jailsystem/server/main.lua`
+```diff
+-local function releaseInmate(src, byWhom)
++local function releaseInmate(src, byWhom, escaped, customMessage, exitCoords)
+-        TriggerClientEvent('rmc_jail:client:released', src, inmate.location, false)
++        if escaped then
++            TriggerClientEvent('rmc_jail:client:escaped', src, inmate.location, exitCoords)
++        else
++            TriggerClientEvent('rmc_jail:client:released', src, inmate.location, false, customMessage)
++        end
+-    if byWhom then
++    if escaped then
+```
+`− resources/[vs]/async/LICENSE`
+```diff
+- Gelöscht
+```
+`− resources/[vs]/async/README.md`
+```diff
+- Gelöscht
+```
+`− resources/[vs]/async/async.lua`
+```diff
+- Gelöscht
+```
+`− resources/[vs]/async/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-11 22:23 Uhr
 **+0** neu · **~2** geändert · **-1** gelöscht
 `~ resources/[selfcode]/rmc_jailsystem/config.lua`
@@ -3812,15 +3899,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "backupDate": "22_40_03_12_2026",
 -            "backupTimestamp": 1796334006,
 -            "backupFile": "banlist_22_40_03_12_2026.json",
-```
-
-## 2026-12-08 22:23 Uhr
-**+1** neu · **~1** geändert · **-0** gelöscht
-`+ resources/[selfcode]/api_new/server/money.lua`
-```diff
-+ Neue Datei
-```
-`~ resources/[selfcode]/api_new/fxmanifest.lua`
-```diff
-+    'server/money.lua',
 ```
