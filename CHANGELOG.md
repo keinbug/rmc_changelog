@@ -2,6 +2,32 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-11 22:23 Uhr
+**+0** neu · **~2** geändert · **-1** gelöscht
+`~ resources/[selfcode]/rmc_jailsystem/config.lua`
+```diff
++        CashRewardMin = 2,              -- Bargeld pro erfolgreich abgeschlossener Aufgabe
++        CashRewardMax = 4,
++        WorkDoneCash = 'Gute Arbeit! Du erhältst $%d Bargeld.',
+```
+`~ resources/[selfcode]/rmc_jailsystem/server/work.lua`
+```diff
++local ESX = exports['es_extended']:getSharedObject()
+-    -- Arbeit verkürzt die Haft nicht: Aufgabe zählt als erledigt, Restzeit bleibt unverändert
++    -- Bei der normalen Gefängnisarbeit gibt es Bargeld statt einer Haftzeitverkürzung.
+-        return true, 'WorkDoneNoCredit'
++        local xPlayer = ESX.GetPlayerFromId(src)
++        if not xPlayer then return false end
++
++        local minReward = math.max(0, math.floor(tonumber(Work.CashRewardMin) or 2))
++        local maxReward = math.max(minReward, math.floor(tonumber(Work.CashRewardMax) or 4))
++        local reward = math.random(minReward, maxReward)
+```
+`− resources/[selfcode]/rmc_jailsystem/README.md`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-11 20:23 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -3797,94 +3823,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `~ resources/[selfcode]/api_new/fxmanifest.lua`
 ```diff
 +    'server/money.lua',
-```
-
-## 2026-12-08 19:23 Uhr
-**+0** neu · **~7** geändert · **-0** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
-+    "char4:95e98569cca18ee079f5fe27ab54152ede42f277": [
-+        {
-+            "reason": "Savings account interest payment (Period 45)",
-+            "date": "2026/11/26 - 10:01:09",
-+            "type": "interest_savings",
-+            "sender_identifier": "bank",
-+            "sender_name": "Savings Interest",
-+            "receiver_identifier": "char4:95e98569cca18ee079f5fe27ab54152ede42f277",
-+            "receiver_name": "Savings Account",
-+            "value": 3016
-```
-`~ resources/[selfcode]/rmc_jailsystem/README.md`
-```diff
--   ESX-Gruppen `admin` und `superadmin` dürfen die Befehle ohnehin (siehe `server_config.lua`).
-+   ESX-Gruppen `owner` und `admin` dürfen die Befehle ohnehin (siehe `server_config.lua` → `AdminGroups`).
-+| Kamerafahrt des Intros (from / to / lookAt) | `config.lua` → `Locations.<ort>.intro` |
--- **Gefängnisarbeit:** Häftlinge in Bolingbroke sehen gelbe Marker. Jede erledigte Aufgabe verkürzt die
--  Haft; höchstens 50 % der Strafe lassen sich abarbeiten.
-+- **Gefängnisarbeit:** Häftlinge in Bolingbroke sehen gelbe Marker und können dort arbeiten. Standardmäßig
-+  (`Work.ReducesTime = false`) verkürzt Arbeit die Haftzeit **nicht**. Mit `ReducesTime = true` zieht jede
-+  Aufgabe `ReductionSeconds` ab; höchstens `MaxReductionPercent` % der Strafe lassen sich abarbeiten.
-+- **Intro:** Beim Einsperren nach Bolingbroke fährt ein Gefangenenbus mit Sheriff-Eskorte zum Tor
-+  (Verfolgerkamera → Nahaufnahme durchs Fenster → Kamera am Tor), mit Kinobalken und Einblendung von
-```
-`~ resources/[selfcode]/rmc_jailsystem/client/main.lua`
-```diff
--local function teleport(coords)
-+-- keepFaded = true: Bildschirm bleibt schwarz (das Intro blendet selbst ein)
-+local function teleport(coords, keepFaded)
--    DoScreenFadeIn(600)
-+    if not keepFaded then
-+        DoScreenFadeIn(600)
-+    end
-+-- ============================================
-+-- Intro beim Einsperren
-+-- ============================================
-```
-`~ resources/[selfcode]/rmc_jailsystem/config.lua`
-```diff
-+    -- ============================================
-+    -- Intro beim Einsperren (Kamerafahrt + Einblendung)
-+    -- ============================================
-+    -- Läuft nur beim frischen Einsperren, nicht nach Relog/Neustart (außer ShowOnRestore).
-+    -- Der Spieler steht während des Intros schon in der Zelle, die Haftzeit läuft also normal.
-+    Intro = {
-+        Enabled = true,
-+        -- 'transport' = Fahrt im Gefangenentransporter (wenn beim Ort "transport" eingetragen ist),
-+        -- 'flyover'   = nur Kameraflug über den Haftort ("intro" beim Ort)
-+        Mode = 'transport',
-```
-`~ resources/[selfcode]/rmc_jailsystem/server/main.lua`
-```diff
-+        officer = inmate.officer,
-+-- /testjail [ort]: Admin sperrt sich selbst kurz ein (Intro, Zelle, Arbeit, Entlassung testen)
-+if SCfg.Commands.testjail then
-+    RegisterCommand(SCfg.Commands.testjail, function(src, args)
-+        if src == 0 then return print('[rmc_jailsystem] /testjail geht nur im Spiel.') end
-+        CreateThread(function()
-+            local xPlayer = ESX.GetPlayerFromId(src)
-+            local groups = SCfg.TestJailGroups or { owner = true }
-+            if not xPlayer or groups[xPlayer.getGroup()] ~= true then
-+                return notify(src, T.NoPermission, 'error')
-```
-`~ resources/[selfcode]/rmc_jailsystem/server/work.lua`
-```diff
--    if creditLeft(inmate) <= 0 then
-+    -- Deckel nur prüfen, wenn Arbeit überhaupt Haftzeit abzieht
-+    if Work.ReducesTime and creditLeft(inmate) <= 0 then
--    local credit = creditLeft(inmate)
-+
-+    -- Arbeit verkürzt die Haft nicht: Aufgabe zählt als erledigt, Restzeit bleibt unverändert
-+    if not Work.ReducesTime then
-+        return true, 'WorkDoneNoCredit'
-+    end
-+
-```
-`~ resources/[selfcode]/rmc_jailsystem/server_config.lua`
-```diff
--    Commands = { jail = 'jail', unjail = 'unjail' },
-+    Commands = { jail = 'jail', unjail = 'unjail', testjail = 'testjail', testintro = 'testintro' },
-+    TestJailMinutes = 2,                 -- /testjail [ort]: sperrt sich selbst zum Testen ein
-+    TestJailGroups = { owner = true },   -- ESX-Gruppen, die /testjail und /testintro nutzen dürfen
--    AdminGroups = { admin = true, superadmin = true },   -- ESX-Gruppen mit Zugriff
-+    AdminGroups = { owner = true, admin = true },   -- ESX-Gruppen mit Zugriff auf /jail und /unjail (wie Config.AdminGroups in es_extended)
 ```

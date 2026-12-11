@@ -2,39 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-03T21:23:44+02:00",
-      "initial": false,
-      "counts": {
-        "added": 2,
-        "modified": 0,
-        "deleted": 0,
-        "total": 80134
-      },
-      "truncated": false,
-      "added": [
-        "resources/[esx_addons]/EasyAdmin/backups/banlist_20_20_03_10_2026.json",
-        "resources/[esx_addons]/EasyAdmin/backups/banlist_20_22_03_10_2026.json"
-      ],
-      "modified": [],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_20_20_03_10_2026.json",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_20_22_03_10_2026.json",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-04T00:23:06+02:00",
       "initial": false,
       "counts": {
@@ -110731,6 +110698,61 @@
             "+            \"value\": 200",
             "+            \"receiver_name\": \"Bank (Kartenkauf)\",",
             "-            \"sender_identifier\": \"char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\","
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-11T22:23:28+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 1,
+        "total": 78990
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_jailsystem/config.lua",
+        "resources/[selfcode]/rmc_jailsystem/server/work.lua"
+      ],
+      "deleted": [
+        "resources/[selfcode]/rmc_jailsystem/README.md"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/config.lua",
+          "status": "M",
+          "lines": [
+            "+        CashRewardMin = 2,              -- Bargeld pro erfolgreich abgeschlossener Aufgabe",
+            "+        CashRewardMax = 4,",
+            "+        WorkDoneCash = 'Gute Arbeit! Du erhältst $%d Bargeld.',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/server/work.lua",
+          "status": "M",
+          "lines": [
+            "+local ESX = exports['es_extended']:getSharedObject()",
+            "-    -- Arbeit verkürzt die Haft nicht: Aufgabe zählt als erledigt, Restzeit bleibt unverändert",
+            "+    -- Bei der normalen Gefängnisarbeit gibt es Bargeld statt einer Haftzeitverkürzung.",
+            "-        return true, 'WorkDoneNoCredit'",
+            "+        local xPlayer = ESX.GetPlayerFromId(src)",
+            "+        if not xPlayer then return false end",
+            "+",
+            "+        local minReward = math.max(0, math.floor(tonumber(Work.CashRewardMin) or 2))",
+            "+        local maxReward = math.max(minReward, math.floor(tonumber(Work.CashRewardMax) or 4))",
+            "+        local reward = math.random(minReward, maxReward)",
+            "+        xPlayer.addMoney(reward)",
+            "+        return true, 'WorkDoneCash', reward"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/README.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]
