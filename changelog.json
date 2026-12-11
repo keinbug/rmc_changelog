@@ -2,105 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-03T20:23:00+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 2,
-        "total": 80132
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
-      ],
-      "deleted": [
-        "resources/[esx_addons]/EasyAdmin/backups/banlist_20_06_28_09_2026.json",
-        "resources/[esx_addons]/EasyAdmin/backups/banlist_20_08_28_09_2026.json"
-      ],
-      "diffs": [
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
-          "status": "M",
-          "lines": [
-            "-        {",
-            "-            \"backupDate\": \"20_06_28_09_2026\",",
-            "-            \"id\": 11,",
-            "-            \"backupFile\": \"banlist_20_06_28_09_2026.json\",",
-            "-            \"backupTimestamp\": 1790618777",
-            "-        },",
-            "-        {",
-            "-            \"backupDate\": \"20_08_28_09_2026\",",
-            "-            \"id\": 11,",
-            "-            \"backupFile\": \"banlist_20_08_28_09_2026.json\",",
-            "-            \"backupTimestamp\": 1790618902",
-            "-        },",
-            "-            \"backupFile\": \"banlist_20_08_29_09_2026.json\",",
-            "-            \"backupTimestamp\": 1790705317",
-            "+            \"backupTimestamp\": 1790705317,",
-            "+            \"backupFile\": \"banlist_20_08_29_09_2026.json\"",
-            "-            \"backupFile\": \"banlist_20_10_29_09_2026.json\",",
-            "-            \"backupTimestamp\": 1790705442",
-            "+            \"backupTimestamp\": 1790705442,",
-            "+            \"backupFile\": \"banlist_20_10_29_09_2026.json\"",
-            "-            \"backupFile\": \"banlist_20_11_30_09_2026.json\",",
-            "-            \"backupTimestamp\": 1790791892",
-            "+            \"backupTimestamp\": 1790791892,",
-            "+            \"backupFile\": \"banlist_20_11_30_09_2026.json\"",
-            "-            \"backupFile\": \"banlist_20_13_30_09_2026.json\",",
-            "-            \"backupTimestamp\": 1790792017",
-            "+            \"backupTimestamp\": 1790792017,",
-            "+            \"backupFile\": \"banlist_20_13_30_09_2026.json\"",
-            "-            \"backupTimestamp\": 1790878445,",
-            "-            \"id\": 11,",
-            "+            \"id\": 11,",
-            "+            \"backupTimestamp\": 1790878445,",
-            "-            \"backupTimestamp\": 1790878571,",
-            "-            \"id\": 11,",
-            "+            \"id\": 11,",
-            "+            \"backupTimestamp\": 1790878571,",
-            "-            \"backupTimestamp\": 1790965072,",
-            "-            \"id\": 11,",
-            "+            \"id\": 11,",
-            "+            \"backupTimestamp\": 1790965072,",
-            "-            \"backupTimestamp\": 1790965197,",
-            "-            \"id\": 11,",
-            "+            \"id\": 11,",
-            "+            \"backupTimestamp\": 1790965197,",
-            "+        },",
-            "+        {",
-            "+            \"backupTimestamp\": 1791051635,",
-            "+            \"id\": 11,",
-            "+            \"backupFile\": \"banlist_20_20_03_10_2026.json\",",
-            "+            \"backupDate\": \"20_20_03_10_2026\"",
-            "+        },",
-            "+        {",
-            "+            \"backupDate\": \"20_22_03_10_2026\",",
-            "+            \"id\": 11,",
-            "+            \"backupFile\": \"banlist_20_22_03_10_2026.json\",",
-            "+            \"backupTimestamp\": 1791051760",
-            "-    \"lastBackup\": 1790965197",
-            "+    \"lastBackup\": 1791051760"
-          ]
-        },
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_20_06_28_09_2026.json",
-          "status": "D",
-          "lines": [
-            "- Gelöscht"
-          ]
-        },
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_20_08_28_09_2026.json",
-          "status": "D",
-          "lines": [
-            "- Gelöscht"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-03T21:23:44+02:00",
       "initial": false,
       "counts": {
@@ -110730,6 +110631,106 @@
           "status": "M",
           "lines": [
             "(Binärdatei / kein Text-Diff)"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-11T20:23:31+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 3,
+        "deleted": 0,
+        "total": 78991
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[okok]/okokBanking/transactions.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[okok]/okokBanking/transactions.json",
+          "status": "M",
+          "lines": [
+            "-    \"char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\": [",
+            "+    \"char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9\": [",
+            "-            \"receiver_identifier\": \"char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"receiver_name\": \"Coco Milano\",",
+            "-            \"sender_name\": \"Geldbörse\",",
+            "-            \"value\": 145000,",
+            "-            \"reason\": \"Einzahlung auf Bankkonto\",",
+            "-            \"type\": \"deposit\",",
+            "-            \"date\": \"2026/11/20 - 20:35:50\"",
+            "+            \"receiver_name\": \"Bank (Kreditablösung)\",",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"sender_identifier\": \"char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9\",",
+            "+            \"date\": \"2026/06/05 - 22:49:32\",",
+            "+            \"value\": 21200,",
+            "+            \"sender_name\": \"\",",
+            "+            \"reason\": \"Kreditablösung: Executive Loan\",",
+            "+            \"type\": \"loan_payment\"",
+            "-            \"receiver_identifier\": \"bank\",",
+            "-            \"sender_identifier\": \"char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\",",
+            "-            \"receiver_name\": \"Geldbörse\",",
+            "-            \"sender_name\": \"Coco Milano\",",
+            "-            \"value\": 85000,",
+            "-            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "-            \"type\": \"withdraw\",",
+            "-            \"date\": \"2026/11/17 - 00:13:01\"",
+            "+            \"receiver_name\": \"Vincent Fischer\",",
+            "+            \"receiver_identifier\": \"char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9\",",
+            "+            \"sender_identifier\": \"bank\",",
+            "+            \"date\": \"2026/06/05 - 22:49:28\",",
+            "+            \"value\": 20000,",
+            "+            \"sender_name\": \"Bank (Kredit)\",",
+            "+            \"reason\": \"Kreditauszahlung: Executive Loan\",",
+            "+            \"type\": \"loan\"",
+            "+            \"receiver_name\": \"Bank (PIN-Änderung)\",",
+            "-            \"receiver_name\": \"Bank (Kartenerneuerung)\",",
+            "-            \"sender_name\": \"Coco Milano\",",
+            "-            \"value\": 100,",
+            "-            \"date\": \"2026/11/17 - 00:12:52\",",
+            "-            \"sender_identifier\": \"char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\"",
+            "+            \"date\": \"2026/06/05 - 22:38:47\",",
+            "+            \"sender_name\": \"Vincent Fischer\",",
+            "+            \"sender_identifier\": \"char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9\",",
+            "+            \"value\": 200",
+            "-            \"receiver_identifier\": \"cd_garage\",",
+            "-            \"sender_identifier\": \"char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\",",
+            "-            \"receiver_name\": \"cd_garage\",",
+            "-            \"sender_name\": \"Coco Milano\",",
+            "-            \"value\": 500,",
+            "-            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "-            \"type\": \"withdraw\",",
+            "-            \"date\": \"2026/11/12 - 23:56:36\"",
+            "+            \"receiver_name\": \"Bank (PIN-Änderung)\",",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"date\": \"2026/06/05 - 22:36:17\",",
+            "+            \"sender_name\": \"Vincent Fischer\",",
+            "+            \"sender_identifier\": \"char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9\",",
+            "+            \"value\": 200",
+            "+            \"receiver_name\": \"Bank (Kartenkauf)\",",
+            "-            \"sender_identifier\": \"char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\","
           ]
         }
       ]

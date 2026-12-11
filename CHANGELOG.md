@@ -2,6 +2,30 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-11 20:23 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
++    "char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9": [
+-            "receiver_identifier": "char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c",
+-            "sender_identifier": "bank",
+-            "receiver_name": "Coco Milano",
+-            "sender_name": "Geldbörse",
+-            "value": 145000,
+-            "reason": "Einzahlung auf Bankkonto",
+-            "type": "deposit",
+-            "date": "2026/11/20 - 20:35:50"
+```
+
 ## 2026-12-11 19:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -3863,54 +3887,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +    TestJailGroups = { owner = true },   -- ESX-Gruppen, die /testjail und /testintro nutzen dürfen
 -    AdminGroups = { admin = true, superadmin = true },   -- ESX-Gruppen mit Zugriff
 +    AdminGroups = { owner = true, admin = true },   -- ESX-Gruppen mit Zugriff auf /jail und /unjail (wie Config.AdminGroups in es_extended)
-```
-
-## 2026-12-08 18:23 Uhr
-**+10** neu · **~1** geändert · **-0** gelöscht
-`+ resources/[selfcode]/rmc_jailsystem/README.md`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_jailsystem/client/main.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_jailsystem/client/work.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_jailsystem/config.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_jailsystem/fxmanifest.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_jailsystem/server/main.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_jailsystem/server/security.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_jailsystem/server/work.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_jailsystem/server_config.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_jailsystem/shared/utils.lua`
-```diff
-+ Neue Datei
-```
-`~ resources/[p_scripte]/p_policejob/shared/config.jail.lua`
-```diff
--Config.Jail.EnableJail = true -- enable jail system
-+Config.Jail.EnableJail = false -- enable jail system
--    enabled = true, -- enable hospital system?
-+    enabled = false, -- enable hospital system?
 ```
