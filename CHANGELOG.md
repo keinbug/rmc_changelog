@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-11 10:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-10T21:51:09Z","webhooks":{"ausbluten":{"webhookId":"1552971079239077968","channelId":"1552971076718297200","url":"https://discord.com/api/webhooks/1552971079239077968/***"},"default":{"webhookId":"1551161552537653269","channelId":"1551161550096699392","url":"https://discord.co
++{"updatedAt":"2026-12-11T09:01:30Z","webhooks":{"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"1552971076718297200"},"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","webhookId":"155152046
+```
+
 ## 2026-12-10 23:22 Uhr
 **+2** neu · **~3** geändert · **-2** gelöscht
 `+ resources/[selfcode]/rmc_core/client/tennis.lua`
@@ -3907,23 +3915,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "backupDate": "22_36_02_12_2026",
 -            "backupTimestamp": 1796247365,
 -            "backupFile": "banlist_22_36_02_12_2026.json"
-```
-
-## 2026-12-07 21:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[t1ger]/t1ger_mechanic/client/main.lua`
-```diff
--    CreateRepairStations()
-+    -- CreateRepairStations() -- Repairstation deaktiviert
--    RefreshRepairStations()
-+    -- RefreshRepairStations() -- Repairstation deaktiviert
-```
-`~ resources/[t1ger]/t1ger_mechanic/shared/config.lua`
-```diff
--		[1] = {coords = vector3(433.62, -1018.28, 28.84), jobs = {"police", "police2"}, blip = true, free = true},
--		[2] = {coords = vector3(344.39, -553.79, 28.74), jobs = {"ambulance", "ems"}, blip = true, free = true},
--		[3] = {coords = vector3(548.18, -206.17, 54.15), jobs = nil, blip = true},
-+		-- [1] = {coords = vector3(433.62, -1018.28, 28.84), jobs = {"police", "police2"}, blip = true, free = true},
-+		-- [2] = {coords = vector3(344.39, -553.79, 28.74), jobs = {"ambulance", "ems"}, blip = true, free = true},
-+		-- [3] = {coords = vector3(548.18, -206.17, 54.15), jobs = nil, blip = true},
 ```
