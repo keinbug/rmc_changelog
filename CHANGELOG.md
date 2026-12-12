@@ -2,6 +2,18 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-13 00:22 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-12T17:01:20Z","categoryId":"1551161549018759170","webhooks":{"staff":{"channelId":"1552971120460828763","url":"https://discord.com/api/webhooks/1552971123233394708/***","webhookId":"1552971123233394708"},"pepperspray":{"channelId":"1578547769025503283","url":"https://discord.c
++{"webhooks":{"staff":{"url":"https://discord.com/api/webhooks/1552971123233394708/***","channelId":"1552971120460828763","webhookId":"1552971123233394708"},"esx_jobs":{"url":"https://discord.com/api/webhooks/1557386364578955274/***","channelId":"1557386361172918374","webhookId":"1557386364578955274
+```
+
 ## 2026-12-12 23:23 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -3827,33 +3839,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"join":{"webhookId":"1552971091771924552","url":"https://discord.com/api/webhooks/1552971091771924552/***","channelId":"1448120760391565352"},"afk":{"webhookId":"1512475306554953789","url":"https://discord.com/api/webhooks/1512475306554953789/***","channelId":"1512475286229356617"},"fr
 +{"webhooks":{"me":{"webhookId":"1513950212480307490","channelId":"1513950191936344245","url":"https://discord.com/api/webhooks/1513950212480307490/***"},"versicherung":{"webhookId":"1535733186921898004","channelId":"1535733166138990602","url":"https://discord.com/api/webhooks/1535733186921898004/**
-```
-
-## 2026-12-09 23:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--            "backupDate": "22_41_04_12_2026",
--            "backupFile": "banlist_22_41_04_12_2026.json",
--            "backupTimestamp": 1796420516,
--            "id": 11
--        },
--        {
--            "backupDate": "22_44_04_12_2026",
--            "backupFile": "banlist_22_44_04_12_2026.json",
--            "backupTimestamp": 1796420641,
--            "id": 11
-```
-`~ resources/[manuell_start]/es_extended/server/modules/onesync.lua`
-```diff
-+    local modelName = tostring(vehicleModel) -- für die Fehlermeldung (nach joaat nur noch der Hash)
-+    local invoker = GetInvokingResource() or GetCurrentResourceName()
-+        local anyPlayer = true
-+            else
-+                anyPlayer = false
--            return reject("No players found nearby to check vehicle type! Alternatively, you can specify the vehicle type manually.")
-+            if not anyPlayer then
-+                return reject(("Fahrzeugtyp kann nicht geprüft werden: kein Spieler online (Modell: %s, Resource: %s)"):format(modelName, invoker))
-+            end
-+            -- Client meldet: Modell existiert nicht (falscher Name oder Addon-Fahrzeug nicht gestreamt)
 ```
