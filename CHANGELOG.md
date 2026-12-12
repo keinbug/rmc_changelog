@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-12 18:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"1551161578009796630","channelId":"1551161575690211428"},"staff":{"url":"https://discord.com/api/webhooks/1552971123233394708/***","webhookId":"15529711232333947
++{"updatedAt":"2026-12-12T17:01:20Z","categoryId":"1551161549018759170","webhooks":{"staff":{"channelId":"1552971120460828763","url":"https://discord.com/api/webhooks/1552971123233394708/***","webhookId":"1552971123233394708"},"pepperspray":{"channelId":"1578547769025503283","url":"https://discord.c
+```
+
 ## 2026-12-12 10:22 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -3905,12 +3913,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +        LastInside[identifier] = { pid = pid, garage = garage == true }
 +        SetResourceKvp(LAST_KVP .. identifier, json.encode(LastInside[identifier]))
 +    else
-```
-
-## 2026-12-09 18:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"poster":{"url":"https://discord.com/api/webhooks/1560007815156998144/***","channelId":"1560007812342489120","webhookId":"1560007815156998144"},"doors":{"url":"https://discord.com/api/webhooks/1559665847771988080/***","channelId":"1559665845330907296"
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-09T17:01:16Z","webhooks":{"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211136","webhookId":"1552971101741654046"},"default":{"url":"https://discord.com/api/webhooks/1551161552537653269/
 ```
