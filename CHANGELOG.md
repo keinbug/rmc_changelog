@@ -2,6 +2,17 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-12 01:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+
 ## 2026-12-12 00:22 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -3887,12 +3898,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "receiver_identifier": "char4:95e98569cca18ee079f5fe27ab54152ede42f277",
 -            "receiver_name": "Savings Account",
 -            "value": 3016
-```
-
-## 2026-12-09 02:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"minijobs":{"channelId":"1570426349213188196","url":"https://discord.com/api/webhooks/1570426351809335326/***","webhookId":"1570426351809335326"},"adminjail":{"channelId":"1551161575690211428","url":"https://discord.com/api/webhooks/155116157800979663
-+{"webhooks":{"esx_useractions":{"channelId":"1557386339866120252","url":"https://discord.com/api/webhooks/1557386342755991582/***","webhookId":"1557386342755991582"},"pepperspray":{"channelId":"1578547769025503283","url":"https://discord.com/api/webhooks/1578547771214921769/***","webhookId":"157854
 ```

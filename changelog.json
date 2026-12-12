@@ -2,33 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-04T12:23:12+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 2,
-        "deleted": 0,
-        "total": 80134
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "myprofile",
-        "resources/[selfcode]/rmc_helfer/config.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_helfer/config.lua",
-          "status": "M",
-          "lines": [
-            "-Config.Debug = true  -- true = Debug-Prints in F8-Konsole",
-            "+Config.Debug = false  -- true = Debug-Prints in F8-Konsole"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-04T13:24:05+02:00",
       "initial": false,
       "counts": {
@@ -111040,6 +111013,39 @@
           "lines": [
             "-{\"updatedAt\":\"2026-12-11T17:00:42Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"marriage\":{\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"channelId\":\"1467556343492640830\",\"webhookId\":\"1467556382038429901\"},\"willkommen\":{\"url\":\"https://discord.com/api/webhooks/1551161597853049",
             "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"channelId\":\"1420103430562910370\",\"webhookId\":\"1557386326951592027\"},\"txadmin\":{\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"channelId\":\"1552989823604756600\","
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-12T01:23:27+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 78988
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
           ]
         }
       ]
