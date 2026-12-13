@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-13 23:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-            "backupTimestamp": 1796766957,
+-            "backupDate": "22_55_08_12_2026",
+-            "backupFile": "banlist_22_55_08_12_2026.json",
+-            "id": 11
+-        },
+-        {
+-            "backupTimestamp": 1796767082,
+-            "backupDate": "22_58_08_12_2026",
+-            "backupFile": "banlist_22_58_08_12_2026.json",
+-            "id": 11
+```
+
 ## 2026-12-13 18:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -3831,12 +3847,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[lb]/lb-phone/ui/dist/gsearch.html`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-10 10:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-10T05:22:44Z","webhooks":{"me":{"url":"https://discord.com/api/webhooks/1513950212480307490/***","webhookId":"1513950212480307490","channelId":"1513950191936344245"},"minijobs":{"url":"https://discord.com/api/webhooks/1570426351809335326/***"
-+{"categoryId":"1551161549018759170","webhooks":{"afk":{"channelId":"1512475286229356617","url":"https://discord.com/api/webhooks/1512475306554953789/***","webhookId":"1512475306554953789"},"clothing_strip":{"channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/155116159246742335
 ```
