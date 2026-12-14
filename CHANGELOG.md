@@ -2,6 +2,30 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-14 20:23 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
++        {
++            "receiver_name": "Coco Milano",
++            "reason": "Einzahlung auf Bankkonto",
++            "date": "2026/12/14 - 19:30:50",
++            "type": "deposit",
++            "value": 455000,
++            "sender_name": "Geldbörse",
++            "sender_identifier": "bank",
++            "receiver_identifier": "char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c"
++        },
+```
+
 ## 2026-12-14 19:23 Uhr
 **+0** neu · **~4** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -678,15 +702,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +        { coords = vector3(184.36, -1000.78, 30.43), task = "gardening" },
 +        { coords = vector3(194.22, -1005.53, 30.45), task = "gardening" },
 +        { coords = vector3(191.57, -1007.14, 30.19), task = "gardening" },
-```
-
-## 2026-12-10 19:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
 ```

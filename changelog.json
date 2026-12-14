@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-06T19:23:50+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 79594
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_core/config.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_core/config.lua",
-          "status": "M",
-          "lines": [
-            "-    PricePerDay = 500,",
-            "+    PricePerDay = 100,"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-06T20:23:45+02:00",
       "initial": false,
       "counts": {
@@ -110786,6 +110760,64 @@
           "lines": [
             "-[{\"id\":\"sit_1791572244_8861\",\"x\":1225.8873,\"label\":\"Sit Chair 4\",\"z\":68.0417,\"anim\":\"base\",\"dict\":\"timetable@ron@ig_3_couch\",\"h\":255.6565,\"y\":-420.7482},{\"id\":\"sit_1791572300_6917\",\"x\":1226.4694,\"label\":\"Sit Chair 2\",\"z\":68.0817,\"anim\":\"ig_5_p3_base\",\"dict\":\"timetable@ron@ig_5_p3\",\"h\":271.1957,\"y\":",
             "+[{\"label\":\"Sit Chair 4\",\"z\":68.0417,\"dict\":\"timetable@ron@ig_3_couch\",\"h\":255.6565,\"x\":1225.8873,\"anim\":\"base\",\"id\":\"sit_1791572244_8861\",\"y\":-420.7482},{\"label\":\"Sit Chair 2\",\"z\":68.0817,\"dict\":\"timetable@ron@ig_5_p3\",\"h\":271.1957,\"x\":1226.4694,\"anim\":\"ig_5_p3_base\",\"id\":\"sit_1791572300_6917\",\"y\":"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-14T20:23:29+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 3,
+        "deleted": 0,
+        "total": 78988
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[okok]/okokBanking/transactions.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[okok]/okokBanking/transactions.json",
+          "status": "M",
+          "lines": [
+            "+        {",
+            "+            \"receiver_name\": \"Coco Milano\",",
+            "+            \"reason\": \"Einzahlung auf Bankkonto\",",
+            "+            \"date\": \"2026/12/14 - 19:30:50\",",
+            "+            \"type\": \"deposit\",",
+            "+            \"value\": 455000,",
+            "+            \"sender_name\": \"Geldbörse\",",
+            "+            \"sender_identifier\": \"bank\",",
+            "+            \"receiver_identifier\": \"char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\"",
+            "+        },",
+            "+        {",
+            "+            \"receiver_name\": \"Bank (Kartenerneuerung)\",",
+            "+            \"date\": \"2026/12/14 - 19:30:37\",",
+            "+            \"value\": 100,",
+            "+            \"sender_name\": \"Coco Milano\",",
+            "+            \"sender_identifier\": \"char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\",",
+            "+            \"receiver_identifier\": \"bank\"",
+            "+        },"
           ]
         }
       ]
