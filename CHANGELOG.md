@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-15 00:22 Uhr
+**+1** neu · **~2** geändert · **-0** gelöscht
+`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_17_14_12_2026.json`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"me":{"webhookId":"1513950212480307490","url":"https://discord.com/api/webhooks/1513950212480307490/***","channelId":"1513950191936344245"},"freecam_photo":{"webhookId":"1551520460649406564","url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"15515197886757684
++{"categoryId":"1551161549018759170","webhooks":{"ausbluten":{"channelId":"1552971076718297200","webhookId":"1552971079239077968","url":"https://discord.com/api/webhooks/1552971079239077968/***"},"esx_jobs":{"channelId":"1557386361172918374","webhookId":"1557386364578955274","url":"https://discord.c
+```
+
 ## 2026-12-14 23:23 Uhr
 **+0** neu · **~2** geändert · **-238** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -1617,33 +1633,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[selfcode]/rmc_housing/README.md`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-10 21:23 Uhr
-**+0** neu · **~4** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[jaksam_scripte]/vehicles_keys/current_config.json`
-```diff
--{"client":{"lockDrivingVehiclesNPC":true,"alarmBlip":{"color":1,"sprite":161,"duration":15,"scale":1},"completelyDisableWindowDestroy":false,"isHotwireRequired":true,"use3Dtext":true,"vehicleLockAnim":{"name":"fob_click","duration":800,"dict":"anim@mp_player_intmenu@key_fob@"},"allowAutoOpenDriverD
-+{"shared":{"locale":"de","lockpick":{"itemName":"lockpick","loseOnUse":true,"timeToLockpick":30},"alarmRadarBlip":{"interval":2,"sprite":225,"scale":1,"color":1,"duration":60}},"client":{"allowBreakingWindowsOfPlayersOwnedVehicles":true,"canSearchForKeys":false,"canTargetDrivingNPCs":true,"defaultT
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
-+        {
-+            "receiver_identifier": "cd_garage",
-+            "date": "2026/12/10 - 21:11:19",
-+            "receiver_name": "cd_garage",
-+            "sender_name": "Fabi Huber",
-+            "value": 1500,
-+            "reason": "Fahrzeugrückgabegebühr",
-+            "type": "withdraw",
-+            "sender_identifier": "char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1"
-+        },
 ```
