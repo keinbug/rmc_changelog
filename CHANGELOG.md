@@ -2,6 +2,987 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-14 23:23 Uhr
+**+0** neu · **~2** geändert · **-238** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-        {
+-            "backupFile": "banlist_22_58_09_12_2026.json",
+-            "backupTimestamp": 1796853537,
+-            "backupDate": "22_58_09_12_2026",
+-            "id": 11
+-        },
+-        {
+-            "backupFile": "banlist_23_01_09_12_2026.json",
+-            "backupTimestamp": 1796853662,
+-            "backupDate": "23_01_09_12_2026",
+```
+`~ resources/[manuell_start]/ox_inventory/data/shops.lua`
+```diff
+-	-- Ammunation = {
+-	-- 	name = 'Waffenladen',
+-	-- 	allowCard = true, -- Kartenzahlung (Bank) erlaubt; false/entfernen = nur Bar
+-	-- 	blip = {
+-	-- 		id = 110, colour = 69, scale = 0.8
+-	-- 	}, inventory = {
+-	-- 		{ name = 'ammo-9', price = 15, },
+-	-- 		{ name = 'WEAPON_APPISTOL', price = 40, },
+-	-- 		{ name = 'WEAPON_KNIFE', price = 2000 },
+-    --         { name = 'bulletproof', price = 2000 },
+```
+`− resources/[esx_addons]/EasyAdmin/backups/banlist_23_01_09_12_2026.json`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/.fxap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/_manifest.ymf`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/bkr_id1_09.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/bkr_id1_09_interior_v_gun_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/id1_09.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/id1_09_interior_v_gun_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/tstudio_qx_ammunation_01_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/tstudio_qx_ammunation_lod01.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/hei_id2_13.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/hei_id2_13_interior_v_gun2_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_0.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_ground_3.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_interior_v_gun2_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/tstudio_qx_ammunation_02_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/tstudio_qx_ammunation_lod02.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_bldg2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd_d2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd_detail.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_interior_v_gun_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_0.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_interior_v_gun_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_strm_0.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hi@hei_dt1_22_0.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_03_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_ext_legion.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_lod03.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/hei_hw1_07.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/hei_hw1_07_interior_v_gun2_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/tstudio_qx_ammunation_04_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/tstudio_qx_ammunation_lod04.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/hei_bh1_01.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/hei_bh1_01_interior_v_gun2_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/tstudio_qx_ammunation_05_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/tstudio_qx_ammunation_lod05.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/hei_kt1_11.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/hei_kt1_11_interior_v_gun2_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/tstudio_qx_ammunation_06_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/tstudio_qx_ammunation_lod06.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/ch1_11_shp02_blg03.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/hei_ch1_11.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/hei_ch1_11_interior_v_gun2_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/tstudio_qx_ammunation_07_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/tstudio_qx_ammunation_lod07.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/ch3_03_0.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/ch3_03_forecrta.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/hei_ch3_03.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/hei_ch3_03_interior_v_gun2_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/tstudio_qx_ammunation_08_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/tstudio_qx_ammunation_lod08.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_0.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_glue_02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_gun1.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_gun1o001.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/hi@cs4_07_0.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07_interior_v_gun2_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07_strm_0.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_roads_critical_1.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_09_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_ext_sandy.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_lod09.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/cs1_06_0.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hei_cs1_06.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hei_cs1_06_interior_v_gun2_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hi@cs1_06_0.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_10_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_ext_paleto.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_lod10.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/ch1_04b_0.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/ch1_04b_land_e.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/hei_ch1_04b.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/hei_ch1_04b_interior_v_gun2_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/tstudio_qx_ammunation_11_milo_.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/tstudio_qx_ammunation_lod11.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ybn/tstudio_qx_ammunation_col.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ybn/tstudio_qx_ammunation_col2.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ycd/tstudio_qx_ammunation_r1_waterfall@uv_anim.ycd`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_entryframe.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_ext_paleto.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_ext_sandy.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_frames.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_frames2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_l3_fakeplane.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_l3_fakeplane_lod.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_lod1.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ammusign01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ammusign02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bench01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bench02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bosschair.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bullet.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_cashreg.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_coffeshelf.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_door01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_edoor_l.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_edoor_r.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_exitsign.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_faucet.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_flyer01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_flyerstand.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen03.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker03.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door03.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door04.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_lockerdetail01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_officedoor.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_officedoor2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistol_50.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistol_50_2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistolstand.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_rangetarget.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_redbutton.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_safe.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_safedoor.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sectab01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sectab02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_serviceshelf01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_serviceshelf02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sniperrifle_luxe.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_toilet.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_toiletdoor.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_vent_01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_vent_02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weaponcustomizer.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor03.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_workbench.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_carpet01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_ceiling01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_ceilingdetails.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_construction.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counter.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counter_weaponlock.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counterdetails.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_decals.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_fakedoor.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_fakedoors.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_hallwaycage.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightpannel.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightpannel2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightproxy.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightswitches.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff03.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff04.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff05.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff06.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff07.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff08.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_metalbeams.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_mirror01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officecage.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officecageglass.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officedetails01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officeflag.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_overlays.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_overlays_mlo2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_s2_lightdetails.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_s2_lightpannel.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_spiralstairs.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_walldetails01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_waterfall.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_counter.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_counter2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_locker2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_bin.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_decals.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_details01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_lightproxy.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_mirror01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_sink.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_ceilingsdetails.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_clothing.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_clothing_rail.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_decals.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightdetails.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightpannel.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightproxy.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_overlays.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_shelfstuff.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_stairs.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_workbench_details.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_ceilingsdetails.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_crackstar.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_decals.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_deta01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_glasswall.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_glasswall_counter.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_lightproxy.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_metalcounter.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_stairs.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_ceilingdetails.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_decals.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_glasswall.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_lightproxy.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_loosetargets.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_overlays.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_bigsign.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_bulletdrop.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_ceilingdetails.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_decals.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightdetails.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightpannel.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightproxy.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lockerstuff.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_loosetargets.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_overlays.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_sandbags.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth_l.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth_r.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srdetails.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_shell.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_shell2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_assets_tex.ytd`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_int_tex.ytd`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_lockerstuff_tex.ytd`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_lodtex.ytd`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_assets.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_lods.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_mlo2.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_uvanim.ytyp`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-14 20:23 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -665,41 +1646,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +            "type": "withdraw",
 +            "sender_identifier": "char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1"
 +        },
-```
-
-## 2026-12-10 20:23 Uhr
-**+0** neu · **~4** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
-+    "char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
-+        {
-+            "receiver_identifier": "char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c",
-+            "sender_identifier": "bank",
-+            "receiver_name": "Coco Milano",
-+            "sender_name": "Geldbörse",
-+            "value": 145000,
-+            "reason": "Einzahlung auf Bankkonto",
-+            "type": "deposit",
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
--        { coords = vector3(181.38,  -1000.05,  29.29), task = "gardening" },
--        { coords = vector3(188.43,  -1000.38,  29.29), task = "gardening" },
--        { coords = vector3(194.81,  -1002.0,   29.29), task = "gardening" },
--        { coords = vector3(198.97,  -1006.85,  29.29), task = "gardening" },
--        { coords = vector3(201.47,  -1004.37,  29.29), task = "gardening" },
-+        { coords = vector3(163.84, -994.15, 30.97), task = "gardening" },
-+        { coords = vector3(165.62, -997.97, 30.61), task = "gardening" },
-+        { coords = vector3(184.36, -1000.78, 30.43), task = "gardening" },
-+        { coords = vector3(194.22, -1005.53, 30.45), task = "gardening" },
-+        { coords = vector3(191.57, -1007.14, 30.19), task = "gardening" },
 ```

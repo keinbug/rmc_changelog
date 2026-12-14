@@ -2,99 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-06T20:23:45+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 2,
-        "deleted": 0,
-        "total": 79594
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[jaksam_scripte]/vehicles_keys/current_config.json",
-        "resources/[okok]/okokBanking/transactions.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[jaksam_scripte]/vehicles_keys/current_config.json",
-          "status": "M",
-          "lines": [
-            "-{\"shared\":{\"alarmRadarBlip\":{\"sprite\":225,\"interval\":2,\"scale\":1,\"color\":1,\"duration\":60},\"lockpick\":{\"itemName\":\"lockpick\",\"loseOnUse\":true,\"timeToLockpick\":5},\"locale\":\"de\"},\"client\":{\"allowAutoOpenDriverDoorOnUnlock\":false,\"autoStartEngineIfTheVehicleIsOwned\":false,\"alarmSecondsDuration\":40,\"canSearchForKeys\":false,\"lockDrivingVehiclesNPC\":true,\"chancesToFindKeys\":50,\"canMoveVisualWithKeysMenuOpened\":true,\"hotwireAnimDict\":\"veh@std@ds@base\",\"secondsToInstallAlarm\":5,\"canPlayersShareKeys\":true,\"allowBreakingWindowsOfPlayersOwnedVehicles\":true,\"lockParkedVehicles\":false,\"alarmBlip\":{\"color\":1,\"sprite\":161,\"scale\":1,\"duration\":15},\"defaultVehiclekeysMenuKey\":\"comma\",\"use3Dtext\":true,\"defaultVehiclelockKey\":\"u\",\"enableKeyToToggleEngine\":true,\"hotwireAnimName\":\"hotwire\",\"timeToHotwire\":5,\"completelyDisableWindowDestroy\":false,\"canTargetDrivingNPCs\":true,\"secondsToSearchForKeys\":3,\"allowAutoCloseDoorsOnVehicleLock\":false,\"defaultToggleEngineKey\":\"M\",\"vehicleLockAnim\":{\"dict\":\"anim@mp_player_intmenu@key_fob@\",\"name\":\"fob_click\",\"duration\":800},\"isHotwireRequired\":false,\"hotwireProbabilityOfSuccess\":100,\"menuPosition\":\"left\"},\"server\":{\"probabilityPoliceAlertNpcStolenVehicles\":35,\"acePermission\":\"vehicles_keys\",\"jobsThatCanInstallAlarms\":false,\"vehicleTransferContractItemName\":\"vehicle_transfer_contract\",\"vehicleAlarmsItems\":{\"2\":\"vehicle_alarm_2\",\"1\":\"vehicle_alarm_1\",\"4\":\"vehicle_alarm_4\",\"3\":\"vehicle_alarm_3\"}}}",
-            "+{\"server\":{\"vehicleAlarmsItems\":{\"3\":\"vehicle_alarm_3\",\"2\":\"vehicle_alarm_2\",\"1\":\"vehicle_alarm_1\",\"4\":\"vehicle_alarm_4\"},\"acePermission\":\"vehicles_keys\",\"probabilityPoliceAlertNpcStolenVehicles\":35,\"jobsThatCanInstallAlarms\":false,\"vehicleTransferContractItemName\":\"vehicle_transfer_contract\"},\"shared\":{\"locale\":\"de\",\"lockpick\":{\"timeToLockpick\":5,\"itemName\":\"lockpick\",\"loseOnUse\":true},\"alarmRadarBlip\":{\"color\":1,\"interval\":2,\"scale\":1,\"sprite\":225,\"duration\":60}},\"client\":{\"hotwireAnimName\":\"hotwire\",\"allowAutoCloseDoorsOnVehicleLock\":false,\"canSearchForKeys\":false,\"vehicleLockAnim\":{\"duration\":800,\"dict\":\"anim@mp_player_intmenu@key_fob@\",\"name\":\"fob_click\"},\"hotwireAnimDict\":\"veh@std@ds@base\",\"allowBreakingWindowsOfPlayersOwnedVehicles\":true,\"lockDrivingVehiclesNPC\":true,\"completelyDisableWindowDestroy\":false,\"menuPosition\":\"left\",\"timeToHotwire\":20,\"canTargetDrivingNPCs\":true,\"canPlayersShareKeys\":true,\"defaultVehiclekeysMenuKey\":\"comma\",\"autoStartEngineIfTheVehicleIsOwned\":false,\"secondsToInstallAlarm\":5,\"lockParkedVehicles\":false,\"alarmBlip\":{\"duration\":15,\"sprite\":161,\"scale\":1,\"color\":1},\"alarmSecondsDuration\":40,\"canMoveVisualWithKeysMenuOpened\":true,\"enableKeyToToggleEngine\":true,\"defaultVehiclelockKey\":\"u\",\"isHotwireRequired\":true,\"chancesToFindKeys\":50,\"allowAutoOpenDriverDoorOnUnlock\":false,\"secondsToSearchForKeys\":3,\"defaultToggleEngineKey\":\"M\",\"hotwireProbabilityOfSuccess\":100,\"use3Dtext\":true}}"
-          ]
-        },
-        {
-          "path": "resources/[okok]/okokBanking/transactions.json",
-          "status": "M",
-          "lines": [
-            "-    \"char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9\": [",
-            "+    \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\": [",
-            "-            \"receiver_name\": \"Bank (Kreditablösung)\",",
-            "-            \"date\": \"2026/06/05 - 22:49:32\",",
-            "-            \"value\": 21200,",
-            "-            \"reason\": \"Kreditablösung: Executive Loan\",",
-            "-            \"sender_identifier\": \"char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9\",",
-            "+            \"receiver_name\": \"Geldbörse\",",
-            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
-            "+            \"sender_name\": \"Emilia Walker\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"value\": 50000,",
-            "+            \"date\": \"2026/09/16 - 15:56:43\",",
-            "-            \"type\": \"loan_payment\",",
-            "-            \"sender_name\": \"\"",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\"",
-            "-            \"receiver_name\": \"Vincent Fischer\",",
-            "-            \"date\": \"2026/06/05 - 22:49:28\",",
-            "-            \"value\": 20000,",
-            "-            \"reason\": \"Kreditauszahlung: Executive Loan\",",
-            "-            \"sender_identifier\": \"bank\",",
-            "-            \"receiver_identifier\": \"char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9\",",
-            "-            \"type\": \"loan\",",
-            "-            \"sender_name\": \"Bank (Kredit)\"",
-            "+            \"receiver_name\": \"Geldbörse\",",
-            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
-            "+            \"sender_name\": \"Nala Sibeko\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"value\": 5000,",
-            "+            \"date\": \"2026/07/11 - 00:56:45\",",
-            "+            \"receiver_identifier\": \"bank\",",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\"",
-            "-            \"receiver_name\": \"Bank (PIN-Änderung)\",",
-            "-            \"sender_identifier\": \"char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9\",",
-            "-            \"value\": 200,",
-            "+            \"receiver_name\": \"Geldbörse\",",
-            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
-            "+            \"sender_name\": \"Amyra Lopez\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"value\": 10000,",
-            "+            \"date\": \"2026/06/08 - 16:54:24\",",
-            "-            \"date\": \"2026/06/05 - 22:38:47\",",
-            "-            \"sender_name\": \"Vincent Fischer\"",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\"",
-            "-            \"receiver_name\": \"Bank (PIN-Änderung)\",",
-            "-            \"sender_identifier\": \"char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9\",",
-            "-            \"value\": 200,",
-            "+            \"receiver_name\": \"Geldbörse\",",
-            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
-            "+            \"sender_name\": \"Mika Takamura\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"value\": 5000,",
-            "+            \"date\": \"2026/06/02 - 18:26:04\",",
-            "-            \"date\": \"2026/06/05 - 22:36:17\",",
-            "-            \"sender_name\": \"Vincent Fischer\"",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\"",
-            "-            \"receiver_name\": \"Bank (Kartenkauf)\",",
-            "-            \"date\": \"2026/06/05 - 22:27:18\",",
-            "-            \"value\": 100,",
-            "-            \"reason\": \"Kartenkauf: Standard Card\","
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-06T21:23:47+02:00",
       "initial": false,
       "counts": {
@@ -110818,6 +110725,2040 @@
             "+            \"sender_identifier\": \"char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\",",
             "+            \"receiver_identifier\": \"bank\"",
             "+        },"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-14T23:23:38+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 238,
+        "total": 78750
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+        "resources/[manuell_start]/ox_inventory/data/shops.lua"
+      ],
+      "deleted": [
+        "resources/[esx_addons]/EasyAdmin/backups/banlist_23_01_09_12_2026.json",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/.fxap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/fxmanifest.lua",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/_manifest.ymf",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/bkr_id1_09.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/bkr_id1_09_interior_v_gun_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/id1_09.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/id1_09_interior_v_gun_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/tstudio_qx_ammunation_01_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/tstudio_qx_ammunation_lod01.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/hei_id2_13.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/hei_id2_13_interior_v_gun2_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_ground_3.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_interior_v_gun2_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/tstudio_qx_ammunation_02_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/tstudio_qx_ammunation_lod02.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_bldg2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd_d2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd_detail.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_interior_v_gun_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_interior_v_gun_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_strm_0.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hi@hei_dt1_22_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_03_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_ext_legion.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_lod03.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/hei_hw1_07.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/hei_hw1_07_interior_v_gun2_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/tstudio_qx_ammunation_04_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/tstudio_qx_ammunation_lod04.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/hei_bh1_01.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/hei_bh1_01_interior_v_gun2_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/tstudio_qx_ammunation_05_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/tstudio_qx_ammunation_lod05.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/hei_kt1_11.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/hei_kt1_11_interior_v_gun2_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/tstudio_qx_ammunation_06_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/tstudio_qx_ammunation_lod06.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/ch1_11_shp02_blg03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/hei_ch1_11.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/hei_ch1_11_interior_v_gun2_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/tstudio_qx_ammunation_07_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/tstudio_qx_ammunation_lod07.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/ch3_03_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/ch3_03_forecrta.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/hei_ch3_03.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/hei_ch3_03_interior_v_gun2_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/tstudio_qx_ammunation_08_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/tstudio_qx_ammunation_lod08.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_glue_02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_gun1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_gun1o001.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/hi@cs4_07_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07_interior_v_gun2_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07_strm_0.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_roads_critical_1.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_09_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_ext_sandy.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_lod09.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/cs1_06_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hei_cs1_06.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hei_cs1_06_interior_v_gun2_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hi@cs1_06_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_10_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_ext_paleto.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_lod10.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/ch1_04b_0.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/ch1_04b_land_e.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/hei_ch1_04b.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/hei_ch1_04b_interior_v_gun2_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/tstudio_qx_ammunation_11_milo_.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/tstudio_qx_ammunation_lod11.ymap",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ybn/tstudio_qx_ammunation_col.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ybn/tstudio_qx_ammunation_col2.ybn",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ycd/tstudio_qx_ammunation_r1_waterfall@uv_anim.ycd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_entryframe.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_ext_paleto.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_ext_sandy.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_frames.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_frames2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_l3_fakeplane.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_l3_fakeplane_lod.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_lod1.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ammusign01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ammusign02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bench01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bench02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bosschair.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bullet.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_cashreg.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_coffeshelf.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_door01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_edoor_l.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_edoor_r.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_exitsign.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_faucet.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_flyer01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_flyerstand.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door04.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_lockerdetail01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_officedoor.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_officedoor2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistol_50.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistol_50_2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistolstand.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_rangetarget.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_redbutton.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_safe.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_safedoor.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sectab01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sectab02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_serviceshelf01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_serviceshelf02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sniperrifle_luxe.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_toilet.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_toiletdoor.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_vent_01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_vent_02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weaponcustomizer.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_workbench.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_carpet01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_ceiling01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_ceilingdetails.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_construction.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counter.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counter_weaponlock.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counterdetails.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_decals.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_fakedoor.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_fakedoors.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_hallwaycage.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightpannel.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightpannel2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightproxy.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightswitches.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff02.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff03.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff04.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff05.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff06.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff07.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff08.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_metalbeams.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_mirror01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officecage.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officecageglass.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officedetails01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officeflag.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_overlays.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_overlays_mlo2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_s2_lightdetails.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_s2_lightpannel.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_spiralstairs.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_walldetails01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_waterfall.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_counter.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_counter2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_locker2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_bin.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_decals.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_details01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_lightproxy.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_mirror01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_sink.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_ceilingsdetails.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_clothing.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_clothing_rail.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_decals.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightdetails.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightpannel.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightproxy.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_overlays.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_shelfstuff.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_stairs.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_workbench_details.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_ceilingsdetails.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_crackstar.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_decals.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_deta01.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_glasswall.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_glasswall_counter.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_lightproxy.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_metalcounter.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_stairs.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_ceilingdetails.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_decals.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_glasswall.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_lightproxy.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_loosetargets.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_overlays.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_bigsign.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_bulletdrop.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_ceilingdetails.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_decals.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightdetails.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightpannel.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightproxy.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lockerstuff.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_loosetargets.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_overlays.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_sandbags.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth_l.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth_r.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srdetails.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_shell.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_shell2.ydr",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_assets_tex.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_int_tex.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_lockerstuff_tex.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_lodtex.ytd",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_assets.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_lods.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_mlo.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_mlo2.ytyp",
+        "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_uvanim.ytyp"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-        {",
+            "-            \"backupFile\": \"banlist_22_58_09_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796853537,",
+            "-            \"backupDate\": \"22_58_09_12_2026\",",
+            "-            \"id\": 11",
+            "-        },",
+            "-        {",
+            "-            \"backupFile\": \"banlist_23_01_09_12_2026.json\",",
+            "-            \"backupTimestamp\": 1796853662,",
+            "-            \"backupDate\": \"23_01_09_12_2026\",",
+            "-            \"id\": 11",
+            "-        },",
+            "-            \"backupTimestamp\": 1796940076,",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1796940076",
+            "-            \"backupTimestamp\": 1796940201,",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1796940201",
+            "-            \"backupTimestamp\": 1797026680,",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797026680",
+            "-            \"backupTimestamp\": 1797026805,",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797026805",
+            "-            \"backupTimestamp\": 1797113242,",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797113242",
+            "-            \"backupTimestamp\": 1797113367,",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797113367",
+            "-            \"backupFile\": \"banlist_23_11_13_12_2026.json\",",
+            "-            \"id\": 11",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_23_11_13_12_2026.json\"",
+            "-            \"backupDate\": \"23_13_13_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_13_13_12_2026.json\",",
+            "-            \"id\": 11",
+            "+            \"backupDate\": \"23_13_13_12_2026\",",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_23_13_13_12_2026.json\"",
+            "+        },",
+            "+        {",
+            "+            \"backupFile\": \"banlist_23_14_14_12_2026.json\",",
+            "+            \"backupDate\": \"23_14_14_12_2026\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797286499",
+            "+        },",
+            "+        {",
+            "+            \"backupFile\": \"banlist_23_17_14_12_2026.json\",",
+            "+            \"backupDate\": \"23_17_14_12_2026\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797286625",
+            "-    \"lastBackup\": 1797199998",
+            "+    \"lastBackup\": 1797286625"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/shops.lua",
+          "status": "M",
+          "lines": [
+            "-\t-- Ammunation = {",
+            "-\t-- \tname = 'Waffenladen',",
+            "-\t-- \tallowCard = true, -- Kartenzahlung (Bank) erlaubt; false/entfernen = nur Bar",
+            "-\t-- \tblip = {",
+            "-\t-- \t\tid = 110, colour = 69, scale = 0.8",
+            "-\t-- \t}, inventory = {",
+            "-\t-- \t\t{ name = 'ammo-9', price = 15, },",
+            "-\t-- \t\t{ name = 'WEAPON_APPISTOL', price = 40, },",
+            "-\t-- \t\t{ name = 'WEAPON_KNIFE', price = 2000 },",
+            "-    --         { name = 'bulletproof', price = 2000 },",
+            "-\t-- \t\t{ name = 'WEAPON_BAT', price = 150 },",
+            "- \t-- \t\t{ name = 'weapon_appistol', price = 25000, metadata = { registered = true }, license = 'weapon' },",
+            "-\t-- \t\t{ name = 'weapon_pistol', price = 25000, metadata = { registered = true }, license = 'weapon' }",
+            "-\t-- \t}, locations = {",
+            "-\t-- \t\tvec3(22.14, -1106.79, 29.8)",
+            "-\t-- \t}, targets = {",
+            "-\t-- \t\t{ loc = vec3(22.702741622925,-1105.9803466797,29.797040939331), length = 0.6, width = 0.5, heading = 180.0, minZ = 21.8, maxZ = 22.2, distance = 2.0 },",
+            "-\t-- \t}",
+            "-\t-- },",
+            "+\tAmmunation = {",
+            "+\t\tname = 'Waffenladen',",
+            "+\t\tallowCard = true, -- Kartenzahlung (Bank) erlaubt; false/entfernen = nur Bar",
+            "+\t\tblip = {",
+            "+\t\t\tid = 110, colour = 69, scale = 0.8",
+            "+\t\t}, inventory = {",
+            "+\t\t\t{ name = 'ammo-9', price = 15, },",
+            "+\t\t\t{ name = 'WEAPON_APPISTOL', price = 40, },",
+            "+\t\t\t{ name = 'WEAPON_KNIFE', price = 2000 },",
+            "+            { name = 'bulletproof', price = 2000 },",
+            "+\t\t\t{ name = 'WEAPON_BAT', price = 150 },",
+            "+ \t\t\t{ name = 'weapon_appistol', price = 65000, metadata = { registered = true }, license = 'weapon' },",
+            "+\t\t\t{ name = 'weapon_pistol', price = 35000, metadata = { registered = true }, license = 'weapon' }",
+            "+\t\t}, locations = {",
+            "+\t\t\tvec3(22.14, -1106.79, 29.8)",
+            "+\t\t}, targets = {",
+            "+\t\t\t{ loc = vec3(22.702741622925,-1105.9803466797,29.797040939331), length = 0.6, width = 0.5, heading = 180.0, minZ = 21.8, maxZ = 22.2, distance = 2.0 },",
+            "+\t\t}",
+            "+\t},"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_23_01_09_12_2026.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/.fxap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/_manifest.ymf",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/bkr_id1_09.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/bkr_id1_09_interior_v_gun_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/id1_09.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/id1_09_interior_v_gun_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/tstudio_qx_ammunation_01_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_01_cypress/tstudio_qx_ammunation_lod01.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/hei_id2_13.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/hei_id2_13_interior_v_gun2_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_ground_3.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/id2_13_interior_v_gun2_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/tstudio_qx_ammunation_02_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_02_lamesa/tstudio_qx_ammunation_lod02.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_bldg2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd_d2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_grnd_detail.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/dt1_22_interior_v_gun_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_interior_v_gun_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hei_dt1_22_strm_0.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/hi@hei_dt1_22_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_03_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_ext_legion.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_03_legion/tstudio_qx_ammunation_lod03.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/hei_hw1_07.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/hei_hw1_07_interior_v_gun2_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/tstudio_qx_ammunation_04_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_04_hawick/tstudio_qx_ammunation_lod04.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/hei_bh1_01.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/hei_bh1_01_interior_v_gun2_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/tstudio_qx_ammunation_05_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_05_morningwood/tstudio_qx_ammunation_lod05.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/hei_kt1_11.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/hei_kt1_11_interior_v_gun2_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/tstudio_qx_ammunation_06_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_06_littleseoul/tstudio_qx_ammunation_lod06.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/ch1_11_shp02_blg03.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/hei_ch1_11.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/hei_ch1_11_interior_v_gun2_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/tstudio_qx_ammunation_07_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_07_chumash/tstudio_qx_ammunation_lod07.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/ch3_03_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/ch3_03_forecrta.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/hei_ch3_03.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/hei_ch3_03_interior_v_gun2_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/tstudio_qx_ammunation_08_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_08_easthighway/tstudio_qx_ammunation_lod08.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_glue_02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_gun1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/cs4_07_gun1o001.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/hi@cs4_07_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07_interior_v_gun2_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_07_strm_0.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/lr_cs4_roads_critical_1.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_09_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_ext_sandy.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_09_sandyshores/tstudio_qx_ammunation_lod09.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/cs1_06_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hei_cs1_06.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hei_cs1_06_interior_v_gun2_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/hi@cs1_06_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_10_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_ext_paleto.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_10_paletobay/tstudio_qx_ammunation_lod10.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/ch1_04b_0.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/ch1_04b_land_e.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/hei_ch1_04b.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/hei_ch1_04b_interior_v_gun2_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/tstudio_qx_ammunation_11_milo_.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/tstudio_location_11_route68/tstudio_qx_ammunation_lod11.ymap",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ybn/tstudio_qx_ammunation_col.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ybn/tstudio_qx_ammunation_col2.ybn",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ycd/tstudio_qx_ammunation_r1_waterfall@uv_anim.ycd",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_entryframe.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_ext_paleto.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_ext_sandy.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_frames.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_frames2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_l3_fakeplane.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_l3_fakeplane_lod.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_lod1.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ammusign01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ammusign02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bench01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bench02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bosschair.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_bullet.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_cashreg.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_coffeshelf.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_door01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_edoor_l.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_edoor_r.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_exitsign.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_faucet.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_flyer01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_flyerstand.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_ledscreen03.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker03.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door03.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_locker04_door04.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_lockerdetail01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_officedoor.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_officedoor2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistol_50.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistol_50_2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_pistolstand.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_rangetarget.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_redbutton.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_safe.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_safedoor.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sectab01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sectab02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_serviceshelf01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_serviceshelf02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_sniperrifle_luxe.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_toilet.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_toiletdoor.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_vent_01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_vent_02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weaponcustomizer.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_weapondoor03.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_prop_workbench.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_carpet01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_ceiling01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_ceilingdetails.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_construction.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counter.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counter_weaponlock.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_counterdetails.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_decals.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_fakedoor.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_fakedoors.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_hallwaycage.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightpannel.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightpannel2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightproxy.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lightswitches.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff02.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff03.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff04.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff05.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff06.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff07.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_lockerstuff08.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_metalbeams.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_mirror01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officecage.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officecageglass.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officedetails01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_officeflag.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_overlays.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_overlays_mlo2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_s2_lightdetails.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_s2_lightpannel.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_spiralstairs.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_walldetails01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_waterfall.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_counter.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_counter2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r1_weapons_locker2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_bin.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_decals.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_details01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_lightproxy.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_mirror01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r2_sink.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_ceilingsdetails.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_clothing.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_clothing_rail.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_decals.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightdetails.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightpannel.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_lightproxy.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_overlays.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_shelfstuff.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_stairs.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r3_workbench_details.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_ceilingsdetails.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_crackstar.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_decals.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_deta01.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_glasswall.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_glasswall_counter.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_lightproxy.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_metalcounter.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r4_stairs.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_ceilingdetails.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_decals.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_glasswall.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_lightproxy.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_loosetargets.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r5_overlays.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_bigsign.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_bulletdrop.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_ceilingdetails.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_decals.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightdetails.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightpannel.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lightproxy.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_lockerstuff.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_loosetargets.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_overlays.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_sandbags.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth_l.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srbooth_r.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_r6_srdetails.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_shell.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ydr/tstudio_qx_ammunation_shell2.ydr",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_assets_tex.ytd",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_int_tex.ytd",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_lockerstuff_tex.ytd",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytd/tstudio_qx_ammunation_lodtex.ytd",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_assets.ytyp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_lods.ytyp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_mlo.ytyp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_mlo2.ytyp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_uvanim.ytyp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]
