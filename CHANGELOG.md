@@ -2,6 +2,48 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-15 17:23 Uhr
+**+0** neu · **~5** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/client/real_time.lua`
+```diff
+-    if sceneLock then return end
++    if sceneLock or type(h) ~= 'number' or type(m) ~= 'number' or type(s) ~= 'number' then return end
++local function requestRealtimeSync()
++    TriggerServerEvent('realtime:event')
++end
++
++-- Charakterauswahl/Spawn kann eine Vorschau-Uhrzeit setzen. Danach immer
++-- erneut mit dem Server abgleichen, statt auf einen Core-Neustart zu warten.
++AddEventHandler('esx:onPlayerSpawn', function()
++    SetTimeout(1500, requestRealtimeSync)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-15T14:20:50Z","categoryId":"1551161549018759170","webhooks":{"esx_chat":{"webhookId":"1557386337580220497","channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***"},"faction":{"webhookId":"1551161573194731652","channelId":"155116157043
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-15T16:04:01Z","webhooks":{"esx_paycheck":{"channelId":"1557386352226598913","webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***"},"hotdog":{"channelId":"1474547082076622979","webhookId":"147454710
+```
+`~ resources/[selfcode]/rmc_core/server/real_time.lua`
+```diff
+-    TriggerClientEvent(
+-        'realtime:event',
+-        target,
+-        tonumber(os.date('%H')),
+-        tonumber(os.date('%M')),
+-        tonumber(os.date('%S'))
+-    )
++    -- Ein gemeinsamer Snapshot verhindert, dass die Felder über eine Sekundengrenze laufen.
++    local now = os.date('*t')
++    TriggerClientEvent('realtime:event', target, now.hour, now.min, now.sec)
+```
+
 ## 2026-12-15 15:23 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -1454,12 +1496,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `~ ox.db-wal`
 ```diff
 (Binärdatei / kein Text-Diff)
-```
-
-## 2026-12-11 10:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-10T21:51:09Z","webhooks":{"ausbluten":{"webhookId":"1552971079239077968","channelId":"1552971076718297200","url":"https://discord.com/api/webhooks/1552971079239077968/***"},"default":{"webhookId":"1551161552537653269","channelId":"1551161550096699392","url":"https://discord.co
-+{"updatedAt":"2026-12-11T09:01:30Z","webhooks":{"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"1552971076718297200"},"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","webhookId":"155152046
 ```
