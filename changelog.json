@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-06T23:23:45+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 79491
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[oresmon]/rm_hackerv/shared/cfg.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[oresmon]/rm_hackerv/shared/cfg.lua",
-          "status": "M",
-          "lines": [
-            "-    ['phoneJobs'] = {'rosa_nera'}, -- Jobs for allow use hacker phone (un-comment if you want works with jobs)\r",
-            "+    ['phoneJobs'] = {'ambulance'}, -- Jobs for allow use hacker phone (un-comment if you want works with jobs)\r"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-07T00:23:18+02:00",
       "initial": false,
       "counts": {
@@ -111515,6 +111489,48 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"ausbluten\":{\"channelId\":\"1552971076718297200\",\"webhookId\":\"1552971079239077968\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\"},\"esx_jobs\":{\"channelId\":\"1557386361172918374\",\"webhookId\":\"1557386364578955274\",\"url\":\"https://discord.c",
             "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-15T09:01:01Z\",\"webhooks\":{\"troll\":{\"webhookId\":\"1552971107500433498\",\"channelId\":\"1552971103910236172\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\"},\"doors\":{\"webhookId\":\"1559665847771988080\",\"channelId\":\"15596658453309072"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-15T15:23:24+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 3,
+        "deleted": 0,
+        "total": 78751
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-15T09:01:01Z\",\"webhooks\":{\"troll\":{\"webhookId\":\"1552971107500433498\",\"channelId\":\"1552971103910236172\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\"},\"doors\":{\"webhookId\":\"1559665847771988080\",\"channelId\":\"15596658453309072",
+            "+{\"updatedAt\":\"2026-12-15T14:20:50Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx_chat\":{\"webhookId\":\"1557386337580220497\",\"channelId\":\"1557386335512305664\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\"},\"faction\":{\"webhookId\":\"1551161573194731652\",\"channelId\":\"155116157043"
           ]
         }
       ]

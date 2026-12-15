@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-15 15:23 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-15T09:01:01Z","webhooks":{"troll":{"webhookId":"1552971107500433498","channelId":"1552971103910236172","url":"https://discord.com/api/webhooks/1552971107500433498/***"},"doors":{"webhookId":"1559665847771988080","channelId":"15596658453309072
++{"updatedAt":"2026-12-15T14:20:50Z","categoryId":"1551161549018759170","webhooks":{"esx_chat":{"webhookId":"1557386337580220497","channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***"},"faction":{"webhookId":"1551161573194731652","channelId":"155116157043
+```
+
 ## 2026-12-15 10:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -1446,45 +1462,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-12-10T21:51:09Z","webhooks":{"ausbluten":{"webhookId":"1552971079239077968","channelId":"1552971076718297200","url":"https://discord.com/api/webhooks/1552971079239077968/***"},"default":{"webhookId":"1551161552537653269","channelId":"1551161550096699392","url":"https://discord.co
 +{"updatedAt":"2026-12-11T09:01:30Z","webhooks":{"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"1552971076718297200"},"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","webhookId":"155152046
-```
-
-## 2026-12-10 23:22 Uhr
-**+2** neu · **~3** geändert · **-2** gelöscht
-`+ resources/[selfcode]/rmc_core/client/tennis.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/server/tennis.lua`
-```diff
-+ Neue Datei
-```
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
-+    "lastBackup": 1796940201,
--            "backupFile": "banlist_22_44_05_12_2026.json",
--            "backupDate": "22_44_05_12_2026",
--            "backupTimestamp": 1796507070
--        },
--        {
--            "backupFile": "banlist_22_46_05_12_2026.json",
--            "id": 11,
--            "backupDate": "22_46_05_12_2026",
--            "backupTimestamp": 1796507195
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"hotdog":{"webhookId":"1474547103081566412","url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979"},"charsystem":{"webhookId":"1579573034908393602","url":"https://discord.com/api/webhooks/1579573034908393602/***","channelId":"1579573031792148
-+{"updatedAt":"2026-12-10T21:51:09Z","webhooks":{"ausbluten":{"webhookId":"1552971079239077968","channelId":"1552971076718297200","url":"https://discord.com/api/webhooks/1552971079239077968/***"},"default":{"webhookId":"1551161552537653269","channelId":"1551161550096699392","url":"https://discord.co
-```
-`− resources/[selfcode]/rmc_core/client/basketball.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_core/server/basketball.lua`
-```diff
-- Gelöscht
 ```
