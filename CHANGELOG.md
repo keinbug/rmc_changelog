@@ -2,6 +2,30 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-15 23:23 Uhr
+**+0** neu · **~1** geändert · **-2** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-            "backupFile": "banlist_23_01_10_12_2026.json",
+-            "backupDate": "23_01_10_12_2026",
+-            "id": 11,
+-            "backupTimestamp": 1796940076
+-        },
+-        {
+-            "backupFile": "banlist_23_03_10_12_2026.json",
+-            "backupDate": "23_03_10_12_2026",
+-            "id": 11,
+-            "backupTimestamp": 1796940201
+```
+`− resources/[esx_addons]/EasyAdmin/backups/banlist_23_01_10_12_2026.json`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/backups/banlist_23_03_10_12_2026.json`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-15 19:23 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -1485,20 +1509,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `~ ox.db-wal`
 ```diff
 (Binärdatei / kein Text-Diff)
-```
-
-## 2026-12-11 18:23 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"afk":{"channelId":"1512475286229356617","webhookId":"1512475306554953789","url":"https://discord.com/api/webhooks/1512475306554953789/***"},"ausbluten":{"channelId":"1552971076718297200","webhookId":"1552971079239077968","url":"https://discord.com/ap
-+{"updatedAt":"2026-12-11T17:00:42Z","categoryId":"1551161549018759170","webhooks":{"marriage":{"url":"https://discord.com/api/webhooks/1467556382038429901/***","channelId":"1467556343492640830","webhookId":"1467556382038429901"},"willkommen":{"url":"https://discord.com/api/webhooks/1551161597853049
 ```
