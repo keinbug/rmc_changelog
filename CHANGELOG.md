@@ -2,6 +2,26 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-16 00:22 Uhr
+**+2** neu · **~2** geändert · **-0** gelöscht
+`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_17_15_12_2026.json`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_19_15_12_2026.json`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"afk":{"channelId":"1512475286229356617","webhookId":"1512475306554953789","url":"https://discord.com/api/webhooks/1512475306554953789/***"},"esx":{"channelId":"1420103430562910370","webhookId":"1557386326951592027","url":"https://discord.com/api/webh
++{"updatedAt":"2026-12-15T23:01:25Z","categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"channelId":"1557386352226598913","url":"https://discord.com/api/webhooks/1557386357381533816/***","webhookId":"1557386357381533816"},"minijobs":{"channelId":"1570426349213188196","url":"https://disco
+```
+
 ## 2026-12-15 23:23 Uhr
 **+0** neu · **~1** geändert · **-2** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -1498,15 +1518,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "reason": "Einzahlung auf Bankkonto",
 -            "type": "deposit",
 -            "date": "2026/11/20 - 20:35:50"
-```
-
-## 2026-12-11 19:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
 ```
