@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-16 20:23 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/vehicles_keys/current_config.json`
+```diff
+-{"shared":{"locale":"de","lockpick":{"itemName":"lockpick","loseOnUse":true,"timeToLockpick":30},"alarmRadarBlip":{"interval":2,"sprite":225,"scale":1,"color":1,"duration":60}},"client":{"allowBreakingWindowsOfPlayersOwnedVehicles":true,"canSearchForKeys":false,"canTargetDrivingNPCs":true,"defaultT
++{"shared":{"alarmRadarBlip":{"interval":2,"sprite":225,"scale":1,"duration":60,"color":1},"lockpick":{"itemName":"lockpick","timeToLockpick":30,"loseOnUse":true},"locale":"de"},"server":{"probabilityPoliceAlertNpcStolenVehicles":100,"acePermission":"vehicles_keys","vehicleAlarmsItems":{"3":"vehicle
+```
+
 ## 2026-12-16 19:23 Uhr
 **+0** neu · **~6** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -2207,17 +2223,6 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```
 
 ## 2026-12-12 05:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-
-## 2026-12-12 03:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
 ```diff
