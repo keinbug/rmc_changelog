@@ -2,6 +2,53 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-16 14:22 Uhr
+**+0** neu · **~4** geändert · **-0** gelöscht
+`~ resources/[okok]/okokTuning/config.lua`
+```diff
+-                  basePrice = 0,
++                  basePrice = 10000,
+-                  basePrice = 0
++                  basePrice = 8000
+-                  basePrice = 0
++                  basePrice = 6500
+-                  basePrice = 0
++                  basePrice = 5000
+-                  basePrice = 0
++                  basePrice = 9000
+```
+`~ resources/[p_scripte]/p_policejob/fxmanifest.lua`
+```diff
+-fx_version 'cerulean'
+-game 'gta5'
+-author 'pScripts [tebex.pscripts.store] [discord.gg/piotreqscripts]'
+-description 'Advanced Police Job'
+-version '2.7.6'
+-lua54 'yes'
+-
+-dependencies {
+-    'ox_lib',
+-}
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
+-        goldbarren  = { label = 'Goldbarren',  min = 700,  max = 850  },
+-        smaragd     = { label = 'Smaragd',     min = 1000, max = 1100 },
+-        rubin       = { label = 'Rubin',       min = 1000, max = 1100 },
+-        diamant     = { label = 'Diamant',     min = 1600, max = 1800 },
+-        eisenbarren = { label = 'Eisenbarren', min = 8,    max = 15   },
+-        holzbretter = { label = 'Holzbretter', min = 5,    max = 10   },
+-        plastick    = { label = 'Hardplastik', min = 6,    max = 12   },
++        goldbarren  = { label = 'Goldbarren',  min = 350, max = 425 },
++        smaragd     = { label = 'Smaragd',     min = 500, max = 550 },
++        rubin       = { label = 'Rubin',       min = 500, max = 550 },
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"default":{"webhookId":"1551161552537653269","channelId":"1551161550096699392","url":"https://discord.com/api/webhooks/1551161552537653269/***"},"pepperspray":{"webhookId":"1578547771214921769","channelId":"1578547769025503283","url":"https://discord.
++{"webhooks":{"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415","channelId":"1570427413605781594"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"15529710767182
+```
+
 ## 2026-12-16 10:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -1474,32 +1521,6 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 - Gelöscht
 ```
 `− resources/[vs]/async/fxmanifest.lua`
-```diff
-- Gelöscht
-```
-
-## 2026-12-11 22:23 Uhr
-**+0** neu · **~2** geändert · **-1** gelöscht
-`~ resources/[selfcode]/rmc_jailsystem/config.lua`
-```diff
-+        CashRewardMin = 2,              -- Bargeld pro erfolgreich abgeschlossener Aufgabe
-+        CashRewardMax = 4,
-+        WorkDoneCash = 'Gute Arbeit! Du erhältst $%d Bargeld.',
-```
-`~ resources/[selfcode]/rmc_jailsystem/server/work.lua`
-```diff
-+local ESX = exports['es_extended']:getSharedObject()
--    -- Arbeit verkürzt die Haft nicht: Aufgabe zählt als erledigt, Restzeit bleibt unverändert
-+    -- Bei der normalen Gefängnisarbeit gibt es Bargeld statt einer Haftzeitverkürzung.
--        return true, 'WorkDoneNoCredit'
-+        local xPlayer = ESX.GetPlayerFromId(src)
-+        if not xPlayer then return false end
-+
-+        local minReward = math.max(0, math.floor(tonumber(Work.CashRewardMin) or 2))
-+        local maxReward = math.max(minReward, math.floor(tonumber(Work.CashRewardMax) or 4))
-+        local reward = math.random(minReward, maxReward)
-```
-`− resources/[selfcode]/rmc_jailsystem/README.md`
 ```diff
 - Gelöscht
 ```
