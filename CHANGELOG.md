@@ -2,6 +2,30 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-17 00:23 Uhr
+**+2** neu · **~3** geändert · **-0** gelöscht
+`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_20_16_12_2026.json`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_22_16_12_2026.json`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415","channelId":"1570427413605781594"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-16T23:00:59Z","webhooks":{"afk":{"url":"https://discord.com/api/webhooks/1512475306554953789/***","webhookId":"1512475306554953789","channelId":"1512475286229356617"},"esx_resources":{"url":"https://discord.com/api/webhooks/155738634939558307
+```
+
 ## 2026-12-16 23:23 Uhr
 **+0** neu · **~1** geändert · **-126** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -2715,29 +2739,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"1551161578009796630","channelId":"1551161575690211428"},"staff":{"url":"https://discord.com/api/webhooks/1552971123233394708/***","webhookId":"15529711232333947
 +{"updatedAt":"2026-12-12T17:01:20Z","categoryId":"1551161549018759170","webhooks":{"staff":{"channelId":"1552971120460828763","url":"https://discord.com/api/webhooks/1552971123233394708/***","webhookId":"1552971123233394708"},"pepperspray":{"channelId":"1578547769025503283","url":"https://discord.c
-```
-
-## 2026-12-12 10:22 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9": [
-+    "char3:95e98569cca18ee079f5fe27ab54152ede42f277": [
--            "receiver_name": "Bank (Kreditablösung)",
--            "receiver_identifier": "bank",
--            "sender_identifier": "char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9",
--            "date": "2026/06/05 - 22:49:32",
--            "value": 21200,
--            "sender_name": "",
--            "reason": "Kreditablösung: Executive Loan",
--            "type": "loan_payment"
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","channelId":"1420103430562910370","webhookId":"1557386326951592027"},"txadmin":{"url":"https://discord.com/api/webhooks/1552989826213617715/***","channelId":"1552989823604756600",
-+{"categoryId":"1551161549018759170","webhooks":{"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"1551161578009796630","channelId":"1551161575690211428"},"staff":{"url":"https://discord.com/api/webhooks/1552971123233394708/***","webhookId":"15529711232333947
 ```
