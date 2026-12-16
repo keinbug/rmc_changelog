@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-16 10:22 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-15T23:01:25Z","categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"channelId":"1557386352226598913","url":"https://discord.com/api/webhooks/1557386357381533816/***","webhookId":"1557386357381533816"},"minijobs":{"channelId":"1570426349213188196","url":"https://disco
++{"categoryId":"1551161549018759170","webhooks":{"default":{"webhookId":"1551161552537653269","channelId":"1551161550096699392","url":"https://discord.com/api/webhooks/1551161552537653269/***"},"pepperspray":{"webhookId":"1578547771214921769","channelId":"1578547769025503283","url":"https://discord.
+```
+
 ## 2026-12-16 00:22 Uhr
 **+2** neu · **~2** geändert · **-0** gelöscht
 `+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_17_15_12_2026.json`
@@ -1494,28 +1502,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[selfcode]/rmc_jailsystem/README.md`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-11 20:23 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
-+    "char4:ed00a18aa373b82fda2a51a5f23d0c0567f13db9": [
--            "receiver_identifier": "char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c",
--            "sender_identifier": "bank",
--            "receiver_name": "Coco Milano",
--            "sender_name": "Geldbörse",
--            "value": 145000,
--            "reason": "Einzahlung auf Bankkonto",
--            "type": "deposit",
--            "date": "2026/11/20 - 20:35:50"
 ```
