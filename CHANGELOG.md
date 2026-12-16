@@ -2,6 +2,35 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-16 19:23 Uhr
+**+0** neu · **~6** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[okok]/okokTuning/config.lua`
+```diff
+-      ChameleonPaintsPrice = 0,
++      ChameleonPaintsPrice = 10000,
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"troll":{"channelId":"1552971103910236172","webhookId":"1552971107500433498","url":"https://discord.com/api/webhooks/1552971107500433498/***"},"lager":{"channelId":"1551161580324921455","webhookId":"1551161582942158879","url":"https://discord.com/api/webhooks/1551161582942158879/***"},
++{"categoryId":"1551161549018759170","webhooks":{"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415","channelId":"1570427413605781594"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186
+```
+`~ resources/[stream]/[mlo]/[tstudio]/tstudio_mrpd/stream/general/ytd/tstudio_mrpd_parent_textures.ytd`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[stream]/[mlo]/[tstudio]/tstudio_mrpd/stream/general/ytd/tstudio_mrpd_tex_wallarts.ytd`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+
 ## 2026-12-16 18:23 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -2189,17 +2218,6 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```
 
 ## 2026-12-12 03:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-
-## 2026-12-12 01:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
 ```diff
