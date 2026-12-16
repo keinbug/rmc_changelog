@@ -2,6 +2,774 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-16 15:23 Uhr
+**+0** neu · **~11** geändert · **-168** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/current_config.json`
+```diff
+-{"shared":{"externalScriptsNames":{"billing_ui":"billing_ui","qb-core":"qb-core","qb-inventory":"qb-inventory","esx_society":"esx_society","ox_inventory":"ox_inventory","qb-target":"qb-target","illenium-appearance":"illenium-appearance","qb-vehiclekeys":"qb-vehiclekeys","qb-banking":"qb-banking","q
++{"server":{"unemployedJob":"unemployed","specificWebhooks":{"job_shop":"https://discord.com/api/webhooks/1561387216004186153/***","weapon_upgrader":"https://discord.com/api/webhooks/1561387255010959420/***","crafting_table":"https://discord.com/api/webhooks/1561387195921600565/***","boss":"https://
+```
+`~ resources/[manuell_start]/ox_inventory/data/items.lua`
+```diff
+-	['WEAPON_RADAR'] = {
+-		label = 'Polizei Radar',
+-		weight = 1,
+-		stack = true,
+-		close = true,
+-	},
+-	
+```
+`~ resources/[manuell_start]/ox_inventory/data/shops.lua`
+```diff
++			{ name = 'rep_kasten', price = 5000 },			
++			{ name = 'at_suppressor_light', price = 250 },
++            { name = 'at_clip_extended_pistol', price = 500 },			
+```
+`~ resources/[manuell_start]/ox_inventory/data/weapons.lua`
+```diff
+-			label = 'Police Radar',
+-			weight = 250,
++			label = 'Handradar',
++			weight = 500,
+```
+`~ resources/[okok]/okokTuning/config.lua`
+```diff
+-      {
+-            name        = "Benny Tuning", --1
+-            jobs        = { "mechanic" },
+-            coords      = vector3(174.21, 6389.57, 31.42),
+-            size        = vector3(5, 5, 5),
+-            rotation    = 70,
+-            type        = "job",
+-            debug       = false,
+-            blipIcon    = 72,
+-            blipColor   = 3,
+```
+`~ resources/[p_scripte]/p_policejob/modules/inventory/server/ox_inventory.lua`
+```diff
+-if GetResourceState('ox_inventory') ~= 'started' then return end
+-
+-Inventory = {
+-    getItemCount = function(playerId, itemName, metadata)
+-        return exports['ox_inventory']:Search(playerId, 'count', itemName, metadata or nil)
+-    end,
+-    addPlayerItem = function(playerId, itemName, itemCount, metadata)
+-        exports['ox_inventory']:AddItem(playerId, itemName, itemCount, metadata)
+-    end,
+-    removePlayerItem = function(playerId, itemName, itemCount, metadata)
+```
+`~ resources/[p_scripte]/p_policejob/shared/config.radar.lua`
+```diff
+-Config.Radar = {}
+-
+-Config.Radar.KeyMapper = 'G' -- Press "G" to toggle Police Radar (SET to "" if you dont want key mapper)
+-
+-Config.Radar.Unit = 'KMH' -- MPH / KMH
+-
+-Config.Radar.LockKeys = {
+-    ['front'] = 'J',
+-    ['rear'] = 'M'
+-}
+```
+`~ resources/[selfcode]/api_new/admins.json`
+```diff
+-  {
+-    "$schema": 1,
+-    "name": "RMC-Rottweiler",
+-    "master": false,
+-    "password_hash": "$2a$11$kpC5.rCj6gl9P83itDsDluKyYvQXUf/bTUUjww01HSkp2ovJjLazG",
+-    "providers": {
+-      "discord": {
+-        "id": "820618243466461214",
+-        "identifier": "discord:820618243466461214",
+-        "data": {}
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415","channelId":"1570427413605781594"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"15529710767182
++{"updatedAt":"2026-12-16T13:51:01Z","categoryId":"1551161549018759170","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652","channelId":"1551161570439208960"},"afk":{"url":"https://discord.com/api/webhooks/1512475306554953789/***"
+```
+`− resources/[t1ger]/t1ger_lib/.fxap`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/README.md`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/client/framework.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/client/minigames/drilling.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/client/modules/scaleforms.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/client/modules/target.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/client/modules/vehicleprops.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/client/utils.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/server/framework.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/server/modules/sharedaccount.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/server/modules/stash.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_lib/server/utils.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/.fxap`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/framework/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/framework/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/garage/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/garage/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/init.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/inventory/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/inventory/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/jobaccount/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/notification/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/notification/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/bridge/target/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/actions/flatbedtow.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/actions/flipvehicle.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/actions/impoundvehicle.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/actions/menu.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/actions/propemotes.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/actions/pushvehicle.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/actions/unlockvehicle.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/carjack.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/carlifts/class.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/carlifts/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/missions/breakdown.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/missions/carscrapping.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/missions/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/missions/roadsiderepair.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/repairs/body.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/repairs/functions.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/repairs/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/shop/admin.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/shop/billing.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/shop/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/shop/markers/boss.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/shop/markers/duty.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/shop/markers/garage.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/shop/markers/markers.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/shop/markers/storage.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/shop/markers/supplier.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/shop/markers/workbench.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/vehicledata/diagnostic.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/vehicledata/functions.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/vehicledata/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/vehicledata/patchkit.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/vehicledata/repair.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/vehicledata/servicehistory.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/client/workflow.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehicledoor.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclehood.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehicletrunk.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclewheel.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/bodyparts/t1ger_vehiclewindow.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_alternator.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_brakes.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_electricmotor.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_evbattery.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_fuelinjector.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_powersteeringpump.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_radiator.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/coreparts/t1ger_transmission.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_carjack.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_diagnostictool.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_fuelcan.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_jumpstarter.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_patchkit.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit_adv.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_repairkit_tire.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/kits/t1ger_servicebook.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/acid.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/aluminium.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/brass.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/carbon_fiber.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/copper.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/electric_scrap.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/glass.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/plastic.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/rubber.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/scrap_metal.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/steel.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/materials/synthetic_oil.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_consign.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_roadbarrier.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_roadcone.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_toolbox.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/props/t1ger_toolstrolley.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_airfilter.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_batterycoolant.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_brakefluid.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_brakepad.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_coolant.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_drivebelt.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_fuelfilter.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_hvwiring.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_oilfilter.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_sparkplugs.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_steeringfluid.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_tires.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/icons/serviceparts/t1ger_transmissionfluid.png`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/items.sql`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/ox_inventory.txt`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/items/qb-inventory.txt`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/install/main.sql`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/locales/en.json`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/billing.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/carlifts/class.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/carlifts/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/functions.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/hooks.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/missions.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/shop/class.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/shop/handler.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/shop/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/server/vehicledata.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/shared/config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/shared/missions.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/shared/parts.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/shared/shop.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/shared/supplier.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/shared/workbench.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/web/assets/index-B_J93re8.js`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/web/assets/index-DH6_GD8x.css`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/web/favicon.ico`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanic/web/index.html`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/.fxap`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_airfilter.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_alternator.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_batterycoolant.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakefluid.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakepad.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_brakes.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_coolant.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_drivebelt.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_electricmotor.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_engine.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_evbattery.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_fuelfilter.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_fuelinjector.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_hvwiring.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_mechprops.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_oil.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_oilfilter.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_powersteeringpump.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_radiator.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_sparkplugs.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_steeringfluid.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_tires.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_transmission.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/stream/t1ger_transmissionfluid.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[t1ger]/t1ger_mechanicprops/versioncheck.lua`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-16 14:22 Uhr
 **+0** neu · **~4** geändert · **-0** gelöscht
 `~ resources/[okok]/okokTuning/config.lua`
@@ -1436,91 +2204,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-12-11T17:00:42Z","categoryId":"1551161549018759170","webhooks":{"marriage":{"url":"https://discord.com/api/webhooks/1467556382038429901/***","channelId":"1467556343492640830","webhookId":"1467556382038429901"},"willkommen":{"url":"https://discord.com/api/webhooks/1551161597853049
 +{"categoryId":"1551161549018759170","webhooks":{"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","channelId":"1420103430562910370","webhookId":"1557386326951592027"},"txadmin":{"url":"https://discord.com/api/webhooks/1552989826213617715/***","channelId":"1552989823604756600",
-```
-
-## 2026-12-11 23:23 Uhr
-**+2** neu · **~5** geändert · **-4** gelöscht
-`+ resources/[selfcode]/rmc_jailsystem/client/activities.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_jailsystem/server/activities.lua`
-```diff
-+ Neue Datei
-```
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--    "lastBackup": 1796940201,
-+            "backupTimestamp": 1796680319,
--            "backupDate": "22_48_06_12_2026",
--            "backupTimestamp": 1796593710,
--            "backupFile": "banlist_22_48_06_12_2026.json"
-+            "backupFile": "banlist_22_51_07_12_2026.json",
-+            "backupDate": "22_51_07_12_2026"
-+            "backupTimestamp": 1796680444,
--            "backupDate": "22_50_06_12_2026",
--            "backupTimestamp": 1796593835,
-```
-`~ resources/[selfcode]/rmc_jailsystem/client/main.lua`
-```diff
--RegisterNetEvent('rmc_jail:client:released', function(location, late)
-+RegisterNetEvent('rmc_jail:client:released', function(location, late, customMessage)
--        notify(T.Released, 'success')
-+        notify(customMessage or T.Released, 'success')
-+        TriggerEvent('rmc_jail:onReleased', location)
-+    end)
-+end)
-+
-+RegisterNetEvent('rmc_jail:client:escaped', function(location, exitCoords)
-+    clearJail()
-```
-`~ resources/[selfcode]/rmc_jailsystem/config.lua`
-```diff
-+    JailDialog = {
-+        DefaultMinutes = 10,              -- vorausgewählte Haftdauer im ox_lib-Dialog
-+    },
-+            -- Minigame-Flucht: Punkte mit ox_target, Belohnung/Strafe werden vom Server entschieden.
-+            escapePoints = {
-+                { coords = vec3(1805.0, 2583.0, 45.7), radius = 2.0, label = 'Zaun inspizieren', exitCoords = vec4(1855.0, 2590.0, 45.7, 90.0) },
-+            },
-+            bribePoint = { coords = vec3(1836.4, 2585.3, 45.9), radius = 2.0, label = 'Wärter bestechen' },
-+            visitorPoint = { coords = vec3(1834.0, 2587.0, 45.7), radius = 12.0, label = 'Besuchspunkt' },
-+            phonePoint = { coords = vec3(1775.0, 2550.0, 45.7), radius = 2.0, label = 'Telefon benutzen' },
-```
-`~ resources/[selfcode]/rmc_jailsystem/fxmanifest.lua`
-```diff
-+    '@ox_lib/init.lua',
-+    'server/activities.lua',
-+    'client/activities.lua',
-+    'ox_target',
-+    'ox_lib',
-```
-`~ resources/[selfcode]/rmc_jailsystem/server/main.lua`
-```diff
--local function releaseInmate(src, byWhom)
-+local function releaseInmate(src, byWhom, escaped, customMessage, exitCoords)
--        TriggerClientEvent('rmc_jail:client:released', src, inmate.location, false)
-+        if escaped then
-+            TriggerClientEvent('rmc_jail:client:escaped', src, inmate.location, exitCoords)
-+        else
-+            TriggerClientEvent('rmc_jail:client:released', src, inmate.location, false, customMessage)
-+        end
--    if byWhom then
-+    if escaped then
-```
-`− resources/[vs]/async/LICENSE`
-```diff
-- Gelöscht
-```
-`− resources/[vs]/async/README.md`
-```diff
-- Gelöscht
-```
-`− resources/[vs]/async/async.lua`
-```diff
-- Gelöscht
-```
-`− resources/[vs]/async/fxmanifest.lua`
-```diff
-- Gelöscht
 ```
