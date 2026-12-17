@@ -2,6 +2,26 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-17 02:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[manuell_start]/ox_inventory/data/shops.lua`
+```diff
+-			{ name = 'WEAPON_APPISTOL', price = 40, },
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
++    "char4:95e98569cca18ee079f5fe27ab54152ede42f277": [
++        {
++            "receiver_identifier": "char4:95e98569cca18ee079f5fe27ab54152ede42f277",
++            "value": 3016,
++            "reason": "Savings account interest payment (Period 45)",
++            "receiver_name": "Savings Account",
++            "date": "2026/11/26 - 10:01:09",
++            "sender_name": "Savings Interest",
++            "sender_identifier": "bank",
++            "type": "interest_savings"
+```
+
 ## 2026-12-17 01:23 Uhr
 **+168** neu · **~5** geändert · **-0** gelöscht
 `+ resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/.fxap`
@@ -3418,15 +3438,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "backupTimestamp": 1796680444,
 -            "id": 11,
 -            "backupFile": "banlist_22_54_07_12_2026.json",
-```
-
-## 2026-12-12 19:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
 ```
