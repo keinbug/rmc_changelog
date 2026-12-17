@@ -2,6 +2,27 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-17 03:23 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[devcore]/devcore_needs/configs/items.lua`
+```diff
++
++    ["pizza"] = {-- item name
++        Size = 250,
++        Type = 'FOOD', -- Item type 'DRINK' , 'FOOD' , 'GLASS'
++        Prop = { -- Prop spawn data for idle & usage.
++          Main = {
++                Model = 'knjgh_pizzaslice1',
++                BoneID = 18905,
++                Offset = vector3(0.13, 0.05, 0.02),
++                Rot = vector3(0.0, -140.0, -140.0),
+```
+`~ resources/[manuell_start]/ox_inventory/data/items.lua`
+```diff
+-		weight = 500,
++		weight = 250,
+```
+
 ## 2026-12-17 02:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[manuell_start]/ox_inventory/data/shops.lua`
@@ -3422,20 +3443,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-12-12T17:01:20Z","categoryId":"1551161549018759170","webhooks":{"staff":{"channelId":"1552971120460828763","url":"https://discord.com/api/webhooks/1552971123233394708/***","webhookId":"1552971123233394708"},"pepperspray":{"channelId":"1578547769025503283","url":"https://discord.c
 +{"webhooks":{"staff":{"url":"https://discord.com/api/webhooks/1552971123233394708/***","channelId":"1552971120460828763","webhookId":"1552971123233394708"},"esx_jobs":{"url":"https://discord.com/api/webhooks/1557386364578955274/***","channelId":"1557386361172918374","webhookId":"1557386364578955274
-```
-
-## 2026-12-12 23:23 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--        {
--            "backupTimestamp": 1796680319,
--            "id": 11,
--            "backupFile": "banlist_22_51_07_12_2026.json",
--            "backupDate": "22_51_07_12_2026"
--        },
--        {
--            "backupTimestamp": 1796680444,
--            "id": 11,
--            "backupFile": "banlist_22_54_07_12_2026.json",
 ```
