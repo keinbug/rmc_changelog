@@ -2,1115 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-08T21:24:35+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 123,
-        "deleted": 0,
-        "total": 79368
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
-        "resources/[jaksam_scripte]/jobs_creator/.fxap",
-        "resources/[jaksam_scripte]/jobs_creator/_modules/stash/ox-inventory/sv_stash.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/billing.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/checkidentity.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/checkvehicleowner.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/handcuffs.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/heal.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/impoundvehicle.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/licenses.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/lockpick.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/placeableobjects.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/repairvehicle.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/revive.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/rob.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/actions/washvehicle.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/main.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/armory.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/boss.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/crafting_table.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/delivery.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/harvest.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/job_outfit.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/job_shop.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/market.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/permanent_garage.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/process.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/safe.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/shop.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/stash.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/teleport.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/temporary_garage.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/wardrobe.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/markers/weapon_upgrader.lua",
-        "resources/[jaksam_scripte]/jobs_creator/client/nui_callbacks.lua",
-        "resources/[jaksam_scripte]/jobs_creator/fxmanifest.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/actions.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/code_integrator.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/functions.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/gangs.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/main.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/armory.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/boss.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/crafting_table.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/delivery.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/duty.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/harvest.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/job_outfit.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/job_shop.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/market.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/permanent_garage.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/process.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/safe.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/shop.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/stash.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/teleport.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/temporary_garage.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/wardrobe.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/markers/weapon_upgrader.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/migration.lua",
-        "resources/[jaksam_scripte]/jobs_creator/server/sv_statistics.lua",
-        "resources/[jaksam_scripte]/jobs_creator/shared/shared.lua",
-        "resources/[jaksam_scripte]/jobs_creator/sql/jobs_action_history.sql",
-        "resources/[jaksam_scripte]/jobs_creator/sql/jobs_society_logs.sql",
-        "resources/[jaksam_scripte]/jobs_creator/stream/L1_1.ydr",
-        "resources/[jaksam_scripte]/jobs_creator/utils/callbacks/cl_callbacks.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/callbacks/sv_callbacks.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/database/database.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/animations/cl_animations.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/announcements/cl_announcements.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/announcements/sv_announcements.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/cl_blips.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/sv_blips.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/cl_boss_menu.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/choose_object/cl_choose_object.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/choose_object/sv_choose_object.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/cl_dialogs.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/controls/cl_controls.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/external_scripts_names/cl_external_scripts_names.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/external_scripts_names/sv_external_scripts_names.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/items/cl_items.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/items/sv_items.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/jobs/cl_jobs.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/jobs/sv_jobs.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/markers/cl_markers.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/markers/sv_markers.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/menu/cl_menu.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/misc/cl_misc.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/misc/sv_misc.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/missing_menu/cl_missing_menu.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/missing_menu/sv_missing_menu.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/modules/cl_modules.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/modules/sv_modules.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/multijob/cl_multijob.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/not_allowed/cl_not_allowed.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/not_allowed/sv_not_allowed.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/objects/cl_objects.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/cl_peds.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/sv_peds.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/place_entity/cl_place_entity.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/progressbar/cl_progressbar.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/progressbar/sv_progressbar.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/single_job/cl_single_job.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/single_job/sv_single_job.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/skillcheck/cl_skillcheck.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/sv_dialogs.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/weapons/cl_weapons.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/weapons/sv_weapons.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/framework/cl_framework.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/framework/sh_framework.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/framework/sv_framework.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/cl_miscellaneous.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/sh_miscellaneous.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/sv_miscellaneous.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/settings/cl_settings.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/settings/sv_settings.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/targeting/cl_targeting.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/warnings/sv_escrow.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/warnings/sv_framework_checker.lua",
-        "resources/[jaksam_scripte]/jobs_creator/utils/wrapper/sv_wrapper.js",
-        "resources/[jaksam_scripte]/jobs_creator/utils/wrapper/sv_wrapper.lua",
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-        "resources/[rtx]/rtx_gym/config.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
-          "status": "M",
-          "lines": [
-            "-            \"backupTimestamp\": 1791051635,",
-            "-            \"id\": 11,",
-            "-            \"backupDate\": \"20_20_03_10_2026\",",
-            "-            \"backupFile\": \"banlist_20_20_03_10_2026.json\"",
-            "-        },",
-            "-        {",
-            "-            \"backupTimestamp\": 1791051760,",
-            "-            \"id\": 11,",
-            "-            \"backupDate\": \"20_22_03_10_2026\",",
-            "-            \"backupFile\": \"banlist_20_22_03_10_2026.json\"",
-            "-        },",
-            "-        {",
-            "+            \"backupDate\": \"20_24_04_10_2026\",",
-            "-            \"backupDate\": \"20_24_04_10_2026\",",
-            "+            \"backupDate\": \"20_26_04_10_2026\",",
-            "-            \"backupDate\": \"20_26_04_10_2026\",",
-            "+            \"backupDate\": \"20_27_05_10_2026\",",
-            "-            \"backupDate\": \"20_27_05_10_2026\",",
-            "+            \"backupDate\": \"20_29_05_10_2026\",",
-            "-            \"backupDate\": \"20_29_05_10_2026\",",
-            "+            \"backupDate\": \"20_29_06_10_2026\",",
-            "-            \"backupDate\": \"20_29_06_10_2026\",",
-            "+            \"backupDate\": \"20_32_06_10_2026\",",
-            "-            \"backupDate\": \"20_32_06_10_2026\",",
-            "+            \"backupFile\": \"banlist_20_32_07_10_2026.json\",",
-            "-            \"backupFile\": \"banlist_20_32_07_10_2026.json\",",
-            "+            \"backupDate\": \"20_34_07_10_2026\",",
-            "-            \"backupDate\": \"20_34_07_10_2026\",",
-            "+        },",
-            "+        {",
-            "+            \"backupFile\": \"banlist_20_35_08_10_2026.json\",",
-            "+            \"backupTimestamp\": 1791484533,",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"20_35_08_10_2026\"",
-            "+        },",
-            "+        {",
-            "+            \"backupDate\": \"20_37_08_10_2026\",",
-            "+            \"backupTimestamp\": 1791484658,",
-            "+            \"id\": 11,",
-            "+            \"backupFile\": \"banlist_20_37_08_10_2026.json\"",
-            "-    \"lastBackup\": 1791398074",
-            "+    \"lastBackup\": 1791484658"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/.fxap",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/_modules/stash/ox-inventory/sv_stash.lua",
-          "status": "M",
-          "lines": [
-            "-    slots = 500,\r",
-            "-    weight = 100000000000,\r",
-            "+    slots = 50,\r",
-            "+    weight = 100000,\r"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/billing.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/checkidentity.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/checkvehicleowner.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/handcuffs.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/heal.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/impoundvehicle.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/licenses.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/lockpick.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/placeableobjects.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/repairvehicle.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/revive.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/rob.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/washvehicle.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/main.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/armory.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/boss.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/crafting_table.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/delivery.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/harvest.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/job_outfit.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/job_shop.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/market.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/permanent_garage.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/process.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/safe.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/shop.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/stash.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/teleport.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/temporary_garage.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/wardrobe.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/weapon_upgrader.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/client/nui_callbacks.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/fxmanifest.lua",
-          "status": "M",
-          "lines": [
-            "-version '9.0'\r",
-            "+version '9.0.1'\r"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/actions.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/code_integrator.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/functions.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/gangs.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/main.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/armory.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/boss.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/crafting_table.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/delivery.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/duty.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/harvest.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/job_outfit.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/job_shop.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/market.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/permanent_garage.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/process.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/safe.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/shop.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/stash.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/teleport.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/temporary_garage.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/wardrobe.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/weapon_upgrader.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/migration.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/server/sv_statistics.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/shared/shared.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/sql/jobs_action_history.sql",
-          "status": "M",
-          "lines": [
-            "-)\r",
-            "+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;\r"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/sql/jobs_society_logs.sql",
-          "status": "M",
-          "lines": [
-            "-) ENGINE=InnoDB;\r",
-            "+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;\r"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/stream/L1_1.ydr",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/callbacks/cl_callbacks.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/callbacks/sv_callbacks.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/database/database.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/animations/cl_animations.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/announcements/cl_announcements.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/announcements/sv_announcements.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/cl_blips.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/sv_blips.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/cl_boss_menu.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/choose_object/cl_choose_object.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/choose_object/sv_choose_object.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/cl_dialogs.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/controls/cl_controls.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/external_scripts_names/cl_external_scripts_names.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/external_scripts_names/sv_external_scripts_names.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/items/cl_items.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/items/sv_items.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/jobs/cl_jobs.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/jobs/sv_jobs.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/markers/cl_markers.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/markers/sv_markers.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/menu/cl_menu.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/misc/cl_misc.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/misc/sv_misc.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/missing_menu/cl_missing_menu.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/missing_menu/sv_missing_menu.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/modules/cl_modules.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/modules/sv_modules.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/multijob/cl_multijob.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/not_allowed/cl_not_allowed.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/not_allowed/sv_not_allowed.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/objects/cl_objects.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/cl_peds.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/sv_peds.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/place_entity/cl_place_entity.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/progressbar/cl_progressbar.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/progressbar/sv_progressbar.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/single_job/cl_single_job.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/single_job/sv_single_job.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/skillcheck/cl_skillcheck.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/sv_dialogs.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/weapons/cl_weapons.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/weapons/sv_weapons.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/framework/cl_framework.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/framework/sh_framework.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/framework/sv_framework.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/cl_miscellaneous.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/sh_miscellaneous.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/sv_miscellaneous.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/settings/cl_settings.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/settings/sv_settings.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/targeting/cl_targeting.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/warnings/sv_escrow.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/warnings/sv_framework_checker.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/wrapper/sv_wrapper.js",
-          "status": "M",
-          "lines": [
-            "-const {Worker} = require('worker_threads')\r",
-            "-const pathModule = require('path')\r",
-            "-\r",
-            "-const worker = new Worker(pathModule.join(GetResourcePath(GetCurrentResourceName()), 'utils', 'wrapper', 'sv_fs_worker.js'))\r",
-            "-const signal = new SharedArrayBuffer(4)\r",
-            "-\r",
-            "-function workerCall(op, args) {\r",
-            "-\tconst view = new Int32Array(signal)\r",
-            "-\tAtomics.store(view, 0, 0)\r",
-            "-\tworker.postMessage({op, args, signal})\r",
-            "-\tAtomics.wait(view, 0, 0)\r",
-            "-\treturn Atomics.load(view, 0) === 1\r",
-            "-}\r",
-            "-\r",
-            "-exports('SaveResourceFile', (filePath, data) => {\r",
-            "-\tif (!filePath || !data) return false\r",
-            "-\treturn workerCall('writeFile', {path: filePath, data})\r",
-            "-})\r",
-            "+const {Worker} = require('worker_threads')",
-            "+const pathModule = require('path')",
-            "+",
-            "+const resourceName = GetCurrentResourceName()",
-            "+",
-            "+// FXServer refuses worker threads unless server.cfg has add_unsafe_worker_permission for this resource",
-            "+function createWorker() {",
-            "+\ttry {",
-            "+\t\treturn new Worker(pathModule.join(GetResourcePath(resourceName), 'utils', 'wrapper', 'sv_fs_worker.js'))",
-            "+\t} catch(e) {",
-            "+\t\tif (e.code !== 'ERR_ACCESS_DENIED') throw e",
-            "+",
-            "+\t\tconst lines = [",
-            "+\t\t\t'^1=====================================',",
-            "+\t\t\t`^1${resourceName} CAN'T SAVE ANY FILE, your server.cfg is missing a required line`,",
-            "+\t\t\t'^3Add the following line to server.cfg (before ^5ensure jobs_creator^3), then restart the server:',",
-            "+\t\t\t'',",
-            "+\t\t\t'^1    add_unsafe_worker_permission ' + resourceName + '^7 # <------ ADD THIS LINE', // Highlighted in red",
-            "+\t\t\t'^5    ensure jobs_creator^7', // Highlighted in purple",
-            "+\t\t\t'',",
-            "+\t\t\t'^3Without it settings are not saved and the code integrator can\\'t install anything.',",
-            "+\t\t\t'^1=====================================^7'",
-            "+\t\t]",
-            "+\t\t]",
-            "+\t\tconst printWarning = () => lines.forEach((line) => console.log(line))",
-            "+",
-            "+\t\tprintWarning()",
-            "+\t\tsetInterval(printWarning, 10000)",
-            "+",
-            "+\t\treturn null",
-            "+\t}",
-            "+}",
-            "+",
-            "+const worker = createWorker()",
-            "+const signal = new SharedArrayBuffer(4)",
-            "+",
-            "+function workerCall(op, args) {",
-            "+\tconst view = new Int32Array(signal)",
-            "+\tAtomics.store(view, 0, 0)",
-            "+\tworker.postMessage({op, args, signal})",
-            "+\tAtomics.wait(view, 0, 0)",
-            "+\treturn Atomics.load(view, 0) === 1"
-          ]
-        },
-        {
-          "path": "resources/[jaksam_scripte]/jobs_creator/utils/wrapper/sv_wrapper.lua",
-          "status": "M",
-          "lines": [
-            "(Binärdatei / kein Text-Diff)"
-          ]
-        },
-        {
-          "path": "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-          "status": "M",
-          "lines": [
-            "-{\"channelId\":\"1550507281396011150\",\"messageId\":\"1557818913251659848\"}",
-            "+{\"channelId\":\"1550507281396011150\",\"messageId\":\"1557835257644847185\"}"
-          ]
-        },
-        {
-          "path": "resources/[rtx]/rtx_gym/config.lua",
-          "status": "M",
-          "lines": [
-            "-\t\tcoords = vector3(330.84, -601.04, 43.40),-- Jonas\r",
-            "+\t\tcoords = vector3(-2764.40, 3749.08, 4.50),-- Jonas\r"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-08T22:24:24+02:00",
       "initial": false,
       "counts": {
@@ -113735,6 +112626,1411 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"joinleave\":{\"url\":\"https://discord.com/api/webhooks/1570427416076091415/***\",\"webhookId\":\"1570427416076091415\",\"channelId\":\"1570427413605781594\"},\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\",\"webhookId\":\"1535733186",
             "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-16T23:00:59Z\",\"webhooks\":{\"afk\":{\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\",\"channelId\":\"1512475286229356617\"},\"esx_resources\":{\"url\":\"https://discord.com/api/webhooks/155738634939558307"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-17T01:23:33+01:00",
+      "initial": false,
+      "counts": {
+        "added": 168,
+        "modified": 5,
+        "deleted": 0,
+        "total": 78627
+      },
+      "truncated": false,
+      "added": [
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/.fxap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/fxmanifest.lua",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/_manifest.ymf",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/mlo_ranch_grg.ytyp",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/mlo_ranch_grg_col.ybn",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/mlo_ranch_grg_milo_.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/mlo_ranch_grg_shell.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/prop_ch_025c_g_door_01b.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_blends.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_blends2.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_cabinets.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_ceil.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_dirt.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_door.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_frames.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_light.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_light2.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_tool.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/stables.ymt",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/vanila/_manifest.ymf",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/vanila/apa_ch2_03c_interior_v_ranch_milo_.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/vanila/v_int_56.ytyp",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/vanila/v_ranch.ybn",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ybn/ch2_03c_0.ybn",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ybn/ch2_03c_2.ybn",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ybn/hi@ch2_03c_0.ybn",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ybn/mlo_gravestone_col.ybn",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ycd/gs_fire_ycd.ycd",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydd/ch2_03c_slod1_children.ydd",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_emissive_a.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_fountain_water_ripples.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_gate_01.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_glue_02.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_hedge_fur_01.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_hedge_fur_03.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_hedge_fur_04.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_ranch004.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_ranch006.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_ranchgrnd_water_01.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_removed_doors.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_removedwins.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_rnchgrnd01.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_rnchgrndov1.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_wall_01.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_wall_ivy.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_bar_equ.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_constr.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_dt.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_fireplace.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_gardnght.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_lampy.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_pool_l.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_roof_window.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_slidedoors.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_terr_l.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_text.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_bath_detail.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_bath_floor.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_bath_lights.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_bath_shower_screen.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_bath_window.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter2_norm.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_ceiling.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_cloth.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_door.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_norm.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_shelf.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_window.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_fire_uv.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_fireplace_glass.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hall_frame.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hall_norm.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hall_plant.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hall_stairs.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hall_stairs_glass.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_carpet.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_library.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_lights.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_norm.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_piano.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_window.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_art.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_cabinets.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_chairs.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_detail.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_l.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_stool.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_table.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_window_l.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_window_r.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_books.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_cabinet.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_ceiling.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_chill.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_fireplace.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_frames.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_light.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_light_night.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_shelf.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_wall.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_window.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_ceiling.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_deco.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_desk.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_fireplace.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_gallery.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_library.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_table.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_windows.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_panic_room.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_panic_window.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_podkrovi_chand.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_podkrovi_dvere.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_podkrovi_glass.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_podkrovi_sunlight.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_podkrovi_windows.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door2.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door3.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door4.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door5.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door6.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_bath.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_doorframe.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_doorframe2.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_doorframe3.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_guest1.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_guest2.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_main.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_main_art.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_main_cloth.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_chill.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_gate_a.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_gate_b.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_light.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_station.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_window_e.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_window_w.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_wine_constr.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_wine_glass.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_wine_shelf.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_wine_shelf_detail.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/mlo_gravestone_shell.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/yukonvodaranch.ydr",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c_critical_0.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c_long_0.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c_strm_0.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c_strm_1.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c_strm_2.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_occl_07.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/gravestone_bar.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/gravestone_construction_stm.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/gravestone_garden_east.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/gravestone_stm.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/mlo_gravestone_milo_.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/vw_distlodlights_medium024.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/vw_distlodlights_small003.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/vw_lodlights_medium024.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/vw_lodlights_small003.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/yukon_ymap.ymap",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytd/gravestone_high.ytd",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytd/gravestone_txd.ytd",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytd/ranchsaferoom.ytd",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytyp/cityhills_02_metadata_012_strm.ytyp",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytyp/gravestone_dt.ytyp",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytyp/mlo_gravestone.ytyp",
+        "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytyp/yukon_ytyp.ytyp"
+      ],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[jaksam_scripte]/jobs_creator/current_config.json",
+        "resources/[jaksam_scripte]/vehicles_keys/current_config.json",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/.fxap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/_manifest.ymf",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/mlo_ranch_grg.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/mlo_ranch_grg_col.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/mlo_ranch_grg_milo_.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/mlo_ranch_grg_shell.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/prop_ch_025c_g_door_01b.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_blends.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_blends2.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_cabinets.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_ceil.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_dirt.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_door.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_frames.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_light.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_light2.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/garage/ranch_gr_tool.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/stables.ymt",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/vanila/_manifest.ymf",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/vanila/apa_ch2_03c_interior_v_ranch_milo_.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/vanila/v_int_56.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/vanila/v_ranch.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ybn/ch2_03c_0.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ybn/ch2_03c_2.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ybn/hi@ch2_03c_0.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ybn/mlo_gravestone_col.ybn",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ycd/gs_fire_ycd.ycd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydd/ch2_03c_slod1_children.ydd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_emissive_a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_fountain_water_ripples.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_gate_01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_glue_02.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_hedge_fur_01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_hedge_fur_03.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_hedge_fur_04.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_ranch004.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_ranch006.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_ranchgrnd_water_01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_removed_doors.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_removedwins.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_rnchgrnd01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_rnchgrndov1.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_wall_01.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/ch2_03c_wall_ivy.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_bar_equ.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_constr.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_dt.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_fireplace.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_gardnght.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_lampy.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_pool_l.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_roof_window.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_slidedoors.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_terr_l.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gravestone_text.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_bath_detail.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_bath_floor.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_bath_lights.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_bath_shower_screen.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_bath_window.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter2_norm.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_ceiling.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_cloth.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_door.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_norm.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_shelf.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_enter_window.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_fire_uv.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_fireplace_glass.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hall_frame.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hall_norm.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hall_plant.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hall_stairs.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hall_stairs_glass.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_carpet.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_library.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_lights.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_norm.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_piano.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_hallway_window.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_art.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_cabinets.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_chairs.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_detail.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_l.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_stool.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_table.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_window_l.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_kitchen_window_r.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_books.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_cabinet.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_ceiling.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_chill.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_fireplace.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_frames.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_light.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_light_night.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_shelf.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_wall.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_living_window.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_ceiling.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_deco.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_desk.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_fireplace.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_gallery.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_library.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_table.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_office_windows.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_panic_room.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_panic_window.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_podkrovi_chand.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_podkrovi_dvere.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_podkrovi_glass.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_podkrovi_sunlight.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_podkrovi_windows.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door2.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door3.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door4.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door5.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_prop_gs_door6.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_bath.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_doorframe.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_doorframe2.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_doorframe3.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_guest1.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_guest2.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_main.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_main_art.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_up_main_cloth.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_chill.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_gate_a.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_gate_b.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_light.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_station.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_window_e.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_waiting_window_w.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_wine_constr.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_wine_glass.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_wine_shelf.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/gs_wine_shelf_detail.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/mlo_gravestone_shell.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ydr/yukonvodaranch.ydr",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c_critical_0.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c_long_0.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c_strm_0.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c_strm_1.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_03c_strm_2.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/apa_ch2_occl_07.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/gravestone_bar.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/gravestone_construction_stm.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/gravestone_garden_east.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/gravestone_stm.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/mlo_gravestone_milo_.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/vw_distlodlights_medium024.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/vw_distlodlights_small003.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/vw_lodlights_medium024.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/vw_lodlights_small003.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ymap/yukon_ymap.ymap",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytd/gravestone_high.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytd/gravestone_txd.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytd/ranchsaferoom.ytd",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytyp/cityhills_02_metadata_012_strm.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytyp/gravestone_dt.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytyp/mlo_gravestone.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[stream]/[mlo]/[tj]/ykn_gravestone_garage/stream/ytyp/yukon_ytyp.ytyp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/current_config.json",
+          "status": "M",
+          "lines": [
+            "-{\"server\":{\"unemployedJob\":\"unemployed\",\"specificWebhooks\":{\"job_shop\":\"https://discord.com/api/webhooks/1561387216004186153/***\",\"weapon_upgrader\":\"https://discord.com/api/webhooks/1561387255010959420/***\",\"crafting_table\":\"https://discord.com/api/webhooks/1561387195921600565/***\",\"boss\":\"https://",
+            "+{\"shared\":{\"offDutyKeepsJobActions\":false,\"externalScriptsNames\":{\"qb-core\":\"qb-core\",\"qb-vehiclekeys\":\"qb-vehiclekeys\",\"ox_target\":\"ox_target\",\"ox_inventory\":\"ox_inventory\",\"esx_society\":\"esx_society\",\"esx_addonaccount\":\"esx_addonaccount\",\"ox_lib\":\"ox_lib\",\"qb-target\":\"qb-target\",\"qb-banking\":\"qb-"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/vehicles_keys/current_config.json",
+          "status": "M",
+          "lines": [
+            "-{\"shared\":{\"alarmRadarBlip\":{\"interval\":2,\"sprite\":225,\"scale\":1,\"duration\":60,\"color\":1},\"lockpick\":{\"itemName\":\"lockpick\",\"timeToLockpick\":30,\"loseOnUse\":true},\"locale\":\"de\"},\"server\":{\"probabilityPoliceAlertNpcStolenVehicles\":100,\"acePermission\":\"vehicles_keys\",\"vehicleAlarmsItems\":{\"3\":\"vehicle",
+            "+{\"shared\":{\"lockpick\":{\"loseOnUse\":true,\"itemName\":\"lockpick\",\"timeToLockpick\":30},\"alarmRadarBlip\":{\"duration\":60,\"sprite\":225,\"scale\":1,\"color\":1,\"interval\":2},\"locale\":\"de\"},\"server\":{\"vehicleTransferContractItemName\":\"vehicle_transfer_contract\",\"vehicleAlarmsItems\":{\"3\":\"vehicle_alarm_3\",\"2\":\"v"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-16T23:00:59Z\",\"webhooks\":{\"afk\":{\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\",\"channelId\":\"1512475286229356617\"},\"esx_resources\":{\"url\":\"https://discord.com/api/webhooks/155738634939558307",
+            "+{\"webhooks\":{\"minijobs\":{\"channelId\":\"1570426349213188196\",\"webhookId\":\"1570426351809335326\",\"url\":\"https://discord.com/api/webhooks/1570426351809335326/***\"},\"charsystem\":{\"channelId\":\"1579573031792148490\",\"webhookId\":\"1579573034908393602\",\"url\":\"https://discord.com/api/webhooks/157957303490839360"
           ]
         }
       ]
