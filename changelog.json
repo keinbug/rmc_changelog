@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-09T04:23:31+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 79371
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-          "status": "M",
-          "lines": [
-            "-{\"channelId\":\"1550507281396011150\",\"messageId\":\"1557888280693842059\"}",
-            "+{\"channelId\":\"1550507281396011150\",\"messageId\":\"1557933677806358601\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-09T05:23:24+02:00",
       "initial": false,
       "counts": {
@@ -112921,6 +112895,74 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx_paycheck\":{\"webhookId\":\"1557386357381533816\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"channelId\":\"1557386352226598913\"},\"faction\":{\"webhookId\":\"1551161573194731652\",\"url\":\"https://discord.com/api/webhooks/1551161573194731",
             "+{\"updatedAt\":\"2026-12-17T17:01:27Z\",\"webhooks\":{\"esx_test\":{\"channelId\":\"1557386329686413342\",\"webhookId\":\"1557386332483887194\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\",\"url\":\"https://discord.co"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-18T00:22:37+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78627
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-            \"backupTimestamp\": 1797113242,",
+            "-            \"backupDate\": \"23_07_12_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_07_12_12_2026.json\"",
+            "-        },",
+            "-        {",
+            "-            \"backupTimestamp\": 1797113367,",
+            "-            \"backupDate\": \"23_09_12_12_2026\",",
+            "-            \"id\": 11,",
+            "-            \"backupFile\": \"banlist_23_09_12_12_2026.json\"",
+            "-        },",
+            "-        {",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "-            \"id\": 11,",
+            "-            \"backupTimestamp\": 1797286499,",
+            "-            \"backupDate\": \"23_14_14_12_2026\",",
+            "+            \"backupDate\": \"23_14_14_12_2026\",",
+            "+            \"backupTimestamp\": 1797286499,",
+            "-            \"backupTimestamp\": 1797286625,",
+            "-            \"backupDate\": \"23_17_14_12_2026\",",
+            "+            \"backupDate\": \"23_17_14_12_2026\",",
+            "+            \"backupTimestamp\": 1797286625,",
+            "+            \"id\": 11,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "-            \"id\": 11,",
+            "-            \"backupTimestamp\": 1797459646,",
+            "+            \"backupTimestamp\": 1797459646,",
+            "+            \"id\": 11,",
+            "-            \"id\": 11,",
+            "+        },",
+            "+        {",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_23_24_17_12_2026.json\",",
+            "+            \"backupTimestamp\": 1797546250,",
+            "+            \"backupDate\": \"23_24_17_12_2026\"",
+            "+        },",
+            "+        {",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_23_26_17_12_2026.json\",",
+            "+            \"backupTimestamp\": 1797546375,",
+            "+            \"backupDate\": \"23_26_17_12_2026\"",
+            "-    \"lastBackup\": 1797459771",
+            "+    \"lastBackup\": 1797546375"
           ]
         }
       ]
