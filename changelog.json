@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-09T13:22:57+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 79371
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-          "status": "M",
-          "lines": [
-            "-{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558039956495147038\"}",
-            "+{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558066488404086906\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-09T15:24:33+02:00",
       "initial": false,
       "counts": {
@@ -112920,6 +112894,48 @@
           "status": "M",
           "lines": [
             "(Binärdatei / kein Text-Diff)"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-18T22:23:18+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 3,
+        "deleted": 0,
+        "total": 78627
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[jaksam_scripte]/drugs_creator/current_config.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/drugs_creator/current_config.json",
+          "status": "M",
+          "lines": [
+            "-{\"shared\":{\"npcSellingCommand\":{\"hasToSpawnPed\":false,\"enabled\":false,\"command\":\"selldrugs\"},\"npcSellingRestriction\":{\"selectedTerritories\":[],\"mode\":\"everywhere\",\"customZones\":[]},\"enableAirplaneSell\":false,\"modules\":{\"textui\":\"none\",\"dispatch\":\"codesign\",\"progressbar\":\"ox_lib\",\"logs\":\"jaksam\"},\"l",
+            "+{\"client\":{\"heightToSell\":600,\"sellUseWholeOcean\":{\"plane\":true,\"boat\":true},\"narcosModel\":\"g_m_y_salvaboss_01\",\"narcosBlip\":{\"color\":1,\"sprite\":480,\"name\":\"Narcos\",\"scale\":1},\"sellArea\":{\"plane\":{\"radius\":5,\"coords\":{\"z\":39.51,\"x\":1602.84,\"y\":3207.02}},\"boat\":{\"radius\":1,\"coords\":{\"z\":39.51,\"x\":16"
           ]
         }
       ]

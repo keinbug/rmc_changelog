@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-18 22:23 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/drugs_creator/current_config.json`
+```diff
+-{"shared":{"npcSellingCommand":{"hasToSpawnPed":false,"enabled":false,"command":"selldrugs"},"npcSellingRestriction":{"selectedTerritories":[],"mode":"everywhere","customZones":[]},"enableAirplaneSell":false,"modules":{"textui":"none","dispatch":"codesign","progressbar":"ox_lib","logs":"jaksam"},"l
++{"client":{"heightToSell":600,"sellUseWholeOcean":{"plane":true,"boat":true},"narcosModel":"g_m_y_salvaboss_01","narcosBlip":{"color":1,"sprite":480,"name":"Narcos","scale":1},"sellArea":{"plane":{"radius":5,"coords":{"z":39.51,"x":1602.84,"y":3207.02}},"boat":{"radius":1,"coords":{"z":39.51,"x":16
+```
+
 ## 2026-12-18 21:23 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -3447,20 +3463,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -[{"id":"sit_1791572244_8861","x":1225.8873,"label":"Sit Chair 4","z":68.0417,"anim":"base","dict":"timetable@ron@ig_3_couch","h":255.6565,"y":-420.7482},{"id":"sit_1791572300_6917","x":1226.4694,"label":"Sit Chair 2","z":68.0817,"anim":"ig_5_p3_base","dict":"timetable@ron@ig_5_p3","h":271.1957,"y":
 +[{"label":"Sit Chair 4","z":68.0417,"dict":"timetable@ron@ig_3_couch","h":255.6565,"x":1225.8873,"anim":"base","id":"sit_1791572244_8861","y":-420.7482},{"label":"Sit Chair 2","z":68.0817,"dict":"timetable@ron@ig_5_p3","h":271.1957,"x":1226.4694,"anim":"ig_5_p3_base","id":"sit_1791572300_6917","y":
-```
-
-## 2026-12-14 18:23 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"sozialstunden":{"url":"https://discord.com/api/webhooks/1552971083731181709/***","channelId":"1552971081491419187","webhookId":"1552971083731181709"},"esx_resources":{"url":"https://discord.com/api/webhooks/1557386349395583076/***","channelId":"1557386346782265425","webhookId":"155738
-+{"webhooks":{"me":{"webhookId":"1513950212480307490","url":"https://discord.com/api/webhooks/1513950212480307490/***","channelId":"1513950191936344245"},"freecam_photo":{"webhookId":"1551520460649406564","url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"15515197886757684
 ```
