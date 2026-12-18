@@ -2,6 +2,31 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-18 14:22 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[selfcode]/api_new/admins.json`
+```diff
+-  {
+-    "$schema": 1,
+-    "name": "RMC-Esel",
+-    "master": false,
+-    "password_hash": "$2a$11$.6UBPzjh3CxD02sQRnt1se.1S95xjzjnhY3CfI37cVFFb/gef1kGW",
+-    "password_temporary": true,
+-    "providers": {},
+-    "permissions": [
+-      "players.direct_message",
+-      "players.warn",
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
+-        midnight_elite = {
+-            label = 'Midnight Elite',
+-            blipColor = 27,      -- Lila
++        white_noire = {
++            label = 'White Noire',
++            blipColor = 2,       -- Gelb
+```
+
 ## 2026-12-18 10:22 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -3435,20 +3460,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-12-13T17:01:01Z","webhooks":{"txadmin":{"url":"https://discord.com/api/webhooks/1552989826213617715/***","webhookId":"1552989826213617715","channelId":"1552989823604756600"},"marriage":{"url":"https://discord.com/api/webhooks/1467556382038429901/***","webhookId":"1467556382038429
 +{"updatedAt":"2026-12-13T23:01:09Z","webhooks":{"basicneeds":{"channelId":"1417917687723724872","webhookId":"1552971931869777932","url":"https://discord.com/api/webhooks/1552971931869777932/***"},"joinleave":{"channelId":"1570427413605781594","webhookId":"1570427416076091415","url":"https://discord
-```
-
-## 2026-12-13 23:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--            "backupTimestamp": 1796766957,
--            "backupDate": "22_55_08_12_2026",
--            "backupFile": "banlist_22_55_08_12_2026.json",
--            "id": 11
--        },
--        {
--            "backupTimestamp": 1796767082,
--            "backupDate": "22_58_08_12_2026",
--            "backupFile": "banlist_22_58_08_12_2026.json",
--            "id": 11
 ```

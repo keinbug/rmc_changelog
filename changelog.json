@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-09T08:23:21+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 79371
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-          "status": "M",
-          "lines": [
-            "-{\"channelId\":\"1550507281396011150\",\"messageId\":\"1557953968288833579\"}",
-            "+{\"channelId\":\"1550507281396011150\",\"messageId\":\"1557994129999532136\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-09T10:22:53+02:00",
       "initial": false,
       "counts": {
@@ -112963,6 +112937,58 @@
           "lines": [
             "-{\"updatedAt\":\"2026-12-17T17:01:27Z\",\"webhooks\":{\"esx_test\":{\"channelId\":\"1557386329686413342\",\"webhookId\":\"1557386332483887194\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\",\"url\":\"https://discord.co",
             "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"faction\":{\"channelId\":\"1551161570439208960\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\"},\"freecam_photo\":{\"channelId\":\"1551519788675768410\",\"url\":\"https://discord.com/api/webhooks/155152046064940"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-18T14:22:37+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 78627
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/api_new/admins.json",
+        "resources/[selfcode]/rmc_core/config.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/api_new/admins.json",
+          "status": "M",
+          "lines": [
+            "-  {",
+            "-    \"$schema\": 1,",
+            "-    \"name\": \"RMC-Esel\",",
+            "-    \"master\": false,",
+            "-    \"password_hash\": \"$2a$11$.6UBPzjh3CxD02sQRnt1se.1S95xjzjnhY3CfI37cVFFb/gef1kGW\",",
+            "-    \"password_temporary\": true,",
+            "-    \"providers\": {},",
+            "-    \"permissions\": [",
+            "-      \"players.direct_message\",",
+            "-      \"players.warn\",",
+            "-      \"players.kick\",",
+            "-      \"players.ban\",",
+            "-      \"players.freeze\"",
+            "-    ]",
+            "-  },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "-        midnight_elite = {",
+            "-            label = 'Midnight Elite',",
+            "-            blipColor = 27,      -- Lila",
+            "+        white_noire = {",
+            "+            label = 'White Noire',",
+            "+            blipColor = 2,       -- Gelb"
           ]
         }
       ]
