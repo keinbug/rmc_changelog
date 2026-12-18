@@ -2,6 +2,52 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-19 00:23 Uhr
+**+1** neu · **~5** geändert · **-0** gelöscht
+`+ resources/[selfcode]/rmc_core/server/tennis.lua.bak-tennis-net-20261218`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-            "backupDate": "23_11_13_12_2026",
+-            "backupTimestamp": 1797199873,
+-            "backupFile": "banlist_23_11_13_12_2026.json"
+-        },
+-        {
+-            "id": 11,
+-            "backupDate": "23_13_13_12_2026",
++            "backupFile": "banlist_23_13_13_12_2026.json",
+-            "backupFile": "banlist_23_13_13_12_2026.json"
++            "backupDate": "23_13_13_12_2026"
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-18T17:01:03Z","webhooks":{"esx_jobs":{"webhookId":"1557386364578955274","url":"https://discord.com/api/webhooks/1557386364578955274/***","channelId":"1557386361172918374"},"default":{"webhookId":"1551161552537653269","url":"https://discord.com/api/webhooks/1551161552537653269/
++{"categoryId":"1551161549018759170","webhooks":{"frak":{"channelId":"1552971094267527169","webhookId":"1552971096847028264","url":"https://discord.com/api/webhooks/1552971096847028264/***"},"esx_jobs":{"channelId":"1557386361172918374","webhookId":"1557386364578955274","url":"https://discord.com/ap
+```
+`~ resources/[selfcode]/rmc_core/server/tennis.lua`
+```diff
+-    local object = CreateObject(model, x, y, z, true, true, false)
+-    if object == 0 or not DoesEntityExist(object) then return 0, 0 end
+-    local timeout = GetGameTimer() + 2000
+-    local netId = NetworkGetNetworkIdFromEntity(object)
++    -- Server-side CreateObject can return before the network object is registered.
++    -- NoOffset avoids the server RPC offset issue; allow replication time before
++    -- asking for the network ID.
++    local object = CreateObjectNoOffset(model, x, y, z, true, true, false)
++    if object == 0 or not DoesEntityExist(object) then
++        print(('[rmc_core:tennis] CreateObjectNoOffset failed: model=%s at %.2f, %.2f, %.2f'):format(model, x, y, z))
+```
+
 ## 2026-12-18 23:23 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -3426,28 +3472,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[stream]/[mlo]/[tstudio]/tstudio_ammunation/stream/ytyp/tstudio_qx_ammunation_uvanim.ytyp`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-14 20:23 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
-+        {
-+            "receiver_name": "Coco Milano",
-+            "reason": "Einzahlung auf Bankkonto",
-+            "date": "2026/12/14 - 19:30:50",
-+            "type": "deposit",
-+            "value": 455000,
-+            "sender_name": "Geldbörse",
-+            "sender_identifier": "bank",
-+            "receiver_identifier": "char1:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c"
-+        },
 ```
