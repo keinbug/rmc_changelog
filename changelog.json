@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-09T05:23:24+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 79371
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-          "status": "M",
-          "lines": [
-            "-{\"channelId\":\"1550507281396011150\",\"messageId\":\"1557933677806358601\"}",
-            "+{\"channelId\":\"1550507281396011150\",\"messageId\":\"1557953968288833579\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-09T08:23:21+02:00",
       "initial": false,
       "counts": {
@@ -112963,6 +112937,32 @@
             "+            \"backupDate\": \"23_26_17_12_2026\"",
             "-    \"lastBackup\": 1797459771",
             "+    \"lastBackup\": 1797546375"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-18T10:22:37+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 78627
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-17T17:01:27Z\",\"webhooks\":{\"esx_test\":{\"channelId\":\"1557386329686413342\",\"webhookId\":\"1557386332483887194\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\",\"url\":\"https://discord.co",
+            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"faction\":{\"channelId\":\"1551161570439208960\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\"},\"freecam_photo\":{\"channelId\":\"1551519788675768410\",\"url\":\"https://discord.com/api/webhooks/155152046064940"
           ]
         }
       ]
