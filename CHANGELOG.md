@@ -2,6 +2,31 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-20 00:22 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
++            "backupTimestamp": 1797286625,
++            "backupDate": "23_17_14_12_2026",
+-            "backupFile": "banlist_23_13_13_12_2026.json",
+-            "backupTimestamp": 1797199998,
+-            "backupDate": "23_13_13_12_2026"
++            "backupFile": "banlist_23_17_14_12_2026.json"
++            "backupTimestamp": 1797373062,
++            "backupDate": "23_17_15_12_2026",
+-            "backupFile": "banlist_23_14_14_12_2026.json",
+-            "backupTimestamp": 1797286499,
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-19T17:58:32Z","webhooks":{"esx_resources":{"url":"https://discord.com/api/webhooks/1557386349395583076/***","channelId":"1557386346782265425","webhookId":"1557386349395583076"},"esx_jobs":{"url":"https://discord.com/api/webhooks/1557386364578
++{"categoryId":"1551161549018759170","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","channelId":"1551161570439208960","webhookId":"1551161573194731652"},"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"15529710993172111
+```
+
 ## 2026-12-19 19:23 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -2495,20 +2520,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +    -- Ein gemeinsamer Snapshot verhindert, dass die Felder über eine Sekundengrenze laufen.
 +    local now = os.date('*t')
 +    TriggerClientEvent('realtime:event', target, now.hour, now.min, now.sec)
-```
-
-## 2026-12-15 15:23 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-15T09:01:01Z","webhooks":{"troll":{"webhookId":"1552971107500433498","channelId":"1552971103910236172","url":"https://discord.com/api/webhooks/1552971107500433498/***"},"doors":{"webhookId":"1559665847771988080","channelId":"15596658453309072
-+{"updatedAt":"2026-12-15T14:20:50Z","categoryId":"1551161549018759170","webhooks":{"esx_chat":{"webhookId":"1557386337580220497","channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***"},"faction":{"webhookId":"1551161573194731652","channelId":"155116157043
 ```
