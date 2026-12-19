@@ -2,99 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-09T20:24:08+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 2,
-        "deleted": 0,
-        "total": 81742
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-        "resources/[okok]/okokBanking/transactions.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-          "status": "M",
-          "lines": [
-            "-{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558150186482671638\"}",
-            "+{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558174842577223761\"}"
-          ]
-        },
-        {
-          "path": "resources/[okok]/okokBanking/transactions.json",
-          "status": "M",
-          "lines": [
-            "+        {",
-            "+            \"value\": 10000,",
-            "+            \"date\": \"2026/10/09 - 19:27:18\",",
-            "+            \"receiver_identifier\": \"bank\",",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
-            "+            \"sender_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"sender_name\": \"Fabi Huber\",",
-            "+            \"receiver_name\": \"Geldbörse\"",
-            "+        },",
-            "+        {",
-            "+            \"value\": 10000,",
-            "+            \"date\": \"2026/10/09 - 19:27:10\",",
-            "+            \"receiver_identifier\": \"bank\",",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
-            "+            \"sender_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"sender_name\": \"Fabi Huber\",",
-            "+            \"receiver_name\": \"Geldbörse\"",
-            "+        },",
-            "+        {",
-            "+            \"value\": 10000,",
-            "+            \"date\": \"2026/10/09 - 19:27:01\",",
-            "+            \"receiver_identifier\": \"bank\",",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
-            "+            \"sender_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"sender_name\": \"Fabi Huber\",",
-            "+            \"receiver_name\": \"Geldbörse\"",
-            "+        },",
-            "+        {",
-            "+            \"value\": 10000,",
-            "+            \"date\": \"2026/10/09 - 19:26:55\",",
-            "+            \"receiver_identifier\": \"bank\",",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
-            "+            \"sender_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"sender_name\": \"Fabi Huber\",",
-            "+            \"receiver_name\": \"Geldbörse\"",
-            "+        },",
-            "+        {",
-            "+            \"value\": 10000,",
-            "+            \"date\": \"2026/10/09 - 19:26:53\",",
-            "+            \"receiver_identifier\": \"bank\",",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
-            "+            \"sender_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"sender_name\": \"Fabi Huber\",",
-            "+            \"receiver_name\": \"Geldbörse\"",
-            "+        },",
-            "+        {",
-            "+            \"value\": 10000,",
-            "+            \"date\": \"2026/10/09 - 19:26:49\",",
-            "+            \"receiver_identifier\": \"bank\",",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
-            "+            \"sender_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"sender_name\": \"Fabi Huber\",",
-            "+            \"receiver_name\": \"Geldbörse\"",
-            "+        },"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-09T21:24:14+02:00",
       "initial": false,
       "counts": {
@@ -109212,6 +109119,48 @@
           "lines": [
             "-{\"webhooks\":{\"lager\":{\"webhookId\":\"1551161582942158879\",\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\"},\"freecam_photo\":{\"webhookId\":\"1551520460649406564\",\"channelId\":\"1551519788675768410\",\"url\":\"https://discord.com/api/webhooks/155152046064940656",
             "+{\"webhooks\":{\"troll\":{\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\"},\"default\":{\"channelId\":\"1551161550096699392\",\"webhookId\":\"1551161552537653269\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\""
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-19T19:23:24+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 3,
+        "deleted": 0,
+        "total": 78628
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"troll\":{\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\"},\"default\":{\"channelId\":\"1551161550096699392\",\"webhookId\":\"1551161552537653269\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\"",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-19T17:58:32Z\",\"webhooks\":{\"esx_resources\":{\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"channelId\":\"1557386346782265425\",\"webhookId\":\"1557386349395583076\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578"
           ]
         }
       ]
