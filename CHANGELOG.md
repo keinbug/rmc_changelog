@@ -2,6 +2,27 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-20 10:22 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char4:95e98569cca18ee079f5fe27ab54152ede42f277": [
+-        {
+-            "receiver_identifier": "char4:95e98569cca18ee079f5fe27ab54152ede42f277",
+-            "value": 3016,
+-            "reason": "Savings account interest payment (Period 45)",
+-            "receiver_name": "Savings Account",
+-            "date": "2026/11/26 - 10:01:09",
+-            "sender_name": "Savings Interest",
+-            "sender_identifier": "bank",
+-            "type": "interest_savings"
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","channelId":"1551161570439208960","webhookId":"1551161573194731652"},"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"15529710993172111
++{"categoryId":"1551161549018759170","webhooks":{"esx_useractions":{"webhookId":"1557386342755991582","url":"https://discord.com/api/webhooks/1557386342755991582/***","channelId":"1557386339866120252"},"me":{"webhookId":"1513950212480307490","url":"https://discord.com/api/webhooks/151395021248030749
+```
+
 ## 2026-12-20 00:22 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -2478,46 +2499,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","updatedAt":"2026-12-15T16:04:01Z","webhooks":{"esx_paycheck":{"channelId":"1557386352226598913","webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***"},"hotdog":{"channelId":"1474547082076622979","webhookId":"147454710
 +{"updatedAt":"2026-12-15T17:01:16Z","categoryId":"1551161549018759170","webhooks":{"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","channelId":"1551161575690211428","webhookId":"1551161578009796630"},"esx_test":{"url":"https://discord.com/api/webhooks/15573863324838871
-```
-
-## 2026-12-15 17:23 Uhr
-**+0** neu · **~5** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/client/real_time.lua`
-```diff
--    if sceneLock then return end
-+    if sceneLock or type(h) ~= 'number' or type(m) ~= 'number' or type(s) ~= 'number' then return end
-+local function requestRealtimeSync()
-+    TriggerServerEvent('realtime:event')
-+end
-+
-+-- Charakterauswahl/Spawn kann eine Vorschau-Uhrzeit setzen. Danach immer
-+-- erneut mit dem Server abgleichen, statt auf einen Core-Neustart zu warten.
-+AddEventHandler('esx:onPlayerSpawn', function()
-+    SetTimeout(1500, requestRealtimeSync)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-15T14:20:50Z","categoryId":"1551161549018759170","webhooks":{"esx_chat":{"webhookId":"1557386337580220497","channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***"},"faction":{"webhookId":"1551161573194731652","channelId":"155116157043
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-15T16:04:01Z","webhooks":{"esx_paycheck":{"channelId":"1557386352226598913","webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***"},"hotdog":{"channelId":"1474547082076622979","webhookId":"147454710
-```
-`~ resources/[selfcode]/rmc_core/server/real_time.lua`
-```diff
--    TriggerClientEvent(
--        'realtime:event',
--        target,
--        tonumber(os.date('%H')),
--        tonumber(os.date('%M')),
--        tonumber(os.date('%S'))
--    )
-+    -- Ein gemeinsamer Snapshot verhindert, dass die Felder über eine Sekundengrenze laufen.
-+    local now = os.date('*t')
-+    TriggerClientEvent('realtime:event', target, now.hour, now.min, now.sec)
 ```
