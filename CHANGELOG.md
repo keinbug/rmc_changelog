@@ -2,6 +2,163 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-20 16:23 Uhr
+**+8** neu · **~13** geändert · **-1** gelöscht
+`+ backups/rmc_boom/client.lua.bak-groundfix`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_boom/client.lua.bak-groundfix2`
+```diff
++ Neue Datei
+```
+`+ backups/rmc_boom/server.lua.bak-groundfix2`
+```diff
++ Neue Datei
+```
+`+ resources/[prsim]/prism_loadingscreen/web/dist/assets/index-CG-TySvq.js.bak-redmoon`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_boom/web/build/assets/index.24025d92.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_boom/web/src/components/Common/Cover.tsx.bak-playlistfix`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_boom/web/src/components/Main/DisplayPlaylist/DisplayPlaylist.tsx.bak-playlistfix`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_boom/web/src/components/Main/Main.tsx.bak-playlistfix`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[prsim]/prism_loadingscreen/web/dist/assets/index-CG-TySvq.js`
+```diff
+-\r\f\xA0\v﻿`];function fi(e,t,n){var r=e==null?``:``+e;if(t&&(r=r?r+` `+t:t),n){for(var i of Object.keys(n))if(n[i])r=r?r+` `+i:i;else if(r.length)for(var a=i.length,o=0;(o=r.indexOf(i,o))>=0;){var s=o+a;(o===0||di.includes(r[o-1]))&&(s===r.length||di.includes(r[s]))?r=(o===0?``:r.substring(0,o))
++\r\f\xA0\v﻿`];function fi(e,t,n){var r=e==null?``:``+e;if(t&&(r=r?r+` `+t:t),n){for(var i of Object.keys(n))if(n[i])r=r?r+` `+i:i;else if(r.length)for(var a=i.length,o=0;(o=r.indexOf(i,o))>=0;){var s=o+a;(o===0||di.includes(r[o-1]))&&(s===r.length||di.includes(r[s]))?r=(o===0?``:r.substring(0,o))
+-**Prism Scripts Team**`},{id:`0.9.0`,title:`Beta Release`,date:`25 Dec, 2024`,version:`v.0.9.0`,content:`# Beta Release
++**RedMoon City RP Team**`},{id:`0.9.0`,title:`Beta Release`,date:`25 Dec, 2024`,version:`v.0.9.0`,content:`# Beta Release
+-Hey, how are **you?**`}],members:[{name:`Bene Dev`,role:`Owner`,avatar:`https://i.pravatar.cc/256?img=1`},{name:`Bene Dev`,role:`Owner`,avatar:`https://i.pravatar.cc/256?img=2`},{name:`Bene Dev`,role:`Owner`,avatar:`https://i.pravatar.cc/256?img=3`},{name:`Bene Dev`,role:`Owner`,avatar:`https://i.p
++Hey, how are **you?**`}],members:[{name:`Devil`,role:`Projektleitung`,avatar:`https://api.rmc-rp.de/uploads/logo.png`},{name:`DripQueen`,role:`Projektleitung`,avatar:`https://api.rmc-rp.de/uploads/logo.png`},{name:`Lama`,role:`Stv. Projektleitung`,avatar:`https://api.rmc-rp.de/uploads/logo.png`},{n
+```
+`~ resources/[selfcode]/rmc_boom/Config.lua`
+```diff
+-        model = 'prop_boombox_01',
++        model = 'xm3_prop_xm3_boombox_01a',
+-Config.HandModel = 'prop_boombox_01'
++Config.HandModel = 'xm3_prop_xm3_boombox_01a'
+-    placingBoombox = 'Mausrad dreht die Box  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',
+-    placingBoomboxLink = 'Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_VEH_HEADLIGHT~ verbinden  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',
+-    placingMoving = 'Mausrad dreht die Box  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_FRONTEND_RRIGHT~ zurück',
+-    placingMovingLink = 'Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_VEH_HEADLIGHT~ verbinden  |  ~INPUT_FRONTEND_RRIGHT~ zurück',
++    placingBoombox = 'Pfeile versetzen fein (Shift grob)  |  Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',
++    placingBoomboxLink = 'Pfeile versetzen fein (Shift grob)  |  Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_VEH_HEADLIGHT~ verbinden  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',
+```
+`~ resources/[selfcode]/rmc_boom/client/client.lua`
+```diff
++local speakersLoadedFromNui = false
+-    print('Loading speakers')
+-    Wait(100)
+-    LoadSpeakers()
++    if not speakersLoadedFromNui then
++        speakersLoadedFromNui = true
++        LoadSpeakers()
++    end
+-    local hash = loadModel(model or 'prop_boombox_01')
++    local hash = loadModel(model or 'xm3_prop_xm3_boombox_01a')
+```
+`~ resources/[selfcode]/rmc_boom/fxmanifest.lua`
+```diff
+-  "client/**/*"
++  'client/Modules/Functions.lua',
++  'client/client.lua',
++  'client/client_edit.lua'
+-server_script {
+-  "@oxmysql/lib/MySQL.lua",
++server_scripts {
++  '@oxmysql/lib/MySQL.lua',
+-  "server/**/*"
++  'server/Modules/Functions.lua',
+```
+`~ resources/[selfcode]/rmc_boom/server/server.lua`
+```diff
+-    local model = BoxCfg(KindOf(Speakers[id])).model
+-    local ok, obj = pcall(CreateObject, model, coords, true, true, false)
+-    if not ok or not obj or obj == 0 then
++    local previous = objects[id]
++    if previous and previous ~= -1 then
++        local checked, exists = pcall(DoesEntityExist, previous)
++        if checked and exists then pcall(DeleteEntity, previous) end
++    end
++    local kind = KindOf(Speakers[id])
++    local modelName = BoxCfg(kind).model
+```
+`~ resources/[selfcode]/rmc_boom/web/build/index.html`
+```diff
+-    <script type="module" crossorigin src="./assets/index.e2c8a980.js"></script>
++    <script type="module" crossorigin src="./assets/index.24025d92.js"></script>
+```
+`~ resources/[selfcode]/rmc_boom/web/src/components/App.tsx`
+```diff
+-        setAuthor(playlist.songs[index].author);
+-        setImage('https://i.ytimg.com/vi/' + playlist.songs[index].url + '/mqdefault.jpg');
+-        setName(playlist.songs[index].name);
++        const song = Array.isArray(playlist?.songs) ? playlist.songs[index] : undefined;
++        if (!song) return;
++        setAuthor(song.author || 'Unbekannt');
++        setImage('https://i.ytimg.com/vi/' + song.url + '/mqdefault.jpg');
++        setName(song.name || 'Unbekannt');
+```
+`~ resources/[selfcode]/rmc_boom/web/src/components/Common/Cover.tsx`
+```diff
++    const songs = Array.isArray(playlist?.songs) ? playlist.songs : [];
+-            {playlist.songs.length >= 4 ? (
+-                playlist.songs.slice(0, 4).map((song, index) => (
++            {songs.length >= 4 ? (
++                songs.slice(0, 4).map((song, index) => (
+-                        src={playlist.songs.length === 0 ? 'https://media.discordapp.net/attachments/919641744704954461/1128672258425114726/Screenshot_1.png' : `https://i.ytimg.com/vi/${playlist.songs[0].url}/mqdefault.jpg`}
++                        src={songs.length === 0 ? 'https://media.discordapp.net/attachments/919641744704954461/1128672258425114726/Screenshot_1.png' : `https://i.ytimg.com/vi/${songs[0].url}/mqdefault.jpg`}
+```
+`~ resources/[selfcode]/rmc_boom/web/src/components/Main/Main.tsx`
+```diff
+-            const res = await fetchNui<Playlist[]>('getPlaylists');
+-            setPlaylists(res);
++            const res = await fetchNui<unknown>('getPlaylists');
++            const safePlaylists: Playlist[] = Array.isArray(res)
++                ? res.filter((value): value is Partial<Playlist> => typeof value === 'object' && value !== null).map((value) => ({
++                    id: typeof value.id === 'number' ? value.id : 0,
++                    name: typeof value.name === 'string' ? value.name : 'Playlist',
++                    songs: Array.isArray(value.songs) ? value.songs.filter((song): song is Playlist['songs'][number] => typeof song === 'object' && song !== null) : [],
++                }))
++                : [];
+```
+`~ resources/[selfcode]/rmc_charsystem/config.lua`
+```diff
+-    serverName = 'RMC Testserver',   -- "Welcome to <serverName>" on the empty slot screen
++    serverName = 'Redmoon City',   -- "Welcome to <serverName>" on the empty slot screen
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"esx_useractions":{"webhookId":"1557386342755991582","url":"https://discord.com/api/webhooks/1557386342755991582/***","channelId":"1557386339866120252"},"me":{"webhookId":"1513950212480307490","url":"https://discord.com/api/webhooks/151395021248030749
++{"categoryId":"1551161549018759170","webhooks":{"chopshop":{"url":"https://discord.com/api/webhooks/1552971074814218312/***","channelId":"1552971071882399744","webhookId":"1552971074814218312"},"clothing_strip":{"url":"https://discord.com/api/webhooks/1551161592467423353/***","channelId":"155116158
+```
+`− resources/[selfcode]/rmc_boom/web/build/assets/index.e2c8a980.js`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-20 10:22 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[okok]/okokBanking/transactions.json`
@@ -2483,20 +2640,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-12-15T17:01:16Z","categoryId":"1551161549018759170","webhooks":{"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","channelId":"1551161575690211428","webhookId":"1551161578009796630"},"esx_test":{"url":"https://discord.com/api/webhooks/15573863324838871
 +{"categoryId":"1551161549018759170","webhooks":{"afk":{"channelId":"1512475286229356617","webhookId":"1512475306554953789","url":"https://discord.com/api/webhooks/1512475306554953789/***"},"esx":{"channelId":"1420103430562910370","webhookId":"1557386326951592027","url":"https://discord.com/api/webh
-```
-
-## 2026-12-15 18:23 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-15T16:04:01Z","webhooks":{"esx_paycheck":{"channelId":"1557386352226598913","webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***"},"hotdog":{"channelId":"1474547082076622979","webhookId":"147454710
-+{"updatedAt":"2026-12-15T17:01:16Z","categoryId":"1551161549018759170","webhooks":{"adminjail":{"url":"https://discord.com/api/webhooks/1551161578009796630/***","channelId":"1551161575690211428","webhookId":"1551161578009796630"},"esx_test":{"url":"https://discord.com/api/webhooks/15573863324838871
 ```

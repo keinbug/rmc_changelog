@@ -2,137 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-09T23:24:13+02:00",
-      "initial": false,
-      "counts": {
-        "added": 13,
-        "modified": 1,
-        "deleted": 0,
-        "total": 81763
-      },
-      "truncated": false,
-      "added": [
-        "resources/[selfcode]/rmc_doors/client/creator.lua",
-        "resources/[selfcode]/rmc_doors/client/main.lua",
-        "resources/[selfcode]/rmc_doors/config.lua",
-        "resources/[selfcode]/rmc_doors/doors.sql",
-        "resources/[selfcode]/rmc_doors/fxmanifest.lua",
-        "resources/[selfcode]/rmc_doors/html/app.js",
-        "resources/[selfcode]/rmc_doors/html/index.html",
-        "resources/[selfcode]/rmc_doors/html/style.css",
-        "resources/[selfcode]/rmc_doors/locales/de.lua",
-        "resources/[selfcode]/rmc_doors/locales/en.lua",
-        "resources/[selfcode]/rmc_doors/server/main.lua",
-        "resources/[selfcode]/rmc_doors/shared/locale.lua",
-        "resources/[selfcode]/rmc_doors/sql/rmc_doors.sql"
-      ],
-      "modified": [
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_doors/client/creator.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/client/main.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/config.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/doors.sql",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/fxmanifest.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/html/app.js",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/html/index.html",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/html/style.css",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/locales/de.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/locales/en.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/server/main.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/shared/locale.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/sql/rmc_doors.sql",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-          "status": "M",
-          "lines": [
-            "-{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558191003817742488\"}",
-            "+{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558220457289977856\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-10T00:24:09+02:00",
       "initial": false,
       "counts": {
@@ -108647,6 +108516,372 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"faction\":{\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"channelId\":\"1551161570439208960\",\"webhookId\":\"1551161573194731652\"},\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"15529710993172111",
             "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx_useractions\":{\"webhookId\":\"1557386342755991582\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"channelId\":\"1557386339866120252\"},\"me\":{\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/151395021248030749"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-20T16:23:27+01:00",
+      "initial": false,
+      "counts": {
+        "added": 8,
+        "modified": 13,
+        "deleted": 1,
+        "total": 78635
+      },
+      "truncated": false,
+      "added": [
+        "backups/rmc_boom/client.lua.bak-groundfix",
+        "backups/rmc_boom/client.lua.bak-groundfix2",
+        "backups/rmc_boom/server.lua.bak-groundfix2",
+        "resources/[prsim]/prism_loadingscreen/web/dist/assets/index-CG-TySvq.js.bak-redmoon",
+        "resources/[selfcode]/rmc_boom/web/build/assets/index.24025d92.js",
+        "resources/[selfcode]/rmc_boom/web/src/components/Common/Cover.tsx.bak-playlistfix",
+        "resources/[selfcode]/rmc_boom/web/src/components/Main/DisplayPlaylist/DisplayPlaylist.tsx.bak-playlistfix",
+        "resources/[selfcode]/rmc_boom/web/src/components/Main/Main.tsx.bak-playlistfix"
+      ],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[prsim]/prism_loadingscreen/web/dist/assets/index-CG-TySvq.js",
+        "resources/[selfcode]/rmc_boom/Config.lua",
+        "resources/[selfcode]/rmc_boom/client/client.lua",
+        "resources/[selfcode]/rmc_boom/fxmanifest.lua",
+        "resources/[selfcode]/rmc_boom/server/server.lua",
+        "resources/[selfcode]/rmc_boom/web/build/index.html",
+        "resources/[selfcode]/rmc_boom/web/src/components/App.tsx",
+        "resources/[selfcode]/rmc_boom/web/src/components/Common/Cover.tsx",
+        "resources/[selfcode]/rmc_boom/web/src/components/Main/Main.tsx",
+        "resources/[selfcode]/rmc_charsystem/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [
+        "resources/[selfcode]/rmc_boom/web/build/assets/index.e2c8a980.js"
+      ],
+      "diffs": [
+        {
+          "path": "backups/rmc_boom/client.lua.bak-groundfix",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_boom/client.lua.bak-groundfix2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "backups/rmc_boom/server.lua.bak-groundfix2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[prsim]/prism_loadingscreen/web/dist/assets/index-CG-TySvq.js.bak-redmoon",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/assets/index.24025d92.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/src/components/Common/Cover.tsx.bak-playlistfix",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/src/components/Main/DisplayPlaylist/DisplayPlaylist.tsx.bak-playlistfix",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/src/components/Main/Main.tsx.bak-playlistfix",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[prsim]/prism_loadingscreen/web/dist/assets/index-CG-TySvq.js",
+          "status": "M",
+          "lines": [
+            "-\\r\\f\\xA0\\v﻿`];function fi(e,t,n){var r=e==null?``:``+e;if(t&&(r=r?r+` `+t:t),n){for(var i of Object.keys(n))if(n[i])r=r?r+` `+i:i;else if(r.length)for(var a=i.length,o=0;(o=r.indexOf(i,o))>=0;){var s=o+a;(o===0||di.includes(r[o-1]))&&(s===r.length||di.includes(r[s]))?r=(o===0?``:r.substring(0,o))",
+            "+\\r\\f\\xA0\\v﻿`];function fi(e,t,n){var r=e==null?``:``+e;if(t&&(r=r?r+` `+t:t),n){for(var i of Object.keys(n))if(n[i])r=r?r+` `+i:i;else if(r.length)for(var a=i.length,o=0;(o=r.indexOf(i,o))>=0;){var s=o+a;(o===0||di.includes(r[o-1]))&&(s===r.length||di.includes(r[s]))?r=(o===0?``:r.substring(0,o))",
+            "-**Prism Scripts Team**`},{id:`0.9.0`,title:`Beta Release`,date:`25 Dec, 2024`,version:`v.0.9.0`,content:`# Beta Release",
+            "+**RedMoon City RP Team**`},{id:`0.9.0`,title:`Beta Release`,date:`25 Dec, 2024`,version:`v.0.9.0`,content:`# Beta Release",
+            "-Hey, how are **you?**`}],members:[{name:`Bene Dev`,role:`Owner`,avatar:`https://i.pravatar.cc/256?img=1`},{name:`Bene Dev`,role:`Owner`,avatar:`https://i.pravatar.cc/256?img=2`},{name:`Bene Dev`,role:`Owner`,avatar:`https://i.pravatar.cc/256?img=3`},{name:`Bene Dev`,role:`Owner`,avatar:`https://i.p",
+            "+Hey, how are **you?**`}],members:[{name:`Devil`,role:`Projektleitung`,avatar:`https://api.rmc-rp.de/uploads/logo.png`},{name:`DripQueen`,role:`Projektleitung`,avatar:`https://api.rmc-rp.de/uploads/logo.png`},{name:`Lama`,role:`Stv. Projektleitung`,avatar:`https://api.rmc-rp.de/uploads/logo.png`},{n"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/Config.lua",
+          "status": "M",
+          "lines": [
+            "-        model = 'prop_boombox_01',",
+            "+        model = 'xm3_prop_xm3_boombox_01a',",
+            "-Config.HandModel = 'prop_boombox_01'",
+            "+Config.HandModel = 'xm3_prop_xm3_boombox_01a'",
+            "-    placingBoombox = 'Mausrad dreht die Box  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',",
+            "-    placingBoomboxLink = 'Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_VEH_HEADLIGHT~ verbinden  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',",
+            "-    placingMoving = 'Mausrad dreht die Box  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_FRONTEND_RRIGHT~ zurück',",
+            "-    placingMovingLink = 'Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_VEH_HEADLIGHT~ verbinden  |  ~INPUT_FRONTEND_RRIGHT~ zurück',",
+            "+    placingBoombox = 'Pfeile versetzen fein (Shift grob)  |  Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',",
+            "+    placingBoomboxLink = 'Pfeile versetzen fein (Shift grob)  |  Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_VEH_HEADLIGHT~ verbinden  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',",
+            "+    placingMoving = 'Pfeile versetzen fein (Shift grob)  |  Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ aufstellen  |  ~INPUT_FRONTEND_RRIGHT~ zurück',",
+            "+    placingMovingLink = 'Pfeile versetzen fein (Shift grob)  |  Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ aufstellen  |  ~INPUT_VEH_HEADLIGHT~ verbinden  |  ~INPUT_FRONTEND_RRIGHT~ zurück',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/client/client.lua",
+          "status": "M",
+          "lines": [
+            "+local speakersLoadedFromNui = false",
+            "-    print('Loading speakers')",
+            "-    Wait(100)",
+            "-    LoadSpeakers()",
+            "+    if not speakersLoadedFromNui then",
+            "+        speakersLoadedFromNui = true",
+            "+        LoadSpeakers()",
+            "+    end",
+            "-    local hash = loadModel(model or 'prop_boombox_01')",
+            "+    local hash = loadModel(model or 'xm3_prop_xm3_boombox_01a')",
+            "-    placingGhost = CreateObject(hash, c.x, c.y, c.z, false, false, false)",
+            "+    placingGhost = CreateObjectNoOffset(hash, c.x, c.y, c.z, false, false, false)",
+            "+    local modelMin = GetModelDimensions(hash)",
+            "+    if placingGhost == 0 or not modelMin then",
+            "+        ShowNotification(Config.Translations.modelFailed or 'Die Box konnte nicht geladen werden.')",
+            "+        stopPlacement(not isMovingPlace)",
+            "+        return",
+            "+    end",
+            "+    local placingOffsetX, placingOffsetZ = 0.0, 0.0",
+            "-            local pos = GetOffsetFromEntityInWorldCoords(ped, 0.0, Config.PlaceDistance or 2.2, 0.0)",
+            "-            SetEntityCoords(placingGhost, pos.x, pos.y, pos.z, false, false, false, false)",
+            "-            PlaceObjectOnGroundProperly(placingGhost)",
+            "-            SetEntityHeading(placingGhost, placingHeading)",
+            "-            SetEntityAlpha(placingGhost, 160, false)",
+            "-            SetEntityCollision(placingGhost, false, false)",
+            "-            FreezeEntityPosition(placingGhost, true)",
+            "-",
+            "+            DisableControlAction(0, 172, true) -- Pfeil hoch",
+            "+            DisableControlAction(0, 173, true) -- Pfeil runter",
+            "+            DisableControlAction(0, 174, true) -- Pfeil links",
+            "+            DisableControlAction(0, 175, true) -- Pfeil rechts",
+            "+",
+            "+            local step = IsControlPressed(0, 21) and 0.25 or 0.05",
+            "+            if IsDisabledControlJustPressed(0, 174) then placingOffsetX = placingOffsetX - step end",
+            "+            if IsDisabledControlJustPressed(0, 175) then placingOffsetX = placingOffsetX + step end",
+            "+            if IsDisabledControlJustPressed(0, 172) then placingOffsetZ = placingOffsetZ + step end",
+            "+            if IsDisabledControlJustPressed(0, 173) then placingOffsetZ = placingOffsetZ - step end",
+            "-            local linkTarget = findLinkTarget(GetEntityCoords(placingGhost), kind)",
+            "+            -- Knapp über Spielerhöhe suchen, damit z. B. kein Dach als Boden zählt.",
+            "+            local pos = GetOffsetFromEntityInWorldCoords(ped, placingOffsetX, Config.PlaceDistance or 2.2, 0.0)",
+            "+            RequestCollisionAtCoord(pos.x, pos.y, pos.z)",
+            "+            local hasGround, groundZ = GetGroundZFor_3dCoord(pos.x, pos.y, pos.z + 0.5, false)",
+            "+            local drop",
+            "+            SetEntityVisible(placingGhost, hasGround, false)",
+            "+            if hasGround then",
+            "+                -- Modellunterkante und manuelle Höhe genau einmal berücksichtigen.",
+            "+                drop = vector3(pos.x, pos.y, groundZ - modelMin.z + placingOffsetZ)",
+            "+                SetEntityCoordsNoOffset(placingGhost, drop.x, drop.y, drop.z, false, false, false)",
+            "+                SetEntityHeading(placingGhost, placingHeading)",
+            "+            end",
+            "+",
+            "+            local linkTarget = drop and findLinkTarget(drop, kind)",
+            "-            ShowHelpNotification(help)",
+            "+            help = help .. '  |  Links/Rechts: seitlich  |  Hoch/Runter: Hoehe  |  Shift: grob'",
+            "+            ShowHelpNotification(drop and help or 'Kein Boden erkannt. Position ändern oder mit ~INPUT_FRONTEND_RRIGHT~ abbrechen.')",
+            "-            if ready and IsControlJustPressed(0, Config.KeyToPlaceSpeaker) then",
+            "-                local drop = GetEntityCoords(placingGhost)",
+            "-                local heading = GetEntityHeading(placingGhost)",
+            "+            if ready and drop and IsControlJustPressed(0, Config.KeyToPlaceSpeaker) then",
+            "+                local heading = placingHeading"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-  \"client/**/*\"",
+            "+  'client/Modules/Functions.lua',",
+            "+  'client/client.lua',",
+            "+  'client/client_edit.lua'",
+            "-server_script {",
+            "-  \"@oxmysql/lib/MySQL.lua\",",
+            "+server_scripts {",
+            "+  '@oxmysql/lib/MySQL.lua',",
+            "-  \"server/**/*\"",
+            "+  'server/Modules/Functions.lua',",
+            "+  'server/server.lua',",
+            "+  'server/server_edit.lua'"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/server/server.lua",
+          "status": "M",
+          "lines": [
+            "-    local model = BoxCfg(KindOf(Speakers[id])).model",
+            "-    local ok, obj = pcall(CreateObject, model, coords, true, true, false)",
+            "-    if not ok or not obj or obj == 0 then",
+            "+    local previous = objects[id]",
+            "+    if previous and previous ~= -1 then",
+            "+        local checked, exists = pcall(DoesEntityExist, previous)",
+            "+        if checked and exists then pcall(DeleteEntity, previous) end",
+            "+    end",
+            "+    local kind = KindOf(Speakers[id])",
+            "+    local modelName = BoxCfg(kind).model",
+            "+    local model = type(modelName) == 'string' and joaat(modelName) or modelName",
+            "+    -- Die Vorschau liefert bereits den Modellursprung, nicht die Bodenhöhe.",
+            "+    local ok, obj = pcall(CreateObjectNoOffset, model, coords.x, coords.y, coords.z, true, true, false)",
+            "+    if not ok or not obj or obj == 0 or not DoesEntityExist(obj) then",
+            "-        return -1, 0",
+            "+        return false",
+            "-    SetEntityHeading(obj, heading or 0.0)",
+            "-    FreezeEntityPosition(obj, true)",
+            "-    local netId = 0",
+            "-    pcall(function()",
+            "-        netId = NetworkGetNetworkIdFromEntity(obj) or 0",
+            "-    end)",
+            "-    return obj, netId",
+            "+    pcall(FreezeEntityPosition, obj, true)",
+            "+    pcall(SetEntityHeading, obj, heading or 0.0)",
+            "+    -- Auch verfügbar, wenn beim Spawn noch kein Client die Box steuert.",
+            "+    Entity(obj).state:set('rmc_boom:placement', {",
+            "+        kind = kind, x = coords.x, y = coords.y, z = coords.z, heading = heading or 0.0",
+            "+    }, true)",
+            "+    return true",
+            "-    MySQL.Async.fetchAll(\"SELECT gacha_playlists.id AS playlistId, gacha_playlist_songs.id AS songIdInPlaylist, gacha_playlists.name AS PlaylistName, gacha_songs.url, gacha_songs.name, gacha_songs.author, gacha_songs.maxDuration FROM gacha_playlists_users LEFT JOIN gacha_playlist_songs ON gacha_pla",
+            "-        for k,v in pairs(results) do",
+            "+    MySQL.Async.fetchAll(\"SELECT gacha_playlists.id AS playlistId, gacha_playlist_songs.id AS songIdInPlaylist, gacha_playlists.name AS PlaylistName, gacha_songs.url, gacha_songs.name, gacha_songs.author, gacha_songs.maxDuration FROM gacha_playlists_users LEFT JOIN gacha_playlist_songs ON gacha_pla",
+            "+        local playlists = {}",
+            "+        for k,v in pairs(results or {}) do",
+            "-        cb(playlists)",
+            "+        cb(playlists or {})",
+            "+    if spawnObject then",
+            "+        if not SpawnWorldObject(id, data.coords, data.heading) then",
+            "+            Speakers[id] = nil",
+            "+            TriggerClientEvent('uni_boombox:client:notify', src, Config.Translations.modelFailed)",
+            "+            return",
+            "+        end",
+            "+    else",
+            "+        objects[id] = -1",
+            "+    end",
+            "-    local netId = 0",
+            "-    if spawnObject then",
+            "-        local _, spawnedNet = SpawnWorldObject(id, Speakers[id].coords, Speakers[id].heading)",
+            "-        netId = spawnedNet or 0",
+            "-    else",
+            "-        objects[id] = -1",
+            "-    end",
+            "-    return id, netId",
+            "+    return id",
+            "-    local id, netId = FinalizeSpeaker(src, data, true)",
+            "-    TriggerClientEvent('uni_boombox:client:groundSpeaker', src, id, netId)",
+            "+    if not FinalizeSpeaker(src, data, true) then return end",
+            "-RegisterNetEvent('uni_boombox:server:syncPlacedCoords', function(id, coords, heading)",
+            "-    local src = source"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/index.html",
+          "status": "M",
+          "lines": [
+            "-    <script type=\"module\" crossorigin src=\"./assets/index.e2c8a980.js\"></script>",
+            "+    <script type=\"module\" crossorigin src=\"./assets/index.24025d92.js\"></script>"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/src/components/App.tsx",
+          "status": "M",
+          "lines": [
+            "-        setAuthor(playlist.songs[index].author);",
+            "-        setImage('https://i.ytimg.com/vi/' + playlist.songs[index].url + '/mqdefault.jpg');",
+            "-        setName(playlist.songs[index].name);",
+            "+        const song = Array.isArray(playlist?.songs) ? playlist.songs[index] : undefined;",
+            "+        if (!song) return;",
+            "+        setAuthor(song.author || 'Unbekannt');",
+            "+        setImage('https://i.ytimg.com/vi/' + song.url + '/mqdefault.jpg');",
+            "+        setName(song.name || 'Unbekannt');"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/src/components/Common/Cover.tsx",
+          "status": "M",
+          "lines": [
+            "+    const songs = Array.isArray(playlist?.songs) ? playlist.songs : [];",
+            "-            {playlist.songs.length >= 4 ? (",
+            "-                playlist.songs.slice(0, 4).map((song, index) => (",
+            "+            {songs.length >= 4 ? (",
+            "+                songs.slice(0, 4).map((song, index) => (",
+            "-                        src={playlist.songs.length === 0 ? 'https://media.discordapp.net/attachments/919641744704954461/1128672258425114726/Screenshot_1.png' : `https://i.ytimg.com/vi/${playlist.songs[0].url}/mqdefault.jpg`}",
+            "+                        src={songs.length === 0 ? 'https://media.discordapp.net/attachments/919641744704954461/1128672258425114726/Screenshot_1.png' : `https://i.ytimg.com/vi/${songs[0].url}/mqdefault.jpg`}"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/src/components/Main/Main.tsx",
+          "status": "M",
+          "lines": [
+            "-            const res = await fetchNui<Playlist[]>('getPlaylists');",
+            "-            setPlaylists(res);",
+            "+            const res = await fetchNui<unknown>('getPlaylists');",
+            "+            const safePlaylists: Playlist[] = Array.isArray(res)",
+            "+                ? res.filter((value): value is Partial<Playlist> => typeof value === 'object' && value !== null).map((value) => ({",
+            "+                    id: typeof value.id === 'number' ? value.id : 0,",
+            "+                    name: typeof value.name === 'string' ? value.name : 'Playlist',",
+            "+                    songs: Array.isArray(value.songs) ? value.songs.filter((song): song is Playlist['songs'][number] => typeof song === 'object' && song !== null) : [],",
+            "+                }))",
+            "+                : [];",
+            "+            setPlaylists(safePlaylists);"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/config.lua",
+          "status": "M",
+          "lines": [
+            "-    serverName = 'RMC Testserver',   -- \"Welcome to <serverName>\" on the empty slot screen",
+            "+    serverName = 'Redmoon City',   -- \"Welcome to <serverName>\" on the empty slot screen"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx_useractions\":{\"webhookId\":\"1557386342755991582\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"channelId\":\"1557386339866120252\"},\"me\":{\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/151395021248030749",
+            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"chopshop\":{\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"channelId\":\"1552971071882399744\",\"webhookId\":\"1552971074814218312\"},\"clothing_strip\":{\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"channelId\":\"155116158"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/assets/index.e2c8a980.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]
