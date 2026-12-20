@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-21 00:20 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-            "backupTimestamp": 1797286625,
+-            "backupDate": "23_17_14_12_2026",
+-            "id": 11,
+-            "backupFile": "banlist_23_17_14_12_2026.json"
+-        },
+-        {
+-            "backupTimestamp": 1797373062,
+-            "backupDate": "23_17_15_12_2026",
+-            "id": 11,
+-            "backupFile": "banlist_23_17_15_12_2026.json"
+```
+
 ## 2026-12-20 23:20 Uhr
 **+5** neu · **~9** geändert · **-107** gelöscht
 `+ resources/[manuell_start]/ox_inventory/fxmanifest.lua.bak-20261220-interact-shop`
@@ -43856,51 +43872,4 @@ _… Liste gekürzt, siehe changelog.json_
 `− resources/[t1ger]/t1ger_mechanicprops/versioncheck.lua`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-16 14:22 Uhr
-**+0** neu · **~4** geändert · **-0** gelöscht
-`~ resources/[okok]/okokTuning/config.lua`
-```diff
--                  basePrice = 0,
-+                  basePrice = 10000,
--                  basePrice = 0
-+                  basePrice = 8000
--                  basePrice = 0
-+                  basePrice = 6500
--                  basePrice = 0
-+                  basePrice = 5000
--                  basePrice = 0
-+                  basePrice = 9000
-```
-`~ resources/[p_scripte]/p_policejob/fxmanifest.lua`
-```diff
--fx_version 'cerulean'
--game 'gta5'
--author 'pScripts [tebex.pscripts.store] [discord.gg/piotreqscripts]'
--description 'Advanced Police Job'
--version '2.7.6'
--lua54 'yes'
--
--dependencies {
--    'ox_lib',
--}
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
--        goldbarren  = { label = 'Goldbarren',  min = 700,  max = 850  },
--        smaragd     = { label = 'Smaragd',     min = 1000, max = 1100 },
--        rubin       = { label = 'Rubin',       min = 1000, max = 1100 },
--        diamant     = { label = 'Diamant',     min = 1600, max = 1800 },
--        eisenbarren = { label = 'Eisenbarren', min = 8,    max = 15   },
--        holzbretter = { label = 'Holzbretter', min = 5,    max = 10   },
--        plastick    = { label = 'Hardplastik', min = 6,    max = 12   },
-+        goldbarren  = { label = 'Goldbarren',  min = 350, max = 425 },
-+        smaragd     = { label = 'Smaragd',     min = 500, max = 550 },
-+        rubin       = { label = 'Rubin',       min = 500, max = 550 },
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"default":{"webhookId":"1551161552537653269","channelId":"1551161550096699392","url":"https://discord.com/api/webhooks/1551161552537653269/***"},"pepperspray":{"webhookId":"1578547771214921769","channelId":"1578547769025503283","url":"https://discord.
-+{"webhooks":{"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415","channelId":"1570427413605781594"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"15529710767182
 ```

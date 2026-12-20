@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-10T08:23:19+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 81764
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-          "status": "M",
-          "lines": [
-            "-{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558310657898844204\"}",
-            "+{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558358493306691652\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-10T10:23:19+02:00",
       "initial": false,
       "counts": {
@@ -182374,6 +182348,72 @@
           "status": "D",
           "lines": [
             "- Gelöscht"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-21T00:20:45+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 68433
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-            \"backupTimestamp\": 1797286625,",
+            "-            \"backupDate\": \"23_17_14_12_2026\",",
+            "-            \"id\": 11,",
+            "-            \"backupFile\": \"banlist_23_17_14_12_2026.json\"",
+            "-        },",
+            "-        {",
+            "-            \"backupTimestamp\": 1797373062,",
+            "-            \"backupDate\": \"23_17_15_12_2026\",",
+            "-            \"id\": 11,",
+            "-            \"backupFile\": \"banlist_23_17_15_12_2026.json\"",
+            "-        },",
+            "-        {",
+            "-            \"backupTimestamp\": 1797373187,",
+            "+            \"backupTimestamp\": 1797373187,",
+            "-            \"backupTimestamp\": 1797459646,",
+            "+            \"backupTimestamp\": 1797459646,",
+            "-            \"backupTimestamp\": 1797459771,",
+            "+            \"backupTimestamp\": 1797459771,",
+            "-            \"backupTimestamp\": 1797546250,",
+            "+            \"backupTimestamp\": 1797546250,",
+            "-            \"backupTimestamp\": 1797546375,",
+            "+            \"backupTimestamp\": 1797546375,",
+            "-            \"backupTimestamp\": 1797632876,",
+            "+            \"backupTimestamp\": 1797632876,",
+            "-            \"backupTimestamp\": 1797719349,",
+            "+            \"backupTimestamp\": 1797719349,",
+            "-            \"backupTimestamp\": 1797719474,",
+            "+            \"backupTimestamp\": 1797719474,",
+            "+        },",
+            "+        {",
+            "+            \"backupDate\": \"23_32_20_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_32_20_12_2026.json\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797805977",
+            "+        },",
+            "+        {",
+            "+            \"backupDate\": \"23_35_20_12_2026\",",
+            "+            \"backupTimestamp\": 1797806102,",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_23_35_20_12_2026.json\"",
+            "-    \"lastBackup\": 1797719474",
+            "+    \"lastBackup\": 1797806102"
           ]
         }
       ]
