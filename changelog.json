@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-10T03:23:20+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 81764
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-          "status": "M",
-          "lines": [
-            "-{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558250735559385142\"}",
-            "+{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558285981118111807\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-10T05:23:21+02:00",
       "initial": false,
       "counts": {
@@ -181160,6 +181134,203 @@
           "status": "M",
           "lines": [
             "(Secrets — Inhalt unterdrückt)"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-20T19:21:16+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 7,
+        "deleted": 0,
+        "total": 68535
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[okok]/okokBanking/transactions.json",
+        "resources/[selfcode]/rmc_boom/client/client.lua",
+        "resources/[selfcode]/rmc_boom/fxmanifest.lua",
+        "resources/[selfcode]/rmc_boom/web/build/app.js",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[okok]/okokBanking/transactions.json",
+          "status": "M",
+          "lines": [
+            "-    \"char2:f6a7d1d68111745581e11c74b2f45c0a9822fca5\": [",
+            "+    \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\": [",
+            "-            \"receiver_identifier\": \"char2:f6a7d1d68111745581e11c74b2f45c0a9822fca5\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "+            \"type\": \"card_purchase\",",
+            "+            \"reason\": \"Kartenkauf: Gold Card\",",
+            "+            \"receiver_name\": \"Bank (Kartenkauf)\",",
+            "+            \"sender_name\": \"Ashley Brooks\",",
+            "+            \"date\": \"2026/11/11 - 21:03:10\",",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"value\": 300,",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\"",
+            "+        },",
+            "+        {",
+            "+            \"type\": \"withdraw\",",
+            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "+            \"receiver_name\": \"Geldbörse\",",
+            "+            \"sender_name\": \"Ashley Brooks\",",
+            "+            \"date\": \"2026/11/11 - 21:03:03\",",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"value\": 5000,",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\"",
+            "+        },",
+            "+        {",
+            "+            \"type\": \"withdraw\",",
+            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "+            \"receiver_name\": \"cd_garage\",",
+            "+            \"sender_name\": \"Jasmin Rossi\",",
+            "+            \"date\": \"2026/10/24 - 21:00:02\",",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"value\": 500,",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\"",
+            "+        },",
+            "+        {",
+            "+            \"type\": \"withdraw\",",
+            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "+            \"receiver_name\": \"cd_garage\",",
+            "+            \"sender_name\": \"Jasmin Rossi\",",
+            "+            \"date\": \"2026/10/18 - 21:08:22\",",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"value\": 500,",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\"",
+            "+        },",
+            "+        {",
+            "+            \"type\": \"withdraw\",",
+            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "+            \"receiver_name\": \"Geldbörse\",",
+            "+            \"sender_name\": \"Emilia Walker\",",
+            "+            \"date\": \"2026/09/16 - 15:56:43\",",
+            "+            \"receiver_identifier\": \"bank\",",
+            "+            \"value\": 50000,",
+            "+            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\"",
+            "+        },",
+            "+        {",
+            "+            \"type\": \"withdraw\",",
+            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
+            "+            \"receiver_name\": \"Geldbörse\",",
+            "+            \"sender_name\": \"Nala Sibeko\",",
+            "+            \"date\": \"2026/07/11 - 00:56:45\",",
+            "+            \"receiver_identifier\": \"bank\","
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/client/client.lua",
+          "status": "M",
+          "lines": [
+            "+local serverClockOffset = 0",
+            "+local xsoundMuted = false",
+            "+local xsound8d = false",
+            "-    if not playingSlots[slot] then return end",
+            "-    SendReactMessage('stopSong', slot)",
+            "+    local current = playingSlots[slot]",
+            "+    if not current then return end",
+            "+    if current.backend == 'xsound' and GetResourceState('xsound') == 'started' then",
+            "+        exports.xsound:Destroy(current.soundName)",
+            "+    else",
+            "+        SendReactMessage('stopSong', slot)",
+            "+    end",
+            "+AddEventHandler('onResourceStop', function(resource)",
+            "+    if resource ~= GetCurrentResourceName() then return end",
+            "+    for slot in pairs(playingSlots) do stopSlot(slot) end",
+            "+end)",
+            "+",
+            "+RegisterNUICallback('localMute', function(data, cb)",
+            "+    xsoundMuted = data and data.muted == true",
+            "+    cb('ok')",
+            "+end)",
+            "+",
+            "+RegisterNUICallback('localEffect', function(data, cb)",
+            "+    xsound8d = data and data.enabled == true",
+            "+    cb('ok')",
+            "+end)",
+            "+",
+            "-        SendReactMessage('clock', serverNow + math.floor(math.max(0, roundTrip) / 2))",
+            "+        local estimatedNow = serverNow + math.floor(math.max(0, roundTrip) / 2)",
+            "+        serverClockOffset = estimatedNow - GetGameTimer()",
+            "+        SendReactMessage('clock', estimatedNow)",
+            "-        local start = not prev or prev.url ~= box.url or prev.time ~= box.time",
+            "-        if start or prev.volume ~= volume or math.abs(prev.x - x) > 0.02",
+            "-            or math.abs(prev.y - y) > 0.02 or math.abs(prev.z - z) > 0.02 then",
+            "-            local data = {repro = slot, volume = volume, position = {x = x, y = y, z = z}}",
+            "-            if start then",
+            "-                data.url, data.time, data.maxDuration = box.url, box.time, box.maxDuration",
+            "-                if audioBase ~= '' then data.audioBase = audioBase end",
+            "+        local videoId = BoomMedia.youtubeId(box.url)",
+            "+        if videoId and GetResourceState('xsound') == 'started' then",
+            "+            local name = 'rmc_boom_' .. tostring(slot)",
+            "+            local soundCoords = source.coords",
+            "+            local maxVolume = box.volume / 100",
+            "+            if xsound8d then",
+            "+                local pedCoords = GetEntityCoords(PlayerPedId())",
+            "+                local angle = (GetGameTimer() % 9000) / 9000 * (math.pi * 2)",
+            "+                local orbit = 1.8",
+            "+                soundCoords = vector3(",
+            "+                    pedCoords.x + math.cos(angle) * orbit,",
+            "+                    pedCoords.y + math.sin(angle) * orbit,",
+            "+                    pedCoords.z + 1.0",
+            "+                )",
+            "+                local virtualDistance = #(soundCoords - pedCoords)",
+            "+                local actualGain = math.max(0, 1.0 - source.distance / source.radius)",
+            "+                local virtualGain = math.max(0.05, 1.0 - virtualDistance / source.radius)",
+            "+                maxVolume = math.min(1.0, maxVolume * actualGain / virtualGain)",
+            "+            end",
+            "+            local changed = not prev or prev.backend ~= 'xsound' or prev.url ~= box.url or prev.time ~= box.time",
+            "+            if changed then",
+            "+                if prev then stopSlot(slot) end"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-  'oxmysql'",
+            "+  'oxmysql',",
+            "+  'xsound'"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/app.js",
+          "status": "M",
+          "lines": [
+            "+    api('localMute',{muted});",
+            "-  effectButton.onclick=()=>{effect8d=!effect8d;localStorage.setItem('rmc:effect8d',effect8d?'1':'0');effectButton.setAttribute('aria-pressed',String(effect8d));effectButton.textContent=effect8d?'8D: An':'8D: Aus';BoomEngine.effect(effect8d);};",
+            "+  api('localEffect',{enabled:effect8d});",
+            "+  effectButton.onclick=()=>{effect8d=!effect8d;localStorage.setItem('rmc:effect8d',effect8d?'1':'0');effectButton.setAttribute('aria-pressed',String(effect8d));effectButton.textContent=effect8d?'8D: An':'8D: Aus';BoomEngine.effect(effect8d);api('localEffect',{enabled:effect8d});};"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-20T16:51:14Z\",\"webhooks\":{\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"channelId\":\"1420103430562910370\",\"webhookId\":\"1557386326951592027\"},\"chopshop\":{\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***",
+            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"joinleave\":{\"webhookId\":\"1570427416076091415\",\"url\":\"https://discord.com/api/webhooks/1570427416076091415/***\",\"channelId\":\"1570427413605781594\"},\"join\":{\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/**"
           ]
         }
       ]
