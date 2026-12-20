@@ -2,6 +2,61 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-20 18:21 Uhr
+**+0** neu · **~8** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_boom/web/build/app.js`
+```diff
+-  const cover=url => 'art/'+ (builtin(url) ? url.slice(6,-4) : 'asphalt') + '.svg';
++  const cover=url => { const id=parseSource(url)?.id; return id && /^https:\/\/www\.youtube\.com\/watch\?v=/.test(url) ? 'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg' : 'art/'+ (builtin(url) ? url.slice(6,-4) : 'asphalt') + '.svg'; };
++  let effect8d=localStorage.getItem('rmc:effect8d')==='1';
++  const effectButton=$('effect8d');
++  effectButton.setAttribute('aria-pressed',String(effect8d));effectButton.textContent=effect8d?'8D: An':'8D: Aus';
++  effectButton.onclick=()=>{effect8d=!effect8d;localStorage.setItem('rmc:effect8d',effect8d?'1':'0');effectButton.setAttribute('aria-pressed',String(effect8d));effectButton.textContent=effect8d?'8D: An':'8D: Aus';BoomEngine.effect(effect8d);};
+-    r.append(icon(song.url.startsWith(youtube)?'youtube':'music'),meta);
++    const art=el('img','resultCover');art.src=cover(song.url);art.alt='';art.onerror=()=>{art.onerror=null;art.src='art/asphalt.svg';};r.append(art,meta);
+-    if(id && audioBase && field.value.trim()===raw){
+-      result.textContent='Audio wird vorbereitet …';
+```
+`~ resources/[selfcode]/rmc_boom/web/build/engine.js`
+```diff
++    let effect8d = false;
++    function applyEffect(s) {
++        if (!s.source || !s.panner) return;
++        s.source.disconnect();
++        if (s.oscillator) { try { s.oscillator.stop(); } catch {} s.oscillator.disconnect(); s.depth.disconnect(); s.stereo.disconnect(); }
++        s.oscillator = s.depth = s.stereo = null;
++        if (effect8d) {
++            s.stereo = context.createStereoPanner();
++            s.oscillator = context.createOscillator();
++            s.depth = context.createGain();
+```
+`~ resources/[selfcode]/rmc_boom/web/build/index.html`
+```diff
++          <button id="effect8d" class="small effect8d" type="button" aria-pressed="false">8D: Aus</button>
+```
+`~ resources/[selfcode]/rmc_boom/web/build/style.css`
+```diff
++
++.resultCover{width:42px;height:42px;object-fit:cover;border-radius:7px;flex:none}.effect8d{margin:8px auto 0;display:block}.effect8d[aria-pressed=true]{border-color:var(--hot);color:var(--hot)}
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"esx_test":{"channelId":"1557386329686413342","url":"https://discord.com/api/webhooks/1557386332483887194/***","webhookId":"1557386332483887194"},"pepperspray":{"channelId":"1578547769025503283","url":"https://discord.com/api/webhooks/1578547771214921
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-20T16:51:14Z","webhooks":{"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","channelId":"1420103430562910370","webhookId":"1557386326951592027"},"chopshop":{"url":"https://discord.com/api/webhooks/1552971074814218312/***
+```
+`~ server.cfg`
+```diff
+(Secrets — Inhalt unterdrückt)
+```
+
 ## 2026-12-20 17:34 Uhr
 **+28** neu · **~8** geändert · **-10128** gelöscht
 `+ resources/[selfcode]/rmc_boom/Media.lua`
@@ -43306,28 +43361,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"afk":{"channelId":"1512475286229356617","webhookId":"1512475306554953789","url":"https://discord.com/api/webhooks/1512475306554953789/***"},"esx":{"channelId":"1420103430562910370","webhookId":"1557386326951592027","url":"https://discord.com/api/webh
 +{"updatedAt":"2026-12-15T23:01:25Z","categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"channelId":"1557386352226598913","url":"https://discord.com/api/webhooks/1557386357381533816/***","webhookId":"1557386357381533816"},"minijobs":{"channelId":"1570426349213188196","url":"https://disco
-```
-
-## 2026-12-15 23:23 Uhr
-**+0** neu · **~1** geändert · **-2** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--            "backupFile": "banlist_23_01_10_12_2026.json",
--            "backupDate": "23_01_10_12_2026",
--            "id": 11,
--            "backupTimestamp": 1796940076
--        },
--        {
--            "backupFile": "banlist_23_03_10_12_2026.json",
--            "backupDate": "23_03_10_12_2026",
--            "id": 11,
--            "backupTimestamp": 1796940201
-```
-`− resources/[esx_addons]/EasyAdmin/backups/banlist_23_01_10_12_2026.json`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/backups/banlist_23_03_10_12_2026.json`
-```diff
-- Gelöscht
 ```
