@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-10T05:23:21+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 81764
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[manuell_start]/es_extended/server/modules/discord/panel.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[manuell_start]/es_extended/server/modules/discord/panel.json",
-          "status": "M",
-          "lines": [
-            "-{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558285981118111807\"}",
-            "+{\"channelId\":\"1550507281396011150\",\"messageId\":\"1558310657898844204\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-10T08:23:19+02:00",
       "initial": false,
       "counts": {
@@ -181331,6 +181305,1075 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-20T16:51:14Z\",\"webhooks\":{\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"channelId\":\"1420103430562910370\",\"webhookId\":\"1557386326951592027\"},\"chopshop\":{\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***",
             "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"joinleave\":{\"webhookId\":\"1570427416076091415\",\"url\":\"https://discord.com/api/webhooks/1570427416076091415/***\",\"channelId\":\"1570427413605781594\"},\"join\":{\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/**"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-20T23:20:54+01:00",
+      "initial": false,
+      "counts": {
+        "added": 5,
+        "modified": 9,
+        "deleted": 107,
+        "total": 68433
+      },
+      "truncated": false,
+      "added": [
+        "resources/[manuell_start]/ox_inventory/fxmanifest.lua.bak-20261220-interact-shop",
+        "resources/[manuell_start]/ox_inventory/modules/shops/client.lua.bak-20261220-interact-shop",
+        "resources/[manuell_start]/ox_inventory/web/images/glueckskeks.png",
+        "resources/[selfcode]/rmc_core/client/glueckskeks.lua",
+        "resources/[selfcode]/rmc_core/server/glueckskeks.lua"
+      ],
+      "modified": [
+        "cfg/inventar.cfg",
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[manuell_start]/ox_inventory/data/items.lua",
+        "resources/[manuell_start]/ox_inventory/fxmanifest.lua",
+        "resources/[manuell_start]/ox_inventory/modules/shops/client.lua",
+        "resources/[prsim]/prism_loadingscreen/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/fxmanifest.lua"
+      ],
+      "deleted": [
+        "SAVE/dolu_tool/LICENSE",
+        "SAVE/dolu_tool/README.md",
+        "SAVE/dolu_tool/client/controls.lua",
+        "SAVE/dolu_tool/client/instructionalButtons.lua",
+        "SAVE/dolu_tool/client/keybinds.lua",
+        "SAVE/dolu_tool/client/main.lua",
+        "SAVE/dolu_tool/client/menu.lua",
+        "SAVE/dolu_tool/client/modules/audio.lua",
+        "SAVE/dolu_tool/client/modules/interior.lua",
+        "SAVE/dolu_tool/client/modules/locations.lua",
+        "SAVE/dolu_tool/client/modules/object.lua",
+        "SAVE/dolu_tool/client/modules/peds.lua",
+        "SAVE/dolu_tool/client/modules/vehicles.lua",
+        "SAVE/dolu_tool/client/modules/weapons.lua",
+        "SAVE/dolu_tool/client/modules/world.lua",
+        "SAVE/dolu_tool/client/noclip.lua",
+        "SAVE/dolu_tool/client/target.lua",
+        "SAVE/dolu_tool/client/utils.lua",
+        "SAVE/dolu_tool/config.lua",
+        "SAVE/dolu_tool/fxmanifest.lua",
+        "SAVE/dolu_tool/locales/ar.json",
+        "SAVE/dolu_tool/locales/cs.json",
+        "SAVE/dolu_tool/locales/da.json",
+        "SAVE/dolu_tool/locales/de.json",
+        "SAVE/dolu_tool/locales/en.json",
+        "SAVE/dolu_tool/locales/es.json",
+        "SAVE/dolu_tool/locales/fr.json",
+        "SAVE/dolu_tool/locales/hu.json",
+        "SAVE/dolu_tool/locales/it.json",
+        "SAVE/dolu_tool/locales/ja.json",
+        "SAVE/dolu_tool/locales/pl.json",
+        "SAVE/dolu_tool/locales/pt.json",
+        "SAVE/dolu_tool/locales/th.json",
+        "SAVE/dolu_tool/locales/zh-cn.json",
+        "SAVE/dolu_tool/locales/zh-tw.json",
+        "SAVE/dolu_tool/server/main.lua",
+        "SAVE/dolu_tool/server/version.lua",
+        "SAVE/dolu_tool/shared/data/locations.json",
+        "SAVE/dolu_tool/shared/data/mloInteriors.json",
+        "SAVE/dolu_tool/shared/data/pedList.json",
+        "SAVE/dolu_tool/shared/data/radioStations.json",
+        "SAVE/dolu_tool/shared/data/staticEmitters.json",
+        "SAVE/dolu_tool/shared/data/vehicleList.json",
+        "SAVE/dolu_tool/shared/data/weaponList.json",
+        "SAVE/dolu_tool/shared/init.lua",
+        "SAVE/dolu_tool/web/build/assets/index-BzP1ScT8.js",
+        "SAVE/dolu_tool/web/build/assets/index-GPYetTxq.css",
+        "SAVE/dolu_tool/web/build/index.html",
+        "SAVE/ox_doorlock/LICENSE",
+        "SAVE/ox_doorlock/audio/data/oxdoorlock_sounds.dat54.rel",
+        "SAVE/ox_doorlock/audio/data/oxdoorlock_sounds.dat54.rel.xml",
+        "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock.awc",
+        "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock.awc.xml",
+        "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/button_remote.wav",
+        "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/door_bolt.wav",
+        "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/metal_locker.wav",
+        "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/metallic_creak.wav",
+        "SAVE/ox_doorlock/client/batch.lua",
+        "SAVE/ox_doorlock/client/esx_notify.lua",
+        "SAVE/ox_doorlock/client/main.lua",
+        "SAVE/ox_doorlock/client/utils.lua",
+        "SAVE/ox_doorlock/config.lua",
+        "SAVE/ox_doorlock/fxmanifest.lua",
+        "SAVE/ox_doorlock/locales/ar.json",
+        "SAVE/ox_doorlock/locales/cs.json",
+        "SAVE/ox_doorlock/locales/de.json",
+        "SAVE/ox_doorlock/locales/en.json",
+        "SAVE/ox_doorlock/locales/es.json",
+        "SAVE/ox_doorlock/locales/et.json",
+        "SAVE/ox_doorlock/locales/fi.json",
+        "SAVE/ox_doorlock/locales/fr.json",
+        "SAVE/ox_doorlock/locales/he.json",
+        "SAVE/ox_doorlock/locales/hr.json",
+        "SAVE/ox_doorlock/locales/hu.json",
+        "SAVE/ox_doorlock/locales/it.json",
+        "SAVE/ox_doorlock/locales/lt.json",
+        "SAVE/ox_doorlock/locales/nl.json",
+        "SAVE/ox_doorlock/locales/no.json",
+        "SAVE/ox_doorlock/locales/pl.json",
+        "SAVE/ox_doorlock/locales/pt-br.json",
+        "SAVE/ox_doorlock/locales/pt.json",
+        "SAVE/ox_doorlock/locales/ro.json",
+        "SAVE/ox_doorlock/locales/sv.json",
+        "SAVE/ox_doorlock/locales/tr.json",
+        "SAVE/ox_doorlock/locales/zh-cn.json",
+        "SAVE/ox_doorlock/locales/zh-tw.json",
+        "SAVE/ox_doorlock/server/convert.lua",
+        "SAVE/ox_doorlock/server/framework/es_extended.lua",
+        "SAVE/ox_doorlock/server/framework/nd_core.lua",
+        "SAVE/ox_doorlock/server/framework/ox_core.lua",
+        "SAVE/ox_doorlock/server/framework/qbx_core.lua",
+        "SAVE/ox_doorlock/server/hooks.lua",
+        "SAVE/ox_doorlock/server/main.lua",
+        "SAVE/ox_doorlock/server/utils.lua",
+        "SAVE/ox_doorlock/server/webhook.lua",
+        "SAVE/ox_doorlock/server/webhook_secret.lua",
+        "SAVE/ox_doorlock/sql/community_mrpd.sql",
+        "SAVE/ox_doorlock/sql/default.sql",
+        "SAVE/ox_doorlock/sql/ox_doorlock.sql",
+        "SAVE/ox_doorlock/types.lua",
+        "SAVE/ox_doorlock/web/build/assets/index.0c702034.css",
+        "SAVE/ox_doorlock/web/build/assets/index.cd27e724.js",
+        "SAVE/ox_doorlock/web/build/index.html",
+        "SAVE/ox_doorlock/web/build/sounds/button-remote.ogg",
+        "SAVE/ox_doorlock/web/build/sounds/door-bolt-4.ogg",
+        "SAVE/ox_doorlock/web/build/sounds/metal-locker.ogg",
+        "SAVE/ox_doorlock/web/build/sounds/metallic-creak.ogg"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[manuell_start]/ox_inventory/fxmanifest.lua.bak-20261220-interact-shop",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/shops/client.lua.bak-20261220-interact-shop",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/glueckskeks.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/glueckskeks.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/glueckskeks.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "cfg/inventar.cfg",
+          "status": "M",
+          "lines": [
+            "-    [\"garbage\", 1, 2, 50],",
+            "-    [\"garbage\", 1, 3],"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/items.lua",
+          "status": "M",
+          "lines": [
+            "+\t[\"glueckskeks\"] = {",
+            "+\t\tlabel = \"Glückskeks\",",
+            "+\t\tweight = 50,",
+            "+\t\tstack = true,",
+            "+\t\tclose = true,",
+            "+\t\timage = \"kekse.png\",",
+            "+\t\tdescription = \"Ein knuspriger Keks mit einer geheimnisvollen Botschaft.\",",
+            "+\t},",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'interact',"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/shops/client.lua",
+          "status": "M",
+          "lines": [
+            "+local activeShopPoint\r",
+            "+\r",
+            "+local function closeShopPrompt(point)\r",
+            "+    if activeShopPoint == point then\r",
+            "+        activeShopPoint = nil\r",
+            "+        exports['interact']:Close()\r",
+            "+    end\r",
+            "+end\r",
+            "+\r",
+            "+local function nearbyShop(point)\r",
+            "+    DrawMarker(point.marker.type, point.coords.x, point.coords.y, point.coords.z, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, point.marker.scale[1], point.marker.scale[2], point.marker.scale[3],\r",
+            "+        point.marker.colour[1], point.marker.colour[2], point.marker.colour[3], 222, false, false, 0, true, false, false, false)\r",
+            "+\r",
+            "+    if point.isClosest and point.currentDistance < 1.2 then\r",
+            "+        if activeShopPoint ~= point then\r",
+            "+            if activeShopPoint then exports['interact']:Close() end\r",
+            "+            activeShopPoint = point\r",
+            "+            exports['interact']:Open('E', point.shopLabel)\r",
+            "+        end\r",
+            "+\r",
+            "+        if IsControlJustReleased(0, 38) then\r",
+            "+            closeShopPrompt(point)\r",
+            "+            CreateThread(function()\r",
+            "+                client.shopInteract(point.type, point.invId)\r",
+            "+            end)\r",
+            "+        end\r",
+            "+    else\r",
+            "+        closeShopPrompt(point)\r",
+            "+    end\r",
+            "+end\r",
+            "-            local shopPrompt = { icon = 'fas fa-shopping-basket' }\r",
+            "-\r",
+            "+                    shopLabel = shop.label or shop.name or type,\r",
+            "-                    prompt = {\r",
+            "-                        options = shop.icon and { icon = shop.icon } or shopPrompt,\r",
+            "-                        message = ('**%s**  \\n%s'):format(label, locale('interact_prompt', GetControlInstructionalButton(0, 38, true):sub(3)))\r",
+            "-                    },\r",
+            "-\t\t\t\t\tnearby = Utils.nearbyMarker,\r",
+            "+                    nearby = nearbyShop,\r",
+            "+                    onExit = closeShopPrompt,\r"
+          ]
+        },
+        {
+          "path": "resources/[prsim]/prism_loadingscreen/config.lua",
+          "status": "M",
+          "lines": [
+            "-        defaultAvatar = \"https://api.rmc-rp.de/uploads/logo.png\"\r",
+            "+        defaultAvatar = \"https://api.rmc-rp.de/uploads/logo_animiert.gif\"\r",
+            "-        keyboard  = false,\r",
+            "-        changelog = false,\r",
+            "+        keyboard  = true,\r",
+            "+        changelog = true,\r",
+            "-        {\r",
+            "-            id      = '1.0.0',\r",
+            "-            title   = 'Patch Note',\r",
+            "-            date    = '25 April, 2024',\r",
+            "-            version = 'v.1.0.0',\r",
+            "-            content = [[## Welcome to Prism Loading Screen!\r",
+            "-\r",
+            "-# Highlights\r",
+            "-- Brand new loading screen experience\r",
+            "-\r",
+            "-## Improvements\r",
+            "-- Cleaner UI Design\r",
+            "-Kind regards,\r",
+            "-\r",
+            "-**Prism Scripts Team**]],\r",
+            "-        }\r",
+            "-        { name = 'Devil', role = 'Projektleitung', avatar = 'https://api.rmc-rp.de/uploads/logo.png' },\r",
+            "-        { name = 'DripQueen', role = 'Projektleitung', avatar = 'https://api.rmc-rp.de/uploads/logo.png' },\r",
+            "-        { name = 'Lama', role = 'Stv. Projektleitung', avatar = 'https://api.rmc-rp.de/uploads/logo.png' },\r",
+            "-        { name = 'Rottweiler', role = 'Managment', avatar = 'https://api.rmc-rp.de/uploads/logo.png' },\r",
+            "-        { name = 'Meloncat', role = 'Teamleitung', avatar = 'https://api.rmc-rp.de/uploads/logo.png' },\r",
+            "-        { name = 'Esel', role = 'Stv. Teamleitung', avatar = 'https://api.rmc-rp.de/uploads/logo.png' }\r",
+            "+        { name = 'Devil', role = 'Projektleitung', avatar = 'https://api.rmc-rp.de/uploads/logo_animiert.gif' },\r",
+            "+        { name = 'DripQueen', role = 'Projektleitung', avatar = 'https://api.rmc-rp.de/uploads/logo_animiert.gif' },\r",
+            "+        { name = 'Lama', role = 'Stv. Projektleitung', avatar = 'https://api.rmc-rp.de/uploads/logo_animiert.gif' },\r",
+            "+        { name = 'Meloncat', role = 'Teamleitung', avatar = 'https://api.rmc-rp.de/uploads/logo_animiert.gif' },\r",
+            "+        { name = 'Rottweiler', role = 'Communitymanager', avatar = 'https://api.rmc-rp.de/uploads/logo_animiert.gif' },\r",
+            "+        { name = 'Esel', role = 'Moderator', avatar = 'https://api.rmc-rp.de/uploads/logo_animiert.gif' }\r"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"joinleave\":{\"webhookId\":\"1570427416076091415\",\"url\":\"https://discord.com/api/webhooks/1570427416076091415/***\",\"channelId\":\"1570427413605781594\"},\"join\":{\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/**",
+            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"marriage\":{\"webhookId\":\"1467556382038429901\",\"channelId\":\"1467556343492640830\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\"},\"clothing_strip\":{\"webhookId\":\"1551161592467423353\",\"channelId\":\"1551161585614061618\",\"url\":\"https://disc"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'ov_hud-ws',"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/LICENSE",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/README.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/controls.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/instructionalButtons.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/keybinds.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/main.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/menu.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/modules/audio.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/modules/interior.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/modules/locations.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/modules/object.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/modules/peds.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/modules/vehicles.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/modules/weapons.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/modules/world.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/noclip.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/target.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/client/utils.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/config.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/ar.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/cs.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/da.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/de.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/en.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/es.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/fr.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/hu.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/it.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/ja.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/pl.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/pt.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/th.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/zh-cn.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/locales/zh-tw.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/server/main.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/server/version.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/shared/data/locations.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/shared/data/mloInteriors.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/shared/data/pedList.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/shared/data/radioStations.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/shared/data/staticEmitters.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/shared/data/vehicleList.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/shared/data/weaponList.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/shared/init.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/web/build/assets/index-BzP1ScT8.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/web/build/assets/index-GPYetTxq.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/dolu_tool/web/build/index.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/LICENSE",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/audio/data/oxdoorlock_sounds.dat54.rel",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/audio/data/oxdoorlock_sounds.dat54.rel.xml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock.awc",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock.awc.xml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/button_remote.wav",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/door_bolt.wav",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/metal_locker.wav",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/metallic_creak.wav",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/client/batch.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/client/esx_notify.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/client/main.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/client/utils.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/config.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/ar.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/cs.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/de.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/en.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/es.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/et.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/fi.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/fr.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/he.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/hr.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/hu.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/it.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/lt.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/nl.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/no.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/pl.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/pt-br.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/pt.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/ro.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/sv.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/tr.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/zh-cn.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/locales/zh-tw.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/server/convert.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/server/framework/es_extended.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/server/framework/nd_core.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/server/framework/ox_core.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/server/framework/qbx_core.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/server/hooks.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/server/main.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/server/utils.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/server/webhook.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/server/webhook_secret.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/sql/community_mrpd.sql",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/sql/default.sql",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/sql/ox_doorlock.sql",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/types.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/web/build/assets/index.0c702034.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/web/build/assets/index.cd27e724.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/web/build/index.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/web/build/sounds/button-remote.ogg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/web/build/sounds/door-bolt-4.ogg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/web/build/sounds/metal-locker.ogg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "SAVE/ox_doorlock/web/build/sounds/metallic-creak.ogg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]

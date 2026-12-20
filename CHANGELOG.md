@@ -2,6 +2,521 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-20 23:20 Uhr
+**+5** neu · **~9** geändert · **-107** gelöscht
+`+ resources/[manuell_start]/ox_inventory/fxmanifest.lua.bak-20261220-interact-shop`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/modules/shops/client.lua.bak-20261220-interact-shop`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/glueckskeks.png`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/glueckskeks.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/glueckskeks.lua`
+```diff
++ Neue Datei
+```
+`~ cfg/inventar.cfg`
+```diff
+-    ["garbage", 1, 2, 50],
+-    ["garbage", 1, 3],
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[manuell_start]/ox_inventory/data/items.lua`
+```diff
++	["glueckskeks"] = {
++		label = "Glückskeks",
++		weight = 50,
++		stack = true,
++		close = true,
++		image = "kekse.png",
++		description = "Ein knuspriger Keks mit einer geheimnisvollen Botschaft.",
++	},
++
+```
+`~ resources/[manuell_start]/ox_inventory/fxmanifest.lua`
+```diff
++    'interact',
+```
+`~ resources/[manuell_start]/ox_inventory/modules/shops/client.lua`
+```diff
++local activeShopPoint
++
++local function closeShopPrompt(point)
++    if activeShopPoint == point then
++        activeShopPoint = nil
++        exports['interact']:Close()
++    end
++end
++
++local function nearbyShop(point)
+```
+`~ resources/[prsim]/prism_loadingscreen/config.lua`
+```diff
+-        defaultAvatar = "https://api.rmc-rp.de/uploads/logo.png"
++        defaultAvatar = "https://api.rmc-rp.de/uploads/logo_animiert.gif"
+-        keyboard  = false,
+-        changelog = false,
++        keyboard  = true,
++        changelog = true,
+-        {
+-            id      = '1.0.0',
+-            title   = 'Patch Note',
+-            date    = '25 April, 2024',
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***","channelId":"1570427413605781594"},"join":{"webhookId":"1552971091771924552","url":"https://discord.com/api/webhooks/1552971091771924552/**
++{"categoryId":"1551161549018759170","webhooks":{"marriage":{"webhookId":"1467556382038429901","channelId":"1467556343492640830","url":"https://discord.com/api/webhooks/1467556382038429901/***"},"clothing_strip":{"webhookId":"1551161592467423353","channelId":"1551161585614061618","url":"https://disc
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
++    'ov_hud-ws',
+```
+`− SAVE/dolu_tool/LICENSE`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/README.md`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/controls.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/instructionalButtons.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/keybinds.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/main.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/menu.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/modules/audio.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/modules/interior.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/modules/locations.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/modules/object.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/modules/peds.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/modules/vehicles.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/modules/weapons.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/modules/world.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/noclip.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/target.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/client/utils.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/config.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/ar.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/cs.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/da.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/de.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/en.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/es.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/fr.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/hu.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/it.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/ja.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/pl.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/pt.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/th.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/zh-cn.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/locales/zh-tw.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/server/main.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/server/version.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/shared/data/locations.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/shared/data/mloInteriors.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/shared/data/pedList.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/shared/data/radioStations.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/shared/data/staticEmitters.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/shared/data/vehicleList.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/shared/data/weaponList.json`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/shared/init.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/web/build/assets/index-BzP1ScT8.js`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/web/build/assets/index-GPYetTxq.css`
+```diff
+- Gelöscht
+```
+`− SAVE/dolu_tool/web/build/index.html`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/LICENSE`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/audio/data/oxdoorlock_sounds.dat54.rel`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/audio/data/oxdoorlock_sounds.dat54.rel.xml`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock.awc`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock.awc.xml`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/button_remote.wav`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/door_bolt.wav`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/metal_locker.wav`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/audio/dlc_oxdoorlock/oxdoorlock/metallic_creak.wav`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/client/batch.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/client/esx_notify.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/client/main.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/client/utils.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/config.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/ar.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/cs.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/de.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/en.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/es.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/et.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/fi.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/fr.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/he.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/hr.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/hu.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/it.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/lt.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/nl.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/no.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/pl.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/pt-br.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/pt.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/ro.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/sv.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/tr.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/zh-cn.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/locales/zh-tw.json`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/server/convert.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/server/framework/es_extended.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/server/framework/nd_core.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/server/framework/ox_core.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/server/framework/qbx_core.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/server/hooks.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/server/main.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/server/utils.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/server/webhook.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/server/webhook_secret.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/sql/community_mrpd.sql`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/sql/default.sql`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/sql/ox_doorlock.sql`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/types.lua`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/web/build/assets/index.0c702034.css`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/web/build/assets/index.cd27e724.js`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/web/build/index.html`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/web/build/sounds/button-remote.ogg`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/web/build/sounds/door-bolt-4.ogg`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/web/build/sounds/metal-locker.ogg`
+```diff
+- Gelöscht
+```
+`− SAVE/ox_doorlock/web/build/sounds/metallic-creak.ogg`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-20 19:21 Uhr
 **+0** neu · **~7** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -43388,12 +43903,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"default":{"webhookId":"1551161552537653269","channelId":"1551161550096699392","url":"https://discord.com/api/webhooks/1551161552537653269/***"},"pepperspray":{"webhookId":"1578547771214921769","channelId":"1578547769025503283","url":"https://discord.
 +{"webhooks":{"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415","channelId":"1570427413605781594"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/***","webhookId":"1552971079239077968","channelId":"15529710767182
-```
-
-## 2026-12-16 10:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-15T23:01:25Z","categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"channelId":"1557386352226598913","url":"https://discord.com/api/webhooks/1557386357381533816/***","webhookId":"1557386357381533816"},"minijobs":{"channelId":"1570426349213188196","url":"https://disco
-+{"categoryId":"1551161549018759170","webhooks":{"default":{"webhookId":"1551161552537653269","channelId":"1551161550096699392","url":"https://discord.com/api/webhooks/1551161552537653269/***"},"pepperspray":{"webhookId":"1578547771214921769","channelId":"1578547769025503283","url":"https://discord.
 ```
