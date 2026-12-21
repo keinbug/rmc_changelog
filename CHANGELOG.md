@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-21 18:20 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"basicneeds":{"channelId":"1417917687723724872","webhookId":"1552971931869777932","url":"https://discord.com/api/webhooks/1552971931869777932/***"},"esx":{"channelId":"1420103430562910370","webhookId":"1557386326951592027","url":"https://discord.com/api/webhooks/1557386326951592027/***
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-21T17:01:17Z","webhooks":{"afk":{"channelId":"1512475286229356617","url":"https://discord.com/api/webhooks/1512475306554953789/***","webhookId":"1512475306554953789"},"support":{"channelId":"1552971099317211136","url":"https://discord.com/api
+```
+
 ## 2026-12-21 10:20 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -43096,20 +43104,4 @@ _… Liste gekürzt, siehe changelog.json_
 `~ resources/[stream]/[mlo]/[tstudio]/tstudio_mrpd/stream/general/ytd/tstudio_mrpd_tex_wallarts.ytd`
 ```diff
 (Binärdatei / kein Text-Diff)
-```
-
-## 2026-12-16 18:23 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-16T13:51:01Z","categoryId":"1551161549018759170","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652","channelId":"1551161570439208960"},"afk":{"url":"https://discord.com/api/webhooks/1512475306554953789/***"
-+{"webhooks":{"troll":{"channelId":"1552971103910236172","webhookId":"1552971107500433498","url":"https://discord.com/api/webhooks/1552971107500433498/***"},"lager":{"channelId":"1551161580324921455","webhookId":"1551161582942158879","url":"https://discord.com/api/webhooks/1551161582942158879/***"},
 ```
