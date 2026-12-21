@@ -2,71 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-10T12:23:36+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 0,
-        "deleted": 6,
-        "total": 81758
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [],
-      "deleted": [
-        "resources/[selfcode]/lb-lieferlos/tests/client_mocks.lua",
-        "resources/[selfcode]/lb-lieferlos/tests/client_test.py",
-        "resources/[selfcode]/lb-lieferlos/tests/mocks.lua",
-        "resources/[selfcode]/lb-lieferlos/tests/ox_test.lua",
-        "resources/[selfcode]/lb-lieferlos/tests/run.lua",
-        "resources/[selfcode]/lb-lieferlos/tests/run.py"
-      ],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/lb-lieferlos/tests/client_mocks.lua",
-          "status": "D",
-          "lines": [
-            "- Gelöscht"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/lb-lieferlos/tests/client_test.py",
-          "status": "D",
-          "lines": [
-            "- Gelöscht"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/lb-lieferlos/tests/mocks.lua",
-          "status": "D",
-          "lines": [
-            "- Gelöscht"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/lb-lieferlos/tests/ox_test.lua",
-          "status": "D",
-          "lines": [
-            "- Gelöscht"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/lb-lieferlos/tests/run.lua",
-          "status": "D",
-          "lines": [
-            "- Gelöscht"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/lb-lieferlos/tests/run.py",
-          "status": "D",
-          "lines": [
-            "- Gelöscht"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-10T13:23:50+02:00",
       "initial": false,
       "counts": {
@@ -182338,6 +182273,39 @@
           "lines": [
             "-{\"webhooks\":{\"basicneeds\":{\"channelId\":\"1417917687723724872\",\"webhookId\":\"1552971931869777932\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\"},\"esx\":{\"channelId\":\"1420103430562910370\",\"webhookId\":\"1557386326951592027\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***",
             "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-21T17:01:17Z\",\"webhooks\":{\"afk\":{\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\"},\"support\":{\"channelId\":\"1552971099317211136\",\"url\":\"https://discord.com/api"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-21T20:21:14+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 68433
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
           ]
         }
       ]

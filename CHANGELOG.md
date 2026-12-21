@@ -2,6 +2,17 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-21 20:21 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+
 ## 2026-12-21 18:20 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -43075,33 +43086,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"shared":{"locale":"de","lockpick":{"itemName":"lockpick","loseOnUse":true,"timeToLockpick":30},"alarmRadarBlip":{"interval":2,"sprite":225,"scale":1,"color":1,"duration":60}},"client":{"allowBreakingWindowsOfPlayersOwnedVehicles":true,"canSearchForKeys":false,"canTargetDrivingNPCs":true,"defaultT
 +{"shared":{"alarmRadarBlip":{"interval":2,"sprite":225,"scale":1,"duration":60,"color":1},"lockpick":{"itemName":"lockpick","timeToLockpick":30,"loseOnUse":true},"locale":"de"},"server":{"probabilityPoliceAlertNpcStolenVehicles":100,"acePermission":"vehicles_keys","vehicleAlarmsItems":{"3":"vehicle
-```
-
-## 2026-12-16 19:23 Uhr
-**+0** neu · **~6** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[okok]/okokTuning/config.lua`
-```diff
--      ChameleonPaintsPrice = 0,
-+      ChameleonPaintsPrice = 10000,
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"troll":{"channelId":"1552971103910236172","webhookId":"1552971107500433498","url":"https://discord.com/api/webhooks/1552971107500433498/***"},"lager":{"channelId":"1551161580324921455","webhookId":"1551161582942158879","url":"https://discord.com/api/webhooks/1551161582942158879/***"},
-+{"categoryId":"1551161549018759170","webhooks":{"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415","channelId":"1570427413605781594"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186
-```
-`~ resources/[stream]/[mlo]/[tstudio]/tstudio_mrpd/stream/general/ytd/tstudio_mrpd_parent_textures.ytd`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[stream]/[mlo]/[tstudio]/tstudio_mrpd/stream/general/ytd/tstudio_mrpd_tex_wallarts.ytd`
-```diff
-(Binärdatei / kein Text-Diff)
 ```
