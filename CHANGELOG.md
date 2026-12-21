@@ -2,6 +2,155 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-21 21:21 Uhr
+**+0** neu · **~4** geändert · **-29** gelöscht
+`~ resources/[jaksam_scripte]/jobs_creator/current_config.json`
+```diff
+-{"shared":{"offDutyKeepsJobActions":false,"externalScriptsNames":{"qb-core":"qb-core","qb-vehiclekeys":"qb-vehiclekeys","ox_target":"ox_target","ox_inventory":"ox_inventory","esx_society":"esx_society","esx_addonaccount":"esx_addonaccount","ox_lib":"ox_lib","qb-target":"qb-target","qb-banking":"qb-
++{"client":{"textFont":0,"freezeWhenSoftHandcuffed":false,"menuPosition":"left","useJSFourIdCard":true,"marketSellOnePerTime":true,"searchRequiresHandcuffState":true,"markerDistance":10,"enableAlarmWhenLockpicking":true,"freezeWhenHardHandcuffed":true,"targetingScript":"none","carLockpickTime":10,"l
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5": [
++    "char2:95e98569cca18ee079f5fe27ab54152ede42f277": [
+-            "type": "card_purchase",
+-            "reason": "Kartenkauf: Gold Card",
+-            "receiver_name": "Bank (Kartenkauf)",
+-            "sender_name": "Ashley Brooks",
+-            "date": "2026/11/11 - 21:03:10",
+-            "receiver_identifier": "bank",
+-            "value": 300,
+-            "sender_identifier": "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5"
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
+-    TaxJobs = { mechanic = true },
++    TaxJobs = { police = true },
+-    CheckJobs = { police = true, mechanic = true },
++    CheckJobs = { police = true },
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-21T17:01:17Z","webhooks":{"afk":{"channelId":"1512475286229356617","url":"https://discord.com/api/webhooks/1512475306554953789/***","webhookId":"1512475306554953789"},"support":{"channelId":"1552971099317211136","url":"https://discord.com/api
++{"categoryId":"1551161549018759170","webhooks":{"lager":{"channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879"},"txadmin":{"channelId":"1552989823604756600","url":"https://discord.com/api/webhooks/1552989826213617715/***
+```
+`− backups/rmc_advent-before-music-removal-20261210/client.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_advent-before-music-removal-20261210/client_tree.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_advent-before-music-removal-20261210/config.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_advent-before-music-removal-20261210/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_advent-before-music-removal-20261210/html/index.html`
+```diff
+- Gelöscht
+```
+`− backups/rmc_advent-before-music-removal-20261210/html/music.js`
+```diff
+- Gelöscht
+```
+`− backups/rmc_advent-before-music-removal-20261210/html/script.js`
+```diff
+- Gelöscht
+```
+`− backups/rmc_advent-before-music-removal-20261210/html/sounds/LIESMICH.txt`
+```diff
+- Gelöscht
+```
+`− backups/rmc_advent-before-music-removal-20261210/html/style.css`
+```diff
+- Gelöscht
+```
+`− backups/rmc_advent-before-music-removal-20261210/server.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_advent-before-music-removal-20261210/server_tree.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_boom/client.lua.bak-groundfix`
+```diff
+- Gelöscht
+```
+`− backups/rmc_boom/client.lua.bak-groundfix2`
+```diff
+- Gelöscht
+```
+`− backups/rmc_boom/server.lua.bak-groundfix2`
+```diff
+- Gelöscht
+```
+`− backups/rmc_jailsystem-20261210/README.md`
+```diff
+- Gelöscht
+```
+`− backups/rmc_jailsystem-20261210/client/main.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_jailsystem-20261210/client/work.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_jailsystem-20261210/config.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_jailsystem-20261210/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_jailsystem-20261210/server/main.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_jailsystem-20261210/server/security.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_jailsystem-20261210/server/work.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_jailsystem-20261210/server_config.lua`
+```diff
+- Gelöscht
+```
+`− backups/rmc_jailsystem-20261210/shared/utils.lua`
+```diff
+- Gelöscht
+```
+`− backups/vehicles_keys-20261210/cl_integrations-before-gps.lua`
+```diff
+- Gelöscht
+```
+`− backups/vehicles_keys-20261210/cl_integrations.lua`
+```diff
+- Gelöscht
+```
+`− backups/vehicles_keys-20261210/lockpick.lua`
+```diff
+- Gelöscht
+```
+`− backups/vehicles_keys-20261210/sv_integrations-before-gps.lua`
+```diff
+- Gelöscht
+```
+`− backups/vehicles_keys-20261210/sv_integrations.lua`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-21 20:21 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -43070,20 +43219,4 @@ _… Liste gekürzt, siehe changelog.json_
 `− resources/[stream]/[mlo]/[tstudio]/tstudio_paleto_bewo/stream/vanilla/hi@hei_cs1_02_1.ybn`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-16 20:23 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[jaksam_scripte]/vehicles_keys/current_config.json`
-```diff
--{"shared":{"locale":"de","lockpick":{"itemName":"lockpick","loseOnUse":true,"timeToLockpick":30},"alarmRadarBlip":{"interval":2,"sprite":225,"scale":1,"color":1,"duration":60}},"client":{"allowBreakingWindowsOfPlayersOwnedVehicles":true,"canSearchForKeys":false,"canTargetDrivingNPCs":true,"defaultT
-+{"shared":{"alarmRadarBlip":{"interval":2,"sprite":225,"scale":1,"duration":60,"color":1},"lockpick":{"itemName":"lockpick","timeToLockpick":30,"loseOnUse":true},"locale":"de"},"server":{"probabilityPoliceAlertNpcStolenVehicles":100,"acePermission":"vehicles_keys","vehicleAlarmsItems":{"3":"vehicle
 ```
