@@ -2,91 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-10T21:23:54+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 2,
-        "deleted": 0,
-        "total": 81826
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
-        "resources/[okok]/okokBanking/transactions.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
-          "status": "M",
-          "lines": [
-            "-    \"lastBackup\": 1791571216,",
-            "+    \"lastBackup\": 1791657760,",
-            "-            \"backupTimestamp\": 1791224822,",
-            "-            \"id\": 11,",
-            "-            \"backupFile\": \"banlist_20_27_05_10_2026.json\",",
-            "-            \"backupDate\": \"20_27_05_10_2026\"",
-            "-        },",
-            "-        {",
-            "-            \"backupTimestamp\": 1791224947,",
-            "-            \"id\": 11,",
-            "-            \"backupFile\": \"banlist_20_29_05_10_2026.json\",",
-            "-            \"backupDate\": \"20_29_05_10_2026\"",
-            "-        },",
-            "-        {",
-            "+            \"backupFile\": \"banlist_20_29_06_10_2026.json\",",
-            "-            \"backupFile\": \"banlist_20_29_06_10_2026.json\",",
-            "+            \"backupFile\": \"banlist_20_32_06_10_2026.json\",",
-            "-            \"backupFile\": \"banlist_20_32_06_10_2026.json\",",
-            "+            \"backupDate\": \"20_32_07_10_2026\",",
-            "-            \"backupDate\": \"20_32_07_10_2026\",",
-            "+            \"backupFile\": \"banlist_20_34_07_10_2026.json\",",
-            "-            \"backupFile\": \"banlist_20_34_07_10_2026.json\",",
-            "+            \"backupDate\": \"20_35_08_10_2026\",",
-            "-            \"backupDate\": \"20_35_08_10_2026\",",
-            "+            \"backupFile\": \"banlist_20_37_08_10_2026.json\",",
-            "-            \"backupFile\": \"banlist_20_37_08_10_2026.json\",",
-            "+            \"backupDate\": \"20_38_09_10_2026\",",
-            "-            \"backupDate\": \"20_38_09_10_2026\",",
-            "+            \"backupTimestamp\": 1791571216,",
-            "+            \"id\": 11,",
-            "+            \"backupFile\": \"banlist_20_40_09_10_2026.json\"",
-            "+        },",
-            "+        {",
-            "+            \"backupFile\": \"banlist_20_40_10_10_2026.json\",",
-            "+            \"backupTimestamp\": 1791657635,",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"20_40_10_10_2026\"",
-            "+        },",
-            "+        {",
-            "+            \"backupDate\": \"20_42_10_10_2026\",",
-            "+            \"backupTimestamp\": 1791657760,",
-            "-            \"backupFile\": \"banlist_20_40_09_10_2026.json\",",
-            "-            \"backupTimestamp\": 1791571216",
-            "+            \"backupFile\": \"banlist_20_42_10_10_2026.json\""
-          ]
-        },
-        {
-          "path": "resources/[okok]/okokBanking/transactions.json",
-          "status": "M",
-          "lines": [
-            "+        {",
-            "+            \"receiver_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
-            "+            \"value\": 50000,",
-            "+            \"receiver_name\": \"Fabi Huber\",",
-            "+            \"sender_name\": \"Geldbörse\",",
-            "+            \"type\": \"deposit\",",
-            "+            \"reason\": \"Einzahlung auf Kartenkonto\",",
-            "+            \"sender_identifier\": \"bank\",",
-            "+            \"date\": \"2026/10/10 - 20:27:39\"",
-            "+        },"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-10T22:23:55+02:00",
       "initial": false,
       "counts": {
@@ -181480,6 +181395,115 @@
           "status": "M",
           "lines": [
             "(Binärdatei / kein Text-Diff)"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-22T21:21:16+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 4,
+        "deleted": 0,
+        "total": 68404
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[okok]/okokBanking/transactions.json",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[okok]/okokBanking/transactions.json",
+          "status": "M",
+          "lines": [
+            "-    \"char2:95e98569cca18ee079f5fe27ab54152ede42f277\": [",
+            "-        {",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"receiver_identifier\": \"char2:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"value\": 160,",
+            "-            \"reason\": \"Savings account interest payment (Period 48)\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"sender_name\": \"Savings Interest\",",
+            "-            \"date\": \"2026/12/20 - 10:01:12\"",
+            "-        },",
+            "-        {",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"receiver_identifier\": \"char2:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"value\": 156,",
+            "-            \"reason\": \"Savings account interest payment (Period 47)\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"sender_name\": \"Savings Interest\",",
+            "-            \"date\": \"2026/12/12 - 10:00:48\"",
+            "-        },",
+            "-        {",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"receiver_identifier\": \"char2:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"value\": 152,",
+            "-            \"reason\": \"Savings account interest payment (Period 46)\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"sender_name\": \"Savings Interest\",",
+            "-            \"date\": \"2026/12/04 - 06:31:35\"",
+            "-        },",
+            "+    \"char1:dcdd8750773c33c2ce3ff658853fe0c909367dba\": [",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"receiver_identifier\": \"char2:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"value\": 148,",
+            "-            \"reason\": \"Savings account interest payment (Period 45)\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"sender_name\": \"Savings Interest\",",
+            "-            \"date\": \"2026/11/26 - 10:01:09\"",
+            "-        },",
+            "+            \"date\": \"2026/09/25 - 21:55:44\",",
+            "+            \"receiver_identifier\": \"cd_garage\",",
+            "+            \"sender_identifier\": \"char1:dcdd8750773c33c2ce3ff658853fe0c909367dba\",",
+            "+            \"type\": \"withdraw\",",
+            "+            \"sender_name\": \"Jayden Anderson\",",
+            "+            \"receiver_name\": \"cd_garage\",",
+            "+            \"reason\": \"Fahrzeugrückgabegebühr\",",
+            "+            \"value\": 500",
+            "+        }",
+            "+    ],",
+            "+    \"char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c\": [",
+            "-            \"receiver_name\": \"Savings Account\",",
+            "-            \"receiver_identifier\": \"char2:95e98569cca18ee079f5fe27ab54152ede42f277\",",
+            "-            \"value\": 145,",
+            "-            \"reason\": \"Savings account interest payment (Period 44)\",",
+            "-            \"sender_identifier\": \"bank\",",
+            "-            \"type\": \"interest_savings\",",
+            "-            \"sender_name\": \"Savings Interest\",",
+            "-            \"date\": \"2026/11/18 - 10:00:25\""
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-22T17:00:54Z\",\"webhooks\":{\"frak\":{\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"channelId\":\"1552971094267527169\",\"webhookId\":\"1552971096847028264\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/1552971079239077968/*",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-22T19:32:12Z\",\"webhooks\":{\"joinleave\":{\"webhookId\":\"1570427416076091415\",\"url\":\"https://discord.com/api/webhooks/1570427416076091415/***\",\"channelId\":\"1570427413605781594\"},\"poster\":{\"webhookId\":\"1560007815156998144\",\"url\":\"https://discord.co"
           ]
         }
       ]

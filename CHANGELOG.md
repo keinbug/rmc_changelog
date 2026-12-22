@@ -2,6 +2,35 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-22 21:21 Uhr
+**+0** neu · **~4** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char2:95e98569cca18ee079f5fe27ab54152ede42f277": [
+-        {
+-            "receiver_name": "Savings Account",
+-            "receiver_identifier": "char2:95e98569cca18ee079f5fe27ab54152ede42f277",
+-            "value": 160,
+-            "reason": "Savings account interest payment (Period 48)",
+-            "sender_identifier": "bank",
+-            "type": "interest_savings",
+-            "sender_name": "Savings Interest",
+-            "date": "2026/12/20 - 10:01:12"
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-22T17:00:54Z","webhooks":{"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","channelId":"1552971094267527169","webhookId":"1552971096847028264"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/*
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-22T19:32:12Z","webhooks":{"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***","channelId":"1570427413605781594"},"poster":{"webhookId":"1560007815156998144","url":"https://discord.co
+```
+
 ## 2026-12-22 20:21 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -41988,25 +42017,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"webhooks":{"minijobs":{"channelId":"1570426349213188196","webhookId":"1570426351809335326","url":"https://discord.com/api/webhooks/1570426351809335326/***"},"charsystem":{"channelId":"1579573031792148490","webhookId":"1579573034908393602","url":"https://discord.com/api/webhooks/157957303490839360
 +{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"faction":{"webhookId":"1551161573194731652","url":"https://discord.com/api/webhooks/1551161573194731
-```
-
-## 2026-12-17 03:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[devcore]/devcore_needs/configs/items.lua`
-```diff
-+
-+    ["pizza"] = {-- item name
-+        Size = 250,
-+        Type = 'FOOD', -- Item type 'DRINK' , 'FOOD' , 'GLASS'
-+        Prop = { -- Prop spawn data for idle & usage.
-+          Main = {
-+                Model = 'knjgh_pizzaslice1',
-+                BoneID = 18905,
-+                Offset = vector3(0.13, 0.05, 0.02),
-+                Rot = vector3(0.0, -140.0, -140.0),
-```
-`~ resources/[manuell_start]/ox_inventory/data/items.lua`
-```diff
--		weight = 500,
-+		weight = 250,
 ```
