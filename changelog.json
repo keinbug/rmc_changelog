@@ -2,40 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-10T20:23:57+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 81826
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[okok]/okokBanking/transactions.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[okok]/okokBanking/transactions.json",
-          "status": "M",
-          "lines": [
-            "+        {",
-            "+            \"receiver_identifier\": \"char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
-            "+            \"value\": 30000,",
-            "+            \"receiver_name\": \"Fabi Huber\",",
-            "+            \"sender_name\": \"Geldbörse\",",
-            "+            \"type\": \"deposit\",",
-            "+            \"reason\": \"Einzahlung auf Kartenkonto\",",
-            "+            \"sender_identifier\": \"bank\",",
-            "+            \"date\": \"2026/10/10 - 19:24:31\"",
-            "+        },"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-10T21:23:54+02:00",
       "initial": false,
       "counts": {
@@ -181481,6 +181447,39 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"clothing_strip\":{\"webhookId\":\"1551161592467423353\",\"channelId\":\"1551161585614061618\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\"},\"hotdog\":{\"webhookId\":\"1474547103081566412\",\"channelId\":\"1474547082076622979\",\"url\":\"https://discor",
             "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-22T17:00:54Z\",\"webhooks\":{\"frak\":{\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"channelId\":\"1552971094267527169\",\"webhookId\":\"1552971096847028264\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/1552971079239077968/*"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-22T20:21:10+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 68404
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
           ]
         }
       ]
