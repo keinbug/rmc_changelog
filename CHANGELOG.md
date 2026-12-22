@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-22 22:21 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[lb]/lb-phone/server/apiKeys.lua`
+```diff
+-INSTAPIC_WEBHOOK = "https://discord.com/api/webhooks/"
++INSTAPIC_WEBHOOK = "https://discord.com/api/webhooks/1475576188255867021/***"
+-BIRDY_WEBHOOK = "https://discord.com/api/webhooks/"
++BIRDY_WEBHOOK = "https://discord.com/api/webhooks/1475576440115433586/***"
++-- We recommend https://fivemanage.com/ for logs. Use code "LBLOGS" for 20% off the Logs Pro plan
+-    Default = "https://discord.com/api/webhooks/", -- set to false to disable
+-    Calls = "https://discord.com/api/webhooks/",
+-    Messages = "https://discord.com/api/webhooks/",
+-    InstaPic = "https://discord.com/api/webhooks/",
+-    Birdy = "https://discord.com/api/webhooks/",
+```
+
 ## 2026-12-22 21:21 Uhr
 **+0** neu · **~4** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -42005,16 +42021,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"faction":{"webhookId":"1551161573194731652","url":"https://discord.com/api/webhooks/1551161573194731
 +{"updatedAt":"2026-12-17T17:01:27Z","webhooks":{"esx_test":{"channelId":"1557386329686413342","webhookId":"1557386332483887194","url":"https://discord.com/api/webhooks/1557386332483887194/***"},"einreise":{"channelId":"1552971085937381431","webhookId":"1552971088328392714","url":"https://discord.co
-```
-
-## 2026-12-17 10:22 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"minijobs":{"channelId":"1570426349213188196","webhookId":"1570426351809335326","url":"https://discord.com/api/webhooks/1570426351809335326/***"},"charsystem":{"channelId":"1579573031792148490","webhookId":"1579573034908393602","url":"https://discord.com/api/webhooks/157957303490839360
-+{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"faction":{"webhookId":"1551161573194731652","url":"https://discord.com/api/webhooks/1551161573194731
 ```
