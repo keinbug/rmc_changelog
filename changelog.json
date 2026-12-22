@@ -2,103 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-11T01:24:24+02:00",
-      "initial": false,
-      "counts": {
-        "added": 3,
-        "modified": 4,
-        "deleted": 0,
-        "total": 81829
-      },
-      "truncated": false,
-      "added": [
-        "resources/[rcore]/rcore_casino/server/transactions.txt",
-        "resources/[selfcode]/rmc_api/okok_transactions.json",
-        "resources/[selfcode]/rmc_api/server/modules/banking.lua"
-      ],
-      "modified": [
-        "resources/[rcore]/rcore_casino/config_server.lua",
-        "resources/[selfcode]/rmc_api/config/api_key.lua",
-        "resources/[selfcode]/rmc_api/fxmanifest.lua",
-        "resources/[selfcode]/rmc_api/server/main.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[rcore]/rcore_casino/server/transactions.txt",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_api/okok_transactions.json",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_api/server/modules/banking.lua",
-          "status": "A",
-          "lines": [
-            "+ Neue Datei"
-          ]
-        },
-        {
-          "path": "resources/[rcore]/rcore_casino/config_server.lua",
-          "status": "M",
-          "lines": [
-            "-    Discord = false, -- whether to enable Discord notifications (check config_server.lua)\r",
-            "-    DiscordInterval = 60000 * 15, -- 15 mins\r",
-            "-    HookUrl = \"https://discord.com/api/webhooks/???!\",\r",
-            "-    LogTransactions = false, -- log all transactions to transactions.log file, also print in server console\r",
-            "+    Discord = true, -- whether to enable Discord notifications (check config_server.lua)\r",
-            "+    DiscordInterval = 10000, -- 10 sekunden\r",
-            "+    HookUrl = \"https://discord.com/api/webhooks/1558620241477767308/***\",\r",
-            "+    LogTransactions = true, -- log all transactions to transactions.log file, also print in server console\r"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_api/config/api_key.lua",
-          "status": "M",
-          "lines": [
-            "+",
-            "+-- ========================================",
-            "+--  OKOKBANKING (transactions.json)",
-            "+-- ========================================",
-            "+-- Liest die Laufzeitdatei von okokBanking. LoadResourceFile geht in die",
-            "+-- andere Resource; falls die Datei dort nicht sichtbar ist, wird der",
-            "+-- lokale Symlink okok_transactions.json genutzt.",
-            "+Config.Banking = {",
-            "+    Resource = 'okokBanking',",
-            "+    File = 'transactions.json',",
-            "+    SymlinkName = 'okok_transactions.json',",
-            "+    CacheMs = 15000,",
-            "+}"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_api/fxmanifest.lua",
-          "status": "M",
-          "lines": [
-            "+    'server/modules/banking.lua',"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_api/server/main.lua",
-          "status": "M",
-          "lines": [
-            "+    -- okokBanking (transactions.json)",
-            "+    { method = 'GET', path = '/banking/accounts',                     handler = function(req, res) BankingModule.accounts(req, res) end },",
-            "+    { method = 'GET', path = '/banking/transactions/:identifier',     handler = function(req, res, p) BankingModule.transactions(req, res, p[1]) end },",
-            "+    { method = 'GET', path = '/banking/transactions',                 handler = function(req, res) BankingModule.transactions(req, res) end },",
-            "+"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-11T02:23:52+02:00",
       "initial": false,
       "counts": {
@@ -181624,6 +181527,86 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-22T19:32:12Z\",\"webhooks\":{\"joinleave\":{\"webhookId\":\"1570427416076091415\",\"url\":\"https://discord.com/api/webhooks/1570427416076091415/***\",\"channelId\":\"1570427413605781594\"},\"poster\":{\"webhookId\":\"1560007815156998144\",\"url\":\"https://discord.co",
             "+{\"updatedAt\":\"2026-12-22T22:16:23Z\",\"webhooks\":{\"sperrzone\":{\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"1552971115209564220\",\"channelId\":\"1552971110457286766\"},\"charsystem\":{\"url\":\"https://discord.com/api/webhooks/1579573034908393602/***\",\"webhookId\":\"157957303490"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-23T00:21:10+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 68404
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-            \"backupDate\": \"23_22_16_12_2026\",",
+            "-            \"id\": 11,",
+            "-            \"backupTimestamp\": 1797459771,",
+            "-            \"backupFile\": \"banlist_23_22_16_12_2026.json\"",
+            "-        },",
+            "-        {",
+            "-            \"backupDate\": \"23_24_17_12_2026\",",
+            "+            \"backupTimestamp\": 1797546375,",
+            "-            \"backupTimestamp\": 1797546250,",
+            "-            \"backupFile\": \"banlist_23_24_17_12_2026.json\"",
+            "-        },",
+            "-        {",
+            "-            \"id\": 11,",
+            "-            \"backupTimestamp\": 1797546375,",
+            "-            \"backupDate\": \"23_27_18_12_2026\",",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"23_27_18_12_2026\",",
+            "-            \"backupDate\": \"23_29_19_12_2026\",",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"23_29_19_12_2026\",",
+            "-            \"backupDate\": \"23_31_19_12_2026\",",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"23_31_19_12_2026\",",
+            "-            \"backupDate\": \"23_32_20_12_2026\",",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"23_32_20_12_2026\",",
+            "-            \"backupDate\": \"23_35_20_12_2026\",",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"23_35_20_12_2026\",",
+            "-            \"backupDate\": \"23_36_21_12_2026\",",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"23_36_21_12_2026\",",
+            "-            \"backupDate\": \"23_38_21_12_2026\",",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"23_38_21_12_2026\",",
+            "+        },",
+            "+        {",
+            "+            \"backupFile\": \"banlist_23_39_22_12_2026.json\",",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"23_39_22_12_2026\",",
+            "+            \"backupTimestamp\": 1797979140",
+            "+        },",
+            "+        {",
+            "+            \"backupFile\": \"banlist_23_41_22_12_2026.json\",",
+            "+            \"id\": 11,",
+            "+            \"backupDate\": \"23_41_22_12_2026\",",
+            "+            \"backupTimestamp\": 1797979265",
+            "-    \"lastBackup\": 1797892717",
+            "+    \"lastBackup\": 1797979265"
           ]
         }
       ]

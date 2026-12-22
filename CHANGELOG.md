@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-23 00:21 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-            "backupDate": "23_22_16_12_2026",
+-            "id": 11,
+-            "backupTimestamp": 1797459771,
+-            "backupFile": "banlist_23_22_16_12_2026.json"
+-        },
+-        {
+-            "backupDate": "23_24_17_12_2026",
++            "backupTimestamp": 1797546375,
+-            "backupTimestamp": 1797546250,
+-            "backupFile": "banlist_23_24_17_12_2026.json"
+```
+
 ## 2026-12-22 23:21 Uhr
 **+0** neu · **~5** geändert · **-0** gelöscht
 `~ ox.db`
@@ -42030,20 +42046,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"updatedAt":"2026-12-17T17:01:27Z","webhooks":{"esx_test":{"channelId":"1557386329686413342","webhookId":"1557386332483887194","url":"https://discord.com/api/webhooks/1557386332483887194/***"},"einreise":{"channelId":"1552971085937381431","webhookId":"1552971088328392714","url":"https://discord.co
 +{"categoryId":"1551161549018759170","webhooks":{"faction":{"channelId":"1551161570439208960","url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652"},"freecam_photo":{"channelId":"1551519788675768410","url":"https://discord.com/api/webhooks/155152046064940
-```
-
-## 2026-12-18 00:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--            "backupTimestamp": 1797113242,
--            "backupDate": "23_07_12_12_2026",
--            "backupFile": "banlist_23_07_12_12_2026.json"
--        },
--        {
--            "backupTimestamp": 1797113367,
--            "backupDate": "23_09_12_12_2026",
--            "id": 11,
--            "backupFile": "banlist_23_09_12_12_2026.json"
--        },
 ```
