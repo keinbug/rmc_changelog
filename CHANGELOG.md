@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-22 10:20 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-21T23:01:27Z","webhooks":{"frak":{"channelId":"1552971094267527169","webhookId":"1552971096847028264","url":"https://discord.com/api/webhooks/1552971096847028264/***"},"esx_resources":{"channelId":"1557386346782265425","webhookId":"1557386349
++{"categoryId":"1551161549018759170","webhooks":{"clothing_strip":{"webhookId":"1551161592467423353","channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***"},"hotdog":{"webhookId":"1474547103081566412","channelId":"1474547082076622979","url":"https://discor
+```
+
 ## 2026-12-22 00:20 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -42700,28 +42708,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"categoryId":"1551161549018759170","updatedAt":"2026-12-16T23:00:59Z","webhooks":{"afk":{"url":"https://discord.com/api/webhooks/1512475306554953789/***","webhookId":"1512475306554953789","channelId":"1512475286229356617"},"esx_resources":{"url":"https://discord.com/api/webhooks/155738634939558307
 +{"webhooks":{"minijobs":{"channelId":"1570426349213188196","webhookId":"1570426351809335326","url":"https://discord.com/api/webhooks/1570426351809335326/***"},"charsystem":{"channelId":"1579573031792148490","webhookId":"1579573034908393602","url":"https://discord.com/api/webhooks/157957303490839360
-```
-
-## 2026-12-17 00:23 Uhr
-**+2** neu · **~3** geändert · **-0** gelöscht
-`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_20_16_12_2026.json`
-```diff
-+ Neue Datei
-```
-`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_22_16_12_2026.json`
-```diff
-+ Neue Datei
-```
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"joinleave":{"url":"https://discord.com/api/webhooks/1570427416076091415/***","webhookId":"1570427416076091415","channelId":"1570427413605781594"},"versicherung":{"url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-16T23:00:59Z","webhooks":{"afk":{"url":"https://discord.com/api/webhooks/1512475306554953789/***","webhookId":"1512475306554953789","channelId":"1512475286229356617"},"esx_resources":{"url":"https://discord.com/api/webhooks/155738634939558307
 ```
