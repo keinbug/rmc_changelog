@@ -2,6 +2,39 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-22 23:21 Uhr
+**+0** neu · **~5** geändert · **-0** gelöscht
+`~ ox.db`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
+-        {
+-            "date": "2026/09/25 - 21:55:44",
+-            "receiver_identifier": "cd_garage",
+-            "sender_identifier": "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba",
+-            "type": "withdraw",
+-            "sender_name": "Jayden Anderson",
+-            "receiver_name": "cd_garage",
+-            "reason": "Fahrzeugrückgabegebühr",
+-            "value": 500
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-22T19:32:12Z","webhooks":{"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***","channelId":"1570427413605781594"},"poster":{"webhookId":"1560007815156998144","url":"https://discord.co
++{"updatedAt":"2026-12-22T22:16:23Z","webhooks":{"sperrzone":{"url":"https://discord.com/api/webhooks/1552971115209564220/***","webhookId":"1552971115209564220","channelId":"1552971110457286766"},"charsystem":{"url":"https://discord.com/api/webhooks/1579573034908393602/***","webhookId":"157957303490
+```
+
 ## 2026-12-22 22:21 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[lb]/lb-phone/server/apiKeys.lua`
@@ -42013,12 +42046,4 @@ _… Liste gekürzt, siehe changelog.json_
 -            "id": 11,
 -            "backupFile": "banlist_23_09_12_12_2026.json"
 -        },
-```
-
-## 2026-12-17 18:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"faction":{"webhookId":"1551161573194731652","url":"https://discord.com/api/webhooks/1551161573194731
-+{"updatedAt":"2026-12-17T17:01:27Z","webhooks":{"esx_test":{"channelId":"1557386329686413342","webhookId":"1557386332483887194","url":"https://discord.com/api/webhooks/1557386332483887194/***"},"einreise":{"channelId":"1552971085937381431","webhookId":"1552971088328392714","url":"https://discord.co
 ```
