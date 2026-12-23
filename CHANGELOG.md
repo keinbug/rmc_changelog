@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-23 18:20 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"basicneeds":{"webhookId":"1552971931869777932","channelId":"1417917687723724872","url":"https://discord.com/api/webhooks/1552971931869777932/***"},"lager":{"webhookId":"1551161582942158879","channelId":"1551161580324921455","url":"https://discord.com
++{"updatedAt":"2026-12-23T17:01:30Z","categoryId":"1551161549018759170","webhooks":{"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879","channelId":"1551161580324921455"},"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/**
+```
+
 ## 2026-12-23 10:20 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -42025,29 +42033,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"faction":{"channelId":"1551161570439208960","url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652"},"freecam_photo":{"channelId":"1551519788675768410","url":"https://discord.com/api/webhooks/155152046064940
 +{"updatedAt":"2026-12-18T17:01:03Z","webhooks":{"esx_jobs":{"webhookId":"1557386364578955274","url":"https://discord.com/api/webhooks/1557386364578955274/***","channelId":"1557386361172918374"},"default":{"webhookId":"1551161552537653269","url":"https://discord.com/api/webhooks/1551161552537653269/
-```
-
-## 2026-12-18 14:22 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[selfcode]/api_new/admins.json`
-```diff
--  {
--    "$schema": 1,
--    "name": "RMC-Esel",
--    "master": false,
--    "password_hash": "$2a$11$.6UBPzjh3CxD02sQRnt1se.1S95xjzjnhY3CfI37cVFFb/gef1kGW",
--    "password_temporary": true,
--    "providers": {},
--    "permissions": [
--      "players.direct_message",
--      "players.warn",
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
--        midnight_elite = {
--            label = 'Midnight Elite',
--            blipColor = 27,      -- Lila
-+        white_noire = {
-+            label = 'White Noire',
-+            blipColor = 2,       -- Gelb
 ```
