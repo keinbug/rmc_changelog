@@ -2,43 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-11T02:23:52+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 81829
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[rcore]/rcore_casino/server/transactions.txt"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[rcore]/rcore_casino/server/transactions.txt",
-          "status": "M",
-          "lines": [
-            "+[2026-10-11 01:25:07] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [RemoveMoney] Money: 56658 -> 6658 [Buying VIP in casino]",
-            "+[2026-10-11 01:26:00] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [RemoveChips] Chips: 4500 -> 0 [Paying for: Roulette Ticket in Roulette]",
-            "+[2026-10-11 01:27:09] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [RemoveChips] Chips: 50000 -> 0 [Paying for: Roulette Ticket in Roulette]",
-            "+[2026-10-11 01:29:56] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [RemoveChips] Chips: 50000 -> 0 [Paying for: Roulette Ticket in Roulette]",
-            "+[2026-10-11 01:31:00] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [RemoveChips] Chips: 50000 -> 0 [Paying for: Roulette Ticket in Roulette]",
-            "+[2026-10-11 01:32:05] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [RemoveChips] Chips: 50000 -> 0 [Paying for: Roulette Ticket in Roulette]",
-            "+[2026-10-11 01:32:21] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [AddChips] Chips: 0 -> 50000 [Win: Roulette Ticket in Roulette]",
-            "+[2026-10-11 01:33:21] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [RemoveChips] Chips: 10000 -> 0 [Paying for: Trade In Chips in Cashier]",
-            "+[2026-10-11 01:33:21] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [AddMoney] Money: 6658 -> 16658 [Casino Cashier Trade In]",
-            "+[2026-10-11 01:33:55] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [RemoveMoney] Money: 16658 -> 6658 [Buying chips in casino ( 10000 )]",
-            "+[2026-10-11 01:33:55] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [AddChips] Chips: 0 -> 10000 [Win: Acquire Chips in Cashier]",
-            "+[2026-10-11 01:34:35] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [RemoveChips] Chips: 10000 -> 0 [Paying for: Trade In Chips in Cashier]",
-            "+[2026-10-11 01:34:35] [Timo Anderson - char2:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c] [AddMoney] Money: 6658 -> 16658 [Casino Cashier Trade In]"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-11T10:23:16+02:00",
       "initial": false,
       "counts": {
@@ -181607,6 +181570,40 @@
             "+            \"backupTimestamp\": 1797979265",
             "-    \"lastBackup\": 1797892717",
             "+    \"lastBackup\": 1797979265"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-23T10:20:43+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 68404
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-22T22:16:23Z\",\"webhooks\":{\"sperrzone\":{\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"1552971115209564220\",\"channelId\":\"1552971110457286766\"},\"charsystem\":{\"url\":\"https://discord.com/api/webhooks/1579573034908393602/***\",\"webhookId\":\"157957303490",
+            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"basicneeds\":{\"webhookId\":\"1552971931869777932\",\"channelId\":\"1417917687723724872\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\"},\"lager\":{\"webhookId\":\"1551161582942158879\",\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com"
           ]
         }
       ]
