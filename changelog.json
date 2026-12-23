@@ -2,82 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-11T21:23:45+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 81829
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
-          "status": "M",
-          "lines": [
-            "-    \"lastBackup\": 1791657760,",
-            "+    \"lastBackup\": 1791744310,",
-            "-        {",
-            "-            \"backupFile\": \"banlist_20_29_06_10_2026.json\",",
-            "-            \"backupTimestamp\": 1791311395,",
-            "-            \"id\": 11,",
-            "-            \"backupDate\": \"20_29_06_10_2026\"",
-            "-        },",
-            "-        {",
-            "-            \"backupFile\": \"banlist_20_32_06_10_2026.json\",",
-            "-            \"backupTimestamp\": 1791311521,",
-            "-            \"id\": 11,",
-            "-            \"backupDate\": \"20_32_06_10_2026\"",
-            "-        },",
-            "-            \"backupTimestamp\": 1791397949,",
-            "-            \"backupFile\": \"banlist_20_32_07_10_2026.json\"",
-            "+            \"backupFile\": \"banlist_20_32_07_10_2026.json\",",
-            "+            \"backupTimestamp\": 1791397949",
-            "-            \"backupFile\": \"banlist_20_34_07_10_2026.json\",",
-            "+            \"backupFile\": \"banlist_20_34_07_10_2026.json\",",
-            "-            \"backupTimestamp\": 1791484533,",
-            "-            \"backupFile\": \"banlist_20_35_08_10_2026.json\"",
-            "+            \"backupFile\": \"banlist_20_35_08_10_2026.json\",",
-            "+            \"backupTimestamp\": 1791484533",
-            "-            \"backupFile\": \"banlist_20_37_08_10_2026.json\",",
-            "+            \"backupFile\": \"banlist_20_37_08_10_2026.json\",",
-            "-            \"backupTimestamp\": 1791571091,",
-            "-            \"backupFile\": \"banlist_20_38_09_10_2026.json\"",
-            "+            \"backupFile\": \"banlist_20_38_09_10_2026.json\",",
-            "+            \"backupTimestamp\": 1791571091",
-            "-            \"backupTimestamp\": 1791571216,",
-            "-            \"backupFile\": \"banlist_20_40_09_10_2026.json\"",
-            "+            \"backupFile\": \"banlist_20_40_09_10_2026.json\",",
-            "+            \"backupTimestamp\": 1791571216",
-            "-            \"backupFile\": \"banlist_20_40_10_10_2026.json\",",
-            "+            \"backupFile\": \"banlist_20_40_10_10_2026.json\",",
-            "-            \"backupTimestamp\": 1791657760,",
-            "-            \"backupFile\": \"banlist_20_42_10_10_2026.json\"",
-            "+            \"backupFile\": \"banlist_20_42_10_10_2026.json\",",
-            "+            \"backupTimestamp\": 1791657760",
-            "+        },",
-            "+        {",
-            "+            \"backupTimestamp\": 1791744185,",
-            "+            \"id\": 11,",
-            "+            \"backupFile\": \"banlist_20_43_11_10_2026.json\",",
-            "+            \"backupDate\": \"20_43_11_10_2026\"",
-            "+        },",
-            "+        {",
-            "+            \"backupTimestamp\": 1791744310,",
-            "+            \"id\": 11,",
-            "+            \"backupFile\": \"banlist_20_45_11_10_2026.json\",",
-            "+            \"backupDate\": \"20_45_11_10_2026\""
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-12T00:23:18+02:00",
       "initial": false,
       "counts": {
@@ -181678,6 +181602,107 @@
             "+            \"value\": 3,",
             "+            \"receiver_identifier\": \"char2:726b2e82f8613191a738a5158a2b2cd5c7dbeea1\",",
             "+            \"sender_name\": \"Savings Interest\","
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-24T00:20:46+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 3,
+        "deleted": 0,
+        "total": 68404
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-            \"backupTimestamp\": 1797546375,",
+            "-            \"id\": 11,",
+            "-            \"backupDate\": \"23_26_17_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_26_17_12_2026.json\"",
+            "-        },",
+            "-        {",
+            "-            \"backupTimestamp\": 1797632876,",
+            "+            \"backupDate\": \"23_29_19_12_2026\",",
+            "-            \"backupDate\": \"23_27_18_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_27_18_12_2026.json\"",
+            "-        },",
+            "-        {",
+            "-            \"id\": 11,",
+            "-            \"backupDate\": \"23_29_19_12_2026\",",
+            "-            \"backupTimestamp\": 1797719474,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797719474,",
+            "-            \"backupTimestamp\": 1797805977,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797805977,",
+            "-            \"backupTimestamp\": 1797806102,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797806102,",
+            "-            \"backupTimestamp\": 1797892592,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797892592,",
+            "-            \"backupTimestamp\": 1797892717,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797892717,",
+            "-            \"backupFile\": \"banlist_23_39_22_12_2026.json\",",
+            "-            \"id\": 11,",
+            "-            \"backupTimestamp\": 1797979140",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797979140,",
+            "+            \"backupFile\": \"banlist_23_39_22_12_2026.json\"",
+            "-            \"backupFile\": \"banlist_23_41_22_12_2026.json\",",
+            "-            \"id\": 11,",
+            "-            \"backupTimestamp\": 1797979265",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1797979265,",
+            "+            \"backupFile\": \"banlist_23_41_22_12_2026.json\"",
+            "+        },",
+            "+        {",
+            "+            \"backupDate\": \"23_42_23_12_2026\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1798065779,",
+            "+            \"backupFile\": \"banlist_23_42_23_12_2026.json\"",
+            "+        },",
+            "+        {",
+            "+            \"backupDate\": \"23_45_23_12_2026\",",
+            "+            \"id\": 11,",
+            "+            \"backupTimestamp\": 1798065904,",
+            "+            \"backupFile\": \"banlist_23_45_23_12_2026.json\"",
+            "-    \"lastBackup\": 1797979265",
+            "+    \"lastBackup\": 1798065904"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-23T17:01:30Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"webhookId\":\"1551161582942158879\",\"channelId\":\"1551161580324921455\"},\"faction\":{\"url\":\"https://discord.com/api/webhooks/1551161573194731652/**",
+            "+{\"webhooks\":{\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"webhookId\":\"1551161592467423353\"},\"sozialstunden\":{\"channelId\":\"1552971081491419187\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"15529"
           ]
         }
       ]

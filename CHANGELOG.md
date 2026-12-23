@@ -2,6 +2,31 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-24 00:20 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-            "backupTimestamp": 1797546375,
+-            "id": 11,
+-            "backupDate": "23_26_17_12_2026",
+-            "backupFile": "banlist_23_26_17_12_2026.json"
+-        },
+-        {
+-            "backupTimestamp": 1797632876,
++            "backupDate": "23_29_19_12_2026",
+-            "backupDate": "23_27_18_12_2026",
+-            "backupFile": "banlist_23_27_18_12_2026.json"
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-23T17:01:30Z","categoryId":"1551161549018759170","webhooks":{"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879","channelId":"1551161580324921455"},"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/**
++{"webhooks":{"clothing_strip":{"channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***","webhookId":"1551161592467423353"},"sozialstunden":{"channelId":"1552971081491419187","url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"15529
+```
+
 ## 2026-12-23 21:21 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -42038,15 +42063,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"shared":{"npcSellingCommand":{"hasToSpawnPed":false,"enabled":false,"command":"selldrugs"},"npcSellingRestriction":{"selectedTerritories":[],"mode":"everywhere","customZones":[]},"enableAirplaneSell":false,"modules":{"textui":"none","dispatch":"codesign","progressbar":"ox_lib","logs":"jaksam"},"l
 +{"client":{"heightToSell":600,"sellUseWholeOcean":{"plane":true,"boat":true},"narcosModel":"g_m_y_salvaboss_01","narcosBlip":{"color":1,"sprite":480,"name":"Narcos","scale":1},"sellArea":{"plane":{"radius":5,"coords":{"z":39.51,"x":1602.84,"y":3207.02}},"boat":{"radius":1,"coords":{"z":39.51,"x":16
-```
-
-## 2026-12-18 21:23 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
 ```
