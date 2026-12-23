@@ -2,6 +2,30 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-23 21:21 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char4:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
++    "char2:726b2e82f8613191a738a5158a2b2cd5c7dbeea1": [
+-            "value": 300,
+-            "receiver_name": "Bank (Kartenkauf)",
+-            "type": "card_purchase",
+-            "date": "2026/12/09 - 03:20:36",
+-            "reason": "Kartenkauf: Gold Card",
+-            "receiver_identifier": "bank",
+-            "sender_name": "Damon Bourne",
+-            "sender_identifier": "char4:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c"
+```
+
 ## 2026-12-23 18:20 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -42025,12 +42049,4 @@ _… Liste gekürzt, siehe changelog.json_
 `~ ox.db-wal`
 ```diff
 (Binärdatei / kein Text-Diff)
-```
-
-## 2026-12-18 18:22 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"faction":{"channelId":"1551161570439208960","url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652"},"freecam_photo":{"channelId":"1551519788675768410","url":"https://discord.com/api/webhooks/155152046064940
-+{"updatedAt":"2026-12-18T17:01:03Z","webhooks":{"esx_jobs":{"webhookId":"1557386364578955274","url":"https://discord.com/api/webhooks/1557386364578955274/***","channelId":"1557386361172918374"},"default":{"webhookId":"1551161552537653269","url":"https://discord.com/api/webhooks/1551161552537653269/
 ```
