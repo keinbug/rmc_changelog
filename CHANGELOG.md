@@ -2,6 +2,27 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-25 00:20 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-            "backupDate": "23_29_19_12_2026",
+-            "id": 11,
+-            "backupTimestamp": 1797719349,
+-            "backupFile": "banlist_23_29_19_12_2026.json"
+-        },
+-        {
+-            "backupDate": "23_31_19_12_2026",
+-            "id": 11,
+-            "backupTimestamp": 1797719474,
+-            "backupFile": "banlist_23_31_19_12_2026.json"
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"willkommen":{"webhookId":"1551161597853049005","channelId":"1551161595436990575","url":"https://discord.com/api/webhooks/1551161597853049005/***"},"chopshop":{"webhookId":"1552971074814218312","channelId":"1552971071882399744","url":"https://discord.com/api/webhooks/155297107481421831
++{"categoryId":"1551161549018759170","webhooks":{"esx_test":{"webhookId":"1557386332483887194","channelId":"1557386329686413342","url":"https://discord.com/api/webhooks/1557386332483887194/***"},"willkommen":{"webhookId":"1551161597853049005","channelId":"1551161595436990575","url":"https://discord.
+```
+
 ## 2026-12-24 18:20 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -42001,50 +42022,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"frak":{"channelId":"1552971094267527169","webhookId":"1552971096847028264","url":"https://discord.com/api/webhooks/1552971096847028264/***"},"esx_jobs":{"channelId":"1557386361172918374","webhookId":"1557386364578955274","url":"https://discord.com/ap
 +{"webhooks":{"lager":{"webhookId":"1551161582942158879","channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***"},"freecam_photo":{"webhookId":"1551520460649406564","channelId":"1551519788675768410","url":"https://discord.com/api/webhooks/155152046064940656
-```
-
-## 2026-12-19 00:23 Uhr
-**+1** neu · **~5** geändert · **-0** gelöscht
-`+ resources/[selfcode]/rmc_core/server/tennis.lua.bak-tennis-net-20261218`
-```diff
-+ Neue Datei
-```
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--            "backupDate": "23_11_13_12_2026",
--            "backupTimestamp": 1797199873,
--            "backupFile": "banlist_23_11_13_12_2026.json"
--        },
--        {
--            "id": 11,
--            "backupDate": "23_13_13_12_2026",
-+            "backupFile": "banlist_23_13_13_12_2026.json",
--            "backupFile": "banlist_23_13_13_12_2026.json"
-+            "backupDate": "23_13_13_12_2026"
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-18T17:01:03Z","webhooks":{"esx_jobs":{"webhookId":"1557386364578955274","url":"https://discord.com/api/webhooks/1557386364578955274/***","channelId":"1557386361172918374"},"default":{"webhookId":"1551161552537653269","url":"https://discord.com/api/webhooks/1551161552537653269/
-+{"categoryId":"1551161549018759170","webhooks":{"frak":{"channelId":"1552971094267527169","webhookId":"1552971096847028264","url":"https://discord.com/api/webhooks/1552971096847028264/***"},"esx_jobs":{"channelId":"1557386361172918374","webhookId":"1557386364578955274","url":"https://discord.com/ap
-```
-`~ resources/[selfcode]/rmc_core/server/tennis.lua`
-```diff
--    local object = CreateObject(model, x, y, z, true, true, false)
--    if object == 0 or not DoesEntityExist(object) then return 0, 0 end
--    local timeout = GetGameTimer() + 2000
--    local netId = NetworkGetNetworkIdFromEntity(object)
-+    -- Server-side CreateObject can return before the network object is registered.
-+    -- NoOffset avoids the server RPC offset issue; allow replication time before
-+    -- asking for the network ID.
-+    local object = CreateObjectNoOffset(model, x, y, z, true, true, false)
-+    if object == 0 or not DoesEntityExist(object) then
-+        print(('[rmc_core:tennis] CreateObjectNoOffset failed: model=%s at %.2f, %.2f, %.2f'):format(model, x, y, z))
 ```
