@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-24 18:20 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-24T09:00:55Z","webhooks":{"minijobs":{"webhookId":"1570426351809335326","channelId":"1570426349213188196","url":"https://discord.com/api/webhooks/1570426351809335326/***"},"joinleave":{"webhookId":"1570427416076091415","channelId":"1570427413
++{"webhooks":{"willkommen":{"webhookId":"1551161597853049005","channelId":"1551161595436990575","url":"https://discord.com/api/webhooks/1551161597853049005/***"},"chopshop":{"webhookId":"1552971074814218312","channelId":"1552971071882399744","url":"https://discord.com/api/webhooks/155297107481421831
+```
+
 ## 2026-12-24 10:20 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -42039,20 +42047,4 @@ _… Liste gekürzt, siehe changelog.json_
 +    local object = CreateObjectNoOffset(model, x, y, z, true, true, false)
 +    if object == 0 or not DoesEntityExist(object) then
 +        print(('[rmc_core:tennis] CreateObjectNoOffset failed: model=%s at %.2f, %.2f, %.2f'):format(model, x, y, z))
-```
-
-## 2026-12-18 23:23 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[jaksam_scripte]/drugs_creator/current_config.json`
-```diff
--{"client":{"heightToSell":600,"sellUseWholeOcean":{"plane":true,"boat":true},"narcosModel":"g_m_y_salvaboss_01","narcosBlip":{"color":1,"sprite":480,"name":"Narcos","scale":1},"sellArea":{"plane":{"radius":5,"coords":{"z":39.51,"x":1602.84,"y":3207.02}},"boat":{"radius":1,"coords":{"z":39.51,"x":16
-+{"client":{"heightToSell":600,"sellUseWholeOcean":{"plane":true,"boat":true},"alarmPoliceInBoat":true,"narcosBlip":{"color":1,"sprite":480,"name":"Narcos","scale":1},"sellArea":{"plane":{"radius":5,"coords":{"z":39.51,"x":1602.84,"y":3207.02}},"boat":{"radius":1,"coords":{"z":39.51,"x":1602.84,"y":
 ```
