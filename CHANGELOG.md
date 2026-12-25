@@ -2,6 +2,27 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-26 00:20 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
++    "lastBackup": 1798239068,
+-        {
+-            "backupTimestamp": 1797805977,
+-            "backupDate": "23_32_20_12_2026",
+-            "backupFile": "banlist_23_32_20_12_2026.json",
+-            "id": 11
+-        },
+-        {
+-            "backupTimestamp": 1797806102,
+-            "backupDate": "23_35_20_12_2026",
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-25T17:01:18Z","webhooks":{"hotdog":{"webhookId":"1474547103081566412","url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979"},"minijobs":{"webhookId":"1570426351809335326","url":"https://discord.com
++{"webhooks":{"esx_chat":{"channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***","webhookId":"1557386337580220497"},"adminjail":{"channelId":"1551161575690211428","url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"155116157800979
+```
+
 ## 2026-12-25 18:20 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -41977,29 +41998,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","channelId":"1551161570439208960","webhookId":"1551161573194731652"},"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"15529710993172111
 +{"categoryId":"1551161549018759170","webhooks":{"esx_useractions":{"webhookId":"1557386342755991582","url":"https://discord.com/api/webhooks/1557386342755991582/***","channelId":"1557386339866120252"},"me":{"webhookId":"1513950212480307490","url":"https://discord.com/api/webhooks/151395021248030749
-```
-
-## 2026-12-20 00:22 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
-+            "backupTimestamp": 1797286625,
-+            "backupDate": "23_17_14_12_2026",
--            "backupFile": "banlist_23_13_13_12_2026.json",
--            "backupTimestamp": 1797199998,
--            "backupDate": "23_13_13_12_2026"
-+            "backupFile": "banlist_23_17_14_12_2026.json"
-+            "backupTimestamp": 1797373062,
-+            "backupDate": "23_17_15_12_2026",
--            "backupFile": "banlist_23_14_14_12_2026.json",
--            "backupTimestamp": 1797286499,
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-19T17:58:32Z","webhooks":{"esx_resources":{"url":"https://discord.com/api/webhooks/1557386349395583076/***","channelId":"1557386346782265425","webhookId":"1557386349395583076"},"esx_jobs":{"url":"https://discord.com/api/webhooks/1557386364578
-+{"categoryId":"1551161549018759170","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","channelId":"1551161570439208960","webhookId":"1551161573194731652"},"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"15529710993172111
 ```
