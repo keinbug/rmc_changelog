@@ -2,6 +2,27 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-27 00:20 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-    "lastBackup": 1798239068,
+-            "backupTimestamp": 1797892592,
+-            "backupDate": "23_36_21_12_2026",
+-            "backupFile": "banlist_23_36_21_12_2026.json"
+-        },
+-        {
+-            "backupTimestamp": 1797892717,
+-            "id": 11,
+-            "backupDate": "23_38_21_12_2026",
+-            "backupFile": "banlist_23_38_21_12_2026.json"
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-26T17:00:55Z","webhooks":{"esx_useractions":{"webhookId":"1557386342755991582","channelId":"1557386339866120252","url":"https://discord.com/api/webhooks/1557386342755991582/***"},"troll":{"webhookId":"1552971107500433498","channelId":"1552971103910236172","url":"https://discor
++{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913","webhookId":"1557386357381533816"},"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","channelId":"15511615803249
+```
+
 ## 2026-12-26 18:20 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -1542,59 +1563,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","updatedAt":"2026-12-20T16:51:14Z","webhooks":{"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","channelId":"1420103430562910370","webhookId":"1557386326951592027"},"chopshop":{"url":"https://discord.com/api/webhooks/1552971074814218312/***
 +{"categoryId":"1551161549018759170","webhooks":{"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***","channelId":"1570427413605781594"},"join":{"webhookId":"1552971091771924552","url":"https://discord.com/api/webhooks/1552971091771924552/**
-```
-
-## 2026-12-20 18:21 Uhr
-**+0** neu · **~8** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_boom/web/build/app.js`
-```diff
--  const cover=url => 'art/'+ (builtin(url) ? url.slice(6,-4) : 'asphalt') + '.svg';
-+  const cover=url => { const id=parseSource(url)?.id; return id && /^https:\/\/www\.youtube\.com\/watch\?v=/.test(url) ? 'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg' : 'art/'+ (builtin(url) ? url.slice(6,-4) : 'asphalt') + '.svg'; };
-+  let effect8d=localStorage.getItem('rmc:effect8d')==='1';
-+  const effectButton=$('effect8d');
-+  effectButton.setAttribute('aria-pressed',String(effect8d));effectButton.textContent=effect8d?'8D: An':'8D: Aus';
-+  effectButton.onclick=()=>{effect8d=!effect8d;localStorage.setItem('rmc:effect8d',effect8d?'1':'0');effectButton.setAttribute('aria-pressed',String(effect8d));effectButton.textContent=effect8d?'8D: An':'8D: Aus';BoomEngine.effect(effect8d);};
--    r.append(icon(song.url.startsWith(youtube)?'youtube':'music'),meta);
-+    const art=el('img','resultCover');art.src=cover(song.url);art.alt='';art.onerror=()=>{art.onerror=null;art.src='art/asphalt.svg';};r.append(art,meta);
--    if(id && audioBase && field.value.trim()===raw){
--      result.textContent='Audio wird vorbereitet …';
-```
-`~ resources/[selfcode]/rmc_boom/web/build/engine.js`
-```diff
-+    let effect8d = false;
-+    function applyEffect(s) {
-+        if (!s.source || !s.panner) return;
-+        s.source.disconnect();
-+        if (s.oscillator) { try { s.oscillator.stop(); } catch {} s.oscillator.disconnect(); s.depth.disconnect(); s.stereo.disconnect(); }
-+        s.oscillator = s.depth = s.stereo = null;
-+        if (effect8d) {
-+            s.stereo = context.createStereoPanner();
-+            s.oscillator = context.createOscillator();
-+            s.depth = context.createGain();
-```
-`~ resources/[selfcode]/rmc_boom/web/build/index.html`
-```diff
-+          <button id="effect8d" class="small effect8d" type="button" aria-pressed="false">8D: Aus</button>
-```
-`~ resources/[selfcode]/rmc_boom/web/build/style.css`
-```diff
-+
-+.resultCover{width:42px;height:42px;object-fit:cover;border-radius:7px;flex:none}.effect8d{margin:8px auto 0;display:block}.effect8d[aria-pressed=true]{border-color:var(--hot);color:var(--hot)}
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"esx_test":{"channelId":"1557386329686413342","url":"https://discord.com/api/webhooks/1557386332483887194/***","webhookId":"1557386332483887194"},"pepperspray":{"channelId":"1578547769025503283","url":"https://discord.com/api/webhooks/1578547771214921
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-20T16:51:14Z","webhooks":{"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","channelId":"1420103430562910370","webhookId":"1557386326951592027"},"chopshop":{"url":"https://discord.com/api/webhooks/1552971074814218312/***
-```
-`~ server.cfg`
-```diff
-(Secrets — Inhalt unterdrückt)
 ```
