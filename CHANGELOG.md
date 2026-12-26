@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-26 10:20 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"esx_chat":{"channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***","webhookId":"1557386337580220497"},"adminjail":{"channelId":"1551161575690211428","url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"155116157800979
++{"updatedAt":"2026-12-26T09:00:42Z","webhooks":{"versicherung":{"channelId":"1535733166138990602","url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186921898004"},"default":{"channelId":"1551161550096699392","url":"https://discord.com/api/webhooks/1551161552537653
+```
+
 ## 2026-12-26 00:20 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -41977,25 +41985,4 @@ _… Liste gekürzt, siehe changelog.json_
 `− resources/[selfcode]/rmc_boom/web/build/assets/index.e2c8a980.js`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-20 10:22 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char4:95e98569cca18ee079f5fe27ab54152ede42f277": [
--        {
--            "receiver_identifier": "char4:95e98569cca18ee079f5fe27ab54152ede42f277",
--            "value": 3016,
--            "reason": "Savings account interest payment (Period 45)",
--            "receiver_name": "Savings Account",
--            "date": "2026/11/26 - 10:01:09",
--            "sender_name": "Savings Interest",
--            "sender_identifier": "bank",
--            "type": "interest_savings"
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","channelId":"1551161570439208960","webhookId":"1551161573194731652"},"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"15529710993172111
-+{"categoryId":"1551161549018759170","webhooks":{"esx_useractions":{"webhookId":"1557386342755991582","url":"https://discord.com/api/webhooks/1557386342755991582/***","channelId":"1557386339866120252"},"me":{"webhookId":"1513950212480307490","url":"https://discord.com/api/webhooks/151395021248030749
 ```
