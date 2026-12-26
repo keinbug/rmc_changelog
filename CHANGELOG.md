@@ -2,6 +2,473 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-26 15:20 Uhr
+**+0** neu · **~0** geändert · **-116** gelöscht
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/.fxap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/ipl_loader.lua`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/_manifest.ymf`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ammunation/tstudio_qx_ammunation_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ammunation/tstudio_qx_ammunation_mlo2.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/jurassic/johanni_jurassic_int.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/lacima/tstudio_jhn_vw_estate_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/lsia/turbosaif_lsia_int.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/mrpd/tstudio_mrpd_int.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/mrpd/tstudio_mrpd_int_garage.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pearls/tstudio_jhn_resort_int_pearls_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pearls/tstudio_jhn_resort_int_villa_l_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pearls/tstudio_jhn_resort_int_villa_s_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_e01_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_e02_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_e03_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/pillbox/johanni_pillbox_md_eg_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_candystick01_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_candystick02_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift01_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift02_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift03_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift04_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift05_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_gift06_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_elf_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_nutcracker_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_pingiun_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_santa_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_asset_xmas_teddy_int.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/props/tstudio_legionsquare_xmas_asset_int.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/tropical_heights/johanni_skybar_lobby_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/tropical_heights/johanni_skybar_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ushero/tstudio_jhn_ushero_lobby_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/ushero/tstudio_jhn_ushero_mlo.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/vmc/turbosaif_vmc_2floor_int.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/interiors/vmc/turbosaif_vmc_int.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ybn/tstudio_legionsquare_ext.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ybn/tstudio_legionsquare_xmas_frozenwater_col.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ybn/tstudio_mission_row_xmas_frozenwater_col.ybn`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ycd/clip@tstudio_legionsquare.ycd`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_bazar01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_candystick01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_candystick02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_column01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_deer01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_deer02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift03.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift04.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift05.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_gift06.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lamp01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lamp02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lantern01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lantern02.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_lantern03.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_santa_sleigh.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_sign01.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_statue03.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_elf.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_gingerhouse.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_nutcracker.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_pingiun.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_santa.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_sleigh.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmas_teddy.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_asset_xmassign.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasheartl.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasheartr.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasletter2.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_ext_xmasletter5.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_lp.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_legionsquare_xmas_frozenwater.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_mission_row_xmas_frozenwater.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_parks_xmas_asset_gramophone.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_parks_xmas_asset_pillar_lights.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr/tstudio_parks_xmas_asset_text_lights.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_03_a.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_03_b.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_03_c.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ydr_gta_replacements/prop_palm_fan_04_d.ydr`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_01.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_01b.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_02.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03b.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03c.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03d.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_03e.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_streetlight_04.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_traffic_01a.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_traffic_01b.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/yft_gta_replacements/prop_traffic_01d.yft`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/map1.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext_bulbs.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext_lights.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_legionsquare_ext_props.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park1_bulbs.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park1_lights.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park2_bulbs.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_lsextension_park2_lights.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_mission_row_xmas_decorations_park01.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ymap/tstudio_mission_row_xmas_decorations_park02.ymap`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_legionsquare_asset_santa_txt.ytd`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_legionsquare_asset_txt.ytd`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_legionsquare_xmas_asset_txt.ytd`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytd/tstudio_parks_xmas_txt.ytd`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_asset.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_asset_santa_sleigh.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_ext.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_legionsquare_xmas_asset.ytyp`
+```diff
+- Gelöscht
+```
+`− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_parks_xmas_assets.ytyp`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-26 10:20 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -41829,160 +42296,3 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 - Gelöscht
 ```
 _… Liste gekürzt, siehe changelog.json_
-
-## 2026-12-20 16:23 Uhr
-**+8** neu · **~13** geändert · **-1** gelöscht
-`+ backups/rmc_boom/client.lua.bak-groundfix`
-```diff
-+ Neue Datei
-```
-`+ backups/rmc_boom/client.lua.bak-groundfix2`
-```diff
-+ Neue Datei
-```
-`+ backups/rmc_boom/server.lua.bak-groundfix2`
-```diff
-+ Neue Datei
-```
-`+ resources/[prsim]/prism_loadingscreen/web/dist/assets/index-CG-TySvq.js.bak-redmoon`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_boom/web/build/assets/index.24025d92.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_boom/web/src/components/Common/Cover.tsx.bak-playlistfix`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_boom/web/src/components/Main/DisplayPlaylist/DisplayPlaylist.tsx.bak-playlistfix`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_boom/web/src/components/Main/Main.tsx.bak-playlistfix`
-```diff
-+ Neue Datei
-```
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[prsim]/prism_loadingscreen/web/dist/assets/index-CG-TySvq.js`
-```diff
--\r\f\xA0\v﻿`];function fi(e,t,n){var r=e==null?``:``+e;if(t&&(r=r?r+` `+t:t),n){for(var i of Object.keys(n))if(n[i])r=r?r+` `+i:i;else if(r.length)for(var a=i.length,o=0;(o=r.indexOf(i,o))>=0;){var s=o+a;(o===0||di.includes(r[o-1]))&&(s===r.length||di.includes(r[s]))?r=(o===0?``:r.substring(0,o))
-+\r\f\xA0\v﻿`];function fi(e,t,n){var r=e==null?``:``+e;if(t&&(r=r?r+` `+t:t),n){for(var i of Object.keys(n))if(n[i])r=r?r+` `+i:i;else if(r.length)for(var a=i.length,o=0;(o=r.indexOf(i,o))>=0;){var s=o+a;(o===0||di.includes(r[o-1]))&&(s===r.length||di.includes(r[s]))?r=(o===0?``:r.substring(0,o))
--**Prism Scripts Team**`},{id:`0.9.0`,title:`Beta Release`,date:`25 Dec, 2024`,version:`v.0.9.0`,content:`# Beta Release
-+**RedMoon City RP Team**`},{id:`0.9.0`,title:`Beta Release`,date:`25 Dec, 2024`,version:`v.0.9.0`,content:`# Beta Release
--Hey, how are **you?**`}],members:[{name:`Bene Dev`,role:`Owner`,avatar:`https://i.pravatar.cc/256?img=1`},{name:`Bene Dev`,role:`Owner`,avatar:`https://i.pravatar.cc/256?img=2`},{name:`Bene Dev`,role:`Owner`,avatar:`https://i.pravatar.cc/256?img=3`},{name:`Bene Dev`,role:`Owner`,avatar:`https://i.p
-+Hey, how are **you?**`}],members:[{name:`Devil`,role:`Projektleitung`,avatar:`https://api.rmc-rp.de/uploads/logo.png`},{name:`DripQueen`,role:`Projektleitung`,avatar:`https://api.rmc-rp.de/uploads/logo.png`},{name:`Lama`,role:`Stv. Projektleitung`,avatar:`https://api.rmc-rp.de/uploads/logo.png`},{n
-```
-`~ resources/[selfcode]/rmc_boom/Config.lua`
-```diff
--        model = 'prop_boombox_01',
-+        model = 'xm3_prop_xm3_boombox_01a',
--Config.HandModel = 'prop_boombox_01'
-+Config.HandModel = 'xm3_prop_xm3_boombox_01a'
--    placingBoombox = 'Mausrad dreht die Box  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',
--    placingBoomboxLink = 'Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_VEH_HEADLIGHT~ verbinden  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',
--    placingMoving = 'Mausrad dreht die Box  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_FRONTEND_RRIGHT~ zurück',
--    placingMovingLink = 'Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_VEH_HEADLIGHT~ verbinden  |  ~INPUT_FRONTEND_RRIGHT~ zurück',
-+    placingBoombox = 'Pfeile versetzen fein (Shift grob)  |  Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',
-+    placingBoomboxLink = 'Pfeile versetzen fein (Shift grob)  |  Mausrad dreht  |  ~INPUT_FRONTEND_RDOWN~ hinstellen  |  ~INPUT_VEH_HEADLIGHT~ verbinden  |  ~INPUT_DETONATE~ mitnehmen  |  ~INPUT_FRONTEND_RRIGHT~ abbrechen',
-```
-`~ resources/[selfcode]/rmc_boom/client/client.lua`
-```diff
-+local speakersLoadedFromNui = false
--    print('Loading speakers')
--    Wait(100)
--    LoadSpeakers()
-+    if not speakersLoadedFromNui then
-+        speakersLoadedFromNui = true
-+        LoadSpeakers()
-+    end
--    local hash = loadModel(model or 'prop_boombox_01')
-+    local hash = loadModel(model or 'xm3_prop_xm3_boombox_01a')
-```
-`~ resources/[selfcode]/rmc_boom/fxmanifest.lua`
-```diff
--  "client/**/*"
-+  'client/Modules/Functions.lua',
-+  'client/client.lua',
-+  'client/client_edit.lua'
--server_script {
--  "@oxmysql/lib/MySQL.lua",
-+server_scripts {
-+  '@oxmysql/lib/MySQL.lua',
--  "server/**/*"
-+  'server/Modules/Functions.lua',
-```
-`~ resources/[selfcode]/rmc_boom/server/server.lua`
-```diff
--    local model = BoxCfg(KindOf(Speakers[id])).model
--    local ok, obj = pcall(CreateObject, model, coords, true, true, false)
--    if not ok or not obj or obj == 0 then
-+    local previous = objects[id]
-+    if previous and previous ~= -1 then
-+        local checked, exists = pcall(DoesEntityExist, previous)
-+        if checked and exists then pcall(DeleteEntity, previous) end
-+    end
-+    local kind = KindOf(Speakers[id])
-+    local modelName = BoxCfg(kind).model
-```
-`~ resources/[selfcode]/rmc_boom/web/build/index.html`
-```diff
--    <script type="module" crossorigin src="./assets/index.e2c8a980.js"></script>
-+    <script type="module" crossorigin src="./assets/index.24025d92.js"></script>
-```
-`~ resources/[selfcode]/rmc_boom/web/src/components/App.tsx`
-```diff
--        setAuthor(playlist.songs[index].author);
--        setImage('https://i.ytimg.com/vi/' + playlist.songs[index].url + '/mqdefault.jpg');
--        setName(playlist.songs[index].name);
-+        const song = Array.isArray(playlist?.songs) ? playlist.songs[index] : undefined;
-+        if (!song) return;
-+        setAuthor(song.author || 'Unbekannt');
-+        setImage('https://i.ytimg.com/vi/' + song.url + '/mqdefault.jpg');
-+        setName(song.name || 'Unbekannt');
-```
-`~ resources/[selfcode]/rmc_boom/web/src/components/Common/Cover.tsx`
-```diff
-+    const songs = Array.isArray(playlist?.songs) ? playlist.songs : [];
--            {playlist.songs.length >= 4 ? (
--                playlist.songs.slice(0, 4).map((song, index) => (
-+            {songs.length >= 4 ? (
-+                songs.slice(0, 4).map((song, index) => (
--                        src={playlist.songs.length === 0 ? 'https://media.discordapp.net/attachments/919641744704954461/1128672258425114726/Screenshot_1.png' : `https://i.ytimg.com/vi/${playlist.songs[0].url}/mqdefault.jpg`}
-+                        src={songs.length === 0 ? 'https://media.discordapp.net/attachments/919641744704954461/1128672258425114726/Screenshot_1.png' : `https://i.ytimg.com/vi/${songs[0].url}/mqdefault.jpg`}
-```
-`~ resources/[selfcode]/rmc_boom/web/src/components/Main/Main.tsx`
-```diff
--            const res = await fetchNui<Playlist[]>('getPlaylists');
--            setPlaylists(res);
-+            const res = await fetchNui<unknown>('getPlaylists');
-+            const safePlaylists: Playlist[] = Array.isArray(res)
-+                ? res.filter((value): value is Partial<Playlist> => typeof value === 'object' && value !== null).map((value) => ({
-+                    id: typeof value.id === 'number' ? value.id : 0,
-+                    name: typeof value.name === 'string' ? value.name : 'Playlist',
-+                    songs: Array.isArray(value.songs) ? value.songs.filter((song): song is Playlist['songs'][number] => typeof song === 'object' && song !== null) : [],
-+                }))
-+                : [];
-```
-`~ resources/[selfcode]/rmc_charsystem/config.lua`
-```diff
--    serverName = 'RMC Testserver',   -- "Welcome to <serverName>" on the empty slot screen
-+    serverName = 'Redmoon City',   -- "Welcome to <serverName>" on the empty slot screen
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"esx_useractions":{"webhookId":"1557386342755991582","url":"https://discord.com/api/webhooks/1557386342755991582/***","channelId":"1557386339866120252"},"me":{"webhookId":"1513950212480307490","url":"https://discord.com/api/webhooks/151395021248030749
-+{"categoryId":"1551161549018759170","webhooks":{"chopshop":{"url":"https://discord.com/api/webhooks/1552971074814218312/***","channelId":"1552971071882399744","webhookId":"1552971074814218312"},"clothing_strip":{"url":"https://discord.com/api/webhooks/1551161592467423353/***","channelId":"155116158
-```
-`− resources/[selfcode]/rmc_boom/web/build/assets/index.e2c8a980.js`
-```diff
-- Gelöscht
-```
