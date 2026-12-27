@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-27 10:20 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913","webhookId":"1557386357381533816"},"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","channelId":"15511615803249
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-27T09:01:19Z","webhooks":{"freecam_photo":{"webhookId":"1551520460649406564","url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410"},"esx":{"webhookId":"1557386326951592027","url":"https://discord.c
+```
+
 ## 2026-12-27 00:20 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
@@ -1508,59 +1516,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− SAVE/ox_doorlock/web/build/sounds/metallic-creak.ogg`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-20 19:21 Uhr
-**+0** neu · **~7** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char2:f6a7d1d68111745581e11c74b2f45c0a9822fca5": [
-+    "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5": [
--            "receiver_identifier": "char2:f6a7d1d68111745581e11c74b2f45c0a9822fca5",
--            "sender_identifier": "bank",
-+            "type": "card_purchase",
-+            "reason": "Kartenkauf: Gold Card",
-+            "receiver_name": "Bank (Kartenkauf)",
-+            "sender_name": "Ashley Brooks",
-+            "date": "2026/11/11 - 21:03:10",
-+            "receiver_identifier": "bank",
-```
-`~ resources/[selfcode]/rmc_boom/client/client.lua`
-```diff
-+local serverClockOffset = 0
-+local xsoundMuted = false
-+local xsound8d = false
--    if not playingSlots[slot] then return end
--    SendReactMessage('stopSong', slot)
-+    local current = playingSlots[slot]
-+    if not current then return end
-+    if current.backend == 'xsound' and GetResourceState('xsound') == 'started' then
-+        exports.xsound:Destroy(current.soundName)
-+    else
-```
-`~ resources/[selfcode]/rmc_boom/fxmanifest.lua`
-```diff
--  'oxmysql'
-+  'oxmysql',
-+  'xsound'
-```
-`~ resources/[selfcode]/rmc_boom/web/build/app.js`
-```diff
-+    api('localMute',{muted});
--  effectButton.onclick=()=>{effect8d=!effect8d;localStorage.setItem('rmc:effect8d',effect8d?'1':'0');effectButton.setAttribute('aria-pressed',String(effect8d));effectButton.textContent=effect8d?'8D: An':'8D: Aus';BoomEngine.effect(effect8d);};
-+  api('localEffect',{enabled:effect8d});
-+  effectButton.onclick=()=>{effect8d=!effect8d;localStorage.setItem('rmc:effect8d',effect8d?'1':'0');effectButton.setAttribute('aria-pressed',String(effect8d));effectButton.textContent=effect8d?'8D: An':'8D: Aus';BoomEngine.effect(effect8d);api('localEffect',{enabled:effect8d});};
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-20T16:51:14Z","webhooks":{"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","channelId":"1420103430562910370","webhookId":"1557386326951592027"},"chopshop":{"url":"https://discord.com/api/webhooks/1552971074814218312/***
-+{"categoryId":"1551161549018759170","webhooks":{"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***","channelId":"1570427413605781594"},"join":{"webhookId":"1552971091771924552","url":"https://discord.com/api/webhooks/1552971091771924552/**
 ```
