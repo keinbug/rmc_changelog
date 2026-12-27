@@ -2,34 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-13T19:24:00+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 81788
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[rcore]/rcore_casino/server/transactions.txt"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[rcore]/rcore_casino/server/transactions.txt",
-          "status": "M",
-          "lines": [
-            "+[2026-10-13 19:06:55] [Fabi Huber - char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1] [AddChips] Chips: 0 -> 15000 [Win: Chips in Lucky Wheel]",
-            "+[2026-10-13 19:07:55] [Fabi Huber - char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1] [AddChips] Chips: 15000 -> 16000 [Win: Daily Bonus in Cashier]",
-            "+[2026-10-13 19:08:01] [Fabi Huber - char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1] [RemoveChips] Chips: 16000 -> 0 [Paying for: Trade In Chips in Cashier]",
-            "+[2026-10-13 19:08:01] [Fabi Huber - char1:726b2e82f8613191a738a5158a2b2cd5c7dbeea1] [AddMoney] Money: 16482 -> 32482 [Casino Cashier Trade In]"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-13T21:24:20+02:00",
       "initial": false,
       "counts": {
@@ -179821,6 +179793,99 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-27T09:01:19Z\",\"webhooks\":{\"freecam_photo\":{\"webhookId\":\"1551520460649406564\",\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"channelId\":\"1551519788675768410\"},\"esx\":{\"webhookId\":\"1557386326951592027\",\"url\":\"https://discord.c",
             "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx_paycheck\":{\"webhookId\":\"1557386357381533816\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"channelId\":\"1557386352226598913\"},\"sozialstunden\":{\"webhookId\":\"1552971083731181709\",\"url\":\"https://discord.com/api/webhooks/1552971083"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-28T00:20:48+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 68288
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "+            \"backupTimestamp\": 1798065779,",
+            "-            \"backupTimestamp\": 1797979140,",
+            "-            \"backupFile\": \"banlist_23_39_22_12_2026.json\",",
+            "-            \"backupDate\": \"23_39_22_12_2026\"",
+            "+            \"backupDate\": \"23_42_23_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_42_23_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798065904,",
+            "-            \"backupTimestamp\": 1797979265,",
+            "-            \"backupFile\": \"banlist_23_41_22_12_2026.json\",",
+            "-            \"backupDate\": \"23_41_22_12_2026\"",
+            "+            \"backupDate\": \"23_45_23_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_45_23_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798152407,",
+            "-            \"backupTimestamp\": 1798065779,",
+            "-            \"backupFile\": \"banlist_23_42_23_12_2026.json\",",
+            "-            \"backupDate\": \"23_42_23_12_2026\"",
+            "+            \"backupDate\": \"23_46_24_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_46_24_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798152532,",
+            "-            \"backupTimestamp\": 1798065904,",
+            "-            \"backupFile\": \"banlist_23_45_23_12_2026.json\",",
+            "-            \"backupDate\": \"23_45_23_12_2026\"",
+            "+            \"backupDate\": \"23_48_24_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_48_24_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798238943,",
+            "-            \"backupTimestamp\": 1798152407,",
+            "-            \"backupFile\": \"banlist_23_46_24_12_2026.json\",",
+            "-            \"backupDate\": \"23_46_24_12_2026\"",
+            "+            \"backupDate\": \"23_49_25_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_49_25_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798239068,",
+            "-            \"backupTimestamp\": 1798152532,",
+            "-            \"backupFile\": \"banlist_23_48_24_12_2026.json\",",
+            "-            \"backupDate\": \"23_48_24_12_2026\"",
+            "+            \"backupDate\": \"23_51_25_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_51_25_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798325570,",
+            "-            \"backupTimestamp\": 1798238943,",
+            "-            \"backupFile\": \"banlist_23_49_25_12_2026.json\",",
+            "-            \"backupDate\": \"23_49_25_12_2026\"",
+            "+            \"backupDate\": \"23_52_26_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_52_26_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798325695,",
+            "-            \"backupTimestamp\": 1798239068,",
+            "-            \"backupFile\": \"banlist_23_51_25_12_2026.json\",",
+            "-            \"backupDate\": \"23_51_25_12_2026\"",
+            "+            \"backupDate\": \"23_54_26_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_54_26_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798412131,",
+            "-            \"backupTimestamp\": 1798325570,",
+            "-            \"backupFile\": \"banlist_23_52_26_12_2026.json\",",
+            "-            \"backupDate\": \"23_52_26_12_2026\"",
+            "+            \"backupDate\": \"23_55_27_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_55_27_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798412256,",
+            "-            \"backupTimestamp\": 1798325695,",
+            "-            \"backupFile\": \"banlist_23_54_26_12_2026.json\",",
+            "-            \"backupDate\": \"23_54_26_12_2026\"",
+            "+            \"backupDate\": \"23_57_27_12_2026\",",
+            "+            \"backupFile\": \"banlist_23_57_27_12_2026.json\""
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx_paycheck\":{\"webhookId\":\"1557386357381533816\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"channelId\":\"1557386352226598913\"},\"sozialstunden\":{\"webhookId\":\"1552971083731181709\",\"url\":\"https://discord.com/api/webhooks/1552971083",
+            "+{\"updatedAt\":\"2026-12-27T23:00:39Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"join\":{\"webhookId\":\"1552971091771924552\",\"channelId\":\"1448120760391565352\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\"},\"poster\":{\"webhookId\":\"1560007815156998144\",\"channelId\":\"15600078123424891"
           ]
         }
       ]
