@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-14T00:24:08+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 81798
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"webhooks\":{\"esx\":{\"channelId\":\"1420103430562910370\",\"webhookId\":\"1557386326951592027\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\"},\"sozialstunden\":{\"channelId\":\"1552971081491419187\",\"webhookId\":\"1552971083731181709\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\"},\"sperrzone\":{\"channelId\":\"1552971110457286766\",\"webhookId\":\"1552971115209564220\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\"},\"marriage\":{\"channelId\":\"1467556343492640830\",\"webhookId\":\"1467556382038429901\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\"},\"freecam_photo\":{\"channelId\":\"1551520126367572008\",\"webhookId\":\"1551520132319412284\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\"},\"hotdog\":{\"channelId\":\"1474547082076622979\",\"webhookId\":\"1474547103081566412\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\"},\"esx_test\":{\"channelId\":\"1557386329686413342\",\"webhookId\":\"1557386332483887194\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\"},\"doors\":{\"channelId\":\"1559665845330907296\",\"webhookId\":\"1559665847771988080\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\"},\"esx_chat\":{\"channelId\":\"1557386335512305664\",\"webhookId\":\"1557386337580220497\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\"},\"troll\":{\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\"},\"staff\":{\"channelId\":\"1552971120460828763\",\"webhookId\":\"1552971123233394708\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\"},\"versicherung\":{\"channelId\":\"1457180906816012401\",\"webhookId\":\"1457180941750632469\",\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\"},\"me\":{\"channelId\":\"1513950191936344245\",\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\"},\"default\":{\"channelId\":\"1551161550096699392\",\"webhookId\":\"1551161552537653269\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\"},\"ausbluten\":{\"channelId\":\"1552971076718297200\",\"webhookId\":\"1552971079239077968\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\"},\"expose\":{\"channelId\":\"1551624348660531240\",\"webhookId\":\"1551624352477225113\",\"url\":\"https://discord.com/api/webhooks/1551624352477225113/***\"},\"adminjail\":{\"channelId\":\"1551161575690211428\",\"webhookId\":\"1551161578009796630\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\"},\"frak\":{\"channelId\":\"1552971094267527169\",\"webhookId\":\"1552971096847028264\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\"},\"chopshop\":{\"channelId\":\"1552971071882399744\",\"webhookId\":\"1552971074814218312\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\"},\"txadmin\":{\"channelId\":\"1552989823604756600\",\"webhookId\":\"1552989826213617715\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\"},\"afk\":{\"channelId\":\"1512475286229356617\",\"webhookId\":\"1512475306554953789\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\"},\"support\":{\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\"},\"join\":{\"channelId\":\"1448120760391565352\",\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\"},\"basicneeds\":{\"channelId\":\"1417917687723724872\",\"webhookId\":\"1552971931869777932\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\"},\"esx_jobs\":{\"channelId\":\"1557386361172918374\",\"webhookId\":\"1557386364578955274\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\"},\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"webhookId\":\"1551161592467423353\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\"},\"willkommen\":{\"channelId\":\"1551161595436990575\",\"webhookId\":\"1551161597853049005\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\"},\"esx_paycheck\":{\"channelId\":\"1557386352226598913\",\"webhookId\":\"1557386357381533816\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\"},\"esx_resources\":{\"channelId\":\"1557386346782265425\",\"webhookId\":\"1557386349395583076\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\"},\"lager\":{\"channelId\":\"1551161580324921455\",\"webhookId\":\"1551161582942158879\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\"},\"esx_useractions\":{\"channelId\":\"1557386339866120252\",\"webhookId\":\"1557386342755991582\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\"},\"faction\":{\"channelId\":\"1551161570439208960\",\"webhookId\":\"1551161573194731652\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\"},\"bell\":{\"channelId\":\"1471556817061544068\",\"webhookId\":\"1471556835994767400\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\"}},\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-10-13T20:47:58Z\"}",
-            "+{\"updatedAt\":\"2026-10-13T22:01:09Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"basicneeds\":{\"webhookId\":\"1552971931869777932\",\"channelId\":\"1417917687723724872\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\"},\"einreise\":{\"webhookId\":\"1552971088328392714\",\"channelId\":\"1552971085937381431\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\"},\"hotdog\":{\"webhookId\":\"1474547103081566412\",\"channelId\":\"1474547082076622979\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\"},\"troll\":{\"webhookId\":\"1552971107500433498\",\"channelId\":\"1552971103910236172\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\"},\"ausbluten\":{\"webhookId\":\"1552971079239077968\",\"channelId\":\"1552971076718297200\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\"},\"me\":{\"webhookId\":\"1513950212480307490\",\"channelId\":\"1513950191936344245\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\"},\"default\":{\"webhookId\":\"1551161552537653269\",\"channelId\":\"1551161550096699392\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\"},\"expose\":{\"webhookId\":\"1551624352477225113\",\"channelId\":\"1551624348660531240\",\"url\":\"https://discord.com/api/webhooks/1551624352477225113/***\"},\"clothing_strip\":{\"webhookId\":\"1551161592467423353\",\"channelId\":\"1551161585614061618\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\"},\"bell\":{\"webhookId\":\"1471556835994767400\",\"channelId\":\"1471556817061544068\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\"},\"esx_useractions\":{\"webhookId\":\"1557386342755991582\",\"channelId\":\"1557386339866120252\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\"},\"doors\":{\"webhookId\":\"1559665847771988080\",\"channelId\":\"1559665845330907296\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\"},\"esx\":{\"webhookId\":\"1557386326951592027\",\"channelId\":\"1420103430562910370\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\"},\"freecam_photo\":{\"webhookId\":\"1551520132319412284\",\"channelId\":\"1551520126367572008\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\"},\"esx_resources\":{\"webhookId\":\"1557386349395583076\",\"channelId\":\"1557386346782265425\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\"},\"willkommen\":{\"webhookId\":\"1551161597853049005\",\"channelId\":\"1551161595436990575\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\"},\"adminjail\":{\"webhookId\":\"1551161578009796630\",\"channelId\":\"1551161575690211428\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\"},\"sperrzone\":{\"webhookId\":\"1552971115209564220\",\"channelId\":\"1552971110457286766\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\"},\"chopshop\":{\"webhookId\":\"1552971074814218312\",\"channelId\":\"1552971071882399744\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\"},\"faction\":{\"webhookId\":\"1551161573194731652\",\"channelId\":\"1551161570439208960\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\"},\"join\":{\"webhookId\":\"1552971091771924552\",\"channelId\":\"1448120760391565352\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\"},\"esx_test\":{\"webhookId\":\"1557386332483887194\",\"channelId\":\"1557386329686413342\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\"},\"sozialstunden\":{\"webhookId\":\"1552971083731181709\",\"channelId\":\"1552971081491419187\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\"},\"support\":{\"webhookId\":\"1552971101741654046\",\"channelId\":\"1552971099317211136\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\"},\"esx_jobs\":{\"webhookId\":\"1557386364578955274\",\"channelId\":\"1557386361172918374\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\"},\"txadmin\":{\"webhookId\":\"1552989826213617715\",\"channelId\":\"1552989823604756600\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\"},\"staff\":{\"webhookId\":\"1552971123233394708\",\"channelId\":\"1552971120460828763\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\"},\"marriage\":{\"webhookId\":\"1467556382038429901\",\"channelId\":\"1467556343492640830\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\"},\"versicherung\":{\"webhookId\":\"1457180941750632469\",\"channelId\":\"1457180906816012401\",\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\"},\"afk\":{\"webhookId\":\"1512475306554953789\",\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\"},\"esx_chat\":{\"webhookId\":\"1557386337580220497\",\"channelId\":\"1557386335512305664\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\"},\"frak\":{\"webhookId\":\"1552971096847028264\",\"channelId\":\"1552971094267527169\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\"},\"lager\":{\"webhookId\":\"1551161582942158879\",\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\"},\"esx_paycheck\":{\"webhookId\":\"1557386357381533816\",\"channelId\":\"1557386352226598913\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\"}}}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-14T02:24:03+02:00",
       "initial": false,
       "counts": {
@@ -180264,6 +180238,172 @@
           "lines": [
             "+    <link rel=\"stylesheet\" href=\"dokumente.css\" />",
             "+    <script src=\"dokumente.js\"></script>"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-28T15:21:16+01:00",
+      "initial": false,
+      "counts": {
+        "added": 5,
+        "modified": 8,
+        "deleted": 0,
+        "total": 68252
+      },
+      "truncated": false,
+      "added": [
+        "resources/[selfcode]/rmc_core/client/passfoto.lua",
+        "resources/[selfcode]/rmc_core/html/photo/passfoto.css",
+        "resources/[selfcode]/rmc_core/html/photo/passfoto.js",
+        "resources/[selfcode]/rmc_core/server/arkser_config.lua",
+        "resources/[selfcode]/rmc_core/server/passfoto.lua"
+      ],
+      "modified": [
+        "resources/[selfcode]/rmc_core/client/freecam.lua",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/fxmanifest.lua",
+        "resources/[selfcode]/rmc_core/html/photo/dokumente.css",
+        "resources/[selfcode]/rmc_core/html/photo/dokumente.js",
+        "resources/[selfcode]/rmc_core/html/photo/index.html",
+        "resources/[selfcode]/rmc_core/server/dokumente.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/client/passfoto.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/passfoto.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/passfoto.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/arkser_config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/passfoto.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/freecam.lua",
+          "status": "M",
+          "lines": [
+            "-    if not active then enterFreecam() end\r",
+            "+    if not active and not RmcPhotoModeActive then enterFreecam() end\r"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "+-- Foto kommt vom Fotografen (Config.Passfoto). Enabled = false → wieder jsfour-idcard.",
+            "+-- ====== PASSFOTO (Fotograf für die Ausweise) ======",
+            "+-- NPC anklicken → Charakter geht auf seinen Platz → Foto machen → Upload zu Arkser/FiveManage.",
+            "+-- API-Key NUR serverseitig: server/arkser_config.lua (oder  set FIVEMANAGE_MEDIA_API_KEY \"...\"  in der server.cfg)",
+            "+Config.Passfoto = {",
+            "+    Enabled = true,",
+            "+    Npc = {",
+            "+        Coords = vector4(484.1715, -999.0852, 30.7095, 267.8978),",
+            "+        Model = 'a_m_m_paparazzi_01',",
+            "+        Scenario = 'WORLD_HUMAN_PAPARAZZI',",
+            "+        Label = 'Passfoto machen',",
+            "+        SpawnDistance = 40.0,   -- NPC existiert nur, wenn jemand so nah ist (Performance)",
+            "+    },",
+            "+    -- Hier steht der Spieler beim Foto (Blick zum Fotografen)",
+            "+    PlayerCoords = vector4(487.0205, -998.9782, 30.7095, 89.7355),",
+            "+    Steps = 3,                  -- nur ohne PlayerCoords: so viele Schritte geht der Charakter zurück",
+            "+    CooldownSeconds = 30,       -- Wartezeit nach einem gespeicherten Foto",
+            "+}",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-28T12:59:02Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx_chat\":{\"channelId\":\"1557386335512305664\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"webhookId\":\"1557386337580220497\"},\"sozialstunden\":{\"channelId\":\"1552971081491419187\",\"url\":\"https://disc",
+            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"webhookId\":\"1560007815156998144\",\"channelId\":\"1560007812342489120\"},\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\",\"c"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'html/photo/passfoto.js',",
+            "+    'html/photo/passfoto.css',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/dokumente.css",
+          "status": "M",
+          "lines": [
+            "-.d-photo { flex: none; width: 112px; height: 142px; overflow: hidden; border-radius: 6px; background: rgba(0, 0, 0, 0.12); }",
+            "-.d-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }",
+            "+.d-photo { position: relative; flex: none; width: 112px; height: 142px; overflow: hidden; border-radius: 6px; background: rgba(0, 0, 0, 0.12); }",
+            "+.d-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/dokumente.js",
+          "status": "M",
+          "lines": [
+            "-    // Mugshots kommen vom Client: nur echte Base64-Bilder zulassen",
+            "+    // Silhouette liegt immer darunter: sichtbar ohne Passfoto, beim Laden und bei Ladefehlern",
+            "-        let src = typeof doc.photo === 'string' ? doc.photo.trim() : '';",
+            "-        if (src && !src.startsWith('data:')) src = 'data:image/png;base64,' + src;",
+            "-        if (/^data:image\\/(png|jpe?g|webp);base64,[A-Za-z0-9+/=\\s]+$/.test(src)) {",
+            "-            return `<div class=\"d-photo\"><img src=\"${src}\" alt=\"\" /></div>`;",
+            "-        }",
+            "-        return `<div class=\"d-photo\"><svg viewBox=\"0 0 100 125\"><circle cx=\"50\" cy=\"48\" r=\"21\"/><path d=\"M10 125c0-32 17-47 40-47s40 15 40 47z\"/></svg></div>`;",
+            "+        const src = typeof doc.photo === 'string' && /^https:\\/\\/[^\\s\"'<>]+$/.test(doc.photo) ? doc.photo : '';",
+            "+        const img = src ? `<img src=\"${esc(src)}\" alt=\"\" onerror=\"this.remove()\" />` : '';",
+            "+        return `<div class=\"d-photo\"><svg viewBox=\"0 0 100 125\"><circle cx=\"50\" cy=\"48\" r=\"21\"/><path d=\"M10 125c0-32 17-47 40-47s40 15 40 47z\"/></svg>${img}</div>`;"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/index.html",
+          "status": "M",
+          "lines": [
+            "+    <link rel=\"stylesheet\" href=\"passfoto.css\" />",
+            "+    <script src=\"passfoto.js\"></script>"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/dokumente.lua",
+          "status": "M",
+          "lines": [
+            "-    if type(GetMugshot) ~= 'function' then return nil end",
+            "-    local ok, row = pcall(GetMugshot, identifier)",
+            "-    return ok and row and row.base64_data or nil",
+            "+    -- Nur die Bild-URL (server/passfoto.lua); das Bild selbst lädt und cacht der Client vom CDN",
+            "+    if type(GetPassfoto) ~= 'function' then return nil end",
+            "+    local ok, url = pcall(GetPassfoto, identifier)",
+            "+    return ok and url or nil",
+            "-    -- Latent, weil das Foto (Base64) für ein normales Event zu groß sein kann",
+            "-    TriggerLatentClientEvent('rmc_core:dokument:show', receiver, 1000000, doc)",
+            "+    TriggerClientEvent('rmc_core:dokument:show', receiver, doc)"
           ]
         }
       ]

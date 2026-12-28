@@ -2,6 +2,95 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-28 15:21 Uhr
+**+5** neu · **~8** geändert · **-0** gelöscht
+`+ resources/[selfcode]/rmc_core/client/passfoto.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/passfoto.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/passfoto.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/arkser_config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/passfoto.lua`
+```diff
++ Neue Datei
+```
+`~ resources/[selfcode]/rmc_core/client/freecam.lua`
+```diff
+-    if not active then enterFreecam() end
++    if not active and not RmcPhotoModeActive then enterFreecam() end
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++-- Foto kommt vom Fotografen (Config.Passfoto). Enabled = false → wieder jsfour-idcard.
++-- ====== PASSFOTO (Fotograf für die Ausweise) ======
++-- NPC anklicken → Charakter geht auf seinen Platz → Foto machen → Upload zu Arkser/FiveManage.
++-- API-Key NUR serverseitig: server/arkser_config.lua (oder  set FIVEMANAGE_MEDIA_API_KEY "..."  in der server.cfg)
++Config.Passfoto = {
++    Enabled = true,
++    Npc = {
++        Coords = vector4(484.1715, -999.0852, 30.7095, 267.8978),
++        Model = 'a_m_m_paparazzi_01',
++        Scenario = 'WORLD_HUMAN_PAPARAZZI',
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-28T12:59:02Z","categoryId":"1551161549018759170","webhooks":{"esx_chat":{"channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***","webhookId":"1557386337580220497"},"sozialstunden":{"channelId":"1552971081491419187","url":"https://disc
++{"categoryId":"1551161549018759170","webhooks":{"poster":{"url":"https://discord.com/api/webhooks/1560007815156998144/***","webhookId":"1560007815156998144","channelId":"1560007812342489120"},"me":{"url":"https://discord.com/api/webhooks/1513950212480307490/***","webhookId":"1513950212480307490","c
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
++    'html/photo/passfoto.js',
++    'html/photo/passfoto.css',
+```
+`~ resources/[selfcode]/rmc_core/html/photo/dokumente.css`
+```diff
+-.d-photo { flex: none; width: 112px; height: 142px; overflow: hidden; border-radius: 6px; background: rgba(0, 0, 0, 0.12); }
+-.d-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
++.d-photo { position: relative; flex: none; width: 112px; height: 142px; overflow: hidden; border-radius: 6px; background: rgba(0, 0, 0, 0.12); }
++.d-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+```
+`~ resources/[selfcode]/rmc_core/html/photo/dokumente.js`
+```diff
+-    // Mugshots kommen vom Client: nur echte Base64-Bilder zulassen
++    // Silhouette liegt immer darunter: sichtbar ohne Passfoto, beim Laden und bei Ladefehlern
+-        let src = typeof doc.photo === 'string' ? doc.photo.trim() : '';
+-        if (src && !src.startsWith('data:')) src = 'data:image/png;base64,' + src;
+-        if (/^data:image\/(png|jpe?g|webp);base64,[A-Za-z0-9+/=\s]+$/.test(src)) {
+-            return `<div class="d-photo"><img src="${src}" alt="" /></div>`;
+-        }
+-        return `<div class="d-photo"><svg viewBox="0 0 100 125"><circle cx="50" cy="48" r="21"/><path d="M10 125c0-32 17-47 40-47s40 15 40 47z"/></svg></div>`;
++        const src = typeof doc.photo === 'string' && /^https:\/\/[^\s"'<>]+$/.test(doc.photo) ? doc.photo : '';
++        const img = src ? `<img src="${esc(src)}" alt="" onerror="this.remove()" />` : '';
+```
+`~ resources/[selfcode]/rmc_core/html/photo/index.html`
+```diff
++    <link rel="stylesheet" href="passfoto.css" />
++    <script src="passfoto.js"></script>
+```
+`~ resources/[selfcode]/rmc_core/server/dokumente.lua`
+```diff
+-    if type(GetMugshot) ~= 'function' then return nil end
+-    local ok, row = pcall(GetMugshot, identifier)
+-    return ok and row and row.base64_data or nil
++    -- Nur die Bild-URL (server/passfoto.lua); das Bild selbst lädt und cacht der Client vom CDN
++    if type(GetPassfoto) ~= 'function' then return nil end
++    local ok, url = pcall(GetPassfoto, identifier)
++    return ok and url or nil
+-    -- Latent, weil das Foto (Base64) für ein normales Event zu groß sein kann
+-    TriggerLatentClientEvent('rmc_core:dokument:show', receiver, 1000000, doc)
++    TriggerClientEvent('rmc_core:dokument:show', receiver, doc)
+```
+
 ## 2026-12-28 14:21 Uhr
 **+7** neu · **~7** geändert · **-0** gelöscht
 `+ resources/[selfcode]/rmc_core/client/dokumente.lua`
@@ -1246,153 +1335,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"lager":{"channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879"},"txadmin":{"channelId":"1552989823604756600","url":"https://discord.com/api/webhooks/1552989826213617715/***
 +{"categoryId":"1551161549018759170","updatedAt":"2026-12-21T23:01:27Z","webhooks":{"frak":{"channelId":"1552971094267527169","webhookId":"1552971096847028264","url":"https://discord.com/api/webhooks/1552971096847028264/***"},"esx_resources":{"channelId":"1557386346782265425","webhookId":"1557386349
-```
-
-## 2026-12-21 21:21 Uhr
-**+0** neu · **~4** geändert · **-29** gelöscht
-`~ resources/[jaksam_scripte]/jobs_creator/current_config.json`
-```diff
--{"shared":{"offDutyKeepsJobActions":false,"externalScriptsNames":{"qb-core":"qb-core","qb-vehiclekeys":"qb-vehiclekeys","ox_target":"ox_target","ox_inventory":"ox_inventory","esx_society":"esx_society","esx_addonaccount":"esx_addonaccount","ox_lib":"ox_lib","qb-target":"qb-target","qb-banking":"qb-
-+{"client":{"textFont":0,"freezeWhenSoftHandcuffed":false,"menuPosition":"left","useJSFourIdCard":true,"marketSellOnePerTime":true,"searchRequiresHandcuffState":true,"markerDistance":10,"enableAlarmWhenLockpicking":true,"freezeWhenHardHandcuffed":true,"targetingScript":"none","carLockpickTime":10,"l
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5": [
-+    "char2:95e98569cca18ee079f5fe27ab54152ede42f277": [
--            "type": "card_purchase",
--            "reason": "Kartenkauf: Gold Card",
--            "receiver_name": "Bank (Kartenkauf)",
--            "sender_name": "Ashley Brooks",
--            "date": "2026/11/11 - 21:03:10",
--            "receiver_identifier": "bank",
--            "value": 300,
--            "sender_identifier": "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5"
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
--    TaxJobs = { mechanic = true },
-+    TaxJobs = { police = true },
--    CheckJobs = { police = true, mechanic = true },
-+    CheckJobs = { police = true },
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-21T17:01:17Z","webhooks":{"afk":{"channelId":"1512475286229356617","url":"https://discord.com/api/webhooks/1512475306554953789/***","webhookId":"1512475306554953789"},"support":{"channelId":"1552971099317211136","url":"https://discord.com/api
-+{"categoryId":"1551161549018759170","webhooks":{"lager":{"channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879"},"txadmin":{"channelId":"1552989823604756600","url":"https://discord.com/api/webhooks/1552989826213617715/***
-```
-`− backups/rmc_advent-before-music-removal-20261210/client.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_advent-before-music-removal-20261210/client_tree.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_advent-before-music-removal-20261210/config.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_advent-before-music-removal-20261210/fxmanifest.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_advent-before-music-removal-20261210/html/index.html`
-```diff
-- Gelöscht
-```
-`− backups/rmc_advent-before-music-removal-20261210/html/music.js`
-```diff
-- Gelöscht
-```
-`− backups/rmc_advent-before-music-removal-20261210/html/script.js`
-```diff
-- Gelöscht
-```
-`− backups/rmc_advent-before-music-removal-20261210/html/sounds/LIESMICH.txt`
-```diff
-- Gelöscht
-```
-`− backups/rmc_advent-before-music-removal-20261210/html/style.css`
-```diff
-- Gelöscht
-```
-`− backups/rmc_advent-before-music-removal-20261210/server.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_advent-before-music-removal-20261210/server_tree.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_boom/client.lua.bak-groundfix`
-```diff
-- Gelöscht
-```
-`− backups/rmc_boom/client.lua.bak-groundfix2`
-```diff
-- Gelöscht
-```
-`− backups/rmc_boom/server.lua.bak-groundfix2`
-```diff
-- Gelöscht
-```
-`− backups/rmc_jailsystem-20261210/README.md`
-```diff
-- Gelöscht
-```
-`− backups/rmc_jailsystem-20261210/client/main.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_jailsystem-20261210/client/work.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_jailsystem-20261210/config.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_jailsystem-20261210/fxmanifest.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_jailsystem-20261210/server/main.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_jailsystem-20261210/server/security.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_jailsystem-20261210/server/work.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_jailsystem-20261210/server_config.lua`
-```diff
-- Gelöscht
-```
-`− backups/rmc_jailsystem-20261210/shared/utils.lua`
-```diff
-- Gelöscht
-```
-`− backups/vehicles_keys-20261210/cl_integrations-before-gps.lua`
-```diff
-- Gelöscht
-```
-`− backups/vehicles_keys-20261210/cl_integrations.lua`
-```diff
-- Gelöscht
-```
-`− backups/vehicles_keys-20261210/lockpick.lua`
-```diff
-- Gelöscht
-```
-`− backups/vehicles_keys-20261210/sv_integrations-before-gps.lua`
-```diff
-- Gelöscht
-```
-`− backups/vehicles_keys-20261210/sv_integrations.lua`
-```diff
-- Gelöscht
 ```
