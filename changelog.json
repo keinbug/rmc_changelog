@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-14T14:23:27+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80622
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[prsim]/prism_loadingscreen/config.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[prsim]/prism_loadingscreen/config.lua",
-          "status": "M",
-          "lines": [
-            "-            file        = 'https://r2.fivemanage.com/ymBPeuX2kmrmsF2FN3ojP/loading_neu.mp4',\r",
-            "+            file        = 'https://r2.fivemanage.com/ymBPeuX2kmrmsF2FN3ojP/laden.mp4',\r"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-14T15:23:55+02:00",
       "initial": false,
       "counts": {
@@ -182755,6 +182729,529 @@
         },
         {
           "path": "resources/[esx_addons]/EasyAdmin/src/package.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-28T20:21:23+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 12,
+        "deleted": 25,
+        "total": 68155
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[esx_addons]/EasyAdmin/html/style.css",
+        "resources/[selfcode]/rmc_core/client/extras.lua",
+        "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+        "resources/[selfcode]/rmc_core/client/vip.lua",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/html/photo/personalmenu.css",
+        "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+        "resources/[selfcode]/rmc_core/server/arkser_config.lua",
+        "resources/[selfcode]/rmc_core/server/vip.lua"
+      ],
+      "deleted": [
+        "resources/[esx_addons]/EasyAdmin/LICENSE.md",
+        "resources/[esx_addons]/EasyAdmin/dist/bot.js",
+        "resources/[esx_addons]/EasyAdmin/dist/chat_bridge.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/announce.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/ban.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/baninfo.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/cleanup.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/freeze.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/kick.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/mute.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/playerinfo.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/playerlist.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/refreshperms.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/screenshot.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/slap.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/unban.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/unfreeze.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/unmute.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/warn.js",
+        "resources/[esx_addons]/EasyAdmin/dist/functions.js",
+        "resources/[esx_addons]/EasyAdmin/dist/logging.js",
+        "resources/[esx_addons]/EasyAdmin/dist/player_events.js",
+        "resources/[esx_addons]/EasyAdmin/dist/reports.js",
+        "resources/[esx_addons]/EasyAdmin/dist/roles.js",
+        "resources/[esx_addons]/EasyAdmin/dist/server_status.js"
+      ],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/style.css",
+          "status": "M",
+          "lines": [
+            "+    --u: clamp(7px, 0.944vh, 20.4px);   /* Menügröße: 1.111vh = 100 %, 0.944vh = 85 % */",
+            "+    font-size: calc(var(--u) * 1.6);"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/extras.lua",
+          "status": "M",
+          "lines": [
+            "-    rmc_core – Extras (Client): Laufstil, Tempolimit, Motor, Türen",
+            "+    rmc_core – Extras (Client): Tempolimit, Motor, Türen",
+            "-",
+            "-RmcExtras.WALKS = {",
+            "-    { id = 'none', label = 'Normal' },",
+            "-    { id = 'move_m@confident', label = 'Selbstbewusst' },",
+            "-    { id = 'move_m@business@a', label = 'Geschäftlich' },",
+            "-    { id = 'move_m@gangster@generic', label = 'Gangster' },",
+            "-    { id = 'move_m@swagger', label = 'Lässig' },",
+            "-    { id = 'move_m@tough_guy@', label = 'Harter Kerl' },",
+            "-    { id = 'move_m@muscle@a', label = 'Muskelprotz' },",
+            "-    { id = 'move_f@femme@', label = 'Elegant' },",
+            "-    { id = 'move_f@sexy@a', label = 'Laufsteg' },",
+            "-    { id = 'move_m@hurry@a', label = 'Eilig' },",
+            "-    { id = 'move_m@sad@a', label = 'Traurig' },",
+            "-    { id = 'move_m@injured', label = 'Verletzt' },",
+            "-    { id = 'move_m@drunk@slightlydrunk', label = 'Angetrunken' },",
+            "-}",
+            "-local WALK_KVP = 'rmc_core_walkstyle'",
+            "-",
+            "-function RmcExtras.walk()",
+            "-    return GetResourceKvpString(WALK_KVP) or 'none'",
+            "-end",
+            "-",
+            "-local function applyWalk()",
+            "-    local id = RmcExtras.walk()",
+            "-    local ped = PlayerPedId()",
+            "-    if id == 'none' then return ResetPedMovementClipset(ped, 0.3) end",
+            "-    RequestAnimSet(id)",
+            "-    local timeout = GetGameTimer() + 3000",
+            "-    while not HasAnimSetLoaded(id) and GetGameTimer() < timeout do Wait(20) end",
+            "-    if not HasAnimSetLoaded(id) then return end",
+            "-    SetPedMovementClipset(PlayerPedId(), id, 0.3)",
+            "-    RemoveAnimSet(id)",
+            "-end",
+            "-",
+            "-function RmcExtras.setWalk(id)",
+            "-    SetResourceKvp(WALK_KVP, id)",
+            "-    applyWalk()",
+            "-end",
+            "-",
+            "-local function reapplyWalk()",
+            "-    if RmcExtras.walk() == 'none' then return end",
+            "-    SetTimeout(1500, function() CreateThread(applyWalk) end)",
+            "-end",
+            "-AddEventHandler('playerSpawned', reapplyWalk)",
+            "-AddEventHandler('skinchanger:modelLoaded', reapplyWalk)",
+            "-AddEventHandler('onClientResourceStart', function(name)",
+            "-    if name == GetCurrentResourceName() then reapplyWalk() end",
+            "-end)",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+          "status": "M",
+          "lines": [
+            "-Pages.walk = function()",
+            "-    local current = RmcExtras.walk()",
+            "-    local items = {}",
+            "-    for _, style in ipairs(RmcExtras.WALKS) do",
+            "-        items[#items + 1] = { id = style.id, label = style.label, active = current == style.id or nil, keep = true,",
+            "-            run = function() RmcExtras.setWalk(style.id) end }",
+            "-    end",
+            "-    return 'Laufstil', items",
+            "-end",
+            "-",
+            "-        items[2] = { id = 'home', label = 'Nach Hause schicken', icon = 'house', keep = true, run = RmcVip.dismissPet }",
+            "+        if RmcVip.petCanAttack() then",
+            "+            items[2] = { id = 'attack', label = RmcVip.petAttacking() and 'Zurückrufen' or 'Angreifen', icon = 'crosshair', run = RmcVip.aimPetAttack }",
+            "+        end",
+            "+        items[#items + 1] = { id = 'home', label = 'Nach Hause schicken', icon = 'house', keep = true, run = RmcVip.dismissPet }",
+            "-        { id = 'walk', label = 'Laufstil', icon = 'footprints', page = 'walk' },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/vip.lua",
+          "status": "M",
+          "lines": [
+            "-local pet = nil -- { index, ped, waiting }",
+            "+local pet = nil -- { index, ped, waiting, waitPos, attack, trail, move, stopped }",
+            "+local PET_GROUP = joaat('RMC_PET')",
+            "+        NetworkRequestControlOfEntity(pet.ped)",
+            "-    if pet then pet.ped = nil end",
+            "+    if pet then pet.ped, pet.move, pet.attack = nil, nil, nil end",
+            "-local function follow()",
+            "-    if not pet or not pet.ped then return end",
+            "-    ClearPedTasks(pet.ped)",
+            "-    TaskFollowToOffsetOfEntity(pet.ped, PlayerPedId(), 0.7, -0.9, 0.0, 5.0, -1, 1.5, true)",
+            "+-- Nimmt dem Tier jeden eigenen Willen: keine Flucht, keine Panik, kein Umherstreunen",
+            "+local function tame(ped)",
+            "+    SetBlockingOfNonTemporaryEvents(ped, true)",
+            "+    TaskSetBlockingOfNonTemporaryEvents(ped, true)",
+            "+    SetPedFleeAttributes(ped, 0, false)",
+            "+    SetPedFleeAttributes(ped, 512, true)    -- niemals fliehen",
+            "+    SetPedCombatAttributes(ped, 17, false)  -- nie grundsätzlich fliehen",
+            "+    SetPedConfigFlag(ped, 294, true)        -- Schüsse, Unfälle usw. ignorieren",
+            "+    SetPedConfigFlag(ped, 208, true)        -- Explosionen ignorieren",
+            "+    SetPedCanBeTargetted(ped, false)",
+            "+    SetPedCanRagdoll(ped, false)",
+            "+    SetEntityInvincible(ped, true)",
+            "+    SetPedKeepTask(ped, true)",
+            "+    AddRelationshipGroup('RMC_PET')",
+            "+    SetRelationshipBetweenGroups(0, PET_GROUP, joaat('PLAYER'))",
+            "+    SetRelationshipBetweenGroups(0, joaat('PLAYER'), PET_GROUP)",
+            "+    SetPedRelationshipGroupHash(ped, PET_GROUP)",
+            "+end",
+            "+",
+            "+-- ---------- Aussehen (Begleiter mit Skin aus der Config) ----------",
+            "+-- Gleiche Zuordnung wie in rmc_charsystem/bridge/client/appearance.lua",
+            "+",
+            "+local OVERLAY_COLOR = { [1] = 1, [2] = 1, [4] = 2, [5] = 2, [8] = 2, [10] = 1 }",
+            "+local FEATURES = {",
+            "+    [0] = 'nose_1', 'nose_2', 'nose_3', 'nose_4', 'nose_5', 'nose_6', 'eyebrows_5', 'eyebrows_6',",
+            "+    'cheeks_1', 'cheeks_2', 'cheeks_3', 'eye_squint', 'lip_thickness', 'jaw_1', 'jaw_2',",
+            "+    'chin_1', 'chin_2', 'chin_3', 'chin_4', 'neck_thickness',",
+            "+}",
+            "+local OVERLAYS = {",
+            "+    [0] = { 'blemishes_1', 'blemishes_2' },",
+            "+    [1] = { 'beard_1', 'beard_2', 'beard_3', 'beard_4' },",
+            "+    [2] = { 'eyebrows_1', 'eyebrows_2', 'eyebrows_3', 'eyebrows_4' },",
+            "+    [3] = { 'age_1', 'age_2' },",
+            "+    [4] = { 'makeup_1', 'makeup_2', 'makeup_3', 'makeup_4' },",
+            "+    [5] = { 'blush_1', 'blush_2', 'blush_3' },",
+            "+    [6] = { 'complexion_1', 'complexion_2' },",
+            "+    [7] = { 'sun_1', 'sun_2' },",
+            "+    [8] = { 'lipstick_1', 'lipstick_2', 'lipstick_3', 'lipstick_4' },",
+            "+    [9] = { 'moles_1', 'moles_2' },",
+            "+    [10] = { 'chest_1', 'chest_2', 'chest_3' },",
+            "+    [11] = { 'bodyb_1', 'bodyb_2' },",
+            "+    [12] = { 'bodyb_3', 'bodyb_4' },",
+            "+}",
+            "+local COMPONENTS = { tshirt = 8, torso = 11, decals = 10, pants = 4, shoes = 6, mask = 1, bproof = 9, chain = 7, bags = 5 }",
+            "+local PROPS = { helmet = 0, glasses = 1, ears = 2, watches = 6, bracelets = 7 }",
+            "+",
+            "+local function applySkin(ped, raw)",
+            "+    local ok, skin = pcall(json.decode, raw)",
+            "+    if not ok or type(skin) ~= 'table' then",
+            "+        return print('^1[rmc_core:vip]^7 Der Skin in Config.Vip.Pets ist kein gültiges JSON.')"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "-    -- Neue Tiere einfach ergänzen (sitDict = Sitz-Animation, optional)",
+            "+    -- Neue Tiere einfach ergänzen (sitDict = Sitz-Animation, attack = true: darf angreifen)",
+            "-        { label = 'Rottweiler',   model = 'a_c_rottweiler', sitDict = 'creatures@rottweiler@amb@world_dog_sitting@base' },",
+            "+        { label = 'Rottweiler',   model = 'a_c_rottweiler', sitDict = 'creatures@rottweiler@amb@world_dog_sitting@base', attack = true },",
+            "+        { label = 'Affe',         model = 'a_c_chimp', attack = true,",
+            "+            attackAnim = { 'melee@unarmed@streamed_variations', 'plyr_takedown_front_slap', 1200 } },",
+            "+        -- Mensch mit eigenem Aussehen: skin = JSON aus users.skin (männlich mp_m_freemode_01, weiblich mp_f_freemode_01)",
+            "+        { label = 'Fabsi',        model = 'mp_m_freemode_01', attack = true,    -- false: läuft nur mit",
+            "+            attackAnim = { 'melee@unarmed@streamed_variations', 'plyr_takedown_front_slap', 1200 },",
+            "+            skin = [[{\"neck_thickness\":0,\"blush_1\":0,\"eyebrows_3\":0,\"torso_2\":0,\"torso_1\":620,\"jaw_1\":5,\"chin_3\":0,\"lipstick_3\":0,\"hair_color_2\":34,\"nose_4\":2,\"lipstick_2\":0,\"helmet_2\":0,\"eyebrows_5\":0,\"beard_3\":29,\"bags_1\":0,\"mask_2\":0,\"chest_2\":0,\"chin_1\":0,\"chest_1\":0,\"complexion_1\":0,\"beard_2\":",
+            "+    },",
+            "+    PetSideDistance = 1.1,       -- Abstand beim Nebenherlaufen (Meter)",
+            "+    PetTeleportDistance = 25.0,  -- ab hier wird das Tier zum Besitzer zurückgeholt (Meter)",
+            "+    -- F5 → VIP → Haustier → Angreifen",
+            "+    PetAttack = {",
+            "+        Enabled = true,",
+            "+        AllowNPCs = true,        -- auch Passanten (Shop- und Job-NPCs sind immer geschützt)",
+            "+        Range = 25.0,            -- so weit weg darf das Ziel stehen (Meter)",
+            "+        Bites = 3,",
+            "+        Damage = 10,             -- Leben pro Biss",
+            "+        MinHealth = 120,         -- Spieler fallen durch Bisse nie darunter (100 = tot)",
+            "+        MaxSeconds = 15,         -- danach kommt der Hund zurück",
+            "+        CooldownSeconds = 60,"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"joinleave\":{\"channelId\":\"1570427413605781594\",\"webhookId\":\"1570427416076091415\",\"url\":\"https://discord.com/api/webhooks/1570427416076091415/***\"},\"me\":{\"channelId\":\"1513950191936344245\",\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\"}",
+            "+{\"webhooks\":{\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"webhookId\":\"1559665847771988080\",\"channelId\":\"1559665845330907296\"},\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"webhookId\":\"1560007815156998144\",\"channelId\":\"1560007812342489120\"}"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/personalmenu.css",
+          "status": "M",
+          "lines": [
+            "-    --u: clamp(8px, 1.111vh, 24px);",
+            "+    --u: clamp(7px, 0.944vh, 20.4px);   /* Menügröße: 1.111vh = 100 %, 0.944vh = 85 % */"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+          "status": "M",
+          "lines": [
+            "-        'footprints': '<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\"/><path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\"/><path d=\"M16 17h4\"/><"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/arkser_config.lua",
+          "status": "M",
+          "lines": [
+            "-    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',",
+            "+    ApiKey = '',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/vip.lua",
+          "status": "M",
+          "lines": [
+            "+-- ============================================================ Haustier: Angriff auf Spieler",
+            "+-- Schaden gibt es nur, wenn der Angreifer laut Server wirklich neben dem Opfer steht.",
+            "+",
+            "+local PA = C.PetAttack or {}",
+            "+local ATTACKERS = {}",
+            "+for _, p in ipairs(C.Pets or {}) do",
+            "+    if p.attack then ATTACKERS[joaat(p.model)] = p.label end",
+            "+end",
+            "+",
+            "+local attacks = {}        -- [source] = { target, netId, bites, last, expires }",
+            "+local lastAttack = {}     -- [account] = GetGameTimer()",
+            "+",
+            "+local function petOf(src, netId)",
+            "+    local ped = NetworkGetEntityFromNetworkId(tonumber(netId) or 0)",
+            "+    if not ped or ped == 0 or not DoesEntityExist(ped) then return nil end",
+            "+    if NetworkGetEntityOwner(ped) ~= src or not ATTACKERS[GetEntityModel(ped)] then return nil end",
+            "+    return ped",
+            "+end",
+            "+",
+            "+lib.callback.register('rmc_core:vip:petAttack', function(src, target, netId)",
+            "+    target = tonumber(target)",
+            "+    if PA.Enabled == false or not hasVip(src, 'haustier') then return false, 'Diese VIP-Funktion ist nicht freigeschaltet.' end",
+            "+    if not target or target == src or not GetPlayerName(target) then return false, 'Ziel nicht gefunden.' end",
+            "+    local pet = petOf(src, netId)",
+            "+    if not pet then return false, 'Dein Begleiter ist noch nicht bereit.' end",
+            "+",
+            "+    local mine, other = GetPlayerPed(src), GetPlayerPed(target)",
+            "+    if mine == 0 or other == 0 or GetPlayerRoutingBucket(src) ~= GetPlayerRoutingBucket(target)",
+            "+        or #(GetEntityCoords(mine) - GetEntityCoords(other)) > (tonumber(PA.Range) or 25.0) + 5.0 then",
+            "+        return false, 'Das Ziel ist zu weit weg.'",
+            "+    end",
+            "+",
+            "+    local account = accountOf(src)",
+            "+    if not account then return false end",
+            "+    local now = GetGameTimer()",
+            "+    local left = lastAttack[account] and (tonumber(PA.CooldownSeconds) or 60) * 1000 - (now - lastAttack[account]) or 0",
+            "+    if left > 0 then return false, ('Dein Begleiter braucht noch %d Sekunden Pause.'):format(math.ceil(left / 1000)) end",
+            "+",
+            "+    lastAttack[account] = now",
+            "+    attacks[src] = { target = target, netId = netId, bites = 0, last = 0, expires = now + ((tonumber(PA.MaxSeconds) or 15) + 2) * 1000 }",
+            "+    log(src, 'Haustier-Angriff', target, ATTACKERS[GetEntityModel(pet)])",
+            "+    return true",
+            "+end)",
+            "+",
+            "+RegisterNetEvent('rmc_core:vip:petBite', function()",
+            "+    local src = source",
+            "+    local a = attacks[src]",
+            "+    if not a then return end",
+            "+    local now = GetGameTimer()",
+            "+    if now > a.expires or a.bites >= (tonumber(PA.Bites) or 3) then",
+            "+        attacks[src] = nil",
+            "+        return",
+            "+    end",
+            "+    if a.last > 0 and now - a.last < 1200 then return end",
+            "+    local pet, victim = petOf(src, a.netId), GetPlayerPed(a.target)",
+            "+    if not pet or not victim or victim == 0 or #(GetEntityCoords(pet) - GetEntityCoords(victim)) > 5.0 then return end",
+            "+",
+            "+    a.last = now",
+            "+    a.bites = a.bites + 1",
+            "+    TriggerClientEvent('rmc_core:vip:petBitten', a.target, tonumber(PA.Damage) or 10, tonumber(PA.MinHealth) or 120, a.bites == 1)"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/LICENSE.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/bot.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/chat_bridge.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/announce.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/ban.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/baninfo.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/cleanup.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/freeze.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/kick.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/mute.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/playerinfo.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/playerlist.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/refreshperms.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/screenshot.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/slap.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/unban.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/unfreeze.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/unmute.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/warn.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/functions.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/logging.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/player_events.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/reports.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/roles.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/server_status.js",
           "status": "D",
           "lines": [
             "- Gelöscht"

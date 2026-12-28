@@ -2,6 +2,206 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-28 20:21 Uhr
+**+0** neu · **~12** geändert · **-25** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[esx_addons]/EasyAdmin/html/style.css`
+```diff
++    --u: clamp(7px, 0.944vh, 20.4px);   /* Menügröße: 1.111vh = 100 %, 0.944vh = 85 % */
++    font-size: calc(var(--u) * 1.6);
+```
+`~ resources/[selfcode]/rmc_core/client/extras.lua`
+```diff
+-    rmc_core – Extras (Client): Laufstil, Tempolimit, Motor, Türen
++    rmc_core – Extras (Client): Tempolimit, Motor, Türen
+-
+-RmcExtras.WALKS = {
+-    { id = 'none', label = 'Normal' },
+-    { id = 'move_m@confident', label = 'Selbstbewusst' },
+-    { id = 'move_m@business@a', label = 'Geschäftlich' },
+-    { id = 'move_m@gangster@generic', label = 'Gangster' },
+-    { id = 'move_m@swagger', label = 'Lässig' },
+-    { id = 'move_m@tough_guy@', label = 'Harter Kerl' },
+```
+`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
+```diff
+-Pages.walk = function()
+-    local current = RmcExtras.walk()
+-    local items = {}
+-    for _, style in ipairs(RmcExtras.WALKS) do
+-        items[#items + 1] = { id = style.id, label = style.label, active = current == style.id or nil, keep = true,
+-            run = function() RmcExtras.setWalk(style.id) end }
+-    end
+-    return 'Laufstil', items
+-end
+-
+```
+`~ resources/[selfcode]/rmc_core/client/vip.lua`
+```diff
+-local pet = nil -- { index, ped, waiting }
++local pet = nil -- { index, ped, waiting, waitPos, attack, trail, move, stopped }
++local PET_GROUP = joaat('RMC_PET')
++        NetworkRequestControlOfEntity(pet.ped)
+-    if pet then pet.ped = nil end
++    if pet then pet.ped, pet.move, pet.attack = nil, nil, nil end
+-local function follow()
+-    if not pet or not pet.ped then return end
+-    ClearPedTasks(pet.ped)
+-    TaskFollowToOffsetOfEntity(pet.ped, PlayerPedId(), 0.7, -0.9, 0.0, 5.0, -1, 1.5, true)
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
+-    -- Neue Tiere einfach ergänzen (sitDict = Sitz-Animation, optional)
++    -- Neue Tiere einfach ergänzen (sitDict = Sitz-Animation, attack = true: darf angreifen)
+-        { label = 'Rottweiler',   model = 'a_c_rottweiler', sitDict = 'creatures@rottweiler@amb@world_dog_sitting@base' },
++        { label = 'Rottweiler',   model = 'a_c_rottweiler', sitDict = 'creatures@rottweiler@amb@world_dog_sitting@base', attack = true },
++        { label = 'Affe',         model = 'a_c_chimp', attack = true,
++            attackAnim = { 'melee@unarmed@streamed_variations', 'plyr_takedown_front_slap', 1200 } },
++        -- Mensch mit eigenem Aussehen: skin = JSON aus users.skin (männlich mp_m_freemode_01, weiblich mp_f_freemode_01)
++        { label = 'Fabsi',        model = 'mp_m_freemode_01', attack = true,    -- false: läuft nur mit
++            attackAnim = { 'melee@unarmed@streamed_variations', 'plyr_takedown_front_slap', 1200 },
++            skin = [[{"neck_thickness":0,"blush_1":0,"eyebrows_3":0,"torso_2":0,"torso_1":620,"jaw_1":5,"chin_3":0,"lipstick_3":0,"hair_color_2":34,"nose_4":2,"lipstick_2":0,"helmet_2":0,"eyebrows_5":0,"beard_3":29,"bags_1":0,"mask_2":0,"chest_2":0,"chin_1":0,"chest_1":0,"complexion_1":0,"beard_2":
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"joinleave":{"channelId":"1570427413605781594","webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***"},"me":{"channelId":"1513950191936344245","webhookId":"1513950212480307490","url":"https://discord.com/api/webhooks/1513950212480307490/***"}
++{"webhooks":{"doors":{"url":"https://discord.com/api/webhooks/1559665847771988080/***","webhookId":"1559665847771988080","channelId":"1559665845330907296"},"poster":{"url":"https://discord.com/api/webhooks/1560007815156998144/***","webhookId":"1560007815156998144","channelId":"1560007812342489120"}
+```
+`~ resources/[selfcode]/rmc_core/html/photo/personalmenu.css`
+```diff
+-    --u: clamp(8px, 1.111vh, 24px);
++    --u: clamp(7px, 0.944vh, 20.4px);   /* Menügröße: 1.111vh = 100 %, 0.944vh = 85 % */
+```
+`~ resources/[selfcode]/rmc_core/html/photo/personalmenu.js`
+```diff
+-        'footprints': '<path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0"/><path d="M16 17h4"/><
+```
+`~ resources/[selfcode]/rmc_core/server/arkser_config.lua`
+```diff
+-    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',
++    ApiKey = '',
+```
+`~ resources/[selfcode]/rmc_core/server/vip.lua`
+```diff
++-- ============================================================ Haustier: Angriff auf Spieler
++-- Schaden gibt es nur, wenn der Angreifer laut Server wirklich neben dem Opfer steht.
++
++local PA = C.PetAttack or {}
++local ATTACKERS = {}
++for _, p in ipairs(C.Pets or {}) do
++    if p.attack then ATTACKERS[joaat(p.model)] = p.label end
++end
++
++local attacks = {}        -- [source] = { target, netId, bites, last, expires }
+```
+`− resources/[esx_addons]/EasyAdmin/LICENSE.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/bot.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/chat_bridge.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/announce.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/ban.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/baninfo.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/cleanup.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/freeze.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/kick.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/mute.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/playerinfo.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/playerlist.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/refreshperms.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/screenshot.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/slap.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/unban.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/unfreeze.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/unmute.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/commands/warn.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/functions.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/logging.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/player_events.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/reports.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/roles.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dist/server_status.js`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-28 19:21 Uhr
 **+17** neu · **~20** geändert · **-104** gelöscht
 `+ resources/[esx_addons]/EasyAdmin/html/app.js`
@@ -2238,15 +2438,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","updatedAt":"2026-12-22T17:00:54Z","webhooks":{"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","channelId":"1552971094267527169","webhookId":"1552971096847028264"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/*
 +{"categoryId":"1551161549018759170","updatedAt":"2026-12-22T19:32:12Z","webhooks":{"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***","channelId":"1570427413605781594"},"poster":{"webhookId":"1560007815156998144","url":"https://discord.co
-```
-
-## 2026-12-22 20:21 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
 ```
