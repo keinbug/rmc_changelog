@@ -2,6 +2,255 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-28 23:21 Uhr
+**+8** neu · **~20** geändert · **-1** gelöscht
+`+ resources/[selfcode]/rmc_core/client/redpods.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/items-redpods/boombox.png`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/items-redpods/items.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/items-redpods/redpods.png`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/redpods.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_doors/client/bells.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_doors/html/bells.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_doors/server/bells.lua`
+```diff
++ Neue Datei
+```
+`~ resources/[selfcode]/rmc_core/client/carradio.lua`
+```diff
++local Boombox = Config.Redpods and Config.Redpods.Boombox or {}
+-local currentVehicleNetId = nil
++local currentId = nil     -- Quelle, die im Menü gerade bedient wird
++local currentPage = 'radio'
++local clocks = {}         -- [id] = { elapsed, at, paused }: Stelle im Lied, für verspätetes Einschalten
++local boxes = {}          -- ['box:<Nr>'] = { id, owner, coords, h }, kommt aus client/redpods.lua
++
++-- Quellen: Fahrzeug (netId als Zahl), eigene RedPods ('pods:<ID>') oder Boombox ('box:<Nr>')
++local function kindOf(id)
++    if type(id) == 'number' then return 'vehicle' end
+```
+`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
+```diff
++    if RmcPodsAvailable and RmcPodsAvailable() then
++        items[#items + 1] = { id = 'music', label = 'RedPods und Boombox', icon = 'headphones', page = 'music' }
++    end
+-RmcMenu = {}
++RmcMenu = { pages = Pages }
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++-- ====== REDPODS UND BOOMBOX ======
++-- RedPods: Item in der Tasche, aus dem Auto steigen, Musik läuft im Ohr weiter (nur für einen selbst).
++-- Boombox: aufstellen, alle in der Nähe hören mit und können eigene Titel abspielen.
++-- Beide Items müssen in ox_inventory/data/items.lua stehen (Vorlage: Ordner items-redpods).
++Config.Redpods = {
++    Enabled = true,
++    Item = 'redpods',
++    Command = 'redpods',                 -- Testmodus ohne Items
++    TestGroups = { owner = true },       -- wer den Befehl nutzen darf
++    Boombox = {
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-28T21:08:46Z","categoryId":"1551161549018759170","webhooks":{"frak":{"channelId":"1552971094267527169","webhookId":"1552971096847028264","url":"https://discord.com/api/webhooks/1552971096847028264/***"},"esx_useractions":{"channelId":"1557386339866120252","webhookId":"15573863
++{"updatedAt":"2026-12-28T21:31:42Z","categoryId":"1551161549018759170","webhooks":{"join":{"channelId":"1448120760391565352","webhookId":"1552971091771924552","url":"https://discord.com/api/webhooks/1552971091771924552/***"},"poster":{"channelId":"1560007812342489120","webhookId":"15600078151569981
+```
+`~ resources/[selfcode]/rmc_core/html/photo/personalmenu.js`
+```diff
++        'headphones': '<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>',
++        'boom-box': '<path d="M4 9V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M8 8v1"/><path d="M12 8v1"/><path d="M16 8v1"/><rect width="20" height="12" x="2" y="9" rx="2"/><circle cx="8" cy="15" r="2"/><circle cx="16" cy="15" r="2"/>',
++        'pencil': '<path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/>',
++        'package': '<path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/>',
+```
+`~ resources/[selfcode]/rmc_core/server/arkser_config.lua`
+```diff
+-    ApiKey = '',
++    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',
+```
+`~ resources/[selfcode]/rmc_core/server/carradio.lua`
+```diff
++-- Eine Quelle ist ein Fahrzeug (netId als Zahl), die RedPods eines Spielers ('pods:<ID>')
++-- oder eine Boombox ('box:<Nr>'). Die letzten beiden kommen aus server/redpods.lua.
++--
++RmcMusic = { access = {} } -- access[art] = function(src, id) -> darf steuern?, Meldung
++
++local function kindOf(id)
++    if type(id) == 'number' then return 'vehicle' end
++    return type(id) == 'string' and #id < 24 and id:match('^(%a+):%d+$') or nil
++end
++
+```
+`~ resources/[selfcode]/rmc_doors/client/creator.lua`
+```diff
+-    if placing then return end
++    if placing or RMC.placing then return end
+-    if placing then return end
++    if placing or RMC.placing then return end
+```
+`~ resources/[selfcode]/rmc_doors/client/debug.lua`
+```diff
+-    if door.bell then parts[#parts + 1] = Locale('badge_bell') end
+```
+`~ resources/[selfcode]/rmc_doors/client/main.lua`
+```diff
+-    'broken', 'bell',
++    'broken',
+-local function ringBell(door)
+-    if RMC.uiOpen or RMC.placing or RMC.busy then return end
+-    TriggerServerEvent('rmc_doors:ring', door.id)
+-end
+-
+-RegisterNetEvent('rmc_doors:rung', function(id, name, allowed, near, ringer)
++-- Ton einer gesetzten Klingel (client/bells.lua); source braucht nur coords.
++function RMC.PlayBell(source, allowed, near, ringer)
+```
+`~ resources/[selfcode]/rmc_doors/config.lua`
+```diff
++--  ZUGRIFF: Codes, Schlüssel, Klingeln, Zeitpläne
++--- Ton und Wartezeit der gesetzten Klingeln (/doors > Klingeln).
++---   Mp3       eigener Klingelton aus dem Ordner audio/ (mp3 oder ogg). Ihn hören nur Spieler mit einem der
++---             eingetragenen Jobs, und nur in der Nähe der Klingel.
++---               Volume  Lautstärke direkt an der Klingel (0.0 bis 1.0), wird mit der Entfernung leiser
++---               Range   Meter um die Klingel, in denen man es hört; 0 = überall in voller Lautstärke
+-    RingTime = 60,
++--- Gesetzte Klingeln (/doors > Klingeln): frei platzierte Punkte ohne Tür, mit Name und Jobs.
++--- Cooldown, Klingelton und Lautstärke kommen aus Config.Bell.
++---   Distance     so nah muss man zum Klingeln stehen (Meter)
+```
+`~ resources/[selfcode]/rmc_doors/fxmanifest.lua`
+```diff
+-version '1.3.0'
++version '1.4.0'
++    'client/bells.lua',
++    'server/bells.lua',
++    'html/bells.js',
+```
+`~ resources/[selfcode]/rmc_doors/html/app.js`
+```diff
+-const FILTERS = ['all', 'locked', 'open', 'pin', 'lockpick', 'broken', 'schedule', 'bell', 'key'];
++const FILTERS = ['all', 'locked', 'open', 'pin', 'lockpick', 'broken', 'schedule', 'key'];
++    showBellViews(view);
+-        case 'bell': return !!door.bell;
+-        if (door.bell) badges.append(badge(t('badge_bell')));
+-function addJobRow(name, grade) {
++function addJobRow(name, grade, target = jobsEl) {
+-    jobsEl.appendChild(row);
++    target.appendChild(row);
+-    $('f-bell').checked = !!(door && door.bell);
+```
+`~ resources/[selfcode]/rmc_doors/html/index.html`
+```diff
++                <div id="tabs" class="tabs" role="tablist" data-tab="doors">
++                    <span class="tabs-thumb" aria-hidden="true"></span>
++                    <button type="button" id="tab-doors" role="tab" aria-selected="true" data-i18n="bells_tab_doors">Türen</button>
++                    <button type="button" id="tab-bells" role="tab" aria-selected="false" data-i18n="bells_tab">Klingeln</button>
++                </div>
++                <div id="bells-view" class="layout hidden">
++                    <div class="toolbar">
++                        <label class="search">
++                            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none">
++                                <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6"/>
+```
+`~ resources/[selfcode]/rmc_doors/html/style.css`
+```diff
++
++/* ---------- 1.4.0: Umschalter Türen / Klingeln ---------- */
++
++.tabs {
++    position: relative;
++    display: grid;
++    grid-template-columns: 1fr 1fr;
++    padding: 3px;
++    border-radius: 10px;
++    border: 1px solid var(--line);
+```
+`~ resources/[selfcode]/rmc_doors/locales/de.lua`
+```diff
+-    bell_notify = 'Es klingelt: %s  (/%s)',
+-    locks_ringing = 'Es klingelt',
+-    badge_bell = 'Klingel',
+-    filter_bell = 'Klingel',
+-    ui_bell = 'Klingel',
++    -- 1.4.0: gesetzte Klingeln ----------------------------------------------
++    bells_marker = 'Klingel: %s',
++    bells_notify = 'Es klingelt: %s',
++    bells_prompt = '[E] Klingeln',
++    bells_place_hint = '**Klingel setzen**  \n[Linksklick] Hier ansetzen, dann feinjustieren  \n[Mausrad] Drehen (15°)  \n[ESC] Abbrechen',
+```
+`~ resources/[selfcode]/rmc_doors/locales/en.lua`
+```diff
+-    bell_notify = 'Doorbell: %s  (/%s)',
+-    locks_ringing = 'Ringing',
+-    badge_bell = 'Bell',
+-    filter_bell = 'Bell',
+-    ui_bell = 'Doorbell',
++    -- 1.4.0: placed bells ---------------------------------------------------
++    bells_marker = 'Bell: %s',
++    bells_notify = 'Doorbell: %s',
++    bells_prompt = '[E] Ring bell',
++    bells_place_hint = '**Place bell**  \n[Left click] Put it here, then fine-tune  \n[Mouse wheel] Rotate (15°)  \n[ESC] Cancel',
+```
+`~ resources/[selfcode]/rmc_doors/server/extras.lua`
+```diff
++--  rmc_doors: Schloss-Reparatur, Schlüssel für Chef-Ränge
+-local lastRing = {}     -- source -> GetGameTimer()
+-local lastDoorRing = {} -- türId -> GetGameTimer()
+-
+-RegisterNetEvent('rmc_doors:ring', function(id)
+-    local src = source
+-    if not S.isReady() then return end
+-
+-    id = tonumber(id)
+-    local door = id and S.doors[id] or nil
+```
+`~ resources/[selfcode]/rmc_doors/server/main.lua`
+```diff
+-local ringing = {}     -- türId -> os.time() des letzten Klingelns
+-        bell = flag(data.bell),
+-        bell = door.bell,
+-        bell = door.bell,
++-- Fernsteuerung (/locks): Job der Tür oder eingetragener Charakter.
+-    local ringTime = tonumber(Config.Bell and Config.Bell.RingTime) or 60
+-    local now = os.time()
+-                ringing = ringing[id] ~= nil and ringing[id] + ringTime > now,
+-        if a.ringing ~= b.ringing then return a.ringing end
+-    ringing[id] = nil
+```
+`~ resources/[selfcode]/rmc_doors/sql/rmc_doors.sql`
+```diff
++
++CREATE TABLE IF NOT EXISTS `rmc_doors_bells` (
++    `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
++    `name` varchar(80) NOT NULL,
++    `data` longtext NOT NULL,
++    PRIMARY KEY (`id`)
++) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+```
+`− resources/[selfcode]/rmc_doors/_backup_1.2.0.tar.gz`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-28 22:21 Uhr
 **+2** neu · **~146** geändert · **-13** gelöscht
 `+ resources/[selfcode]/rmc_core/html/photo/radiohud.css`
@@ -3252,37 +3501,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 +            "backupTimestamp": 1797546375,
 -            "backupTimestamp": 1797546250,
 -            "backupFile": "banlist_23_24_17_12_2026.json"
-```
-
-## 2026-12-22 23:21 Uhr
-**+0** neu · **~5** geändert · **-0** gelöscht
-`~ ox.db`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
--        {
--            "date": "2026/09/25 - 21:55:44",
--            "receiver_identifier": "cd_garage",
--            "sender_identifier": "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba",
--            "type": "withdraw",
--            "sender_name": "Jayden Anderson",
--            "receiver_name": "cd_garage",
--            "reason": "Fahrzeugrückgabegebühr",
--            "value": 500
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-22T19:32:12Z","webhooks":{"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***","channelId":"1570427413605781594"},"poster":{"webhookId":"1560007815156998144","url":"https://discord.co
-+{"updatedAt":"2026-12-22T22:16:23Z","webhooks":{"sperrzone":{"url":"https://discord.com/api/webhooks/1552971115209564220/***","webhookId":"1552971115209564220","channelId":"1552971110457286766"},"charsystem":{"url":"https://discord.com/api/webhooks/1579573034908393602/***","webhookId":"157957303490
 ```
