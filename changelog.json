@@ -2,65 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-14T18:24:28+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 4,
-        "deleted": 0,
-        "total": 80622
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[prsim]/prism_loadingscreen/config.lua",
-        "resources/[rcore]/rcore_casino/server/transactions.txt",
-        "resources/[selfcode]/rmc_core/config.lua",
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[prsim]/prism_loadingscreen/config.lua",
-          "status": "M",
-          "lines": [
-            "-            file        = 'https://r2.fivemanage.com/ymBPeuX2kmrmsF2FN3ojP/laden.mp4',\r",
-            "+            file        = 'https://r2.fivemanage.com/ymBPeuX2kmrmsF2FN3ojP/neu.mp4',\r"
-          ]
-        },
-        {
-          "path": "resources/[rcore]/rcore_casino/server/transactions.txt",
-          "status": "M",
-          "lines": [
-            "+[2026-10-14 18:12:20] [Dr. Amber Smith - char3:f6a7d1d68111745581e11c74b2f45c0a9822fca5] [AddChips] Chips: 0 -> 15000 [Win: Chips in Lucky Wheel]",
-            "+[2026-10-14 18:12:47] [Dr. Amber Smith - char3:f6a7d1d68111745581e11c74b2f45c0a9822fca5] [RemoveChips] Chips: 15000 -> 0 [Paying for: Trade In Chips in Cashier]",
-            "+[2026-10-14 18:12:47] [Dr. Amber Smith - char3:f6a7d1d68111745581e11c74b2f45c0a9822fca5] [AddMoney] Money: 0 -> 15000 [Casino Cashier Trade In]"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_core/config.lua",
-          "status": "M",
-          "lines": [
-            "+",
-            "+    -- NPC-Prügel: ein vernetzter NPC schlägt das Ziel (für alle in der Nähe sichtbar)",
-            "+    NpcPruegel = {",
-            "+        DurationSec = 45,",
-            "+        Model = 'mp_m_freemode_01',",
-            "+        SpawnDistance = 2.5,",
-            "+    },"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"basicneeds\":{\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"channelId\":\"1417917687723724872\",\"webhookId\":\"1552971931869777932\"},\"adminjail\":{\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"channelId\":\"1551161575690211428\",\"webhookId\":\"1551161578009796630\"},\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\"},\"esx_resources\":{\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"channelId\":\"1557386346782265425\",\"webhookId\":\"1557386349395583076\"},\"join\":{\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"channelId\":\"1448120760391565352\",\"webhookId\":\"1552971091771924552\"},\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"channelId\":\"1559665845330907296\",\"webhookId\":\"1559665847771988080\"},\"esx_paycheck\":{\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"channelId\":\"1557386352226598913\",\"webhookId\":\"1557386357381533816\"},\"esx_chat\":{\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"channelId\":\"1557386335512305664\",\"webhookId\":\"1557386337580220497\"},\"sozialstunden\":{\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"channelId\":\"1552971081491419187\",\"webhookId\":\"1552971083731181709\"},\"frak\":{\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"channelId\":\"1552971094267527169\",\"webhookId\":\"1552971096847028264\"},\"sperrzone\":{\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"channelId\":\"1552971110457286766\",\"webhookId\":\"1552971115209564220\"},\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"channelId\":\"1420103430562910370\",\"webhookId\":\"1557386326951592027\"},\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"channelId\":\"1457180906816012401\",\"webhookId\":\"1457180941750632469\"},\"marriage\":{\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"channelId\":\"1467556343492640830\",\"webhookId\":\"1467556382038429901\"},\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"channelId\":\"1474547082076622979\",\"webhookId\":\"1474547103081566412\"},\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"channelId\":\"1551520126367572008\",\"webhookId\":\"1551520132319412284\"},\"staff\":{\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"channelId\":\"1552971120460828763\",\"webhookId\":\"1552971123233394708\"},\"afk\":{\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"channelId\":\"1512475286229356617\",\"webhookId\":\"1512475306554953789\"},\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"channelId\":\"1551161580324921455\",\"webhookId\":\"1551161582942158879\"},\"bell\":{\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"channelId\":\"1471556817061544068\",\"webhookId\":\"1471556835994767400\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"channelId\":\"1552971076718297200\",\"webhookId\":\"1552971079239077968\"},\"esx_useractions\":{\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"channelId\":\"1557386339866120252\",\"webhookId\":\"1557386342755991582\"},\"chopshop\":{\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"channelId\":\"1552971071882399744\",\"webhookId\":\"1552971074814218312\"},\"esx_test\":{\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"channelId\":\"1557386329686413342\",\"webhookId\":\"1557386332483887194\"},\"txadmin\":{\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"channelId\":\"1552989823604756600\",\"webhookId\":\"1552989826213617715\"},\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"channelId\":\"1513950191936344245\",\"webhookId\":\"1513950212480307490\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"channelId\":\"1557386361172918374\",\"webhookId\":\"1557386364578955274\"},\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\"},\"faction\":{\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"channelId\":\"1551161570439208960\",\"webhookId\":\"1551161573194731652\"},\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"channelId\":\"1551161550096699392\",\"webhookId\":\"1551161552537653269\"},\"clothing_strip\":{\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"channelId\":\"1551161585614061618\",\"webhookId\":\"1551161592467423353\"},\"willkommen\":{\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"channelId\":\"1551161595436990575\",\"webhookId\":\"1551161597853049005\"}},\"updatedAt\":\"2026-10-14T14:50:33Z\"}",
-            "+{\"webhooks\":{\"afk\":{\"webhookId\":\"1512475306554953789\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"channelId\":\"1512475286229356617\"},\"esx_chat\":{\"webhookId\":\"1557386337580220497\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"channelId\":\"1557386335512305664\"},\"versicherung\":{\"webhookId\":\"1457180941750632469\",\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"channelId\":\"1457180906816012401\"},\"esx_resources\":{\"webhookId\":\"1557386349395583076\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"channelId\":\"1557386346782265425\"},\"adminjail\":{\"webhookId\":\"1551161578009796630\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"channelId\":\"1551161575690211428\"},\"basicneeds\":{\"webhookId\":\"1552971931869777932\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"channelId\":\"1417917687723724872\"},\"support\":{\"webhookId\":\"1552971101741654046\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211136\"},\"esx_test\":{\"webhookId\":\"1557386332483887194\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"channelId\":\"1557386329686413342\"},\"doors\":{\"webhookId\":\"1559665847771988080\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"channelId\":\"1559665845330907296\"},\"freecam_photo\":{\"webhookId\":\"1551520132319412284\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"channelId\":\"1551520126367572008\"},\"einreise\":{\"webhookId\":\"1552971088328392714\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"channelId\":\"1552971085937381431\"},\"chopshop\":{\"webhookId\":\"1552971074814218312\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"channelId\":\"1552971071882399744\"},\"esx_jobs\":{\"webhookId\":\"1557386364578955274\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"channelId\":\"1557386361172918374\"},\"frak\":{\"webhookId\":\"1552971096847028264\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"channelId\":\"1552971094267527169\"},\"hotdog\":{\"webhookId\":\"1474547103081566412\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"channelId\":\"1474547082076622979\"},\"faction\":{\"webhookId\":\"1551161573194731652\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"channelId\":\"1551161570439208960\"},\"esx_paycheck\":{\"webhookId\":\"1557386357381533816\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"channelId\":\"1557386352226598913\"},\"willkommen\":{\"webhookId\":\"1551161597853049005\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"channelId\":\"1551161595436990575\"},\"troll\":{\"webhookId\":\"1552971107500433498\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"channelId\":\"1552971103910236172\"},\"me\":{\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"channelId\":\"1513950191936344245\"},\"ausbluten\":{\"webhookId\":\"1552971079239077968\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"channelId\":\"1552971076718297200\"},\"clothing_strip\":{\"webhookId\":\"1551161592467423353\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"channelId\":\"1551161585614061618\"},\"esx_useractions\":{\"webhookId\":\"1557386342755991582\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"channelId\":\"1557386339866120252\"},\"sperrzone\":{\"webhookId\":\"1552971115209564220\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"channelId\":\"1552971110457286766\"},\"lager\":{\"webhookId\":\"1551161582942158879\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"channelId\":\"1551161580324921455\"},\"join\":{\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"channelId\":\"1448120760391565352\"},\"default\":{\"webhookId\":\"1551161552537653269\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"channelId\":\"1551161550096699392\"},\"bell\":{\"webhookId\":\"1471556835994767400\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"channelId\":\"1471556817061544068\"},\"staff\":{\"webhookId\":\"1552971123233394708\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"channelId\":\"1552971120460828763\"},\"sozialstunden\":{\"webhookId\":\"1552971083731181709\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"channelId\":\"1552971081491419187\"},\"esx\":{\"webhookId\":\"1557386326951592027\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"channelId\":\"1420103430562910370\"},\"txadmin\":{\"webhookId\":\"1552989826213617715\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"channelId\":\"1552989823604756600\"},\"marriage\":{\"webhookId\":\"1467556382038429901\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"channelId\":\"1467556343492640830\"}},\"updatedAt\":\"2026-10-14T16:02:40Z\",\"categoryId\":\"1551161549018759170\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-14T19:24:17+02:00",
       "initial": false,
       "counts": {
@@ -186061,6 +186002,688 @@
         },
         {
           "path": "resources/[selfcode]/rmc_doors/_backup_1.2.0.tar.gz",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-29T00:21:22+01:00",
+      "initial": false,
+      "counts": {
+        "added": 2,
+        "modified": 17,
+        "deleted": 29,
+        "total": 68124
+      },
+      "truncated": false,
+      "added": [
+        "resources/[manuell_start]/ox_inventory/web/images/redpods.png",
+        "resources/[selfcode]/rmc_core/items-redpods/powerbank.png"
+      ],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+        "resources/[manuell_start]/ox_inventory/data/items.lua",
+        "resources/[manuell_start]/ox_inventory/web/images/boombox.png",
+        "resources/[selfcode]/rmc_core/client/carradio.lua",
+        "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+        "resources/[selfcode]/rmc_core/client/redpods.lua",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+        "resources/[selfcode]/rmc_core/html/photo/radiohud.css",
+        "resources/[selfcode]/rmc_core/html/photo/radiohud.js",
+        "resources/[selfcode]/rmc_core/items-redpods/items.lua",
+        "resources/[selfcode]/rmc_core/server/arkser_config.lua",
+        "resources/[selfcode]/rmc_core/server/carradio.lua",
+        "resources/[selfcode]/rmc_core/server/redpods.lua"
+      ],
+      "deleted": [
+        "resources/[manuell_start]/ox_inventory/fxmanifest.lua.bak-20261220-interact-shop",
+        "resources/[selfcode]/rmc_boom/Config.lua",
+        "resources/[selfcode]/rmc_boom/Media.lua",
+        "resources/[selfcode]/rmc_boom/client/Modules/Functions.lua",
+        "resources/[selfcode]/rmc_boom/client/client.lua",
+        "resources/[selfcode]/rmc_boom/client/client_edit.lua",
+        "resources/[selfcode]/rmc_boom/fxmanifest.lua",
+        "resources/[selfcode]/rmc_boom/server/Modules/Functions.lua",
+        "resources/[selfcode]/rmc_boom/server/links.lua",
+        "resources/[selfcode]/rmc_boom/server/server.lua",
+        "resources/[selfcode]/rmc_boom/server/server_edit.lua",
+        "resources/[selfcode]/rmc_boom/web/build/app.js",
+        "resources/[selfcode]/rmc_boom/web/build/art/asphalt.svg",
+        "resources/[selfcode]/rmc_boom/web/build/art/coast.svg",
+        "resources/[selfcode]/rmc_boom/web/build/art/neon.svg",
+        "resources/[selfcode]/rmc_boom/web/build/engine.js",
+        "resources/[selfcode]/rmc_boom/web/build/fonts/Inter_400Regular.ttf",
+        "resources/[selfcode]/rmc_boom/web/build/fonts/Inter_700Bold.ttf",
+        "resources/[selfcode]/rmc_boom/web/build/fonts/SpaceGrotesk_700Bold.ttf",
+        "resources/[selfcode]/rmc_boom/web/build/fonts/inter-OFL.txt",
+        "resources/[selfcode]/rmc_boom/web/build/fonts/space-grotesk-OFL.txt",
+        "resources/[selfcode]/rmc_boom/web/build/icons.js",
+        "resources/[selfcode]/rmc_boom/web/build/index.html",
+        "resources/[selfcode]/rmc_boom/web/build/mix-backup.js",
+        "resources/[selfcode]/rmc_boom/web/build/music/asphalt.ogg",
+        "resources/[selfcode]/rmc_boom/web/build/music/coast.ogg",
+        "resources/[selfcode]/rmc_boom/web/build/music/neon.ogg",
+        "resources/[selfcode]/rmc_boom/web/build/music/test.ogg",
+        "resources/[selfcode]/rmc_boom/web/build/style.css"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/redpods.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/items-redpods/powerbank.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-            \"backupTimestamp\": 1798065779,",
+            "-            \"backupDate\": \"23_42_23_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_42_23_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798152407,",
+            "+            \"backupFile\": \"banlist_23_46_24_12_2026.json\",",
+            "+            \"backupDate\": \"23_46_24_12_2026\"",
+            "-            \"backupTimestamp\": 1798065904,",
+            "-            \"backupDate\": \"23_45_23_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_45_23_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798152532,",
+            "+            \"backupFile\": \"banlist_23_48_24_12_2026.json\",",
+            "+            \"backupDate\": \"23_48_24_12_2026\"",
+            "-            \"backupTimestamp\": 1798152407,",
+            "-            \"backupDate\": \"23_46_24_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_46_24_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798238943,",
+            "+            \"backupFile\": \"banlist_23_49_25_12_2026.json\",",
+            "+            \"backupDate\": \"23_49_25_12_2026\"",
+            "-            \"backupTimestamp\": 1798152532,",
+            "-            \"backupDate\": \"23_48_24_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_48_24_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798239068,",
+            "+            \"backupFile\": \"banlist_23_51_25_12_2026.json\",",
+            "+            \"backupDate\": \"23_51_25_12_2026\"",
+            "-            \"backupTimestamp\": 1798238943,",
+            "-            \"backupDate\": \"23_49_25_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_49_25_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798325570,",
+            "+            \"backupFile\": \"banlist_23_52_26_12_2026.json\",",
+            "+            \"backupDate\": \"23_52_26_12_2026\"",
+            "-            \"backupTimestamp\": 1798239068,",
+            "-            \"backupDate\": \"23_51_25_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_51_25_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798325695,",
+            "+            \"backupFile\": \"banlist_23_54_26_12_2026.json\",",
+            "+            \"backupDate\": \"23_54_26_12_2026\"",
+            "-            \"backupTimestamp\": 1798325570,",
+            "-            \"backupDate\": \"23_52_26_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_52_26_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798412131,",
+            "+            \"backupFile\": \"banlist_23_55_27_12_2026.json\",",
+            "+            \"backupDate\": \"23_55_27_12_2026\"",
+            "-            \"backupTimestamp\": 1798325695,",
+            "-            \"backupDate\": \"23_54_26_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_54_26_12_2026.json\"",
+            "+            \"backupTimestamp\": 1798412256,",
+            "+            \"backupFile\": \"banlist_23_57_27_12_2026.json\",",
+            "+            \"backupDate\": \"23_57_27_12_2026\"",
+            "-            \"backupTimestamp\": 1798412131,",
+            "-            \"backupDate\": \"23_55_27_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_55_27_12_2026.json\"",
+            "+            \"backupFile\": \"banlist_23_58_28_12_2026.json\",",
+            "+            \"backupTimestamp\": 1798498693,",
+            "+            \"backupDate\": \"23_58_28_12_2026\"",
+            "-            \"backupTimestamp\": 1798412256,",
+            "-            \"id\": 11,",
+            "-            \"backupDate\": \"23_57_27_12_2026\",",
+            "-            \"backupFile\": \"banlist_23_57_27_12_2026.json\"",
+            "+            \"backupDate\": \"00_00_29_12_2026\",",
+            "+            \"backupFile\": \"banlist_00_00_29_12_2026.json\","
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/items.lua",
+          "status": "M",
+          "lines": [
+            "+['redpods'] = {",
+            "+    label = 'RedPods',",
+            "+    weight = 60,",
+            "+    stack = false, -- alle RedPods haben ihren eigenen Akku",
+            "+    close = true,",
+            "+    description = 'Kabellose Kopfhörer. Die Musik läuft nach dem Aussteigen im Ohr weiter.',",
+            "+\t},",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/web/images/boombox.png",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/carradio.lua",
+          "status": "M",
+          "lines": [
+            "+-- ---------- Streamermodus: gar keine Musik laden, nur Bescheid sagen ----------",
+            "+",
+            "+local STREAMER_KVP = 'rmc_core_streamermodus'",
+            "+local streamer = GetResourceKvpString(STREAMER_KVP) == '1'",
+            "+local heard = {}            -- [id] = true, solange die Quelle in Hörweite ist",
+            "+local nextStreamerNote = 0",
+            "+LocalPlayer.state:set('streamermodus', streamer, false) -- für andere Scripts lesbar",
+            "+",
+            "+function RmcStreamerMode()",
+            "+    return streamer",
+            "+end",
+            "+",
+            "+function RmcSetStreamerMode(on)",
+            "+    streamer = on == true",
+            "+    SetResourceKvp(STREAMER_KVP, streamer and '1' or '0')",
+            "+    LocalPlayer.state:set('streamermodus', streamer, false)",
+            "+    heard, nextStreamerNote = {}, 0",
+            "+    if streamer then",
+            "+        for _, entry in pairs(activeRadios) do",
+            "+            if exports.xsound:soundExists(entry.soundId) then exports.xsound:Destroy(entry.soundId) end",
+            "+            entry.pending = true -- nach dem Ausschalten geht es an der richtigen Stelle weiter",
+            "+        end",
+            "+    end",
+            "+    ESX.ShowNotification(streamer and 'Streamermodus an: Du hörst keine Musik mehr aus Autos, RedPods und Boomboxen.' or 'Streamermodus aus: Du hörst wieder Musik.',",
+            "+        streamer and 'success' or 'info', nil, 'Streamermodus')",
+            "+end",
+            "+",
+            "+-- Einmal melden, wenn man in Hörweite kommt; vorbeifahrende Autos sollen nicht nerven",
+            "+local function streamerNote(id, coords, range)",
+            "+    local dist = #(GetEntityCoords(PlayerPedId()) - coords)",
+            "+    if dist > range + 5.0 then heard[id] = nil return end",
+            "+    if dist > range or heard[id] or (clocks[id] and clocks[id].paused) then return end",
+            "+    heard[id] = true",
+            "+    if GetGameTimer() < nextStreamerNote then return end",
+            "+    nextStreamerNote = GetGameTimer() + 45000",
+            "+    ESX.ShowNotification('In deiner Nähe wird Musik gestreamt. Dein Streamermodus ist an, deshalb hörst du sie nicht.', 'info', 7000, 'Streamermodus')",
+            "+end",
+            "+",
+            "-    if not coords or (not exists and clocks[netId] and clocks[netId].paused) then",
+            "+    if not coords or streamer or (not exists and clocks[netId] and clocks[netId].paused) then",
+            "-            if sourceCoords(netId, myVeh) then",
+            "+            local coords = sourceCoords(netId, myVeh)",
+            "+            if streamer then",
+            "+                if coords then",
+            "+                    local _, range = sourceLevel(netId, entry.volume, myVeh)",
+            "+                    streamerNote(netId, coords, range)",
+            "+                else",
+            "+                    heard[netId] = nil",
+            "+                end",
+            "+            elseif coords then",
+            "+        if not box.mayUse then return 'Nicht freigegeben' end",
+            "-    local parts = { np.paused and 'Pause' or device or sourceLabel(np.source) }",
+            "+    local parts = { streamer and 'Stumm (Streamermodus)' or np.paused and 'Pause' or device or sourceLabel(np.source) }",
+            "+local HUD_KVP = 'rmc_core_radio_anzeige'",
+            "+local hudHidden = GetResourceKvpString(HUD_KVP) == '0' -- mit Pfeil runter ausgeblendet, bleibt gespeichert",
+            "-        if dist <= bestDist and isPlaying(id) then best, bestDist = id, dist end",
+            "+        if box.mayUse and dist <= bestDist and isPlaying(id) then best, bestDist = id, dist end",
+            "-    local banner = nowPlayingBannerFor(netId, DEVICES[kindOf(netId)])",
+            "+    local kind = kindOf(netId)",
+            "+    local akku = kind == 'pods' and RmcPodsAkku and RmcPodsAkku()"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+          "status": "M",
+          "lines": [
+            "+        { id = 'streamer', label = 'Streamermodus', icon = 'volume-x', desc = 'Keine Musik aus Autos, RedPods und Boomboxen', toggle = RmcStreamerMode(), keep = true,",
+            "+            run = function() RmcSetStreamerMode(not RmcStreamerMode()) end },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/redpods.lua",
+          "status": "M",
+          "lines": [
+            "+local infoAt = -10000",
+            "+    infoAt = GetGameTimer()",
+            "+-- Akku-Text für Menü und Musik-Anzeige, nil = Akku ausgeschaltet oder noch unbekannt",
+            "+function RmcPodsAkku()",
+            "+    return info.akku and ('%d %%'):format(info.akku) or nil",
+            "+end",
+            "+",
+            "+RegisterNetEvent('rmc_core:redpods:battery', function(akku, charging)",
+            "+    info.akku, info.charging = akku, charging == true",
+            "+    if RmcMenu then RmcMenu.refresh('pods') end",
+            "+end)",
+            "+",
+            "+-- Akkustand auch im Tooltip des Inventars",
+            "+local function showMetadata()",
+            "+    pcall(function() exports.ox_inventory:displayMetadata({ akku = 'Akku in %' }) end)",
+            "+end",
+            "+CreateThread(showMetadata)",
+            "+AddEventHandler('onClientResourceStart', function(name)",
+            "+    if name == 'ox_inventory' then SetTimeout(1000, showMetadata) end",
+            "+end)",
+            "+",
+            "+            canInteract = function() return box.mayUse == true end,",
+            "-    local new = {}",
+            "+    local new, me = {}, GetPlayerServerId(PlayerId())",
+            "-        new[row.id] = boxes[row.id] or { id = row.id, owner = row.owner, coords = vector3(row.x, row.y, row.z), h = row.h }",
+            "+        local box = boxes[row.id] or { id = row.id, owner = row.owner, coords = vector3(row.x, row.y, row.z), h = row.h }",
+            "+        box.all, box.count = row.all == true, #(row.allowed or {})",
+            "+        box.mayUse = box.all or row.owner == me",
+            "+        for _, id in ipairs(row.allowed or {}) do",
+            "+            if id == me then box.mayUse = true end",
+            "+        end",
+            "+        new[row.id] = box",
+            "+    if RmcMenu then RmcMenu.refresh('box') end",
+            "-        if not info.name then loadInfo() end",
+            "-        return RmcRadio.page(RmcRadio.podsId(), 'pods', 'RedPods', {",
+            "+        if not info.name or GetGameTimer() - infoAt > 3000 then loadInfo() end",
+            "+        local extra = {",
+            "-        })",
+            "+        }",
+            "+        if info.akku then",
+            "+            table.insert(extra, 1, {",
+            "+                id = 'charge', label = info.charging and 'Laden beenden' or 'Aufladen', icon = info.charging and 'battery-charging' or 'battery',",
+            "+                desc = info.charging and 'Lädt mit der Powerbank' or 'Mit einer Powerbank', value = RmcPodsAkku(), keep = true,",
+            "+                locked = not info.charging and (info.akku >= 100 and '100 %' or not info.powerbank and RmcPodsAkku() .. ', keine Powerbank') or nil,",
+            "+                run = function()",
+            "+                    TriggerServerEvent('rmc_core:redpods:charge')",
+            "+                    Wait(200)",
+            "+                end,",
+            "+            })",
+            "+        end",
+            "+        return RmcRadio.page(RmcRadio.podsId(), 'pods', 'RedPods', extra)",
+            "+        if not boxes[id].mayUse then return 'Boombox', {}, 'Der Besitzer hat dich nicht freigegeben.' end",
+            "-            extra[1] = { id = 'pickup', label = 'Einpacken', icon = 'package', run = function() pickUp(id) end }",
+            "+            local count = boxes[id].count",
+            "+            extra[1] = { id = 'access', label = 'Wer darf bedienen?', icon = 'users', page = 'box_access',",
+            "+                value = boxes[id].all and 'Alle' or count == 0 and 'Nur du' or count == 1 and 'Du und 1 Person' or ('Du und %d Personen'):format(count) }",
+            "+            extra[2] = { id = 'pickup', label = 'Einpacken', icon = 'package', run = function() pickUp(id) end }",
+            "+",
+            "+    -- Nur für den Besitzer: Personen in der Nähe an- und abwählen",
+            "+    RmcMenu.pages.box_access = function()"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "+    Battery = {                          -- Akku, steht als Metadaten am Item",
+            "+        Enabled = true,",
+            "+        PlayMinutes = 90,                -- so lange reicht ein voller Akku",
+            "+        ChargeMinutes = 15,              -- so lange dauert das Laden von 0 auf 100 %",
+            "+        LowWarning = 20,                 -- Meldung, wenn der Akku auf so viel Prozent fällt",
+            "+        Powerbank = 'powerbank',         -- Item zum Laden, bleibt in der Tasche",
+            "+        TestSpeed = 30,                  -- im Testmodus (/redpods) geht alles so viel schneller",
+            "+    },",
+            "+        SelectDistance = 15.0,           -- so nah müssen Personen sein, um freigegeben zu werden",
+            "+        EveryoneByDefault = false,       -- true = am Anfang dürfen alle in der Nähe bedienen",
+            "-        Keys = { Previous = 'LEFT', Next = 'RIGHT', Pause = 'UP' },",
+            "+        Keys = { Previous = 'LEFT', Next = 'RIGHT', Pause = 'UP', Toggle = 'DOWN' }, -- Toggle = Anzeige ein-/ausblenden"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-28T21:31:42Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"join\":{\"channelId\":\"1448120760391565352\",\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\"},\"poster\":{\"channelId\":\"1560007812342489120\",\"webhookId\":\"15600078151569981",
+            "+{\"updatedAt\":\"2026-12-28T20:11:19Z\",\"webhooks\":{\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"webhookId\":\"1551520460649406564\",\"channelId\":\"1551519788675768410\"},\"charsystem\":{\"url\":\"https://discord.com/api/webhooks/1579573034908393602/***\",\"webhookId\":\"15795730"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+          "status": "M",
+          "lines": [
+            "+        'users': '<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/>',",
+            "+        'volume-x': '<path d=\"M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z\"/><path d=\"m16.5 14.5 5-5\"/><path d=\"m16.5 9.5 5 5\"/>',",
+            "+        'battery': '<path d=\"M22 14v-4\"/><rect x=\"2\" y=\"6\" width=\"16\" height=\"12\" rx=\"2\"/>',",
+            "+        'battery-charging': '<path d=\"m11 7-3 5h4l-3 5\"/><path d=\"M14.856 6H16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.935\"/><path d=\"M22 14v-4\"/><path d=\"M5.14 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2.936\"/>',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/radiohud.css",
+          "status": "M",
+          "lines": [
+            "-.rh-key { flex: 1; display: flex; align-items: center; justify-content: center; gap: calc(var(--u) * 0.8); height: calc(var(--u) * 3.4); border-radius: calc(var(--u) * 0.7); background: var(--raised); transition: background-color 0.18s, color 0.18s; }",
+            "+.rh-key { flex: 1; display: flex; align-items: center; justify-content: center; gap: calc(var(--u) * 0.6); height: calc(var(--u) * 3.4); border-radius: calc(var(--u) * 0.7); background: var(--raised); transition: background-color 0.18s, color 0.18s; }",
+            "+.rh-hide { color: var(--muted); }",
+            "-.rh:not(.has-list) .rh-key:not([data-key='pause']) { display: none; }",
+            "+.rh:not(.has-list) .rh-key:not([data-key='pause']):not(.rh-hide) { display: none; }"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/radiohud.js",
+          "status": "M",
+          "lines": [
+            "+        'eye-off': '<path d=\"M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49\"/><path d=\"M14.084 14.158a3 3 0 0 1-4.242-4.242\"/><path d=\"M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143\"/><path d=\"m2 2 20 20\"/>',",
+            "+            <div class=\"rh-key rh-hide\"><kbd>↓</kbd>${icon('eye-off')}</div>"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/items-redpods/items.lua",
+          "status": "M",
+          "lines": [
+            "+-- Diese drei Einträge in ox_inventory/data/items.lua einfügen (vor die letzte Klammer).",
+            "+-- redpods.png, powerbank.png und boombox.png kommen nach ox_inventory/web/images.",
+            "-    stack = true,",
+            "+    stack = false, -- alle RedPods haben ihren eigenen Akku",
+            "+['powerbank'] = {",
+            "+    label = 'Powerbank',",
+            "+    weight = 300,",
+            "+    stack = true,",
+            "+    close = true,",
+            "+    description = 'Lädt deine RedPods nach und nach auf.',",
+            "+},",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/arkser_config.lua",
+          "status": "M",
+          "lines": [
+            "-    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',",
+            "+    ApiKey = '',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/carradio.lua",
+          "status": "M",
+          "lines": [
+            "+function RmcMusic.isRunning(id)",
+            "+    return RmcMusic.isPlaying(id) and not radios[id].paused",
+            "+end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/redpods.lua",
+          "status": "M",
+          "lines": [
+            "+             Wer sie bedienen darf, wählt der Besitzer im Menü der Boombox.",
+            "+    Akku: steht als Metadaten (akku) am Item und liegt damit im Inventar in der Datenbank.",
+            "+          Er sinkt nur, solange Musik läuft, und lädt mit einer Powerbank nach und nach auf.",
+            "+local BAT = C.Battery or {}",
+            "+local access = {}   -- [Besitzer] = { all = bool, players = { [ID] = true } }, gilt bis zum Verlassen des Servers",
+            "+local function hasPowerbank(src) return hasItem(src, BAT.Powerbank or 'powerbank') end",
+            "+-- ============================================================ Akku",
+            "+",
+            "+local BATTERY = BAT.Enabled ~= false",
+            "+local TICK = 5000",
+            "+local testAkku = {}  -- [source] = Akku im Testmodus, wenn man keine echten RedPods hat",
+            "+local charging = {}  -- [source] = true",
+            "+local used, loaded = {}, {} -- [source] = Bruchteile von Prozent, die noch nicht am Item stehen",
+            "+local shown = {}     -- [source] = letzter Stand, den der Client kennt",
+            "+",
+            "+local function akkuOf(slot)",
+            "+    local value = tonumber(type(slot.metadata) == 'table' and slot.metadata.akku)",
+            "+    return value and math.max(0, math.min(100, math.floor(value))) or 100 -- ohne Angabe: neu, also voll",
+            "+end",
+            "+",
+            "+local function podSlots(src)",
+            "+    local ok, list = pcall(function() return exports.ox_inventory:Search(src, 'slots', C.Item or 'redpods') end)",
+            "+    local slots = {}",
+            "+    for _, slot in pairs(ok and type(list) == 'table' and list or {}) do slots[#slots + 1] = slot end",
+            "+    table.sort(slots, function(a, b) return a.slot < b.slot end)",
+            "+    if #slots == 0 and testers[src] then slots[1] = { test = true, metadata = { akku = testAkku[src] or 100 } } end",
+            "+    return slots",
+            "+end",
+            "+",
+            "+local function setAkku(src, slot, value)",
+            "+    value = math.max(0, math.min(100, value))",
+            "+    if slot.test then testAkku[src] = value return end",
+            "+    local metadata = {}",
+            "+    for key, old in pairs(type(slot.metadata) == 'table' and slot.metadata or {}) do metadata[key] = old end",
+            "+    metadata.akku = value",
+            "+    metadata.durability = math.max(1, value) -- Balken im Inventar; bei 0 ließe sich das Item nicht mehr benutzen",
+            "+    pcall(function() exports.ox_inventory:SetMetadata(src, slot.slot, metadata) end)",
+            "+end",
+            "+",
+            "+-- Bei mehreren RedPods: gehört wird mit den ersten, die noch Akku haben",
+            "+local function activePods(src)",
+            "+    local slots = podSlots(src)",
+            "+    for _, slot in ipairs(slots) do",
+            "+        if akkuOf(slot) > 0 then return slot, akkuOf(slot) end",
+            "+    end",
+            "+    return slots[1], 0",
+            "+end",
+            "+",
+            "+-- Geladen werden die, die am leersten sind",
+            "+local function emptiestPods(src)",
+            "+    local found, lowest",
+            "+    for _, slot in ipairs(podSlots(src)) do",
+            "+        if not lowest or akkuOf(slot) < lowest then found, lowest = slot, akkuOf(slot) end",
+            "+    end",
+            "+    return found, lowest",
+            "+end",
+            "+",
+            "+local function battery(src)",
+            "+    if not BATTERY then return nil end",
+            "+    local slot, akku"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/fxmanifest.lua.bak-20261220-interact-shop",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/Config.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/Media.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/client/Modules/Functions.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/client/client.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/client/client_edit.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/server/Modules/Functions.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/server/links.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/server/server.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/server/server_edit.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/app.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/art/asphalt.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/art/coast.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/art/neon.svg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/engine.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/fonts/Inter_400Regular.ttf",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/fonts/Inter_700Bold.ttf",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/fonts/SpaceGrotesk_700Bold.ttf",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/fonts/inter-OFL.txt",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/fonts/space-grotesk-OFL.txt",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/icons.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/index.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/mix-backup.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/music/asphalt.ogg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/music/coast.ogg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/music/neon.ogg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/music/test.ogg",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_boom/web/build/style.css",
           "status": "D",
           "lines": [
             "- Gelöscht"
