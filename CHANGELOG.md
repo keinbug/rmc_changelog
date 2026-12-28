@@ -2,6 +2,87 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-28 14:21 Uhr
+**+7** neu · **~7** geändert · **-0** gelöscht
+`+ resources/[selfcode]/rmc_core/client/dokumente.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/personalmenu.lua.bak-dokumente-20261228`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/dokumente.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/dokumente.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/fonts/barlow-600.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/fonts/barlow-condensed-700.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/dokumente.lua`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
+```diff
++        if RmcOpenDocument then
++            RmcOpenDocument(docType or 'id', GetPlayerServerId(player))
++            return -- Rückmeldung kommt vom Server
++        end
++--- Eigenes Dokument ansehen (Karten: client/dokumente.lua, sonst jsfour-idcard)
++local function ViewOwnDocument(docType)
++    if RmcOpenDocument then
++        RmcOpenDocument(docType or 'id')
++        return
++    end
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++-- ====== DOKUMENTE (F5 → Personalien) ======
++-- Eigene Karten für Personalausweis, Führerschein, Waffenschein, LSPD- und LSMD-Ausweis.
++-- Foto kommt aus Config.MugShot. Enabled = false → wieder jsfour-idcard.
++Config.Dokumente = {
++    Enabled = true,
++    City = 'Redmoon City',      -- steht oben rechts auf den Karten
++    ShowSeconds = 15,           -- danach schließt die Karte von selbst (Backspace geht immer)
++    ShowDistance = 3.0,         -- Abstand beim Zeigen (Meter)
++    -- Wohnort auf dem Personalausweis (Schlüssel wie in Config.Ausweis.Places)
++    Places = {
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-28T12:15:08Z","webhooks":{"support":{"channelId":"1552971099317211136","webhookId":"1552971101741654046","url":"https://discord.com/api/webhooks/1552971101741654046/***"},"einreise":{"channelId":"1552971085937381431","webhookId":"155297108832
++{"updatedAt":"2026-12-28T12:59:02Z","categoryId":"1551161549018759170","webhooks":{"esx_chat":{"channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***","webhookId":"1557386337580220497"},"sozialstunden":{"channelId":"1552971081491419187","url":"https://disc
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
++    'html/photo/dokumente.js',
++    'html/photo/dokumente.css',
++    'html/photo/fonts/*.woff2',
+```
+`~ resources/[selfcode]/rmc_core/html/photo/index.html`
+```diff
++    <link rel="stylesheet" href="dokumente.css" />
++    <script src="dokumente.js"></script>
+```
+
 ## 2026-12-28 13:21 Uhr
 **+6** neu · **~8** geändert · **-54** gelöscht
 `+ resources/[selfcode]/rmc_core/client/freecam.lua.bak-photo-20261228`
@@ -1314,15 +1395,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− backups/vehicles_keys-20261210/sv_integrations.lua`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-21 20:21 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
 ```
