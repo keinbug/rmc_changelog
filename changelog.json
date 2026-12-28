@@ -2,42 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-14T02:24:03+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 2,
-        "deleted": 0,
-        "total": 81798
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[rcore]/rcore_casino/server/transactions.txt",
-        "resources/[rtx]/rtx_gym/config.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[rcore]/rcore_casino/server/transactions.txt",
-          "status": "M",
-          "lines": [
-            "+[2026-10-14 01:49:07] [Rosa Lee - char2:f6a7d1d68111745581e11c74b2f45c0a9822fca5] [AddMoney] Money: 92390 -> 132390 [Unknown]"
-          ]
-        },
-        {
-          "path": "resources/[rtx]/rtx_gym/config.lua",
-          "status": "M",
-          "lines": [
-            "-\t\tcoords = vector3(282.11, -275.97, 53.97),\r",
-            "-\t\tcoordsparticle = vector3(282.19, -276.0, 54.85),\r",
-            "+\t\tcoords = vector3(-2951.17, 4049.29, 4.50), --Fischer\r",
-            "+\t\tcoordsparticle = vector3(-2951.02, 4049.12, 5.96),\r"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-14T11:08:55+02:00",
       "initial": false,
       "counts": {
@@ -180404,6 +180368,40 @@
             "-    -- Latent, weil das Foto (Base64) für ein normales Event zu groß sein kann",
             "-    TriggerLatentClientEvent('rmc_core:dokument:show', receiver, 1000000, doc)",
             "+    TriggerClientEvent('rmc_core:dokument:show', receiver, doc)"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-28T17:20:48+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 68252
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"webhookId\":\"1560007815156998144\",\"channelId\":\"1560007812342489120\"},\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\",\"c",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-28T16:13:50Z\",\"webhooks\":{\"charsystem\":{\"webhookId\":\"1579573034908393602\",\"url\":\"https://discord.com/api/webhooks/1579573034908393602/***\",\"channelId\":\"1579573031792148490\"},\"esx\":{\"webhookId\":\"1557386326951592027\",\"url\":\"https://discord.com/"
           ]
         }
       ]
