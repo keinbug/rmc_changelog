@@ -2,98 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-13T22:24:26+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 2,
-        "deleted": 0,
-        "total": 81788
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_doors/fxmanifest.lua",
-        "resources/[selfcode]/rmc_doors/server/main.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_doors/fxmanifest.lua",
-          "status": "M",
-          "lines": [
-            "+    'rmc_core',\r"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_doors/server/main.lua",
-          "status": "M",
-          "lines": [
-            "+local DOOR_REASONS = {\r",
-            "+    nearby = 'Vor Ort',\r",
-            "+    remote = 'Fernsteuerung',\r",
-            "+    lockpick = 'Dietrich',\r",
-            "+    autolock = 'Autolock',\r",
-            "+    script = 'Script',\r",
-            "+}\r",
-            "+\r",
-            "+local function doorWebhook()\r",
-            "+    if GetResourceState('rmc_core') ~= 'started' then return nil end\r",
-            "+    local ok, url = pcall(function()\r",
-            "+        return exports['rmc_core']:GetWebhook('doors')\r",
-            "+    end)\r",
-            "+    if not ok or type(url) ~= 'string' or url == '' then return nil end\r",
-            "+    return url\r",
-            "+end\r",
-            "+\r",
-            "+local function logDoor(src, title, message, level, fields)\r",
-            "+    local url = doorWebhook()\r",
-            "+    if not url then return end\r",
-            "+    pcall(function()\r",
-            "+        exports['rmc_core']:SendLogAdvanced({\r",
-            "+            source = src or 0,\r",
-            "+            title = title,\r",
-            "+            message = message,\r",
-            "+            webhook = url,\r",
-            "+            level = level or 'Info',\r",
-            "+            script = 'rmc_doors',\r",
-            "+            fields = fields,\r",
-            "+        })\r",
-            "+    end)\r",
-            "+end\r",
-            "+\r",
-            "+local function doorField(door)\r",
-            "+    return ('`%s` · #%s'):format(door.name, door.id)\r",
-            "+end\r",
-            "+\r",
-            "-            setDoorState(id, 1, 0, nil)\r",
-            "+            setDoorState(id, 1, 0, nil, 'autolock')\r",
-            "-function setDoorState(id, state, src, usedItem)\r",
-            "+function setDoorState(id, state, src, usedItem, reason)\r",
-            "+    local locked = state == 1\r",
-            "+    local fields = {\r",
-            "+        { name = 'Tür', value = doorField(door), inline = true },\r",
-            "+        { name = 'Art', value = DOOR_REASONS[reason] or DOOR_REASONS.script, inline = true },\r",
-            "+    }\r",
-            "+    if type(usedItem) == 'string' and usedItem ~= '' then\r",
-            "+        fields[#fields + 1] = { name = 'Item', value = '`' .. usedItem .. '`', inline = true }\r",
-            "+    end\r",
-            "+    logDoor(\r",
-            "+        src,\r",
-            "+        locked and 'Abgeschlossen' or 'Aufgeschlossen',\r",
-            "+        locked and 'Die Tür wurde abgeschlossen.' or 'Die Tür wurde aufgeschlossen.',\r",
-            "+        reason == 'lockpick' and 'Warning' or (locked and 'Info' or 'Success'),\r",
-            "+        fields\r",
-            "+    )\r",
-            "+\r",
-            "+        logDoor(src, 'Tür bearbeitet', 'Eine Tür wurde gespeichert.', 'Info', {\r",
-            "+            { name = 'Tür', value = doorField(door), inline = true },\r",
-            "+        })\r"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-13T23:24:23+02:00",
       "initial": false,
       "counts": {
@@ -179744,6 +179652,726 @@
           "lines": [
             "-{\"updatedAt\":\"2026-12-27T23:00:39Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"join\":{\"webhookId\":\"1552971091771924552\",\"channelId\":\"1448120760391565352\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\"},\"poster\":{\"webhookId\":\"1560007815156998144\",\"channelId\":\"15600078123424891",
             "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"poster\":{\"webhookId\":\"1560007815156998144\",\"channelId\":\"1560007812342489120\",\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\"},\"support\":{\"webhookId\":\"1552971101741654046\",\"channelId\":\"1552971099317211136\",\"url\":\"https://discord.com/a"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-28T13:21:25+01:00",
+      "initial": false,
+      "counts": {
+        "added": 6,
+        "modified": 8,
+        "deleted": 54,
+        "total": 68240
+      },
+      "truncated": false,
+      "added": [
+        "resources/[selfcode]/rmc_core/client/freecam.lua.bak-photo-20261228",
+        "resources/[selfcode]/rmc_core/client/saltychat_status.lua",
+        "resources/[selfcode]/rmc_core/html/photo/saltychat.css",
+        "resources/[selfcode]/rmc_core/html/photo/saltychat.js",
+        "resources/[selfcode]/rmc_core/html/photo/saltychat.png",
+        "resources/[selfcode]/rmc_core/server/freecam_photo.lua.bak-photo-20261228"
+      ],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[selfcode]/rmc_core/client/freecam.lua",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/fxmanifest.lua",
+        "resources/[selfcode]/rmc_core/html/photo/index.html",
+        "resources/[selfcode]/rmc_core/server/freecam_photo.lua"
+      ],
+      "deleted": [
+        "resources/[selfcode]/rmc_advent/client.lua",
+        "resources/[selfcode]/rmc_advent/client_tree.lua",
+        "resources/[selfcode]/rmc_advent/config.lua",
+        "resources/[selfcode]/rmc_advent/fxmanifest.lua",
+        "resources/[selfcode]/rmc_advent/html/index.html",
+        "resources/[selfcode]/rmc_advent/html/script.js",
+        "resources/[selfcode]/rmc_advent/html/style.css",
+        "resources/[selfcode]/rmc_advent/server.lua",
+        "resources/[selfcode]/rmc_advent/server_tree.lua",
+        "resources/[selfcode]/rmc_carphotos/client/main.lua",
+        "resources/[selfcode]/rmc_carphotos/config.lua",
+        "resources/[selfcode]/rmc_carphotos/fxmanifest.lua",
+        "resources/[selfcode]/rmc_carphotos/html/app.js",
+        "resources/[selfcode]/rmc_carphotos/html/index.html",
+        "resources/[selfcode]/rmc_carphotos/output/aleutianxl.webp",
+        "resources/[selfcode]/rmc_carphotos/output/batic.webp",
+        "resources/[selfcode]/rmc_carphotos/output/benefacgt.webp",
+        "resources/[selfcode]/rmc_carphotos/output/brkout.webp",
+        "resources/[selfcode]/rmc_carphotos/output/caracara6x6.webp",
+        "resources/[selfcode]/rmc_carphotos/output/comets2c.webp",
+        "resources/[selfcode]/rmc_carphotos/output/emsbuffalo4.webp",
+        "resources/[selfcode]/rmc_carphotos/output/emscara.webp",
+        "resources/[selfcode]/rmc_carphotos/output/emspmp.webp",
+        "resources/[selfcode]/rmc_carphotos/output/killereuros.webp",
+        "resources/[selfcode]/rmc_carphotos/output/killerr8.webp",
+        "resources/[selfcode]/rmc_carphotos/output/killersentinel5.webp",
+        "resources/[selfcode]/rmc_carphotos/output/komodai.webp",
+        "resources/[selfcode]/rmc_carphotos/output/kurumac.webp",
+        "resources/[selfcode]/rmc_carphotos/output/mxls.webp",
+        "resources/[selfcode]/rmc_carphotos/output/nkscout.webp",
+        "resources/[selfcode]/rmc_carphotos/output/onx_poldom.webp",
+        "resources/[selfcode]/rmc_carphotos/output/patriots.webp",
+        "resources/[selfcode]/rmc_carphotos/output/patriots2.webp",
+        "resources/[selfcode]/rmc_carphotos/output/senhart.webp",
+        "resources/[selfcode]/rmc_carphotos/output/severo.webp",
+        "resources/[selfcode]/rmc_carphotos/output/sp1.webp",
+        "resources/[selfcode]/rmc_carphotos/output/sp4.webp",
+        "resources/[selfcode]/rmc_carphotos/output/sp8.webp",
+        "resources/[selfcode]/rmc_carphotos/output/spb.webp",
+        "resources/[selfcode]/rmc_carphotos/output/spb1.webp",
+        "resources/[selfcode]/rmc_carphotos/output/sultanrsv8.webp",
+        "resources/[selfcode]/rmc_carphotos/output/t20gtr.webp",
+        "resources/[selfcode]/rmc_carphotos/output/tempestafr.webp",
+        "resources/[selfcode]/rmc_carphotos/output/tgrcara.webp",
+        "resources/[selfcode]/rmc_carphotos/output/toros2.webp",
+        "resources/[selfcode]/rmc_carphotos/output/trubuffalo2widebody.webp",
+        "resources/[selfcode]/rmc_carphotos/output/trubuffalowidebody.webp",
+        "resources/[selfcode]/rmc_carphotos/output/umkbuffalowidebody.webp",
+        "resources/[selfcode]/rmc_carphotos/output/vigerozxwb.webp",
+        "resources/[selfcode]/rmc_carphotos/output/vigremake.webp",
+        "resources/[selfcode]/rmc_carphotos/output/xls_grovados.webp",
+        "resources/[selfcode]/rmc_carphotos/output/zx10r.webp",
+        "resources/[selfcode]/rmc_carphotos/server/files.js",
+        "resources/[selfcode]/rmc_carphotos/server/main.lua"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/client/freecam.lua.bak-photo-20261228",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/saltychat_status.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/saltychat.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/saltychat.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/saltychat.png",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/freecam_photo.lua.bak-photo-20261228",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/freecam.lua",
+          "status": "M",
+          "lines": [
+            "+local vehicleFrozen = false\r",
+            "+-- Foto: Upload-Daten werden beim Öffnen geholt, damit das Bild sofort beim Auslösen entsteht\r",
+            "+local uploading = false\r",
+            "+local uploadOpts = nil\r",
+            "+local pendingShot = false\r",
+            "+local shotId = 0\r",
+            "+local shotLockUntil = 0 -- solange steht die Kamera still\r",
+            "+local lastShotAt = nil\r",
+            "+\r",
+            "+-- Fahrzeuge, die ein anderer Spieler steuert, nie lokal bewegen/einfrieren:\r",
+            "+-- sonst steht es (samt Insassen) nur auf diesem Client an der falschen Stelle.\r",
+            "+local function hasControl(ent)\r",
+            "+    return not NetworkGetEntityIsNetworked(ent) or NetworkHasControlOfEntity(ent)\r",
+            "+end\r",
+            "+\r",
+            "-    if ent == 0 then return end\r",
+            "+    if ent == 0 or not hasControl(ent) then return end\r",
+            "-    subjectLift = math.max(-1.5, math.min(4.0, subjectLift + up))\r",
+            "+    local lift = math.max(-1.5, math.min(4.0, subjectLift + up))\r",
+            "+    local liftDelta = lift - subjectLift\r",
+            "+    subjectLift = lift\r",
+            "-        local found, groundZ = GetGroundZFor_3dCoord(dest.x, dest.y, dest.z + 2.0, false)\r",
+            "-        if found then\r",
+            "-            dest = vector3(dest.x, dest.y, groundZ + subjectLift)\r",
+            "-        else\r",
+            "-            dest = vector3(dest.x, dest.y, pos.z + up)\r",
+            "-        end\r",
+            "+        -- Dem Gelände folgen und die Höhe über dem Boden behalten. GetEntityCoords ist\r",
+            "+        -- die Körpermitte: direkt auf groundZ gesetzt, steckt der Ped ~1 m im Boden.\r",
+            "+        local foundHere, groundHere = GetGroundZFor_3dCoord(pos.x, pos.y, pos.z + 1.0, false)\r",
+            "+        local foundDest, groundDest = GetGroundZFor_3dCoord(dest.x, dest.y, pos.z + 1.0, false)\r",
+            "+        local slope = (foundHere and foundDest) and (groundDest - groundHere) or 0.0\r",
+            "+        dest = vector3(dest.x, dest.y, pos.z + slope + liftDelta)\r",
+            "+    if inVehicle then vehicleFrozen = true end\r",
+            "-    if ent == 0 then return end\r",
+            "+    if ent == 0 or not hasControl(ent) then return end\r",
+            "+    if ent == vehicle then vehicleFrozen = true end\r",
+            "-local uploading = false\r",
+            "-\r",
+            "+    shotLockUntil = 0\r",
+            "+    pendingShot = false\r",
+            "+local function failShot(message)\r",
+            "+    if not uploading then return end\r",
+            "+    restoreAfterScreenshot(not cfg.HideMinimap)\r",
+            "+    ESX.ShowNotification(message, 'error', nil, 'Foto')\r",
+            "+end\r",
+            "+\r",
+            "+local function photoLocation(pos)\r",
+            "+    local streetHash, crossingHash = GetStreetNameAtCoord(pos.x, pos.y, pos.z)\r",
+            "+    local street = GetStreetNameFromHashKey(streetHash) or ''\r",
+            "+    if crossingHash and crossingHash ~= 0 then\r",
+            "+        local crossing = GetStreetNameFromHashKey(crossingHash)\r",
+            "+        if crossing and crossing ~= '' and crossing ~= street then\r",
+            "+            street = (street ~= '' and (street .. ' / ' .. crossing) or crossing)\r",
+            "+        end\r",
+            "+    end\r",
+            "+    local zone = GetLabelText(GetNameOfZone(pos.x, pos.y, pos.z))\r",
+            "+    if zone == 'NULL' or zone == '' then zone = nil end\r",
+            "+    local location = street\r",
+            "+    if location == '' then location = zone end\r"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "-            { name = 'MP_Bull_tox',   label = 'Rausch' },",
+            "+            { name = 'MP_Bull_tost',  label = 'Rausch' },",
+            "+            -- Weitere Film-Looks",
+            "+            { name = 'cinema_001',                  label = 'Kino 2' },",
+            "+            { name = 'NG_filmic06',                 label = 'Filmic 6' },",
+            "+            { name = 'NG_filmic07',                 label = 'Filmic 7' },",
+            "+            { name = 'NG_filmic08',                 label = 'Filmic 8' },",
+            "+            { name = 'NG_filmic09',                 label = 'Filmic 9' },",
+            "+            { name = 'NG_filmic10',                 label = 'Filmic 10' },",
+            "+            { name = 'NG_filmic11',                 label = 'Filmic 11' },",
+            "+            { name = 'NG_filmic12',                 label = 'Filmic 12' },",
+            "+            { name = 'NG_filmic13',                 label = 'Filmic 13' },",
+            "+            { name = 'NG_filmic14',                 label = 'Filmic 14' },",
+            "+            { name = 'NG_filmic15',                 label = 'Filmic 15' },",
+            "+            { name = 'NG_filmic16',                 label = 'Filmic 16' },",
+            "+            { name = 'NG_filmic17',                 label = 'Filmic 17' },",
+            "+            { name = 'NG_filmic18',                 label = 'Filmic 18' },",
+            "+            { name = 'NG_filmic19',                 label = 'Filmic 19' },",
+            "+            { name = 'NG_filmic20',                 label = 'Filmic 20' },",
+            "+            { name = 'NG_filmic21',                 label = 'Filmic 21' },",
+            "+            { name = 'NG_filmic22',                 label = 'Filmic 22' },",
+            "+            { name = 'NG_filmic23',                 label = 'Filmic 23' },",
+            "+            { name = 'NG_filmic24',                 label = 'Filmic 24' },",
+            "+            { name = 'NG_filmic25',                 label = 'Filmic 25' },",
+            "+            -- Schwarz-Weiß / entsättigt",
+            "+            { name = 'NG_filmnoir_BW01',            label = 'Film Noir 1' },",
+            "+            { name = 'NG_filmnoir_BW02',            label = 'Film Noir 2' },",
+            "+            { name = 'blackNwhite',                 label = 'Schwarz-Weiß' },",
+            "+            { name = 'MP_corona_heist_BW',          label = 'Heist S/W' },",
+            "+            { name = 'hud_def_desat_Neutral',       label = 'Entsättigt' },",
+            "+            { name = 'hud_def_desat_cold',          label = 'Entsättigt kalt' },",
+            "+            { name = 'hud_def_desatcrunch',         label = 'Entsättigt hart' },",
+            "+            { name = 'rply_saturation_neg',         label = 'Wenig Sättigung' },",
+            "+            -- Farbe, Licht, Kontrast",
+            "+            { name = 'rply_saturation',             label = 'Mehr Sättigung' },",
+            "+            { name = 'rply_contrast',               label = 'Mehr Kontrast' },",
+            "+            { name = 'rply_contrast_neg',           label = 'Weniger Kontrast' },",
+            "+            { name = 'rply_brightness',             label = 'Heller' },",
+            "+            { name = 'rply_brightness_neg',         label = 'Dunkler' },",
+            "+            { name = 'rply_vignette',               label = 'Vignette' },",
+            "+            { name = 'Bloom',                       label = 'Lichtschein' },",
+            "+            { name = 'MichaelColorCode',            label = 'Farblook Michael' },",
+            "+            { name = 'FranklinColorCode',           label = 'Farblook Franklin' },",
+            "+            { name = 'TrevorColorCode',             label = 'Farblook Trevor' },",
+            "+            -- Getönte Gläser",
+            "+            { name = 'sunglasses',                  label = 'Sonnenbrille' },",
+            "+            { name = 'glasses_black',               label = 'Glas: Schwarz' },",
+            "+            { name = 'glasses_brown',               label = 'Glas: Braun' },",
+            "+            { name = 'glasses_yellow',              label = 'Glas: Gelb' },",
+            "+            { name = 'glasses_orange',              label = 'Glas: Orange' },",
+            "+            { name = 'glasses_red',                 label = 'Glas: Rot' },",
+            "+            { name = 'glasses_pink',                label = 'Glas: Pink' },",
+            "+            { name = 'glasses_purple',              label = 'Glas: Lila' },",
+            "+            { name = 'glasses_blue',                label = 'Glas: Blau' },",
+            "+            { name = 'glasses_Darkblue',            label = 'Glas: Dunkelblau' },",
+            "+            { name = 'glasses_green',               label = 'Glas: Grün' },",
+            "+            -- Kamera-Effekte / Spezial",
+            "+            { name = 'phone_cam13',                 label = 'Snap: Extra' },",
+            "+            { name = 'scanline_cam',                label = 'Scanlines' },",
+            "+            { name = 'secret_camera',               label = 'Versteckte Kamera' },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"poster\":{\"webhookId\":\"1560007815156998144\",\"channelId\":\"1560007812342489120\",\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\"},\"support\":{\"webhookId\":\"1552971101741654046\",\"channelId\":\"1552971099317211136\",\"url\":\"https://discord.com/a",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-28T12:15:08Z\",\"webhooks\":{\"support\":{\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"webhookId\":\"155297108832"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'html/photo/saltychat.js',",
+            "+    'html/photo/saltychat.css',",
+            "+    'html/photo/saltychat.png',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/index.html",
+          "status": "M",
+          "lines": [
+            "+    <link rel=\"stylesheet\" href=\"saltychat.css\" />",
+            "+    <script src=\"saltychat.js\"></script>"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/freecam_photo.lua",
+          "status": "M",
+          "lines": [
+            "+local shotAllowed = {}\r",
+            "-RegisterNetEvent('rmc_core:freecam:photo:begin', function()\r",
+            "+-- Beim Öffnen von /photo: Upload-Daten vorab holen, damit beim Auslösen\r",
+            "+-- keine Server-Laufzeit zwischen Tastendruck und Bild liegt.\r",
+            "+RegisterNetEvent('rmc_core:freecam:photo:prepare', function()\r",
+            "-        notify(src, 'error', 'Foto', 'Upload ist deaktiviert.')\r",
+            "+        TriggerClientEvent('rmc_core:freecam:photo:prepared', src, false, 'Upload ist deaktiviert.')\r",
+            "-        notify(src, 'error', 'Foto', 'Upload-Key fehlt (rmc_fotos_api_key).')\r",
+            "-        return\r",
+            "-    end\r",
+            "-\r",
+            "-    local now = GetGameTimer()\r",
+            "-    if lastUpload[src] and (now - lastUpload[src]) < COOLDOWN_MS then\r",
+            "-        notify(src, 'error', 'Foto', 'Bitte kurz warten, bevor du das nächste Foto machst.')\r",
+            "+        TriggerClientEvent('rmc_core:freecam:photo:prepared', src, false, 'Upload-Key fehlt (rmc_fotos_api_key).')\r",
+            "-    lastUpload[src] = now\r",
+            "-    TriggerClientEvent('rmc_core:freecam:photo:doUpload', src, {\r",
+            "+    TriggerClientEvent('rmc_core:freecam:photo:prepared', src, {\r",
+            "+-- Beim Auslösen: Cooldown prüfen und genau ein Foto freigeben\r",
+            "+RegisterNetEvent('rmc_core:freecam:photo:begin', function()\r",
+            "+    local src = source\r",
+            "+    shotAllowed[src] = nil\r",
+            "+    if uploadCfg.Enabled == false then return end\r",
+            "+\r",
+            "+    local now = GetGameTimer()\r",
+            "+    if lastUpload[src] and (now - lastUpload[src]) < COOLDOWN_MS then\r",
+            "+        notify(src, 'error', 'Foto', 'Bitte kurz warten, bevor du das nächste Foto machst.')\r",
+            "+        return\r",
+            "+    end\r",
+            "+    lastUpload[src] = now\r",
+            "+    shotAllowed[src] = true\r",
+            "+end)\r",
+            "+\r",
+            "+    if not shotAllowed[src] then return end\r",
+            "+    shotAllowed[src] = nil\r",
+            "+    shotAllowed[source] = nil\r"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/client.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/client_tree.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/config.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/html/index.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/html/script.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/html/style.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/server.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_advent/server_tree.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/client/main.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/config.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/html/app.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/html/index.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/aleutianxl.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/batic.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/benefacgt.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/brkout.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/caracara6x6.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/comets2c.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/emsbuffalo4.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/emscara.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/emspmp.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/killereuros.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/killerr8.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/killersentinel5.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/komodai.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/kurumac.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/mxls.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/nkscout.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/onx_poldom.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/patriots.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/patriots2.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/senhart.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/severo.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/sp1.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/sp4.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/sp8.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/spb.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/spb1.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/sultanrsv8.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/t20gtr.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/tempestafr.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/tgrcara.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/toros2.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/trubuffalo2widebody.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/trubuffalowidebody.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/umkbuffalowidebody.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/vigerozxwb.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/vigremake.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/xls_grovados.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/output/zx10r.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/server/files.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_carphotos/server/main.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]

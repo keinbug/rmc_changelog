@@ -2,6 +2,312 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-28 13:21 Uhr
+**+6** neu · **~8** geändert · **-54** gelöscht
+`+ resources/[selfcode]/rmc_core/client/freecam.lua.bak-photo-20261228`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/saltychat_status.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/saltychat.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/saltychat.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/saltychat.png`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/freecam_photo.lua.bak-photo-20261228`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/client/freecam.lua`
+```diff
++local vehicleFrozen = false
++-- Foto: Upload-Daten werden beim Öffnen geholt, damit das Bild sofort beim Auslösen entsteht
++local uploading = false
++local uploadOpts = nil
++local pendingShot = false
++local shotId = 0
++local shotLockUntil = 0 -- solange steht die Kamera still
++local lastShotAt = nil
++
++-- Fahrzeuge, die ein anderer Spieler steuert, nie lokal bewegen/einfrieren:
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
+-            { name = 'MP_Bull_tox',   label = 'Rausch' },
++            { name = 'MP_Bull_tost',  label = 'Rausch' },
++            -- Weitere Film-Looks
++            { name = 'cinema_001',                  label = 'Kino 2' },
++            { name = 'NG_filmic06',                 label = 'Filmic 6' },
++            { name = 'NG_filmic07',                 label = 'Filmic 7' },
++            { name = 'NG_filmic08',                 label = 'Filmic 8' },
++            { name = 'NG_filmic09',                 label = 'Filmic 9' },
++            { name = 'NG_filmic10',                 label = 'Filmic 10' },
++            { name = 'NG_filmic11',                 label = 'Filmic 11' },
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"poster":{"webhookId":"1560007815156998144","channelId":"1560007812342489120","url":"https://discord.com/api/webhooks/1560007815156998144/***"},"support":{"webhookId":"1552971101741654046","channelId":"1552971099317211136","url":"https://discord.com/a
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-28T12:15:08Z","webhooks":{"support":{"channelId":"1552971099317211136","webhookId":"1552971101741654046","url":"https://discord.com/api/webhooks/1552971101741654046/***"},"einreise":{"channelId":"1552971085937381431","webhookId":"155297108832
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
++    'html/photo/saltychat.js',
++    'html/photo/saltychat.css',
++    'html/photo/saltychat.png',
+```
+`~ resources/[selfcode]/rmc_core/html/photo/index.html`
+```diff
++    <link rel="stylesheet" href="saltychat.css" />
++    <script src="saltychat.js"></script>
+```
+`~ resources/[selfcode]/rmc_core/server/freecam_photo.lua`
+```diff
++local shotAllowed = {}
+-RegisterNetEvent('rmc_core:freecam:photo:begin', function()
++-- Beim Öffnen von /photo: Upload-Daten vorab holen, damit beim Auslösen
++-- keine Server-Laufzeit zwischen Tastendruck und Bild liegt.
++RegisterNetEvent('rmc_core:freecam:photo:prepare', function()
+-        notify(src, 'error', 'Foto', 'Upload ist deaktiviert.')
++        TriggerClientEvent('rmc_core:freecam:photo:prepared', src, false, 'Upload ist deaktiviert.')
+-        notify(src, 'error', 'Foto', 'Upload-Key fehlt (rmc_fotos_api_key).')
+-        return
+-    end
+```
+`− resources/[selfcode]/rmc_advent/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_advent/client_tree.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_advent/config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_advent/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_advent/html/index.html`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_advent/html/script.js`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_advent/html/style.css`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_advent/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_advent/server_tree.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/client/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/html/app.js`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/html/index.html`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/aleutianxl.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/batic.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/benefacgt.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/brkout.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/caracara6x6.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/comets2c.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/emsbuffalo4.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/emscara.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/emspmp.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/killereuros.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/killerr8.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/killersentinel5.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/komodai.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/kurumac.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/mxls.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/nkscout.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/onx_poldom.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/patriots.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/patriots2.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/senhart.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/severo.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/sp1.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/sp4.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/sp8.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/spb.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/spb1.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/sultanrsv8.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/t20gtr.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/tempestafr.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/tgrcara.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/toros2.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/trubuffalo2widebody.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/trubuffalowidebody.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/umkbuffalowidebody.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/vigerozxwb.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/vigremake.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/xls_grovados.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/output/zx10r.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/server/files.js`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_carphotos/server/main.lua`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-28 10:20 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[okok]/okokBanking/transactions.json`
@@ -1019,12 +1325,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `~ ox.db-wal`
 ```diff
 (Binärdatei / kein Text-Diff)
-```
-
-## 2026-12-21 18:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"basicneeds":{"channelId":"1417917687723724872","webhookId":"1552971931869777932","url":"https://discord.com/api/webhooks/1552971931869777932/***"},"esx":{"channelId":"1420103430562910370","webhookId":"1557386326951592027","url":"https://discord.com/api/webhooks/1557386326951592027/***
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-21T17:01:17Z","webhooks":{"afk":{"channelId":"1512475286229356617","url":"https://discord.com/api/webhooks/1512475306554953789/***","webhookId":"1512475306554953789"},"support":{"channelId":"1552971099317211136","url":"https://discord.com/api
 ```
