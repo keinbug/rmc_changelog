@@ -2,47 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-14T11:08:55+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 2,
-        "deleted": 0,
-        "total": 80622
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[prsim]/prism_loadingscreen/config.lua",
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[prsim]/prism_loadingscreen/config.lua",
-          "status": "M",
-          "lines": [
-            "-        keyboard  = false,\r",
-            "-        changelog = false,\r",
-            "-        team      = false,\r",
-            "+        keyboard  = true,\r",
-            "+        changelog = true,\r",
-            "+        team      = true,\r",
-            "-            audioLink   = 'https://r2.fivemanage.com/ymBPeuX2kmrmsF2FN3ojP/loading_music.mp3',\r",
-            "+            audioLink   = 'https://r2.fivemanage.com/ymBPeuX2kmrmsF2FN3ojP/Jasmin_Rap_Remix_v2.mp3',\r"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"updatedAt\":\"2026-10-14T07:42:24Z\",\"webhooks\":{\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"channelId\":\"1457180906816012401\",\"webhookId\":\"1457180941750632469\"},\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"channelId\":\"1513950191936344245\",\"webhookId\":\"1513950212480307490\"},\"sperrzone\":{\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"channelId\":\"1552971110457286766\",\"webhookId\":\"1552971115209564220\"},\"clothing_strip\":{\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"channelId\":\"1551161585614061618\",\"webhookId\":\"1551161592467423353\"},\"afk\":{\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"channelId\":\"1512475286229356617\",\"webhookId\":\"1512475306554953789\"},\"staff\":{\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"channelId\":\"1552971120460828763\",\"webhookId\":\"1552971123233394708\"},\"marriage\":{\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"channelId\":\"1467556343492640830\",\"webhookId\":\"1467556382038429901\"},\"adminjail\":{\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"channelId\":\"1551161575690211428\",\"webhookId\":\"1551161578009796630\"},\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"channelId\":\"1420103430562910370\",\"webhookId\":\"1557386326951592027\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"channelId\":\"1557386361172918374\",\"webhookId\":\"1557386364578955274\"},\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\"},\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"channelId\":\"1474547082076622979\",\"webhookId\":\"1474547103081566412\"},\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\"},\"willkommen\":{\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"channelId\":\"1551161595436990575\",\"webhookId\":\"1551161597853049005\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"channelId\":\"1551520126367572008\",\"webhookId\":\"1551520132319412284\"},\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"channelId\":\"1559665845330907296\",\"webhookId\":\"1559665847771988080\"},\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"channelId\":\"1551161580324921455\",\"webhookId\":\"1551161582942158879\"},\"esx_useractions\":{\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"channelId\":\"1557386339866120252\",\"webhookId\":\"1557386342755991582\"},\"bell\":{\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"channelId\":\"1471556817061544068\",\"webhookId\":\"1471556835994767400\"},\"esx_resources\":{\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"channelId\":\"1557386346782265425\",\"webhookId\":\"1557386349395583076\"},\"esx_test\":{\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"channelId\":\"1557386329686413342\",\"webhookId\":\"1557386332483887194\"},\"sozialstunden\":{\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"channelId\":\"1552971081491419187\",\"webhookId\":\"1552971083731181709\"},\"esx_chat\":{\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"channelId\":\"1557386335512305664\",\"webhookId\":\"1557386337580220497\"},\"esx_paycheck\":{\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"channelId\":\"1557386352226598913\",\"webhookId\":\"1557386357381533816\"},\"txadmin\":{\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"channelId\":\"1552989823604756600\",\"webhookId\":\"1552989826213617715\"},\"join\":{\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"channelId\":\"1448120760391565352\",\"webhookId\":\"1552971091771924552\"},\"frak\":{\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"channelId\":\"1552971094267527169\",\"webhookId\":\"1552971096847028264\"},\"basicneeds\":{\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"channelId\":\"1417917687723724872\",\"webhookId\":\"1552971931869777932\"},\"chopshop\":{\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"channelId\":\"1552971071882399744\",\"webhookId\":\"1552971074814218312\"},\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"channelId\":\"1551161550096699392\",\"webhookId\":\"1551161552537653269\"},\"faction\":{\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"channelId\":\"1551161570439208960\",\"webhookId\":\"1551161573194731652\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"channelId\":\"1552971076718297200\",\"webhookId\":\"1552971079239077968\"},\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\"}},\"categoryId\":\"1551161549018759170\"}",
-            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-10-14T08:57:34Z\",\"webhooks\":{\"me\":{\"channelId\":\"1513950191936344245\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\"},\"willkommen\":{\"channelId\":\"1551161595436990575\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"webhookId\":\"1551161597853049005\"},\"afk\":{\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\"},\"ausbluten\":{\"channelId\":\"1552971076718297200\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"webhookId\":\"1552971079239077968\"},\"lager\":{\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"webhookId\":\"1551161582942158879\"},\"support\":{\"channelId\":\"1552971099317211136\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"webhookId\":\"1552971101741654046\"},\"marriage\":{\"channelId\":\"1467556343492640830\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"webhookId\":\"1467556382038429901\"},\"sperrzone\":{\"channelId\":\"1552971110457286766\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"1552971115209564220\"},\"staff\":{\"channelId\":\"1552971120460828763\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"webhookId\":\"1552971123233394708\"},\"doors\":{\"channelId\":\"1559665845330907296\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"webhookId\":\"1559665847771988080\"},\"bell\":{\"channelId\":\"1471556817061544068\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"webhookId\":\"1471556835994767400\"},\"frak\":{\"channelId\":\"1552971094267527169\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"webhookId\":\"1552971096847028264\"},\"troll\":{\"channelId\":\"1552971103910236172\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"webhookId\":\"1552971107500433498\"},\"hotdog\":{\"channelId\":\"1474547082076622979\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"webhookId\":\"1474547103081566412\"},\"default\":{\"channelId\":\"1551161550096699392\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"webhookId\":\"1551161552537653269\"},\"faction\":{\"channelId\":\"1551161570439208960\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\"},\"esx_paycheck\":{\"channelId\":\"1557386352226598913\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"webhookId\":\"1557386357381533816\"},\"txadmin\":{\"channelId\":\"1552989823604756600\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"webhookId\":\"1552989826213617715\"},\"freecam_photo\":{\"channelId\":\"1551520126367572008\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"webhookId\":\"1551520132319412284\"},\"esx_resources\":{\"channelId\":\"1557386346782265425\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"webhookId\":\"1557386349395583076\"},\"esx_jobs\":{\"channelId\":\"1557386361172918374\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"webhookId\":\"1557386364578955274\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"webhookId\":\"1552971088328392714\"},\"basicneeds\":{\"channelId\":\"1417917687723724872\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"webhookId\":\"1552971931869777932\"},\"adminjail\":{\"channelId\":\"1551161575690211428\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"webhookId\":\"1551161578009796630\"},\"sozialstunden\":{\"channelId\":\"1552971081491419187\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"1552971083731181709\"},\"esx_test\":{\"channelId\":\"1557386329686413342\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"webhookId\":\"1557386332483887194\"},\"esx\":{\"channelId\":\"1420103430562910370\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"webhookId\":\"1557386326951592027\"},\"esx_useractions\":{\"channelId\":\"1557386339866120252\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"webhookId\":\"1557386342755991582\"},\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"webhookId\":\"1551161592467423353\"},\"chopshop\":{\"channelId\":\"1552971071882399744\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"webhookId\":\"1552971074814218312\"},\"esx_chat\":{\"channelId\":\"1557386335512305664\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"webhookId\":\"1557386337580220497\"},\"join\":{\"channelId\":\"1448120760391565352\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"webhookId\":\"1552971091771924552\"},\"versicherung\":{\"channelId\":\"1457180906816012401\",\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"webhookId\":\"1457180941750632469\"}}}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-14T13:23:23+02:00",
       "initial": false,
       "counts": {
@@ -180402,6 +180361,784 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"webhookId\":\"1560007815156998144\",\"channelId\":\"1560007812342489120\"},\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\",\"c",
             "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-28T16:13:50Z\",\"webhooks\":{\"charsystem\":{\"webhookId\":\"1579573034908393602\",\"url\":\"https://discord.com/api/webhooks/1579573034908393602/***\",\"channelId\":\"1579573031792148490\"},\"esx\":{\"webhookId\":\"1557386326951592027\",\"url\":\"https://discord.com/"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-28T18:21:21+01:00",
+      "initial": false,
+      "counts": {
+        "added": 15,
+        "modified": 22,
+        "deleted": 0,
+        "total": 68267
+      },
+      "truncated": false,
+      "added": [
+        "resources/[manuell_start]/oxmysql/LICENSE",
+        "resources/[manuell_start]/oxmysql/README.md",
+        "resources/[manuell_start]/oxmysql/lib/Builder.lua",
+        "resources/[selfcode]/rmc_charsystem/html/fonts/LICENSE.txt",
+        "resources/[selfcode]/rmc_charsystem/html/fonts/barlow-500.woff2",
+        "resources/[selfcode]/rmc_charsystem/html/fonts/barlow-600-ext.woff2",
+        "resources/[selfcode]/rmc_charsystem/html/fonts/barlow-600.woff2",
+        "resources/[selfcode]/rmc_charsystem/html/fonts/barlow-condensed-700-ext.woff2",
+        "resources/[selfcode]/rmc_charsystem/html/fonts/barlow-condensed-700.woff2",
+        "resources/[selfcode]/rmc_charsystem/html/img/logo.webp",
+        "resources/[selfcode]/rmc_core/client/personalmenu.lua.bak-menu-20261228",
+        "resources/[selfcode]/rmc_core/html/photo/logo.webp",
+        "resources/[selfcode]/rmc_core/html/photo/personalmenu.css",
+        "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+        "resources/[selfcode]/rmc_core/server/personalmenu.lua"
+      ],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[manuell_start]/ox_lib/dist/server/server.js",
+        "resources/[manuell_start]/ox_lib/fxmanifest.lua",
+        "resources/[manuell_start]/oxmysql/dist/build.js",
+        "resources/[manuell_start]/oxmysql/fxmanifest.lua",
+        "resources/[manuell_start]/oxmysql/lib/MySQL.lua",
+        "resources/[selfcode]/rmc_charsystem/config.lua",
+        "resources/[selfcode]/rmc_charsystem/fxmanifest.lua",
+        "resources/[selfcode]/rmc_charsystem/html/css/execution.css",
+        "resources/[selfcode]/rmc_charsystem/html/css/fonts.css",
+        "resources/[selfcode]/rmc_charsystem/html/css/intro.css",
+        "resources/[selfcode]/rmc_charsystem/html/css/style.css",
+        "resources/[selfcode]/rmc_charsystem/html/index.html",
+        "resources/[selfcode]/rmc_charsystem/html/js/app.js",
+        "resources/[selfcode]/rmc_charsystem/locales/de.lua",
+        "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/fxmanifest.lua",
+        "resources/[selfcode]/rmc_core/html/photo/index.html",
+        "resources/[selfcode]/rmc_core/server/arkser_config.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[manuell_start]/oxmysql/LICENSE",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/oxmysql/README.md",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/oxmysql/lib/Builder.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/fonts/LICENSE.txt",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/fonts/barlow-500.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/fonts/barlow-600-ext.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/fonts/barlow-600.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/fonts/barlow-condensed-700-ext.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/fonts/barlow-condensed-700.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/img/logo.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/personalmenu.lua.bak-menu-20261228",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/logo.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/personalmenu.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/personalmenu.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_lib/dist/server/server.js",
+          "status": "M",
+          "lines": [
+            "+// src/framework/common.ts",
+            "+const frameworks = {",
+            "+\tes_extended: [\"users\", \"identifier\"],",
+            "+\tqbx_core: [\"players\", \"citizenid\"],",
+            "+\t\"qb-core\": [\"players\", \"citizenid\"],",
+            "+\tox_core: [\"characters\", \"charId\"]",
+            "+};",
+            "+const framework = {",
+            "+\tname: Object.keys(frameworks).find((name) => {",
+            "+\t\treturn GetResourceState(name) !== \"missing\";",
+            "+\t}),",
+            "+\tgetDb(name) {",
+            "+\t\treturn name ? frameworks[name] : [];",
+            "+\t}",
+            "+};",
+            "+const USER_SYSTEM = !!framework.name || GetConvarBool(\"ox_enableUserSystem\", false);",
+            "+const BAN_SYSTEM = GetConvarBool(\"ox_enableBanSystem\", USER_SYSTEM);",
+            "+\t\tif (!BAN_SYSTEM) return false;",
+            "+\t\tif (!BAN_SYSTEM) return [];",
+            "+\t\tif (!BAN_SYSTEM) return false;",
+            "+\t\treturn true;",
+            "+\t\tif (!BAN_SYSTEM) return false;",
+            "-User.register();",
+            "+if (USER_SYSTEM) User.register();",
+            "-// src/framework/common.ts",
+            "-const frameworks = {",
+            "-\tes_extended: [\"users\", \"identifier\"],",
+            "-\tqbx_core: [\"players\", \"citizenid\"],",
+            "-\t\"qb-core\": [\"players\", \"citizenid\"],",
+            "-\tox_core: [\"characters\", \"charId\"]",
+            "-};",
+            "-const framework = {",
+            "-\tname: Object.keys(frameworks).find((name) => {",
+            "-\t\treturn GetResourceState(name) !== \"missing\";",
+            "-\t}),",
+            "-\tgetDb(name) {",
+            "-\t\treturn name ? frameworks[name] : [];",
+            "-\t}",
+            "-};",
+            "-oxmysql.ready(async () => {",
+            "-\tif (!USER_TABLE) return;",
+            "-\tif (await oxmysql.single(`SHOW COLUMNS FROM \\`${USER_TABLE}\\` WHERE Field = \"uuid\"`)) return;",
+            "-\toxmysql.query(`ALTER TABLE \\`${USER_TABLE}\\` ADD COLUMN \\`uuid\\` CHAR(36) NULL UNIQUE`);",
+            "-});",
+            "-const setOffline = (playerId) => Character.setOffline(playerId);",
+            "-on(\"ox:playerLoaded\", (playerId, _userId, charId) => {",
+            "-\tCharacter.fromFramework(playerId, charId);",
+            "-});",
+            "-on(\"esx:playerLoaded\", (playerId, player) => {",
+            "-\tCharacter.fromFramework(playerId, player.identifier);",
+            "-});",
+            "-on(\"QBCore:Server:PlayerLoaded\", ({ PlayerData }) => {",
+            "-\tCharacter.fromFramework(PlayerData.source, PlayerData.citizenid);",
+            "-});",
+            "-on(\"ox:playerLogout\", setOffline);",
+            "-on(\"esx:playerLogout\", setOffline);",
+            "-on(\"QBCore:Server:OnPlayerUnload\", setOffline);",
+            "+if (USER_SYSTEM && USER_TABLE) {",
+            "+\toxmysql.ready(async () => {",
+            "+\t\tif (await oxmysql.single(`SHOW COLUMNS FROM \\`${USER_TABLE}\\` WHERE Field = \"uuid\"`)) return;"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_lib/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-version '3.43.1'",
+            "+version '3.43.2'"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/oxmysql/dist/build.js",
+          "status": "M",
+          "lines": [
+            "-// node_modules/lru.min/lib/index.js",
+            "+// node_modules/sql-escaper/lib/index.js",
+            "-  \"node_modules/lru.min/lib/index.js\"(exports3) {",
+            "+  \"node_modules/sql-escaper/lib/index.js\"(exports3) {",
+            "-    exports3.createLRU = void 0;",
+            "-    var createLRU = /* @__PURE__ */ __name((options) => {",
+            "-      let { max } = options;",
+            "-      if (!(Number.isInteger(max) && max > 0))",
+            "-        throw new TypeError(\"`max` must be a positive integer\");",
+            "-      let size = 0;",
+            "-      let head = 0;",
+            "-      let tail = 0;",
+            "-      let free = [];",
+            "-      const { onEviction } = options;",
+            "-      const keyMap = /* @__PURE__ */ new Map();",
+            "-      const keyList = new Array(max).fill(void 0);",
+            "-      const valList = new Array(max).fill(void 0);",
+            "-      const next = new Array(max).fill(0);",
+            "-      const prev = new Array(max).fill(0);",
+            "-      const linkTail = /* @__PURE__ */ __name((index) => {",
+            "-        next[tail] = index;",
+            "-        prev[index] = tail;",
+            "-        next[index] = 0;",
+            "-        tail = index;",
+            "-      }, \"linkTail\");",
+            "-      const moveToTail = /* @__PURE__ */ __name((index) => {",
+            "-        if (index === tail)",
+            "-          return;",
+            "-        const nextIndex = next[index];",
+            "-        const prevIndex = prev[index];",
+            "-        if (index === head)",
+            "-          head = nextIndex;",
+            "-        else",
+            "-          next[prevIndex] = nextIndex;",
+            "-        prev[nextIndex] = prevIndex;",
+            "-        linkTail(index);",
+            "-      }, \"moveToTail\");",
+            "-      const _shrink = /* @__PURE__ */ __name((newMax) => {",
+            "-        let current = tail;",
+            "-        const preserve = Math.min(size, newMax);",
+            "-        const remove = size - preserve;",
+            "-        const newKeyList = new Array(preserve);",
+            "-        const newValList = new Array(preserve);",
+            "-        for (let i2 = 0; i2 < remove; i2++) {",
+            "-          const key = keyList[head];",
+            "-          onEviction === null || onEviction === void 0 ? void 0 : onEviction(key, valList[head]);",
+            "-          keyMap.delete(key);",
+            "-          head = next[head];",
+            "+    exports3.raw = exports3.format = exports3.escape = exports3.arrayToList = exports3.bufferToString = exports3.objectToValues = exports3.escapeId = exports3.temporalToString = exports3.dateToString = void 0;",
+            "+    var buffer_1 = require(\"buffer\");",
+            "+    var CONTEXT_TRIGGER = new Uint8Array(128);",
+            "+    var SET_CLAUSE_TERMINATORS_BY_FIRST = {};",
+            "+    var SET_CLAUSE_TERMINATORS = [",
+            "+      \"where\",",
+            "+      \"order\",",
+            "+      \"group\",",
+            "+      \"having\",",
+            "+      \"limit\",",
+            "+      \"union\",",
+            "+      \"returning\","
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/oxmysql/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-version '2.14.4'",
+            "+version '2.15.0'"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/oxmysql/lib/MySQL.lua",
+          "status": "M",
+          "lines": [
+            "+",
+            "+return MySQL"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/config.lua",
+          "status": "M",
+          "lines": [
+            "-    accentColor = '#B04DFF',",
+            "+    accentColor = '#E4C48A',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'html/fonts/*.woff2',",
+            "+    'html/img/*.webp',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/css/execution.css",
+          "status": "M",
+          "lines": [
+            "-    letter-spacing: 0.25em;",
+            "-    color: rgba(255, 60, 60, 0.85);",
+            "-    text-shadow: 0 0 0.6vh rgba(255, 0, 0, 0.6);",
+            "+    letter-spacing: 0.08em;",
+            "+    color: #ee7a68;",
+            "-    background: #e3142b;",
+            "-    box-shadow: 0 0 1.5vh rgba(227, 20, 43, 0.8);",
+            "+    background: var(--moon);",
+            "-    font-size: 7.5vh;",
+            "-    font-weight: 800;",
+            "-    text-transform: uppercase;",
+            "-    letter-spacing: 0.08em;",
+            "-    line-height: 1.05;",
+            "-    color: #fff;",
+            "-    text-shadow: 0 0 2.5vh rgba(227, 20, 43, 0.75), 0.25vh 0.25vh 0 #7a0a16;",
+            "+    font: 700 9vh/1 var(--display);",
+            "+    color: var(--text);",
+            "-    0% { opacity: 0; transform: scale(1.6); filter: blur(1.2vh); letter-spacing: 0.4em; }",
+            "+    0% { opacity: 0; transform: scale(1.6); filter: blur(1.2vh); }",
+            "-    100% { transform: scale(1); letter-spacing: 0.08em; }",
+            "+    100% { transform: scale(1); }",
+            "-    font-weight: 400;",
+            "-    letter-spacing: 0.3em;",
+            "-    text-transform: uppercase;",
+            "-    color: rgba(255, 255, 255, 0.6);",
+            "+    font-weight: 600;",
+            "+    color: var(--muted);",
+            "-    text-decoration-color: #e3142b;",
+            "+    text-decoration-color: var(--moon);"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/css/fonts.css",
+          "status": "M",
+          "lines": [
+            "-/* Outfit (SIL Open Font License) from Google Fonts. Without internet the UI falls back to Segoe UI / sans-serif. */",
+            "-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');",
+            "+/* Barlow + Barlow Condensed (SIL Open Font License, siehe fonts/LICENSE.txt). Liegen lokal, kein Internet nötig. */",
+            "+@font-face { font-family: 'Barlow'; font-weight: 500; src: url('../fonts/barlow-500.woff2') format('woff2'); }",
+            "+@font-face { font-family: 'Barlow'; font-weight: 600; src: url('../fonts/barlow-600.woff2') format('woff2'); }",
+            "+@font-face { font-family: 'Barlow'; font-weight: 600; src: url('../fonts/barlow-600-ext.woff2') format('woff2'); unicode-range: U+0100-02AF, U+1E00-1EFF; }",
+            "+@font-face { font-family: 'Barlow Condensed'; font-weight: 700; src: url('../fonts/barlow-condensed-700.woff2') format('woff2'); }",
+            "+@font-face { font-family: 'Barlow Condensed'; font-weight: 700; src: url('../fonts/barlow-condensed-700-ext.woff2') format('woff2'); unicode-range: U+0100-02AF, U+1E00-1EFF; }"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/css/intro.css",
+          "status": "M",
+          "lines": [
+            "-    font-family: 'Outfit', 'Segoe UI', sans-serif;",
+            "+    font-family: var(--body);",
+            "-    font-size: 1.15vh;",
+            "+    font-size: 1.7vh;",
+            "-    letter-spacing: .35em;",
+            "-    text-transform: uppercase;",
+            "-    filter: brightness(1.25);",
+            "+    text-shadow: 0 0 .4vh #000;",
+            "-/* short lines left and right of the speaker */",
+            "-#intro .in-who:not(:empty)::before,",
+            "-#intro .in-who:not(:empty)::after {",
+            "-    content: '';",
+            "-    width: 2.4vh;",
+            "-    height: 1px;",
+            "-    background: currentColor;",
+            "-    opacity: .6;",
+            "-}",
+            "-    font-size: 2.3vh;",
+            "-    line-height: 1.4;",
+            "+    font-size: 2.5vh;",
+            "+    font-weight: 600;",
+            "+    line-height: 1.35;",
+            "-#intro .in-sub.cue .in-text { font-style: italic; color: rgba(255, 255, 255, .7); }",
+            "+#intro .in-sub.cue .in-text { color: rgba(255, 255, 255, .75); }",
+            "-    font-size: 1.25vh;",
+            "-    letter-spacing: .12em;",
+            "-    color: rgba(255, 255, 255, .6);",
+            "+    font-size: 1.5vh;",
+            "+    color: rgba(255, 255, 255, .8);",
+            "-    font-size: 1.45vh;",
+            "+    font-size: 2vh;",
+            "-    letter-spacing: .3em;",
+            "-    text-transform: uppercase;",
+            "-    font-size: 1.5vh;",
+            "+    font-size: 2vh;",
+            "-    letter-spacing: .5em;",
+            "-    padding-left: .5em;",
+            "-    text-transform: uppercase;",
+            "-    color: rgba(255, 255, 255, .6);",
+            "+    color: var(--muted);",
+            "-    background: var(--accent);",
+            "-    box-shadow: 0 0 1.6vh var(--accent);",
+            "+    background: var(--moon);",
+            "-    font-size: 7vh;",
+            "-    font-weight: 800;",
+            "-    line-height: 1.05;",
+            "-    letter-spacing: .06em;",
+            "-    text-transform: uppercase;",
+            "-    color: #fff;",
+            "+    font: 700 11vh/1 var(--display);",
+            "+    color: var(--text);",
+            "-    font-size: 1.9vh;",
+            "-    font-weight: 300;",
+            "-    letter-spacing: .34em;",
+            "-    padding-left: .34em;",
+            "-    text-transform: uppercase;",
+            "-    color: rgba(255, 255, 255, .7);",
+            "+    font-size: 2.2vh;",
+            "+    font-weight: 600;",
+            "+    color: var(--muted);"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/css/style.css",
+          "status": "M",
+          "lines": [
+            "+/* rmc_charsystem – Redmoon City",
+            "+   Dunkle Tafel mit Gold, die Registrierung ist eine Einreisekarte aus Papier.",
+            "+   Maße in rem: 1rem = 10px bei 900px Bildschirmhöhe, skaliert mit der Auflösung. */",
+            "+",
+            "-    --accent: #b04dff;",
+            "-    --text: #ffffff;",
+            "-    --muted: rgba(255, 255, 255, 0.72);",
+            "-    --panel: rgba(12, 16, 26, 0.72);",
+            "-    --border: rgba(255, 255, 255, 0.14);",
+            "-    --danger: #ff5c6c;",
+            "-    --accent-ink: #ffffff;",
+            "-    --accent-soft: rgba(176, 77, 255, 0.18);",
+            "-}",
+            "+    --accent: #e4c48a;          /* kommt aus Config.UI.accentColor */",
+            "+    --accent-ink: #000000;",
+            "+    --accent-soft: rgba(228, 196, 138, 0.18);",
+            "+",
+            "+    --text: #f6efe2;",
+            "+    --muted: #b9ae9d;",
+            "+    --panel: #12110f;",
+            "+    --raised: #1f1c19;",
+            "+    --line: rgba(246, 239, 226, 0.13);",
+            "+    --moon: #bf3d2a;",
+            "+    --danger: #ee7a68;",
+            "+",
+            "+    --paper-ink: #17252b;",
+            "+    --paper-soft: #4c6067;",
+            "+    --paper-red: #ad3222;",
+            "-* {",
+            "-    box-sizing: border-box;",
+            "-    margin: 0;",
+            "-    padding: 0;",
+            "+    --body: 'Barlow', 'Segoe UI', sans-serif;",
+            "+    --display: 'Barlow Condensed', 'Arial Narrow', sans-serif;",
+            "+    --ease: cubic-bezier(0.2, 0.8, 0.2, 1);",
+            "+* { box-sizing: border-box; margin: 0; padding: 0; }",
+            "+",
+            "+html { font-size: clamp(7.6px, 1.111vh, 26px); }",
+            "+",
+            "-    font-family: 'Outfit', 'Segoe UI', sans-serif;",
+            "-    color: var(--text);",
+            "-.hidden {",
+            "-    display: none !important;",
+            "-}",
+            "-",
+            "-#app {",
+            "-    position: fixed;",
+            "-    inset: 0;",
+            "-    animation: fadeIn 0.6s ease;",
+            "-}",
+            "-",
+            "-@keyframes fadeIn {",
+            "-    from { opacity: 0; }",
+            "-    to { opacity: 1; }",
+            "-}",
+            "-",
+            "-@keyframes slideUp {",
+            "-    from { opacity: 0; transform: translateY(24px); }",
+            "-    to { opacity: 1; transform: translateY(0); }",
+            "-}"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/index.html",
+          "status": "M",
+          "lines": [
+            "-<html lang=\"en\">",
+            "+<html lang=\"de\">",
+            "-    <link rel=\"stylesheet\" href=\"css/fonts.css?v=152\">",
+            "-    <link rel=\"stylesheet\" href=\"css/style.css?v=152\">",
+            "-    <link rel=\"stylesheet\" href=\"css/intro.css?v=152\">",
+            "-    <link rel=\"stylesheet\" href=\"css/execution.css?v=152\">",
+            "+    <link rel=\"stylesheet\" href=\"css/fonts.css?v=202\">",
+            "+    <link rel=\"stylesheet\" href=\"css/style.css?v=202\">",
+            "+    <link rel=\"stylesheet\" href=\"css/intro.css?v=202\">",
+            "+    <link rel=\"stylesheet\" href=\"css/execution.css?v=202\">",
+            "-        <header class=\"brand\">",
+            "-            <div class=\"clock\" id=\"clock\">00:00</div>",
+            "-            <div class=\"date\" id=\"date\"></div>",
+            "-        </header>",
+            "-        <nav class=\"links\" id=\"links\"></nav>",
+            "-",
+            "-        <!-- server name: top centre -->",
+            "-        <div class=\"server-tag\" id=\"serverTag\"><i></i><span id=\"serverName\"></span></div>",
+            "+        <!-- Kopf: Servername, Uhr, Links -->",
+            "+        <div class=\"topbar\">",
+            "+            <img class=\"logo\" src=\"img/logo.webp\" alt=\"\">",
+            "+            <div>",
+            "+            <div class=\"server-tag\" id=\"serverTag\"><span id=\"serverName\"></span></div>",
+            "+            <header class=\"brand\">",
+            "+                <div class=\"clock\" id=\"clock\">00:00</div>",
+            "+                <div class=\"date\" id=\"date\"></div>",
+            "+            </header>",
+            "+            <nav class=\"links\" id=\"links\"></nav>",
+            "+            </div>",
+            "+        </div>",
+            "-            <div class=\"side-head\">",
+            "-                <span class=\"side-badge\" id=\"slotBadge\"></span>",
+            "-                <span class=\"side-label\" data-i18n=\"character\"></span>",
+            "+            <div class=\"side-text\">",
+            "+                <div class=\"side-badge\" id=\"slotBadge\"></div>",
+            "+                <div class=\"firstname\" id=\"firstname\"></div>",
+            "+                <div class=\"lastname\" id=\"lastname\"></div>",
+            "-            <div class=\"firstname\" id=\"firstname\"></div>",
+            "-            <div class=\"lastname\" id=\"lastname\"></div>",
+            "+            <div class=\"panel\">",
+            "+            </div>",
+            "-            <div class=\"hero-top\">",
+            "-                <div class=\"slot\">",
+            "-                    <span class=\"slot-ring\"></span>",
+            "-                    <span class=\"slot-ring slot-ring-2\"></span>",
+            "-                    <svg viewBox=\"0 0 24 24\" class=\"slot-icon\"><path d=\"M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2c-4.4 0-8 2.2-8 5v2h11.3a6 6 0 0 1 4.6-6.6A12.6 12.6 0 0 0 12 14zm7 1h-1.5v2.5H15V19h2.5v2.5H19V19h2.5v-1.5H19z\"/></svg>",
+            "-                </div>",
+            "+            <div class=\"side-text\">",
+            "+                <div class=\"hero-first\" data-i18n=\"welcome_first\"></div>",
+            "+                <div class=\"hero-last\" data-i18n=\"welcome_last\"></div>",
+            "-            <div class=\"hero-first\" data-i18n=\"welcome_first\"></div>",
+            "-            <div class=\"hero-last\" data-i18n=\"welcome_last\"></div>",
+            "+",
+            "+            <div class=\"panel\">",
+            "+            </div>",
+            "-            <div class=\"welcome-glow\"></div>",
+            "-",
+            "-            <div class=\"welcome-kicker\"><span></span><em data-i18n=\"reg_kicker\"></em><span></span></div>",
+            "-            <div class=\"register-title\" data-i18n=\"reg_title\"></div>",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/js/app.js",
+          "status": "M",
+          "lines": [
+            "+    $('regIssuer').textContent = CONFIG.serverName || '';",
+            "+// long names shrink onto one line instead of breaking in the middle of a word",
+            "+function setFitted(id, text, maxChars) {",
+            "+    const node = $(id);",
+            "+    node.textContent = text ?? '';",
+            "+    const length = node.textContent.length;",
+            "+    node.style.fontSize = '';",
+            "+    if (length > maxChars) node.style.fontSize = `${parseFloat(getComputedStyle(document.documentElement).fontSize) * (id === 'lastname' ? 7 : 3.4) * maxChars / length}px`;",
+            "+}",
+            "+",
+            "-    $('firstname').textContent = character.firstname ?? '';",
+            "-    $('lastname').textContent = character.lastname ?? '';",
+            "+    setFitted('firstname', character.firstname, 24);",
+            "+    setFitted('lastname', character.lastname, 13);",
+            "-    // an odd number of tiles: the last one takes the whole row",
+            "-    if (items.length % 2 === 1) items[items.length - 1].classList.add('wide');",
+            "+    updateMrz();",
+            "+    updateMrz();",
+            "+// machine readable lines at the bottom of the arrival card, they fill in while typing",
+            "+function updateMrz() {",
+            "+    const plain = (text) => text.trim().toUpperCase()",
+            "+        .replace(/Ä/g, 'AE').replace(/Ö/g, 'OE').replace(/Ü/g, 'UE').replace(/ß/g, 'SS')",
+            "+        .normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^A-Z0-9]+/g, '<');",
+            "+    const line = (text) => text.slice(0, 55).padEnd(55, '<');",
+            "+    const birth = [$('regYear').value.slice(-2), $('regMonth').value, $('regDay').value].map((v) => v.padStart(2, '<')).join('');",
+            "+    const sex = reg.gender === 0 ? 'M' : reg.gender === 1 ? 'F' : '<';",
+            "+    $('mrz').textContent = `${line(`ID<RMC${plain($('regLast').value)}<<${plain($('regFirst').value)}`)}\\n${line(`RMC<${birth}${sex}${reg.height ? $('regHeight').value : ''}`)}`;",
+            "+}",
+            "+",
+            "+// fine line pattern of the paper, drawn once",
+            "+function drawGuilloche() {",
+            "+    let paths = '';",
+            "+    for (let ring = 0; ring < 20; ring++) {",
+            "+        let d = '';",
+            "+        for (let i = 0; i <= 180; i++) {",
+            "+            const a = (i / 180) * Math.PI * 2;",
+            "+            const r = 24 + ring * 8 + 9 * Math.sin(7 * a + ring * 1.1) + 4 * Math.sin(15 * a - ring * 0.4);",
+            "+            d += `${i ? 'L' : 'M'}${(r * Math.cos(a)).toFixed(1)} ${(r * Math.sin(a)).toFixed(1)}`;",
+            "+        }",
+            "+        paths += `<path d=\"${d}Z\"/>`;",
+            "+    }",
+            "+    $('guilloche').innerHTML = paths;",
+            "+}",
+            "+drawGuilloche();",
+            "+$('regForm').addEventListener('input', updateMrz);",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/locales/de.lua",
+          "status": "M",
+          "lines": [
+            "-    reg_title = 'Deine Identität',",
+            "+    reg_title = 'Einreisekarte',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+          "status": "M",
+          "lines": [
+            "+-- PERSONALMENÜ (eigene Oberfläche: html/photo/personalmenu.js + .css)",
+            "-",
+            "-local MENU_NS    = 'rmc_core'",
+            "-local MENU_ALIGN = 'left'",
+            "-",
+            "-local OpenMainMenu, OpenPersonalienMenu, OpenSettingsMenu, OpenVehicleMenu, OpenGpsMenu, OpenHydraulikMenu",
+            "-",
+            "-local function OnOff(state)",
+            "-    return state and 'AN' or 'AUS'",
+            "-end",
+            "-",
+            "-local function ShowMenu(name, title, elements, onSelect, onCancel)",
+            "-    ESX.UI.Menu.Open('default', MENU_NS, name, {",
+            "-        title    = title,",
+            "-        align    = MENU_ALIGN,",
+            "-        elements = elements,",
+            "-    }, function(data, menu)",
+            "-        onSelect(data.current.value, menu)",
+            "-    end, function(_, menu)",
+            "-        menu.close()",
+            "-        if onCancel then onCancel() end",
+            "+-- Jede Seite ist eine Funktion, die Titel und Einträge liefert. Nach jeder Aktion wird die",
+            "+-- Seite neu gebaut, damit Schalter immer den echten Zustand zeigen.",
+            "+--",
+            "+-- Eintrag: { id, label, icon, desc?, value?, toggle?, active?, locked?, page?, run?, actions? }",
+            "+--   page    = öffnet eine Unterseite",
+            "+--   toggle  = true/false zeigt einen Schalter",
+            "+--   locked  = Text, warum es gerade nicht geht (bleibt sichtbar, aber gesperrt)",
+            "+--   run     = Funktion; keep = true lässt das Menü offen",
+            "+--   actions = zwei Knöpfe in einer Zeile: { { id, label, run, keep? }, ... }",
+            "+",
+            "+local PM = Config.PersonalMenu or {}",
+            "+local Pages = {}",
+            "+local menuOpen = false",
+            "+local menuStack = {}",
+            "+local currentItems = {}",
+            "+",
+            "+local function closePersonalMenu()",
+            "+    if not menuOpen then return end",
+            "+    menuOpen = false",
+            "+    menuStack = {}",
+            "+    SetNuiFocusKeepInput(false)",
+            "+    SetNuiFocus(false, false)",
+            "+    SendNUIMessage({ action = 'personal:close' })",
+            "+end",
+            "+",
+            "+local function hasAusweis()",
+            "+    if Config.Ausweis and Config.Ausweis.Enabled == false then return true end",
+            "+    local ok, has = pcall(function()",
+            "+        return lib.callback.await('rmc_core:ausweis:hasId', false)",
+            "+    if ok then return has == true end",
+            "+    return type(_G.RmcHasPersonalAusweis) == 'function' and _G.RmcHasPersonalAusweis() or false",
+            "-OpenMainMenu = function()",
+            "-    local elements = {",
+            "-        { label = ('Kino-Modus: %s'):format(OnOff(IsCinemaMode())), value = 'cinema' },",
+            "-        { label = 'Personalien',       value = 'personalien' },",
+            "-        { label = 'Einstellungen',     value = 'settings' },",
+            "-        { label = 'Fahrzeug',          value = 'vehicle' },",
+            "-        { label = 'GPS-Tracker',       value = 'gps' },",
+            "-    }"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "+-- ====== PERSONALMENÜ (F5) ======",
+            "+Config.PersonalMenu = {",
+            "+    -- „Rechnungen“ öffnet die Übersicht von okokBilling. Command hat Vorrang vor Event.",
+            "+    -- Öffnet sich nichts: hier den Befehl aus der okokBilling-Config eintragen, z. B. Command = 'invoices'",
+            "+    Invoices = {",
+            "+        Enabled = true,",
+            "+        Resource = 'okokBilling',",
+            "+        Command = nil,",
+            "+        Event = 'okokBilling:ToggleMyInvoices',",
+            "+    },",
+            "+    -- Eigene Einträge, z. B. VIP. command = Chat-Befehl ohne „/“ oder event = Client-Event",
+            "+    -- page: 'main' (Standard), 'wallet', 'vehicle', 'settings' oder 'extras'",
+            "+    -- icon: crown, star, book-open, message-circle, shield, user, map, camera, car, wallet, settings, …",
+            "+    Custom = {",
+            "+        -- { label = 'VIP', icon = 'crown', command = 'vip' },",
+            "+        -- { label = 'Gesetzbuch', icon = 'book-open', command = 'gesetzbuch', page = 'extras' },",
+            "+    },",
+            "+}",
+            "+",
+            "+-- ====== DOKUMENTE (F5 → Brieftasche) ======"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-28T16:13:50Z\",\"webhooks\":{\"charsystem\":{\"webhookId\":\"1579573034908393602\",\"url\":\"https://discord.com/api/webhooks/1579573034908393602/***\",\"channelId\":\"1579573031792148490\"},\"esx\":{\"webhookId\":\"1557386326951592027\",\"url\":\"https://discord.com/",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-28T17:17:31Z\",\"webhooks\":{\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\"},\"charsystem\":{\"url\":\"https://discord.com/api/webhooks/15795730349083936"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'html/photo/personalmenu.js',",
+            "+    'html/photo/personalmenu.css',",
+            "+    'html/photo/logo.webp',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/index.html",
+          "status": "M",
+          "lines": [
+            "+    <link rel=\"stylesheet\" href=\"personalmenu.css\" />",
+            "+    <script src=\"personalmenu.js\"></script>"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/arkser_config.lua",
+          "status": "M",
+          "lines": [
+            "-    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',",
+            "+    ApiKey = '',"
           ]
         }
       ]

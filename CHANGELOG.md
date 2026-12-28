@@ -2,6 +2,256 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-28 18:21 Uhr
+**+15** neu · **~22** geändert · **-0** gelöscht
+`+ resources/[manuell_start]/oxmysql/LICENSE`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/oxmysql/README.md`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/oxmysql/lib/Builder.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/fonts/LICENSE.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/fonts/barlow-500.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/fonts/barlow-600-ext.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/fonts/barlow-600.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/fonts/barlow-condensed-700-ext.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/fonts/barlow-condensed-700.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_charsystem/html/img/logo.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/personalmenu.lua.bak-menu-20261228`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/logo.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/personalmenu.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/personalmenu.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/personalmenu.lua`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[manuell_start]/ox_lib/dist/server/server.js`
+```diff
++// src/framework/common.ts
++const frameworks = {
++	es_extended: ["users", "identifier"],
++	qbx_core: ["players", "citizenid"],
++	"qb-core": ["players", "citizenid"],
++	ox_core: ["characters", "charId"]
++};
++const framework = {
++	name: Object.keys(frameworks).find((name) => {
++		return GetResourceState(name) !== "missing";
+```
+`~ resources/[manuell_start]/ox_lib/fxmanifest.lua`
+```diff
+-version '3.43.1'
++version '3.43.2'
+```
+`~ resources/[manuell_start]/oxmysql/dist/build.js`
+```diff
+-// node_modules/lru.min/lib/index.js
++// node_modules/sql-escaper/lib/index.js
+-  "node_modules/lru.min/lib/index.js"(exports3) {
++  "node_modules/sql-escaper/lib/index.js"(exports3) {
+-    exports3.createLRU = void 0;
+-    var createLRU = /* @__PURE__ */ __name((options) => {
+-      let { max } = options;
+-      if (!(Number.isInteger(max) && max > 0))
+-        throw new TypeError("`max` must be a positive integer");
+-      let size = 0;
+```
+`~ resources/[manuell_start]/oxmysql/fxmanifest.lua`
+```diff
+-version '2.14.4'
++version '2.15.0'
+```
+`~ resources/[manuell_start]/oxmysql/lib/MySQL.lua`
+```diff
++
++return MySQL
+```
+`~ resources/[selfcode]/rmc_charsystem/config.lua`
+```diff
+-    accentColor = '#B04DFF',
++    accentColor = '#E4C48A',
+```
+`~ resources/[selfcode]/rmc_charsystem/fxmanifest.lua`
+```diff
++    'html/fonts/*.woff2',
++    'html/img/*.webp',
+```
+`~ resources/[selfcode]/rmc_charsystem/html/css/execution.css`
+```diff
+-    letter-spacing: 0.25em;
+-    color: rgba(255, 60, 60, 0.85);
+-    text-shadow: 0 0 0.6vh rgba(255, 0, 0, 0.6);
++    letter-spacing: 0.08em;
++    color: #ee7a68;
+-    background: #e3142b;
+-    box-shadow: 0 0 1.5vh rgba(227, 20, 43, 0.8);
++    background: var(--moon);
+-    font-size: 7.5vh;
+-    font-weight: 800;
+```
+`~ resources/[selfcode]/rmc_charsystem/html/css/fonts.css`
+```diff
+-/* Outfit (SIL Open Font License) from Google Fonts. Without internet the UI falls back to Segoe UI / sans-serif. */
+-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
++/* Barlow + Barlow Condensed (SIL Open Font License, siehe fonts/LICENSE.txt). Liegen lokal, kein Internet nötig. */
++@font-face { font-family: 'Barlow'; font-weight: 500; src: url('../fonts/barlow-500.woff2') format('woff2'); }
++@font-face { font-family: 'Barlow'; font-weight: 600; src: url('../fonts/barlow-600.woff2') format('woff2'); }
++@font-face { font-family: 'Barlow'; font-weight: 600; src: url('../fonts/barlow-600-ext.woff2') format('woff2'); unicode-range: U+0100-02AF, U+1E00-1EFF; }
++@font-face { font-family: 'Barlow Condensed'; font-weight: 700; src: url('../fonts/barlow-condensed-700.woff2') format('woff2'); }
++@font-face { font-family: 'Barlow Condensed'; font-weight: 700; src: url('../fonts/barlow-condensed-700-ext.woff2') format('woff2'); unicode-range: U+0100-02AF, U+1E00-1EFF; }
+```
+`~ resources/[selfcode]/rmc_charsystem/html/css/intro.css`
+```diff
+-    font-family: 'Outfit', 'Segoe UI', sans-serif;
++    font-family: var(--body);
+-    font-size: 1.15vh;
++    font-size: 1.7vh;
+-    letter-spacing: .35em;
+-    text-transform: uppercase;
+-    filter: brightness(1.25);
++    text-shadow: 0 0 .4vh #000;
+-/* short lines left and right of the speaker */
+-#intro .in-who:not(:empty)::before,
+```
+`~ resources/[selfcode]/rmc_charsystem/html/css/style.css`
+```diff
++/* rmc_charsystem – Redmoon City
++   Dunkle Tafel mit Gold, die Registrierung ist eine Einreisekarte aus Papier.
++   Maße in rem: 1rem = 10px bei 900px Bildschirmhöhe, skaliert mit der Auflösung. */
++
+-    --accent: #b04dff;
+-    --text: #ffffff;
+-    --muted: rgba(255, 255, 255, 0.72);
+-    --panel: rgba(12, 16, 26, 0.72);
+-    --border: rgba(255, 255, 255, 0.14);
+-    --danger: #ff5c6c;
+```
+`~ resources/[selfcode]/rmc_charsystem/html/index.html`
+```diff
+-<html lang="en">
++<html lang="de">
+-    <link rel="stylesheet" href="css/fonts.css?v=152">
+-    <link rel="stylesheet" href="css/style.css?v=152">
+-    <link rel="stylesheet" href="css/intro.css?v=152">
+-    <link rel="stylesheet" href="css/execution.css?v=152">
++    <link rel="stylesheet" href="css/fonts.css?v=202">
++    <link rel="stylesheet" href="css/style.css?v=202">
++    <link rel="stylesheet" href="css/intro.css?v=202">
++    <link rel="stylesheet" href="css/execution.css?v=202">
+```
+`~ resources/[selfcode]/rmc_charsystem/html/js/app.js`
+```diff
++    $('regIssuer').textContent = CONFIG.serverName || '';
++// long names shrink onto one line instead of breaking in the middle of a word
++function setFitted(id, text, maxChars) {
++    const node = $(id);
++    node.textContent = text ?? '';
++    const length = node.textContent.length;
++    node.style.fontSize = '';
++    if (length > maxChars) node.style.fontSize = `${parseFloat(getComputedStyle(document.documentElement).fontSize) * (id === 'lastname' ? 7 : 3.4) * maxChars / length}px`;
++}
++
+```
+`~ resources/[selfcode]/rmc_charsystem/locales/de.lua`
+```diff
+-    reg_title = 'Deine Identität',
++    reg_title = 'Einreisekarte',
+```
+`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
+```diff
++-- PERSONALMENÜ (eigene Oberfläche: html/photo/personalmenu.js + .css)
+-
+-local MENU_NS    = 'rmc_core'
+-local MENU_ALIGN = 'left'
+-
+-local OpenMainMenu, OpenPersonalienMenu, OpenSettingsMenu, OpenVehicleMenu, OpenGpsMenu, OpenHydraulikMenu
+-
+-local function OnOff(state)
+-    return state and 'AN' or 'AUS'
+-end
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++-- ====== PERSONALMENÜ (F5) ======
++Config.PersonalMenu = {
++    -- „Rechnungen“ öffnet die Übersicht von okokBilling. Command hat Vorrang vor Event.
++    -- Öffnet sich nichts: hier den Befehl aus der okokBilling-Config eintragen, z. B. Command = 'invoices'
++    Invoices = {
++        Enabled = true,
++        Resource = 'okokBilling',
++        Command = nil,
++        Event = 'okokBilling:ToggleMyInvoices',
++    },
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-28T16:13:50Z","webhooks":{"charsystem":{"webhookId":"1579573034908393602","url":"https://discord.com/api/webhooks/1579573034908393602/***","channelId":"1579573031792148490"},"esx":{"webhookId":"1557386326951592027","url":"https://discord.com/
++{"categoryId":"1551161549018759170","updatedAt":"2026-12-28T17:17:31Z","webhooks":{"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211136","webhookId":"1552971101741654046"},"charsystem":{"url":"https://discord.com/api/webhooks/15795730349083936
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
++    'html/photo/personalmenu.js',
++    'html/photo/personalmenu.css',
++    'html/photo/logo.webp',
+```
+`~ resources/[selfcode]/rmc_core/html/photo/index.html`
+```diff
++    <link rel="stylesheet" href="personalmenu.css" />
++    <script src="personalmenu.js"></script>
+```
+`~ resources/[selfcode]/rmc_core/server/arkser_config.lua`
+```diff
+-    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',
++    ApiKey = '',
+```
+
 ## 2026-12-28 17:20 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -1314,12 +1564,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"clothing_strip":{"webhookId":"1551161592467423353","channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***"},"hotdog":{"webhookId":"1474547103081566412","channelId":"1474547082076622979","url":"https://discor
 +{"categoryId":"1551161549018759170","updatedAt":"2026-12-22T17:00:54Z","webhooks":{"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","channelId":"1552971094267527169","webhookId":"1552971096847028264"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/*
-```
-
-## 2026-12-22 10:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-21T23:01:27Z","webhooks":{"frak":{"channelId":"1552971094267527169","webhookId":"1552971096847028264","url":"https://discord.com/api/webhooks/1552971096847028264/***"},"esx_resources":{"channelId":"1557386346782265425","webhookId":"1557386349
-+{"categoryId":"1551161549018759170","webhooks":{"clothing_strip":{"webhookId":"1551161592467423353","channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***"},"hotdog":{"webhookId":"1474547103081566412","channelId":"1474547082076622979","url":"https://discor
 ```
