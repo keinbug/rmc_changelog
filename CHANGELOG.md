@@ -2,6 +2,699 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-28 19:21 Uhr
+**+17** neu · **~20** geändert · **-104** gelöscht
+`+ resources/[esx_addons]/EasyAdmin/html/app.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/html/fonts/LICENSE.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/html/fonts/barlow-600-ext.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/html/fonts/barlow-600.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/html/fonts/barlow-condensed-700-ext.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/html/fonts/barlow-condensed-700.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/html/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/html/logo.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/html/menu.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/html/style.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/eingabe.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/extras.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/vip.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/eingabe.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/eingabe.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/extras.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/vip.lua`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[esx_addons]/EasyAdmin/client/admin_client.lua`
+```diff
+-		if playerMenus[tostring(player)].menu then
++		if playerMenus[tostring(player)] and playerMenus[tostring(player)].menu then
+-		if playerMenus[tostring(player)].menu then
++		if playerMenus[tostring(player)] and playerMenus[tostring(player)].menu then
+-					-- draw text
+-					SetTextFont(2)
+-					SetTextColour(255, 255, 255, 200)
+-					SetTextProportional(1)
+-					SetTextScale(0.0, 0.6)
+-					SetTextDropshadow(0, 0, 0, 0, 255)
+```
+`~ resources/[esx_addons]/EasyAdmin/client/gui_c.lua`
+```diff
+-showLicenses = false
+-RedM = false
+-	button = "none",
+-	table.insert(SlapAmount,i)
++	table.insert(SlapAmount,i*10)
+-function handleOrientation(orientation)
+-	if orientation == "right" then
+-		return 1300-menuWidth
+-	elseif orientation == "middle" then
+-		return 730
+```
+`~ resources/[esx_addons]/EasyAdmin/fxmanifest.lua`
+```diff
+-games {"rdr3","gta5"}
++game "gta5"
+-description 'EasyAdmin - Admin Menu for FiveM & RedM'
++description 'EasyAdmin - Admin Menu for FiveM (Redmoon-Oberfläche)'
+-rdr3_warning 'I acknowledge that this is a prerelease build of RedM, and I am aware my resources *will* become incompatible once RedM ships.'
+-    "dependencies/NativeUI.lua",
+-    "dependencies/NativeUI-rdr3.lua",
+-    "dependencies/Controls.lua",
++    "html/menu.lua", -- ersetzt NativeUI, muss vor den anderen laden
+-ui_page "dependencies/nui/index.html"
+```
+`~ resources/[esx_addons]/EasyAdmin/language/de.json`
+```diff
+-    "kickplayer": "Spieler Kicken",
+-    "banplayer": "Spieler Bannen",
++    "kickplayer": "Spieler kicken",
++    "banplayer": "Spieler bannen",
+-    "kickreasonguide": "Kick Grund angeben.",
++    "kickreasonguide": "Grund für den Kick angeben.",
+-    "banreasonguide": "Bann Grund angeben.",
+-    "banlength": "Bann Länge",
++    "banreasonguide": "Grund für den Bann angeben.",
++    "banlength": "Bann-Länge",
+```
+`~ resources/[esx_addons]/EasyAdmin/language/en.json`
+```diff
+-    "banlistshowtype": "~h~Banlist:~h~ Show Type",
+-    "unbanreasons": "Reasons",
+-    "unbanlicenses": "Licenses",
+-    "banlistshowtypeguide": "Toggle Between Ban Reasons or Identifiers in the 'Unban Player' Menu.\nRequires Reopening.",
+-    "godmodedetected": "Godmode: ~r~Detected~w~",
+-    "godmodenotdetected": "Godmode: ~g~None Detected~w~",
+-    "antiragdoll": "~r~Anti-Ragdoll~w~",
+-    "exitspectator": "Press E to exit spectator mode",
++    "exitspectator": "[E] Stop spectating",
+-    "menuOrientation": "Menu Orientation",
+```
+`~ resources/[esx_addons]/EasyAdmin/plugins/entitylaser/laser_client.lua`
+```diff
+-local function drawText2D(text, x, y, scale)
+-	SetTextFont(4)
+-	SetTextScale(0.0, scale)
+-	SetTextColour(255, 255, 255, 230)
+-	SetTextOutline()
+-	SetTextCentre(true)
+-	BeginTextCommandDisplayText("STRING")
+-	AddTextComponentSubstringPlayerName(text)
+-	EndTextCommandDisplayText(x, y)
++local lastHud = nil
+```
+`~ resources/[esx_addons]/EasyAdmin/plugins/ox_inventory/oxinv_client.lua`
+```diff
+-	local itemName = displayKeyboardInput("FMMC_KEY_TIP8", "", 64)
++	local itemName = displayKeyboardInput(GetLocalisedText("uiitemname"), "", 64)
+-	local amountInput = displayKeyboardInput("FMMC_KEY_TIP8", "1", 5)
++	local amountInput = displayKeyboardInput(GetLocalisedText("uiamount"), "1", 5)
+-		local name = displayKeyboardInput("FMMC_KEY_TIP8", "", 100)
++		local name = displayKeyboardInput(GetLocalisedText("uistashname"), "", 100)
+-		local owner = displayKeyboardInput("FMMC_KEY_TIP8", "", 100) or ""
++		local owner = displayKeyboardInput(GetLocalisedText("uistashowner"), "", 100) or ""
+```
+`~ resources/[esx_addons]/EasyAdmin/server/admin_server.lua`
+```diff
+-		if RedM then
+-			-- give player the right settings to work with
+-			local key = GetConvar("ea_defaultKey", "none")
+-			
+-			TriggerClientEvent("EasyAdmin:SetSetting", source, "button", key)
+-		end
+-		
+-		if GetConvar("ea_alwaysShowButtons", "false") == "true" then
+-			TriggerClientEvent("EasyAdmin:SetSetting", source, "forceShowGUIButtons", true)
+-		else
+```
+`~ resources/[esx_addons]/EasyAdmin/server/commands.lua`
+```diff
+-Citizen.CreateThread(function()
+-	RegisterCommand("ea_generateSupportFile", function(source, args, rawCommand)
+-		if DoesPlayerHavePermission(source, "server") then
+-			print("SupportFile is no longer supported, please use eaDiag instead.")
+-		end
+-	end, false)
+-	
+-end)
+-
+```
+`~ resources/[esx_addons]/EasyAdmin/shared/util_shared.lua`
+```diff
++---Öffnet das Eingabefenster und wartet auf die Eingabe.
++---title darf ein GTA-Label oder normaler Text sein. Bei den alten Standard-Labels
++---heißt das Fenster wie der Menüeintrag, von dem aus es geöffnet wurde.
+-	keyboardResult, keyboardState = nil
+-	local label = GetLabelText(title)
++	keyboardResult, keyboardState = nil, nil
++
++	local label, hint = title or "", nil
++	if label == "" or string.find(label, "^FMMC_") then
++		label, hint = GetSelectedMenuItemInfo()
+```
+`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
+```diff
+-                    if entry.command then ExecuteCommand(entry.command) else TriggerEvent(entry.event) end
++                    local values = {}
++                    if entry.input then
++                        values = RmcEingabe(entry.label or '', entry.input)
++                        if not values then return end
++                    end
++                    if not entry.command then return TriggerEvent(entry.event, table.unpack(values, 1, #(entry.input or {}))) end
++                    local parts = { entry.command }
++                    for n = 1, #(entry.input or {}) do
++                        -- Zeichen entfernen, die einen zweiten Befehl starten könnten
+```
+`~ resources/[selfcode]/rmc_core/client/plz.lua`
+```diff
+-local postalBlip = nil
+-local function markPostal(code, pos)
+-    if postalBlip and DoesBlipExist(postalBlip) then
+-        RemoveBlip(postalBlip)
+-        postalBlip = nil
+-    end
+-
++-- Normaler Wegpunkt: verschwindet beim Ankommen und lässt sich auf der Karte entfernen
++local function markPostal(pos)
+-
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
+-    BlipSprite = 8,
+-    BlipColour = 3,
+-    BlipScale = 0.9,
+-    -- Eigene Einträge, z. B. VIP. command = Chat-Befehl ohne „/“ oder event = Client-Event
++    -- Eigene Einträge. command = Chat-Befehl ohne „/“ oder event = Client-Event
+-        -- { label = 'VIP', icon = 'crown', command = 'vip' },
++        -- Mit input fragt das Menü erst nach Zahlen oder Namen und hängt sie an den Befehl an:
++        -- { label = 'Aktion beschreiben', icon = 'message-circle', command = 'me', page = 'extras',
++        --   input = { { type = 'input', label = 'Was machst du?', required = true, max = 80 } } },
++-- ====== VIP (F5 → VIP) ======
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-28T17:17:31Z","webhooks":{"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211136","webhookId":"1552971101741654046"},"charsystem":{"url":"https://discord.com/api/webhooks/15795730349083936
++{"webhooks":{"joinleave":{"channelId":"1570427413605781594","webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***"},"me":{"channelId":"1513950191936344245","webhookId":"1513950212480307490","url":"https://discord.com/api/webhooks/1513950212480307490/***"}
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
++    'html/photo/eingabe.js',
++    'html/photo/eingabe.css',
+```
+`~ resources/[selfcode]/rmc_core/html/photo/index.html`
+```diff
++    <link rel="stylesheet" href="eingabe.css" />
++    <script src="eingabe.js"></script>
+```
+`~ resources/[selfcode]/rmc_core/html/photo/personalmenu.js`
+```diff
++        'paw-print': '<circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z"/>',
++        'lightbulb': '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
++        'rocket': '<path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4
++        'power': '<path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.77.04"/>',
++        'door-open': '<path d="M10 21H2"/><path d="M10 3H7a2 2 0 0 0-2 2v16"/><path d="M14 12h.01"/><path d="M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z"/><path d="M22 21h-3"/>',
++        'footprints': '<path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0"/><path d="M16 17h4"/><
++        'dices': '<rect width="12" height="12" x="2" y="10" rx="2" ry="2"/><path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6"/><path d="M6 18h.01"/><path d="M10 14h.01"/><path d="M15 6h.01"/><path d="M18 9h.01"/>',
++        'coins': '<path d="M13.744 17.736a6 6 0 1 1-7.48-7.48"/><path d="M15 6h1v4"/><path d="m6.134 14.768.866-.5 2 3.464"/><circle cx="16" cy="8" r="6"/>',
++        'house': '<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+```
+`~ resources/[selfcode]/rmc_core/server/arkser_config.lua`
+```diff
+-    ApiKey = '',
++    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',
+```
+`− resources/[esx_addons]/EasyAdmin/.gitattributes`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/bug_report.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/feature_request.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/support-.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/z_other.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/dependabot.yml`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/issue-close-app.yml`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/workflows/build-bot.yml`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/workflows/close-empty-issues.yml`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/workflows/lint.yml`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/workflows/preprelease.yml`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.github/workflows/stale.yml`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/.gitignore`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/README.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/Controls.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/NativeUI-rdr3.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/NativeUI.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/banner-eoa.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/banner-gradient.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/banner-hardadmin.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/banner-logo.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/logo-eoa.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/logo-hardadmin.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/pl_badge_contr.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/pl_badge_dev.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/pride.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/small-logo-bg.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/small-logo.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/images/ukraine.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/nui/index.html`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/nui/input/shadow.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/dependencies/nui/input/style.css`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/.readthedocs.yaml`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/README.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/assets/configurecommand.gif`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/assets/discordappcreation.gif`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/assets/discorddevmode.gif`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/assets/favicon.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/assets/keybind.gif`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/assets/logo.png`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/assets/supportfile_discord.gif`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/assets/translating.gif`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/backups.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/commands.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/config.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/discord-screenshots.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/discordbot.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/index.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/install.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/keybind.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/permissions.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/plugins.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/reminders.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/shortcuts.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/steamapikey.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/stylesheets/extra.css`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/translating.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/troubleshooting.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/updating.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/docs/webhook.md`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/mkdocs.yml`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/docs/requirements.txt`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/language/es.json`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/language/fr.json`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/language/it.json`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/language/nl.json`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/language/pl.json`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/plugins/.gitkeep`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/plugins/eadiag/eadiag_server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/plugins/example_client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/plugins/example_server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/plugins/example_shared.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/plugins/notifications/mythic-notify_client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/plugins/notifications/pNotify_client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/plugins/notifications/t-notify_client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/server/permission_editor.lua`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/bot.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/chat_bridge.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/announce.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/ban.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/baninfo.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/cleanup.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/freeze.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/kick.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/mute.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/playerinfo.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/playerlist.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/refreshperms.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/screenshot.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/slap.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/unban.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/unfreeze.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/unmute.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/commands/warn.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/functions.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/logging.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/player_events.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/reports.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/roles.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/bot/server_status.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/build.js`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/eslint.config.mjs`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/package-lock.json`
+```diff
+- Gelöscht
+```
+`− resources/[esx_addons]/EasyAdmin/src/package.json`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-28 18:21 Uhr
 **+15** neu · **~22** geändert · **-0** gelöscht
 `+ resources/[manuell_start]/oxmysql/LICENSE`
@@ -1556,12 +2249,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `~ ox.db-wal`
 ```diff
 (Binärdatei / kein Text-Diff)
-```
-
-## 2026-12-22 18:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"clothing_strip":{"webhookId":"1551161592467423353","channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***"},"hotdog":{"webhookId":"1474547103081566412","channelId":"1474547082076622979","url":"https://discor
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-22T17:00:54Z","webhooks":{"frak":{"url":"https://discord.com/api/webhooks/1552971096847028264/***","channelId":"1552971094267527169","webhookId":"1552971096847028264"},"ausbluten":{"url":"https://discord.com/api/webhooks/1552971079239077968/*
 ```

@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-14T13:23:23+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80622
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[prsim]/prism_loadingscreen/config.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[prsim]/prism_loadingscreen/config.lua",
-          "status": "M",
-          "lines": [
-            "-            audioLink   = 'https://r2.fivemanage.com/ymBPeuX2kmrmsF2FN3ojP/Jasmin_Rap_Remix_v2.mp3',\r",
-            "+            audioLink   = 'https://r2.fivemanage.com/ymBPeuX2kmrmsF2FN3ojP/loading_music.mp3',\r"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-14T14:23:27+02:00",
       "initial": false,
       "counts": {
@@ -181139,6 +181113,1651 @@
           "lines": [
             "-    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',",
             "+    ApiKey = '',"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-28T19:21:24+01:00",
+      "initial": false,
+      "counts": {
+        "added": 17,
+        "modified": 20,
+        "deleted": 104,
+        "total": 68180
+      },
+      "truncated": false,
+      "added": [
+        "resources/[esx_addons]/EasyAdmin/html/app.js",
+        "resources/[esx_addons]/EasyAdmin/html/fonts/LICENSE.txt",
+        "resources/[esx_addons]/EasyAdmin/html/fonts/barlow-600-ext.woff2",
+        "resources/[esx_addons]/EasyAdmin/html/fonts/barlow-600.woff2",
+        "resources/[esx_addons]/EasyAdmin/html/fonts/barlow-condensed-700-ext.woff2",
+        "resources/[esx_addons]/EasyAdmin/html/fonts/barlow-condensed-700.woff2",
+        "resources/[esx_addons]/EasyAdmin/html/index.html",
+        "resources/[esx_addons]/EasyAdmin/html/logo.webp",
+        "resources/[esx_addons]/EasyAdmin/html/menu.lua",
+        "resources/[esx_addons]/EasyAdmin/html/style.css",
+        "resources/[selfcode]/rmc_core/client/eingabe.lua",
+        "resources/[selfcode]/rmc_core/client/extras.lua",
+        "resources/[selfcode]/rmc_core/client/vip.lua",
+        "resources/[selfcode]/rmc_core/html/photo/eingabe.css",
+        "resources/[selfcode]/rmc_core/html/photo/eingabe.js",
+        "resources/[selfcode]/rmc_core/server/extras.lua",
+        "resources/[selfcode]/rmc_core/server/vip.lua"
+      ],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[esx_addons]/EasyAdmin/client/admin_client.lua",
+        "resources/[esx_addons]/EasyAdmin/client/gui_c.lua",
+        "resources/[esx_addons]/EasyAdmin/fxmanifest.lua",
+        "resources/[esx_addons]/EasyAdmin/language/de.json",
+        "resources/[esx_addons]/EasyAdmin/language/en.json",
+        "resources/[esx_addons]/EasyAdmin/plugins/entitylaser/laser_client.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/ox_inventory/oxinv_client.lua",
+        "resources/[esx_addons]/EasyAdmin/server/admin_server.lua",
+        "resources/[esx_addons]/EasyAdmin/server/commands.lua",
+        "resources/[esx_addons]/EasyAdmin/shared/util_shared.lua",
+        "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+        "resources/[selfcode]/rmc_core/client/plz.lua",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/fxmanifest.lua",
+        "resources/[selfcode]/rmc_core/html/photo/index.html",
+        "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+        "resources/[selfcode]/rmc_core/server/arkser_config.lua"
+      ],
+      "deleted": [
+        "resources/[esx_addons]/EasyAdmin/.gitattributes",
+        "resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/bug_report.md",
+        "resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/feature_request.md",
+        "resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/support-.md",
+        "resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/z_other.md",
+        "resources/[esx_addons]/EasyAdmin/.github/dependabot.yml",
+        "resources/[esx_addons]/EasyAdmin/.github/issue-close-app.yml",
+        "resources/[esx_addons]/EasyAdmin/.github/workflows/build-bot.yml",
+        "resources/[esx_addons]/EasyAdmin/.github/workflows/close-empty-issues.yml",
+        "resources/[esx_addons]/EasyAdmin/.github/workflows/lint.yml",
+        "resources/[esx_addons]/EasyAdmin/.github/workflows/preprelease.yml",
+        "resources/[esx_addons]/EasyAdmin/.github/workflows/stale.yml",
+        "resources/[esx_addons]/EasyAdmin/.gitignore",
+        "resources/[esx_addons]/EasyAdmin/README.md",
+        "resources/[esx_addons]/EasyAdmin/dependencies/Controls.lua",
+        "resources/[esx_addons]/EasyAdmin/dependencies/NativeUI-rdr3.lua",
+        "resources/[esx_addons]/EasyAdmin/dependencies/NativeUI.lua",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/banner-eoa.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/banner-gradient.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/banner-hardadmin.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/banner-logo.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/logo-eoa.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/logo-hardadmin.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/pl_badge_contr.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/pl_badge_dev.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/pride.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/small-logo-bg.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/small-logo.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/images/ukraine.png",
+        "resources/[esx_addons]/EasyAdmin/dependencies/nui/index.html",
+        "resources/[esx_addons]/EasyAdmin/dependencies/nui/input/shadow.js",
+        "resources/[esx_addons]/EasyAdmin/dependencies/nui/input/style.css",
+        "resources/[esx_addons]/EasyAdmin/docs/.readthedocs.yaml",
+        "resources/[esx_addons]/EasyAdmin/docs/README.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/assets/configurecommand.gif",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/assets/discordappcreation.gif",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/assets/discorddevmode.gif",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/assets/favicon.png",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/assets/keybind.gif",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/assets/logo.png",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/assets/supportfile_discord.gif",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/assets/translating.gif",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/backups.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/commands.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/config.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/discord-screenshots.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/discordbot.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/index.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/install.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/keybind.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/permissions.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/plugins.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/reminders.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/shortcuts.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/steamapikey.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/stylesheets/extra.css",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/translating.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/troubleshooting.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/updating.md",
+        "resources/[esx_addons]/EasyAdmin/docs/docs/webhook.md",
+        "resources/[esx_addons]/EasyAdmin/docs/mkdocs.yml",
+        "resources/[esx_addons]/EasyAdmin/docs/requirements.txt",
+        "resources/[esx_addons]/EasyAdmin/language/es.json",
+        "resources/[esx_addons]/EasyAdmin/language/fr.json",
+        "resources/[esx_addons]/EasyAdmin/language/it.json",
+        "resources/[esx_addons]/EasyAdmin/language/nl.json",
+        "resources/[esx_addons]/EasyAdmin/language/pl.json",
+        "resources/[esx_addons]/EasyAdmin/plugins/.gitkeep",
+        "resources/[esx_addons]/EasyAdmin/plugins/eadiag/eadiag_server.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/example_client.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/example_server.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/example_shared.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/notifications/mythic-notify_client.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/notifications/pNotify_client.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/notifications/t-notify_client.lua",
+        "resources/[esx_addons]/EasyAdmin/server/permission_editor.lua",
+        "resources/[esx_addons]/EasyAdmin/src/bot/bot.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/chat_bridge.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/announce.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/ban.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/baninfo.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/cleanup.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/freeze.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/kick.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/mute.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/playerinfo.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/playerlist.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/refreshperms.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/screenshot.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/slap.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/unban.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/unfreeze.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/unmute.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/commands/warn.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/functions.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/logging.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/player_events.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/reports.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/roles.js",
+        "resources/[esx_addons]/EasyAdmin/src/bot/server_status.js",
+        "resources/[esx_addons]/EasyAdmin/src/build.js",
+        "resources/[esx_addons]/EasyAdmin/src/eslint.config.mjs",
+        "resources/[esx_addons]/EasyAdmin/src/package-lock.json",
+        "resources/[esx_addons]/EasyAdmin/src/package.json"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/app.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/fonts/LICENSE.txt",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/fonts/barlow-600-ext.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/fonts/barlow-600.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/fonts/barlow-condensed-700-ext.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/fonts/barlow-condensed-700.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/logo.webp",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/menu.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/style.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/eingabe.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/extras.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/vip.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/eingabe.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/eingabe.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/extras.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/vip.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/client/admin_client.lua",
+          "status": "M",
+          "lines": [
+            "-\t\tif playerMenus[tostring(player)].menu then",
+            "+\t\tif playerMenus[tostring(player)] and playerMenus[tostring(player)].menu then",
+            "-\t\tif playerMenus[tostring(player)].menu then",
+            "+\t\tif playerMenus[tostring(player)] and playerMenus[tostring(player)].menu then",
+            "-\t\t\t\t\t-- draw text",
+            "-\t\t\t\t\tSetTextFont(2)",
+            "-\t\t\t\t\tSetTextColour(255, 255, 255, 200)",
+            "-\t\t\t\t\tSetTextProportional(1)",
+            "-\t\t\t\t\tSetTextScale(0.0, 0.6)",
+            "-\t\t\t\t\tSetTextDropshadow(0, 0, 0, 0, 255)",
+            "-\t\t\t\t\tSetTextEdge(1, 0, 0, 0, 255)",
+            "-\t\t\t\t\tSetTextDropShadow()",
+            "-\t\t\t\t\tSetTextOutline()",
+            "-\t\t\t\t\tSetTextEntry(\"STRING\")",
+            "-\t\t\t\t\tAddTextComponentString(string.format(deletionText, entity))",
+            "-\t\t\t\t\tEndTextCommandDisplayText(0.45, 0.95)",
+            "+\t\t\t\t\tSendNUIMessage({ action = \"hud\", title = deletionText })",
+            "-\t\t\t\ttoDelete[i] = nil",
+            "+\t\tSendNUIMessage({ action = \"hud\" })",
+            "+---Zeigt eine Meldung im Redmoon-Look",
+            "-\tif not RedM then",
+            "-\t\tlocal notificationTxd = CreateRuntimeTxd(\"easyadmin_notification\")",
+            "-\t\tCreateRuntimeTextureFromImage(notificationTxd, 'small_logo', 'dependencies/images/small-logo-bg.png')",
+            "-\t\tBeginTextCommandThefeedPost(\"STRING\")",
+            "-\t\tAddTextComponentSubstringPlayerName(text)",
+            "-",
+            "-\t\tlocal title = \"~bold~EasyAdmin\"",
+            "-\t\tlocal subtitle = GetLocalisedText(\"notification\")",
+            "-\t\tlocal iconType = 0",
+            "-\t\tlocal flash = false",
+            "-",
+            "-\t\tEndTextCommandThefeedPostMessagetext(\"easyadmin_notification\", \"small_logo\", flash, iconType, title, subtitle)",
+            "-\t\tlocal showInBrief = false",
+            "-\t\tlocal blink = false",
+            "-\t\tEndTextCommandThefeedPostTicker(blink, showInBrief)",
+            "-",
+            "-\telse",
+            "-\t\t-- someone who has RedM installed please write some code for this",
+            "-\t\t",
+            "-\tend",
+            "+\tSendNUIMessage({ action = \"toast\", text = tostring(text) })",
+            "-\tif RedM then",
+            "-\t\treturn",
+            "-\tend",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/client/gui_c.lua",
+          "status": "M",
+          "lines": [
+            "-showLicenses = false",
+            "-RedM = false",
+            "-\tbutton = \"none\",",
+            "-\ttable.insert(SlapAmount,i)",
+            "+\ttable.insert(SlapAmount,i*10)",
+            "-function handleOrientation(orientation)",
+            "-\tif orientation == \"right\" then",
+            "-\t\treturn 1300-menuWidth",
+            "-\telseif orientation == \"middle\" then",
+            "-\t\treturn 730",
+            "-\telseif orientation == \"left\" then",
+            "-\t\treturn 0",
+            "-\tend",
+            "+-- Position des Menüs: left | middle | right",
+            "+local POSITION_KEY = \"ea_position\"",
+            "+menuWidth, menuOrientation = 0, 0 -- wird von Plugins noch an NativeUI übergeben, hat dort keine Wirkung mehr",
+            "+maxRightTextWidth = 48",
+            "+",
+            "+local function setupInterface()",
+            "+\tSendNUIMessage({",
+            "+\t\taction = \"menu:setup\",",
+            "+\t\tposition = GetResourceKvpString(POSITION_KEY) or \"left\",",
+            "+\t\ttext = {",
+            "+\t\t\tmove = GetLocalisedText(\"uimove\"), choose = GetLocalisedText(\"uichoose\"), change = GetLocalisedText(\"uichange\"),",
+            "+\t\t\tback = GetLocalisedText(\"uiback\"), close = GetLocalisedText(\"uiclose\"), empty = GetLocalisedText(\"uiempty\"),",
+            "+\t\t\tonline = GetLocalisedText(\"uionline\"), reports = GetLocalisedText(\"uireports\"),",
+            "+\t\t\tconfirm = GetLocalisedText(\"confirm\"), cancel = GetLocalisedText(\"uicancel\"),",
+            "+\t\t}",
+            "+\t})",
+            "-playlist = nil",
+            "+playerlist = nil",
+            "-\t\tif not mainMenu or not mainMenu:Visible() then",
+            "-\t\t\tif ((RedM and settings.infinity) or not RedM) and isAdmin then",
+            "+\t\tif args[1] or not _menuPool or not _menuPool:IsAnyMenuOpen() then",
+            "+\t\t\tif isAdmin then",
+            "-\t\t\t\t\ttable.insert(banLength, {label = \"1 \"..GetLocalisedText(\"week\"), time = 518400})",
+            "-\t\t\t\t\ttable.insert(banLength, {label = \"2 \"..GetLocalisedText(\"weeks\"), time = 1123200})",
+            "+\t\t\t\t\ttable.insert(banLength, {label = \"1 \"..GetLocalisedText(\"week\"), time = 604800})",
+            "+\t\t\t\t\ttable.insert(banLength, {label = \"2 \"..GetLocalisedText(\"weeks\"), time = 1209600})",
+            "-\t\t\tmainMenu:Visible(false)",
+            "-\tif CompendiumHorseObserved then -- https://www.youtube.com/watch?v=r7qovpFAGrQ",
+            "-\t\tRedM = true",
+            "-\t\tsettings.button = \"PhotoModePc\"",
+            "-\tend",
+            "-\tif not RedM then",
+            "-\t\tRegisterKeyMapping('easyadmin', 'Open EasyAdmin', 'keyboard', \"\")",
+            "-\tend",
+            "-\trepeat",
+            "-\t\tWait(100)",
+            "-\tuntil NativeUI",
+            "+\tRegisterKeyMapping('easyadmin', 'Open EasyAdmin', 'keyboard', \"\")",
+            "+",
+            "-\tif not GetResourceKvpString(\"ea_menuorientation\") then",
+            "-\t\tSetResourceKvp(\"ea_menuorientation\", \"middle\")",
+            "-\t\tSetResourceKvpInt(\"ea_menuwidth\", 0)",
+            "-\t\tmenuWidth = 0",
+            "-\t\tmenuOrientation = handleOrientation(\"middle\")",
+            "-\telse",
+            "-\t\tmenuWidth = GetResourceKvpInt(\"ea_menuwidth\")",
+            "-\t\tmenuOrientation = handleOrientation(GetResourceKvpString(\"ea_menuorientation\"))"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-games {\"rdr3\",\"gta5\"}",
+            "+game \"gta5\"",
+            "-description 'EasyAdmin - Admin Menu for FiveM & RedM'",
+            "+description 'EasyAdmin - Admin Menu for FiveM (Redmoon-Oberfläche)'",
+            "-rdr3_warning 'I acknowledge that this is a prerelease build of RedM, and I am aware my resources *will* become incompatible once RedM ships.'",
+            "-    \"dependencies/NativeUI.lua\",",
+            "-    \"dependencies/NativeUI-rdr3.lua\",",
+            "-    \"dependencies/Controls.lua\",",
+            "+    \"html/menu.lua\", -- ersetzt NativeUI, muss vor den anderen laden",
+            "-ui_page \"dependencies/nui/index.html\"",
+            "+ui_page \"html/index.html\"",
+            "-    \"dependencies/images/*.png\",",
+            "-    \"dependencies/nui/**/*\"",
+            "+    \"html/index.html\",",
+            "+    \"html/style.css\",",
+            "+    \"html/app.js\",",
+            "+    \"html/logo.webp\",",
+            "+    \"html/fonts/*.woff2\"",
+            "-        { \"Enable Ascii Art on Start\", \"$ea_enableSplash\", \"CV_BOOL\", \"true\" },"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/de.json",
+          "status": "M",
+          "lines": [
+            "-    \"kickplayer\": \"Spieler Kicken\",",
+            "-    \"banplayer\": \"Spieler Bannen\",",
+            "+    \"kickplayer\": \"Spieler kicken\",",
+            "+    \"banplayer\": \"Spieler bannen\",",
+            "-    \"kickreasonguide\": \"Kick Grund angeben.\",",
+            "+    \"kickreasonguide\": \"Grund für den Kick angeben.\",",
+            "-    \"banreasonguide\": \"Bann Grund angeben.\",",
+            "-    \"banlength\": \"Bann Länge\",",
+            "+    \"banreasonguide\": \"Grund für den Bann angeben.\",",
+            "+    \"banlength\": \"Bann-Länge\",",
+            "-    \"badidea\": \"Das würde ich lieber nicht tuhen.\",",
+            "+    \"badidea\": \"Das würde ich lieber nicht tun.\",",
+            "-    \"banlistshowtype\": \"~h~Bannliste:~h~ Typ Anzeigen\",",
+            "-    \"unbanreasons\": \"Gründe\",",
+            "-    \"unbanlicenses\": \"Lizenzen\",",
+            "-    \"banlistshowtypeguide\": \"Zwischen Gründen und Lizenzen wechseln .\\nErfordert erneutes öffnen des Adminpanels.\",",
+            "-    \"refreshpermissions\": \"Berechtigungen neu Laden\",",
+            "+    \"refreshpermissions\": \"Berechtigungen neu laden\",",
+            "-    \"godmodedetected\": \"Godmode: ~r~Erkannt~w~\",",
+            "-    \"godmodenotdetected\": \"Godmode: ~g~Nicht Erkannt~w~\",",
+            "-    \"antiragdoll\": \"~r~Anti-Ragdoll~w~\",",
+            "-    \"exitspectator\": \"Drücke E um den Zuschauermodus zu verlassen.\",",
+            "+    \"exitspectator\": \"[E] Zuschauen beenden\",",
+            "-    \"menuOrientation\": \"Menüorientation\",",
+            "-    \"menuOrientationguide\": \"Menü Orientation setzen ( Links, Rechts oder Mitte ) \\nErfordert Spielneustart.\",",
+            "-    \"menuOffset\": \"Menüoffset\",",
+            "-    \"menuOffsetguide\": \"Menü länger machen.\\nErfordert erneutes öffnen des Adminpanels.\",",
+            "-    \"resetmenuOffset\": \"Menüoffset Zurücksetzen\",",
+            "+    \"menuOrientation\": \"Menüposition\",",
+            "+    \"menuOrientationguide\": \"Wo das Menü auf dem Bildschirm steht.\",",
+            "-    \"peds\": \"NPC's\",",
+            "+    \"peds\": \"NPCs\",",
+            "-    \"cleaningcar\": \"Loesche Fahrzeug %s\",",
+            "-    \"cleaningped\": \"Loesche NPC %s\",",
+            "-    \"cleaningprop\": \"Loesche Objekt %s\",",
+            "+    \"cleaningcar\": \"Lösche Fahrzeuge …\",",
+            "+    \"cleaningped\": \"Lösche NPCs …\",",
+            "+    \"cleaningprop\": \"Lösche Objekte …\",",
+            "-    \"forceeasteregg\": \"Easter Egg aktivieren\",",
+            "-    \"reportviewer\": \"Report Viewer\",",
+            "+    \"reportviewer\": \"Reports\",",
+            "-    \"open\": \"Offen\",",
+            "+    \"open\": \"offen\",",
+            "-    \"reported\": \"Gemelderter\",",
+            "+    \"reported\": \"Gemeldeter\",",
+            "-    \"oxinventory\": \"~o~[OX]~s~ Inventar\",",
+            "+    \"oxinventory\": \"Inventar\",",
+            "-    \"oxstashes\": \"~o~[OX]~s~ Stashes\",",
+            "+    \"oxstashes\": \"Stashes\",",
+            "-    \"laseritem\": \"~r~Laser~s~ (Entities löschen)\",",
+            "+    \"laseritem\": \"Laser (Entities löschen)\",",
+            "-    \"laserhelp\": \"~r~[E]/Linksklick~s~ Löschen   ~b~[X]~s~ Laser aus\",",
+            "+    \"laserhelp\": \"[E] oder Linksklick: löschen     [X] Laser aus\",",
+            "-    \"laserlogrestore\": \"**%s** hat %s per Laser gelöschte Map-Objekte wiederhergestellt.\"",
+            "+    \"laserlogrestore\": \"**%s** hat %s per Laser gelöschte Map-Objekte wiederhergestellt.\",",
+            "+",
+            "+    \"uititle\": \"Adminmenü\",",
+            "+    \"uimove\": \"blättern\",",
+            "+    \"uichoose\": \"wählen\",",
+            "+    \"uichange\": \"ändern\","
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/en.json",
+          "status": "M",
+          "lines": [
+            "-    \"banlistshowtype\": \"~h~Banlist:~h~ Show Type\",",
+            "-    \"unbanreasons\": \"Reasons\",",
+            "-    \"unbanlicenses\": \"Licenses\",",
+            "-    \"banlistshowtypeguide\": \"Toggle Between Ban Reasons or Identifiers in the 'Unban Player' Menu.\\nRequires Reopening.\",",
+            "-    \"godmodedetected\": \"Godmode: ~r~Detected~w~\",",
+            "-    \"godmodenotdetected\": \"Godmode: ~g~None Detected~w~\",",
+            "-    \"antiragdoll\": \"~r~Anti-Ragdoll~w~\",",
+            "-    \"exitspectator\": \"Press E to exit spectator mode\",",
+            "+    \"exitspectator\": \"[E] Stop spectating\",",
+            "-    \"menuOrientation\": \"Menu Orientation\",",
+            "-    \"menuOrientationguide\": \"Set Menu Orientation ( Left, Right or Center ) \\nRequires Game Restart.\",",
+            "-    \"menuOffset\": \"Menu Offset\",",
+            "-    \"menuOffsetguide\": \"Set Menu Size Offset\\nRequires Re-opening of Menu.\",",
+            "-    \"resetmenuOffset\": \"Reset Menu Offset\",",
+            "+    \"menuOrientation\": \"Menu position\",",
+            "+    \"menuOrientationguide\": \"Where the menu sits on screen.\",",
+            "-    \"cleaningcar\": \"Deleting Vehicle %s\",",
+            "-    \"cleaningped\": \"Deleting Ped %s\",",
+            "-    \"cleaningprop\": \"Deleting Object %s\",",
+            "+    \"cleaningcar\": \"Deleting vehicles …\",",
+            "+    \"cleaningped\": \"Deleting NPCs …\",",
+            "+    \"cleaningprop\": \"Deleting objects …\",",
+            "-    \"forceeasteregg\": \"Force Easter Egg\",",
+            "-    \"oxinventory\": \"~o~[OX]~s~ Inventory\",",
+            "+    \"oxinventory\": \"Inventory\",",
+            "-    \"oxstashes\": \"~o~[OX]~s~ Stashes\",",
+            "+    \"oxstashes\": \"Stashes\",",
+            "-    \"laseritem\": \"~r~Laser~s~ (delete entities)\",",
+            "+    \"laseritem\": \"Laser (delete entities)\",",
+            "-    \"laserhelp\": \"~r~[E]/Left click~s~ Delete   ~b~[X]~s~ Laser off\",",
+            "+    \"laserhelp\": \"[E] or left click: delete     [X] Laser off\",",
+            "-    \"laserlogrestore\": \"**%s** restored %s laser-deleted map objects.\"",
+            "+    \"laserlogrestore\": \"**%s** restored %s laser-deleted map objects.\",",
+            "+",
+            "+    \"uititle\": \"Admin menu\",",
+            "+    \"uimove\": \"browse\",",
+            "+    \"uichoose\": \"select\",",
+            "+    \"uichange\": \"change\",",
+            "+    \"uiback\": \"back\",",
+            "+    \"uiclose\": \"close\",",
+            "+    \"uiempty\": \"Nothing here right now.\",",
+            "+    \"uionline\": \"online\",",
+            "+    \"uireports\": \"reports\",",
+            "+    \"uicancel\": \"Cancel\",",
+            "+    \"uiyes\": \"Yes\",",
+            "+    \"uino\": \"No\",",
+            "+    \"uisearchresults\": \"%s results\",",
+            "+    \"uinovehicle\": \"No vehicle nearby.\",",
+            "+    \"uinocustomoffline\": \"Custom length only works for online players.\",",
+            "+    \"uibaninfo\": \"Ban details\",",
+            "+    \"uibannedby\": \"Banned by\",",
+            "+    \"uiexpires\": \"Expires\",",
+            "+    \"uiunixtime\": \"Expiry as Unix timestamp\",",
+            "+    \"uislapguide\": \"Damage in health points.\",",
+            "+    \"uiitemname\": \"Item name\",",
+            "+    \"uiamount\": \"Amount\",",
+            "+    \"uistashname\": \"Stash name\",",
+            "+    \"uistashowner\": \"Owner (leave empty for shared stashes)\",",
+            "+    \"bancardtitle\": \"You have been banned from this server.\",",
+            "+    \"bancardfooter\": \"You can appeal this ban on our Discord.\","
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/entitylaser/laser_client.lua",
+          "status": "M",
+          "lines": [
+            "-local function drawText2D(text, x, y, scale)",
+            "-\tSetTextFont(4)",
+            "-\tSetTextScale(0.0, scale)",
+            "-\tSetTextColour(255, 255, 255, 230)",
+            "-\tSetTextOutline()",
+            "-\tSetTextCentre(true)",
+            "-\tBeginTextCommandDisplayText(\"STRING\")",
+            "-\tAddTextComponentSubstringPlayerName(text)",
+            "-\tEndTextCommandDisplayText(x, y)",
+            "+local lastHud = nil",
+            "+local function showHud(title)",
+            "+\tif title == lastHud then return end -- nur bei Änderung an die Oberfläche schicken",
+            "+\tlastHud = title",
+            "+\tSendNUIMessage({ action = \"hud\", title = title, hint = GetLocalisedText(\"laserhelp\") })",
+            "-\t\t\tdrawText2D(typeText .. (detail ~= \"\" and (\": ~y~\" .. detail) or \"\") .. netText, 0.5, 0.86, 0.45)",
+            "+\t\t\tshowHud(typeText .. (detail ~= \"\" and (\": ~y~\" .. detail) or \"\") .. netText)",
+            "+\t\telse",
+            "+\t\t\tshowHud(\"\")",
+            "-\t\tdrawText2D(GetLocalisedText(\"laserhelp\"), 0.5, 0.90, 0.38)",
+            "+\tlastHud = nil",
+            "+\tSendNUIMessage({ action = \"hud\" })"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/ox_inventory/oxinv_client.lua",
+          "status": "M",
+          "lines": [
+            "-\tlocal itemName = displayKeyboardInput(\"FMMC_KEY_TIP8\", \"\", 64)",
+            "+\tlocal itemName = displayKeyboardInput(GetLocalisedText(\"uiitemname\"), \"\", 64)",
+            "-\tlocal amountInput = displayKeyboardInput(\"FMMC_KEY_TIP8\", \"1\", 5)",
+            "+\tlocal amountInput = displayKeyboardInput(GetLocalisedText(\"uiamount\"), \"1\", 5)",
+            "-\t\tlocal name = displayKeyboardInput(\"FMMC_KEY_TIP8\", \"\", 100)",
+            "+\t\tlocal name = displayKeyboardInput(GetLocalisedText(\"uistashname\"), \"\", 100)",
+            "-\t\tlocal owner = displayKeyboardInput(\"FMMC_KEY_TIP8\", \"\", 100) or \"\"",
+            "+\t\tlocal owner = displayKeyboardInput(GetLocalisedText(\"uistashowner\"), \"\", 100) or \"\""
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/server/admin_server.lua",
+          "status": "M",
+          "lines": [
+            "-\t\tif RedM then",
+            "-\t\t\t-- give player the right settings to work with",
+            "-\t\t\tlocal key = GetConvar(\"ea_defaultKey\", \"none\")",
+            "-\t\t\t",
+            "-\t\t\tTriggerClientEvent(\"EasyAdmin:SetSetting\", source, \"button\", key)",
+            "-\t\tend",
+            "-\t\t",
+            "-\t\tif GetConvar(\"ea_alwaysShowButtons\", \"false\") == \"true\" then",
+            "-\t\t\tTriggerClientEvent(\"EasyAdmin:SetSetting\", source, \"forceShowGUIButtons\", true)",
+            "-\t\telse",
+            "-\t\t\tTriggerClientEvent(\"EasyAdmin:SetSetting\", source, \"forceShowGUIButtons\", false)",
+            "-\t\tend",
+            "-\t\t-- if you remove this code then you're a killjoy, can't we have nice things? just once? it's not like this changes the whole admin menu or how it behaves, its a single subtitle.",
+            "-\t\tif os.date(\"%d/%m\") == \"22/08\" then",
+            "-\t\t\tlocal age = tonumber(os.date(\"%Y\"))-2017 local ordinal = \"th\" last_digit = age % 10 if last_digit == 1 and age ~= 11 then ordinal = 'st' elseif last_digit == 2 and age ~= 12 then ordinal = 'nd' elseif last_digit == 3 and age ~= 13 then ordinal = 'rd' end",
+            "-\t\t\tTriggerClientEvent(\"EasyAdmin:SetSetting\", source, \"alternativeTitle\", \"~b~Today is EasyAdmin's \"..age..\"\"..ordinal..\" birthday! :)\")",
+            "-\t\telseif os.date(\"%m\") == \"06\" and (tonumber(os.date(\"%d\")) >= 1 and tonumber(os.date(\"%d\")) <= 14)  then",
+            "-\t\t\tTriggerClientEvent(\"EasyAdmin:SetSetting\", source, \"alternativeLogo\", \"pride\")",
+            "-\t\telseif os.date(\"%m\") == \"04\" and os.date(\"%d\") == \"01\" then",
+            "-\t\t\tTriggerClientEvent(\"EasyAdmin:SetSetting\", source, \"alternativeLogo\", \"logo-hardadmin\")",
+            "-\t\t\tTriggerClientEvent(\"EasyAdmin:SetSetting\", source, \"alternativeBanner\", \"banner-hardadmin\")",
+            "-\t\tend",
+            "-\t\t",
+            "-\t\t\t\t\t\t\tlocal banMessageTitleColour = GetConvar(\"ea_banMessageTitleColour\", \"#354557\")",
+            "+\t\t\t\t\t\t\tlocal banMessageTitleColour = GetConvar(\"ea_banMessageTitleColour\", \"#e4c48a\")",
+            "-\t\t\t\t\t\t\tlocal banMessageFooter = GetConvar(\"ea_banMessageFooter\", \"You can appeal this by ban by visiting our discord.\")",
+            "-\t\t\t\t\t\t\tlocal banMessageSubHeader = GetConvar(\"ea_banMessageSubHeader\", \"You have been banned from this server.\")",
+            "-\t\t\t\t\t\t\tlocal banMessageWatermark = GetConvar(\"ea_banMessageWatermark\", \"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAACACAYAAAB9V9ELAAAACXBIWXMAAC4jAAAuIwF4pT92AAAKT2lDQ1BQaG90b3Nob3AgSUNDIHByb2ZpbGUAAHjanVNnVFPpFj333vRCS4iAlEtvUhUIIFJCi4AUkSYqIQkQSoghodkVUcERRUUEG8igiAOOjoCMFVEsDIoK2AfkIaKOg",
+            "+\t\t\t\t\t\t\tlocal banMessageFooter = GetConvar(\"ea_banMessageFooter\", GetLocalisedText(\"bancardfooter\"))",
+            "+\t\t\t\t\t\t\tlocal banMessageSubHeader = GetConvar(\"ea_banMessageSubHeader\", GetLocalisedText(\"bancardtitle\"))",
+            "+\t\t\t\t\t\t\tlocal banMessageWatermark = GetConvar(\"ea_banMessageWatermark\", \"\")",
+            "+\t\t\t\t\t\t\tlocal watermark = banMessageWatermark ~= \"\" and '<img src=\"' .. banMessageWatermark .. '\" style=\"position:absolute;right:28px;top:28px;max-height:64px;\">' or \"\"",
+            "+\t\t\t\t\t\t\tlocal function banRow(label, value)",
+            "+\t\t\t\t\t\t\t\treturn '<div style=\"margin-top:14px;\"><span style=\"color:#b9ae9d;font-size:0.95rem;\">' .. label .. '</span><br><span style=\"font-size:1.2rem;font-weight:600;\">' .. value .. '</span></div>'",
+            "+\t\t\t\t\t\t\tend",
+            "+",
+            "-                        \t'<div style=\"background-color: rgba(30, 30, 30, 0.5); padding: 20px; border: solid 2px var(--color-modal-border); border-radius: var(--border-radius-normal); margin-top: 25px; position: relative;\"><h1 style=\"color:' .. banMessageTitleColour .. ';\">' .. banMessageServerName ",
+            "-                            formatDateString(blacklist[bi].expire) .. '<br><strong>Banned By:</strong> ' .. banMessageStaffName ..",
+            "-                            ' <br>            <strong>Ban Reason:</strong> ' .. banMessageReason ..",
+            "-                            ' <br>            <strong>Ban ID:</strong> <code style=\"letter-spacing: 2px; background-color: #ff7f5059; padding: 2px 4px; border-radius: 6px;\">' ..",
+            "-                            blacklist[bi].banid ..",
+            "-                            '</code><br><br>' .. banMessageFooter .. ' <span style=\"font-style: italic;\"></span></p><img src=\"' .. banMessageWatermark ..  '\" style=\"position: absolute;right: 15px;bottom: 15px;opacity: 65%;\"></div>')",
+            "+\t\t\t\t\t\t\t\t'<div style=\"position:relative;margin-top:25px;padding:28px;border-radius:16px;background-color:#12110f;color:#f6efe2;text-align:left;\">'",
+            "+\t\t\t\t\t\t\t\t.. '<h1 style=\"margin:0;color:' .. banMessageTitleColour .. ';\">' .. banMessageServerName .. '</h1>'",
+            "+\t\t\t\t\t\t\t\t.. '<h2 style=\"margin:6px 0 0;\">' .. banMessageSubHeader .. '</h2>'",
+            "+\t\t\t\t\t\t\t\t.. banRow(GetLocalisedText(\"reason\"), banMessageReason)",
+            "+\t\t\t\t\t\t\t\t.. banRow(GetLocalisedText(\"uiexpires\"), formatDateString(blacklist[bi].expire))",
+            "+\t\t\t\t\t\t\t\t.. banRow(GetLocalisedText(\"uibannedby\"), banMessageStaffName)",
+            "+\t\t\t\t\t\t\t\t.. banRow(GetLocalisedText(\"bancardid\"), '<code style=\"letter-spacing:2px;background-color:#24201c;color:#e4c48a;padding:2px 8px;border-radius:6px;\">' .. blacklist[bi].banid .. '</code>')",
+            "+\t\t\t\t\t\t\t\t.. '<p style=\"margin:20px 0 0;color:#b9ae9d;\">' .. banMessageFooter .. '</p>' .. watermark .. '</div>')",
+            "-if GetConvar(\"ea_enableSplash\", \"true\") == \"true\" then",
+            "-\tlocal version,master = GetVersion()",
+            "-\tif master then version = version..\" (UNSTABLE PRE-RELEASE!)\" end",
+            "-\tprint(\"\\n _______ _______ _______ __   __ _______ ______  _______ _____ __   _\\n |______ |_____| |______   \\\\_/   |_____| |     \\\\ |  |  |   |   | \\\\  |\\n |______ |     | ______|    |    |     | |_____/ |  |  | __|__ |  \\\\_|\\n                           Version ^3\"..version..\"^7\")",
+            "-\tPrintDebugMessage(\"Initialised.\", 4)",
+            "-end"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/server/commands.lua",
+          "status": "M",
+          "lines": [
+            "-Citizen.CreateThread(function()",
+            "-\tRegisterCommand(\"ea_generateSupportFile\", function(source, args, rawCommand)",
+            "-\t\tif DoesPlayerHavePermission(source, \"server\") then",
+            "-\t\t\tprint(\"SupportFile is no longer supported, please use eaDiag instead.\")",
+            "-\t\tend",
+            "-\tend, false)",
+            "-\t",
+            "-end)",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/shared/util_shared.lua",
+          "status": "M",
+          "lines": [
+            "+---Öffnet das Eingabefenster und wartet auf die Eingabe.",
+            "+---title darf ein GTA-Label oder normaler Text sein. Bei den alten Standard-Labels",
+            "+---heißt das Fenster wie der Menüeintrag, von dem aus es geöffnet wurde.",
+            "-\tkeyboardResult, keyboardState = nil",
+            "-\tlocal label = GetLabelText(title)",
+            "+\tkeyboardResult, keyboardState = nil, nil",
+            "+",
+            "+\tlocal label, hint = title or \"\", nil",
+            "+\tif label == \"\" or string.find(label, \"^FMMC_\") then",
+            "+\t\tlabel, hint = GetSelectedMenuItemInfo()",
+            "+\telse",
+            "+\t\tlocal gameLabel = GetLabelText(label)",
+            "+\t\tif gameLabel and gameLabel ~= \"NULL\" and gameLabel ~= \"\" then label = gameLabel end",
+            "+\tend",
+            "-\tSendNUIMessage({action= \"open\", title=label, default=default, maxLength=maxLength, resource=GetCurrentResourceName()})",
+            "+\tSendNUIMessage({action= \"open\", title=label or \"EasyAdmin\", hint=hint, default=default, maxLength=maxLength, resource=GetCurrentResourceName()})",
+            "-\tDisplayOnscreenKeyboard(1, title, \"\", default, \"\", \"\", \"\", maxLength)",
+            "-",
+            "-\twhile UpdateOnscreenKeyboard() ~= 1 and UpdateOnscreenKeyboard() ~= 2 do --While typing is not aborted and not finished, this loop waits",
+            "-\t\tCitizen.Wait(0)",
+            "-\tend",
+            "-\t\t",
+            "-\tif UpdateOnscreenKeyboard() ~= 2 then",
+            "-\t\tlocal result = GetOnscreenKeyboardResult()",
+            "-\t\treturn result",
+            "-\telse",
+            "-\t\treturn nil",
+            "-\tend",
+            "-]]",
+            "+\t\tor LoadResourceFile(GetCurrentResourceName(), \"language/en.json\") -- mitgeliefert sind nur noch de und en"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+          "status": "M",
+          "lines": [
+            "-                    if entry.command then ExecuteCommand(entry.command) else TriggerEvent(entry.event) end",
+            "+                    local values = {}",
+            "+                    if entry.input then",
+            "+                        values = RmcEingabe(entry.label or '', entry.input)",
+            "+                        if not values then return end",
+            "+                    end",
+            "+                    if not entry.command then return TriggerEvent(entry.event, table.unpack(values, 1, #(entry.input or {}))) end",
+            "+                    local parts = { entry.command }",
+            "+                    for n = 1, #(entry.input or {}) do",
+            "+                        -- Zeichen entfernen, die einen zweiten Befehl starten könnten",
+            "+                        parts[#parts + 1] = (tostring(values[n] or ''):gsub('[;\"\\r\\n]', ' '))",
+            "+                    end",
+            "+                    ExecuteCommand(table.concat(parts, ' '))",
+            "+    if RmcVip then",
+            "+        items[#items + 1] = { id = 'vip', label = 'VIP', icon = 'crown', page = 'vip' }",
+            "+    end",
+            "+    local running, canToggle = false, false",
+            "+    if veh then running, canToggle = RmcExtras.engineState(veh) end",
+            "+    items[#items + 1] = { id = 'engine', label = 'Motor', icon = 'power', toggle = running, keep = true,",
+            "+        locked = notDriver or (not canToggle and 'Schlüssel benutzen') or nil,",
+            "+        run = function() RmcExtras.toggleEngine(veh) Wait(300) end }",
+            "+    items[#items + 1] = { id = 'doors', label = 'Türen', icon = 'door-open', locked = notDriver, page = 'doors' }",
+            "+    local limit = RmcExtras.limit()",
+            "+    items[#items + 1] = { id = 'limit', label = 'Tempolimit', icon = 'gauge', locked = notDriver, keep = limit ~= nil,",
+            "+        value = limit and ('%d km/h, ausschalten'):format(limit) or nil,",
+            "+        run = function()",
+            "+            if limit then return RmcExtras.clearLimit() end",
+            "+            local input = RmcEingabe('Tempolimit', { { type = 'number', label = 'Höchstgeschwindigkeit in km/h', min = 20, max = 300, default = 50, step = 10, required = true } })",
+            "+            if input and driverVehicle() == veh then",
+            "+                RmcExtras.setLimit(veh, input[1])",
+            "+                ESX.ShowNotification(('Tempolimit: %d km/h'):format(input[1]))",
+            "+            end",
+            "+        end }",
+            "-        items[#items + 1] = { id = 'hydraulik', label = 'Whip / Hydraulik', icon = 'gauge', locked = locked, page = 'hydraulik' }",
+            "+        items[#items + 1] = { id = 'hydraulik', label = 'Whip / Hydraulik', icon = 'car', locked = locked, page = 'hydraulik' }",
+            "+Pages.doors = function()",
+            "+    local veh = driverVehicle()",
+            "+    local items = {}",
+            "+    for _, door in ipairs(veh and RmcExtras.doors(veh) or {}) do",
+            "+        items[#items + 1] = { id = 'door_' .. door.index, label = door.label, toggle = door.open, keep = true,",
+            "+            run = function() if driverVehicle() == veh then RmcExtras.toggleDoor(veh, door.index) end end }",
+            "+    end",
+            "+    return 'Türen', items, veh and 'Dieses Fahrzeug hat keine Türen.' or 'Setz dich dafür ans Steuer.'",
+            "+end",
+            "+",
+            "+Pages.walk = function()",
+            "+    local current = RmcExtras.walk()",
+            "+    local items = {}",
+            "+    for _, style in ipairs(RmcExtras.WALKS) do",
+            "+        items[#items + 1] = { id = style.id, label = style.label, active = current == style.id or nil, keep = true,",
+            "+            run = function() RmcExtras.setWalk(style.id) end }",
+            "+    end",
+            "+    return 'Laufstil', items",
+            "+end",
+            "+",
+            "+-- ---------- VIP ----------",
+            "+",
+            "+local function vipLocked(feature)",
+            "+    return not RmcVip.owned[feature] and 'Nicht freigeschaltet' or nil",
+            "+end"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/plz.lua",
+          "status": "M",
+          "lines": [
+            "-local postalBlip = nil",
+            "-local function markPostal(code, pos)",
+            "-    if postalBlip and DoesBlipExist(postalBlip) then",
+            "-        RemoveBlip(postalBlip)",
+            "-        postalBlip = nil",
+            "-    end",
+            "-",
+            "+-- Normaler Wegpunkt: verschwindet beim Ankommen und lässt sich auf der Karte entfernen",
+            "+local function markPostal(pos)",
+            "-",
+            "-    local blip = AddBlipForCoord(pos.x + 0.0, pos.y + 0.0, 0.0)",
+            "-    SetBlipSprite(blip, Config.Postal.BlipSprite or 8)",
+            "-    SetBlipColour(blip, Config.Postal.BlipColour or 3)",
+            "-    SetBlipScale(blip, Config.Postal.BlipScale or 0.9)",
+            "-    SetBlipAsShortRange(blip, false)",
+            "-    SetBlipRoute(blip, true)",
+            "-    BeginTextCommandSetBlipName('STRING')",
+            "-    AddTextComponentSubstringPlayerName(('PLZ %s'):format(code))",
+            "-    EndTextCommandSetBlipName(blip)",
+            "-    postalBlip = blip",
+            "-    markPostal(code, pos)",
+            "+    markPostal(pos)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "-    BlipSprite = 8,",
+            "-    BlipColour = 3,",
+            "-    BlipScale = 0.9,",
+            "-    -- Eigene Einträge, z. B. VIP. command = Chat-Befehl ohne „/“ oder event = Client-Event",
+            "+    -- Eigene Einträge. command = Chat-Befehl ohne „/“ oder event = Client-Event",
+            "-        -- { label = 'VIP', icon = 'crown', command = 'vip' },",
+            "+        -- Mit input fragt das Menü erst nach Zahlen oder Namen und hängt sie an den Befehl an:",
+            "+        -- { label = 'Aktion beschreiben', icon = 'message-circle', command = 'me', page = 'extras',",
+            "+        --   input = { { type = 'input', label = 'Was machst du?', required = true, max = 80 } } },",
+            "+-- ====== VIP (F5 → VIP) ======",
+            "+-- Vergeben:  /vip geben [ID] [haustier|neon|feuerwerk|alle] [Tage]   ohne Tage = für immer",
+            "+-- Entziehen: /vip nehmen [ID] [Funktion|alle]      Anzeigen: /vip liste [ID]",
+            "+-- Gespeichert in der SQL-Tabelle rmc_vip (wird automatisch angelegt).",
+            "+Config.Vip = {",
+            "+    Enabled = true,",
+            "+    Command = 'vip',",
+            "+    AllowedGroups = { owner = true },",
+            "+    PerCharacter = false,       -- false = gilt für alle Charaktere des Spielers",
+            "+    -- Neue Tiere einfach ergänzen (sitDict = Sitz-Animation, optional)",
+            "+    Pets = {",
+            "+        { label = 'Schäferhund',  model = 'a_c_shepherd',   sitDict = 'creatures@rottweiler@amb@world_dog_sitting@base' },",
+            "+        { label = 'Husky',        model = 'a_c_husky',      sitDict = 'creatures@rottweiler@amb@world_dog_sitting@base' },",
+            "+        { label = 'Retriever',    model = 'a_c_retriever',  sitDict = 'creatures@rottweiler@amb@world_dog_sitting@base' },",
+            "+        { label = 'Rottweiler',   model = 'a_c_rottweiler', sitDict = 'creatures@rottweiler@amb@world_dog_sitting@base' },",
+            "+        { label = 'Mops',         model = 'a_c_pug',        sitDict = 'creatures@pug@amb@world_dog_sitting@base' },",
+            "+        { label = 'Pudel',        model = 'a_c_poodle' },",
+            "+        { label = 'Westie',       model = 'a_c_westy' },",
+            "+        { label = 'Katze',        model = 'a_c_cat_01' },",
+            "+    },",
+            "+    NeonColors = {",
+            "+        { id = 'red',    label = 'Redmoon-Rot', rgb = { 255, 20, 10 } },",
+            "+        { id = 'gold',   label = 'Gold',        rgb = { 255, 150, 20 } },",
+            "+        { id = 'white',  label = 'Weiß',        rgb = { 255, 255, 255 } },",
+            "+        { id = 'blue',   label = 'Blau',        rgb = { 10, 60, 255 } },",
+            "+        { id = 'green',  label = 'Grün',        rgb = { 20, 255, 40 } },",
+            "+        { id = 'pink',   label = 'Pink',        rgb = { 255, 20, 140 } },",
+            "+    },",
+            "+    Firework = {",
+            "+        Rockets = 14,",
+            "+        CooldownSeconds = 180,",
+            "+    },",
+            "+}",
+            "+",
+            "+-- ====== EINGABEFENSTER (Zahlen, Namen, Text) ======",
+            "+-- true = alle Eingaben der Core im neuen Look, false = wieder das Fenster von ox_lib",
+            "+Config.Eingabe = {",
+            "+    Enabled = true,",
+            "+}",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-28T17:17:31Z\",\"webhooks\":{\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\"},\"charsystem\":{\"url\":\"https://discord.com/api/webhooks/15795730349083936",
+            "+{\"webhooks\":{\"joinleave\":{\"channelId\":\"1570427413605781594\",\"webhookId\":\"1570427416076091415\",\"url\":\"https://discord.com/api/webhooks/1570427416076091415/***\"},\"me\":{\"channelId\":\"1513950191936344245\",\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\"}"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'html/photo/eingabe.js',",
+            "+    'html/photo/eingabe.css',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/index.html",
+          "status": "M",
+          "lines": [
+            "+    <link rel=\"stylesheet\" href=\"eingabe.css\" />",
+            "+    <script src=\"eingabe.js\"></script>"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+          "status": "M",
+          "lines": [
+            "+        'paw-print': '<circle cx=\"11\" cy=\"4\" r=\"2\"/><circle cx=\"18\" cy=\"8\" r=\"2\"/><circle cx=\"20\" cy=\"16\" r=\"2\"/><path d=\"M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z\"/>',",
+            "+        'lightbulb': '<path d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\"/><path d=\"M9 18h6\"/><path d=\"M10 22h4\"/>',",
+            "+        'rocket': '<path d=\"M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5\"/><path d=\"M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09\"/><path d=\"M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z\"/><path d=\"M9 12H4s.55-3.03 2-4",
+            "+        'power': '<path d=\"M12 2v10\"/><path d=\"M18.4 6.6a9 9 0 1 1-12.77.04\"/>',",
+            "+        'door-open': '<path d=\"M10 21H2\"/><path d=\"M10 3H7a2 2 0 0 0-2 2v16\"/><path d=\"M14 12h.01\"/><path d=\"M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z\"/><path d=\"M22 21h-3\"/>',",
+            "+        'footprints': '<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\"/><path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\"/><path d=\"M16 17h4\"/><",
+            "+        'dices': '<rect width=\"12\" height=\"12\" x=\"2\" y=\"10\" rx=\"2\" ry=\"2\"/><path d=\"m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6\"/><path d=\"M6 18h.01\"/><path d=\"M10 14h.01\"/><path d=\"M15 6h.01\"/><path d=\"M18 9h.01\"/>',",
+            "+        'coins': '<path d=\"M13.744 17.736a6 6 0 1 1-7.48-7.48\"/><path d=\"M15 6h1v4\"/><path d=\"m6.134 14.768.866-.5 2 3.464\"/><circle cx=\"16\" cy=\"8\" r=\"6\"/>',",
+            "+        'house': '<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/arkser_config.lua",
+          "status": "M",
+          "lines": [
+            "-    ApiKey = '',",
+            "+    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.gitattributes",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/bug_report.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/feature_request.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/support-.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/ISSUE_TEMPLATE/z_other.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/dependabot.yml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/issue-close-app.yml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/workflows/build-bot.yml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/workflows/close-empty-issues.yml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/workflows/lint.yml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/workflows/preprelease.yml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.github/workflows/stale.yml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/.gitignore",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/README.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/Controls.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/NativeUI-rdr3.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/NativeUI.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/banner-eoa.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/banner-gradient.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/banner-hardadmin.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/banner-logo.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/logo-eoa.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/logo-hardadmin.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/pl_badge_contr.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/pl_badge_dev.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/pride.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/small-logo-bg.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/small-logo.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/images/ukraine.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/nui/index.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/nui/input/shadow.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dependencies/nui/input/style.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/.readthedocs.yaml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/README.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/assets/configurecommand.gif",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/assets/discordappcreation.gif",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/assets/discorddevmode.gif",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/assets/favicon.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/assets/keybind.gif",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/assets/logo.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/assets/supportfile_discord.gif",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/assets/translating.gif",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/backups.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/commands.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/config.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/discord-screenshots.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/discordbot.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/index.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/install.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/keybind.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/permissions.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/plugins.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/reminders.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/shortcuts.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/steamapikey.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/stylesheets/extra.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/translating.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/troubleshooting.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/updating.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/docs/webhook.md",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/mkdocs.yml",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/docs/requirements.txt",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/es.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/fr.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/it.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/nl.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/pl.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/.gitkeep",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/eadiag/eadiag_server.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/example_client.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/example_server.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/example_shared.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/notifications/mythic-notify_client.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/notifications/pNotify_client.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/notifications/t-notify_client.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/server/permission_editor.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/bot.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/chat_bridge.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/announce.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/ban.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/baninfo.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/cleanup.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/freeze.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/kick.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/mute.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/playerinfo.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/playerlist.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/refreshperms.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/screenshot.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/slap.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/unban.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/unfreeze.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/unmute.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/commands/warn.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/functions.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/logging.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/player_events.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/reports.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/roles.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/bot/server_status.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/build.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/eslint.config.mjs",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/package-lock.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/src/package.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]
