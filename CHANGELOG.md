@@ -2,6 +2,823 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-28 22:21 Uhr
+**+2** neu · **~146** geändert · **-13** gelöscht
+`+ resources/[selfcode]/rmc_core/html/photo/radiohud.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/radiohud.js`
+```diff
++ Neue Datei
+```
+`~ cfg/inventar.cfg`
+```diff
+-set inventory:accounts ["money"]
++set inventory:accounts ["money","black_money"]
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/.fxap`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/_modules/stash/jaksam_inventory/sv_stash.lua`
+```diff
+-    -- The inventory knows gangs by their bare name, the owner prefix stays inside jobs_creator
++    -- Gangs stay here too by their bare name: an inventory without allowedGangs keeps refusing them instead of opening them to everyone
+-        gradeId = tonumber(gradeId)
++        local gradeId = tonumber(gradeId)
++-- Gang markers: the inventory checks them with its gangs module, { gang = true } for every grade or { gang = { ["2"] = true } }
++local function extractAllowedGangsFromMarker(marker)
++    local gangName = JobsCreator.getGangFromOwnerKey(marker.job_name)
++    if not gangName then return nil end
++
++    local grades = {}
+```
+`~ resources/[jaksam_scripte]/jobs_creator/_modules/stash/ox-inventory/sv_stash.lua`
+```diff
+-    weight = 10000000000,
++    weight = 1000000000,
+-        gradeId = tonumber(gradeId)
++        local gradeId = tonumber(gradeId)
+-RegisterNetEvent(Utils.eventsPrefix .. ":refreshMarkers", registerStashes)
+-RegisterNetEvent(Utils.eventsPrefix .. ":serverConfigLoadedOnStart", registerStashes)
++AddEventHandler(Utils.eventsPrefix .. ":refreshMarkers", registerStashes)
++AddEventHandler(Utils.eventsPrefix .. ":serverConfigLoadedOnStart", registerStashes)
+-RegisterNetEvent(Utils.eventsPrefix .. ":framework:ready", registerStashItemFilterHook)
++AddEventHandler(Utils.eventsPrefix .. ":framework:ready", registerStashItemFilterHook)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/actions.lua`
+```diff
+-function getClosestPlayerId(maxDistance)
+-    maxDistance = maxDistance or 2.0
+-
+-    local plyPed = PlayerPedId()
+-    local plyCoords = GetEntityCoords(plyPed)
+-
+-    local closestPlayerId, closestDistance = ESX.Game.GetClosestPlayer(plyCoords)
+-
+-    if(closestPlayerId == PlayerId()) then
+-        closestPlayerId, closestDistance = ESX.Game.GetClosestPlayer()
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/billing.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/checkidentity.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/checkvehicleowner.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/handcuffs.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/heal.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/impoundvehicle.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/licenses.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/lockpick.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/placeableobjects.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/repairvehicle.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/revive.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/rob.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/actions/washvehicle.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/main.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/armory.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/boss.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/crafting_table.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/delivery.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/harvest.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/job_outfit.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/job_shop.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/market.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/permanent_garage.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/process.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/safe.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/shop.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/stash.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/teleport.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/temporary_garage.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/wardrobe.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/markers/weapon_upgrader.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/multijob.lua`
+```diff
+-    local commandName = config.multijob.command
+-    if not commandName or commandName == "" then return end
++    -- A typed "/jobs" would register a command literally named "/jobs", never reachable from chat
++    local commandName = (config.multijob.command or ""):gsub("^[%s/]+", ""):gsub("%s+$", "")
++    if commandName == "" then return end
+```
+`~ resources/[jaksam_scripte]/jobs_creator/client/nui_callbacks.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/current_config.json`
+```diff
+-{"shared":{"resetEmployeeWorkTimeEveryNDays":0,"dutyToggleDistance":20,"locale":"de","dutyFromActionsMenu":false,"externalScriptsNames":{"ox_inventory":"ox_inventory","billing_ui":"billing_ui","es_extended":"es_extended","qb-clothing":"qb-clothing","qb-target":"qb-target","qb-vehiclekeys":"qb-vehic
++{"shared":{"dutyCommand":"","multijob":{"sharedAccess":false,"maxJobs":3,"switchGoesOnDuty":true,"allowLeaveJob":true,"command":"jobs","enabled":false,"autoCapture":true},"dutyToggleArea":"marker","externalScriptsNames":{"qb-clothing":"qb-clothing","ox_target":"ox_target","esx_skin":"esx_skin","esx
+```
+`~ resources/[jaksam_scripte]/jobs_creator/fxmanifest.lua`
+```diff
+-version '9.0.2'
++version '9.1.2'
+-data_file 'DLC_ITYP_REQUEST' 'stream/L1_1.ytyp' 
++-- stream* is stream on Legacy and stream_enhanced on Enhanced: a fixed path breaks the other build
++data_file 'DLC_ITYP_REQUEST' 'stream*/L1_1.ytyp'
+-    'stream/L1_1.ytyp',
+-    'stream/L1_1.ydr',
++    'stream*/L1_1.ytyp',
++    'stream*/L1_1.ydr',
+```
+`~ resources/[jaksam_scripte]/jobs_creator/html/index.js`
+```diff
+-async function getCurrentCoordsAndHeading() {
+-	return new Promise((resolve, reject) => {
+-		$.post(`https://${resName}/get-current-coords`, {}, function (coords) {
+-			resolve(coords);
+-		});
+-	});
+-}
+-
+-function toggleNpcInputs(isEnabled) {
+-	$("#edit-marker-npc").prop("checked", isEnabled);
+```
+`~ resources/[jaksam_scripte]/jobs_creator/html/menu_translations/en.json`
+```diff
++    "boss_menu:id_card": "ID card",
++    "boss_menu:id_card_give": "Give ID card",
++    "boss_menu:id_card_hint": "A photo ID with their current rank, any older one stops being valid",
++    "boss_menu:id_card_off_duty": "The employee has to be connected and on duty to get an ID card",
+```
+`~ resources/[jaksam_scripte]/jobs_creator/html/menu_translations/it.json`
+```diff
++    "boss_menu:id_card": "Tesserino",
++    "boss_menu:id_card_give": "Dai il tesserino",
++    "boss_menu:id_card_hint": "Un documento con foto e il grado attuale, quello vecchio smette di valere",
++    "boss_menu:id_card_off_duty": "Il dipendente deve essere connesso e in servizio per ricevere il tesserino",
+```
+`~ resources/[jaksam_scripte]/jobs_creator/locales/en.lua`
+```diff
++    ["boss:id_card_given"] = "You gave an ID card to ~b~%s~s~",
++    ["boss:id_card_received"] = "You received your ~b~employee ID card~s~",
++    ["boss:id_card_not_on_duty"] = "That employee has to be ~r~connected and on duty~s~",
++    ["boss:id_card_failed"] = "The ID card ~r~could not be printed~s~, try again in a moment",
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/actions.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/code_integrator.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/functions.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/gangs.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/main.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/armory.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/boss.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/crafting_table.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/delivery.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/duty.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/garage_owned.lua`
+```diff
+-RegisterNetEvent(Utils.eventsPrefix .. ":framework:ready", parkAllVehicles)
++AddEventHandler(Utils.eventsPrefix .. ":framework:ready", parkAllVehicles)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/harvest.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/job_outfit.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/job_shop.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/market.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/permanent_garage.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/process.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/safe.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/shop.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/stash.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/teleport.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/temporary_garage.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/wardrobe.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/markers/weapon_upgrader.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/migration.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/server/sv_statistics.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/shared/shared.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/stream/L1_1.ydr`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/callbacks/cl_callbacks.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/callbacks/sv_callbacks.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/database/database.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/animations/cl_animations.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/announcements/cl_announcements.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/announcements/sv_announcements.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/blips.js`
+```diff
++        div.find(".blip-enabled").change(function() {
++            let isEnabled = $(this).prop("checked");
++        
++            div.find("input, select").not( $(this) )
++                .prop("disabled", !isEnabled)
++                .prop("required", isEnabled);
++        })
++
+-        div.find(".blip-enabled").change(function() {
+-            let isEnabled = $(this).prop("checked");
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/cl_blips.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/sv_blips.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/boss_menu.css`
+```diff
+-.bossmenu-bonus .bossmenu-money-hint {
++.bossmenu-detail-side .bossmenu-money-hint {
++.bossmenu-detail-side {
++    display: flex;
++    flex-direction: column;
++    gap: 0.875rem;
++}
++
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/boss_menu.js`
+```diff
++/* The card prints the job held right now, so an employee who is off duty or away cannot get one */
++function buildBossMenuIdCardBox(employee) {
++    const box = bossMenuEl("div", "bossmenu-id-card");
++
++    box.appendChild(bossMenuEl("div", "bossmenu-detail-label", getLocalizedText("boss_menu:id_card")));
++
++    if (!employee.isOnDuty) {
++        box.appendChild(bossMenuEl("div", "bossmenu-money-hint", getLocalizedText("boss_menu:id_card_off_duty")));
++        return box;
++    }
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/cl_boss_menu.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/choose_object/cl_choose_object.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/choose_object/sv_choose_object.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/cl_dialogs.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/controls/cl_controls.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/external_scripts_names/cl_external_scripts_names.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/external_scripts_names/sv_external_scripts_names.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/items/cl_items.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/items/sv_items.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/jobs/cl_jobs.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/jobs/sv_jobs.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/markers/cl_markers.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/markers/sv_markers.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/menu/cl_menu.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/misc/cl_misc.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/misc/sv_misc.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/missing_menu/cl_missing_menu.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/missing_menu/sv_missing_menu.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/modules/cl_modules.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/modules/sv_modules.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/multijob/cl_multijob.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/multijob/multijob.js`
+```diff
+-    subtitle.textContent = getLocalizedText("multijob:jobs_count", jobs.length, data.maxJobs || jobs.length);
++    // Unemployed never takes a slot, and it is the only entry with canLeave false
++    const heldJobsCount = jobs.filter(job => job.canLeave !== false).length;
++    subtitle.textContent = getLocalizedText("multijob:jobs_count", heldJobsCount, data.maxJobs || jobs.length);
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/not_allowed/cl_not_allowed.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/not_allowed/sv_not_allowed.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/objects/cl_objects.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/objects/objects.js`
+```diff
+-async function objectDialog(currentObjectData) {
++// placeInWorld(model) lets the player place the object with the mouse and resolves to its heading
++async function objectDialog(currentObjectData, placeInWorld) {
+-                        <button type="button" class="btn btn-secondary col-auto px-4 choose-heading"><i class="bi bi-arrow-down-square"></i></button>							
++                        <button type="button" class="btn btn-secondary col-auto px-3 choose-heading"><i class="bi bi-cursor"></i> ${getLocalizedText("menu:location:place")}</button>							
+-        const data = await chooseCoords();
+-		if(!data) return;
++        const model = div.find(".object-model").val().trim();
++        if(!model) return div.find(".object-model").focus();
+-        div.find(".object-heading").val(data.heading);
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/cl_peds.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/peds.js`
+```diff
+-async function pedDialog(currentPedData) {
++// placeInWorld(model) lets the player place the ped with the mouse and resolves to its heading
++async function pedDialog(currentPedData, placeInWorld) {
+-                        <button type="button" class="btn btn-secondary col-auto px-4 choose-heading"><i class="bi bi-arrow-down-square"></i></button>							
++                        <button type="button" class="btn btn-secondary col-auto px-3 choose-heading"><i class="bi bi-cursor"></i> ${getLocalizedText("menu:location:place")}</button>							
+-        const data = await chooseCoords();
+-		if(!data) return;
++        const model = div.find(".ped-model").val().trim();
++        if(!model) return div.find(".ped-model").focus();
+-        div.find(".ped-heading").val(data.heading);
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/sv_peds.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/place_entity/cl_place_entity.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/progressbar/cl_progressbar.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/progressbar/sv_progressbar.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/single_job/cl_single_job.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/single_job/sv_single_job.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/skillcheck/cl_skillcheck.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/sv_dialogs.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/weapons/cl_weapons.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/dialogs/weapons/sv_weapons.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/framework/cl_framework.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/framework/sh_framework.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/framework/sv_framework.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/cl_miscellaneous.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/sh_miscellaneous.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/sv_miscellaneous.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/settings/cl_settings.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/settings/default_config.json`
+```diff
+-            "ox_lib": "ox_lib"       
++            "ox_lib": "ox_lib",
++            "jksm_identity": "jksm_identity"
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/settings/sv_settings.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/targeting/cl_targeting.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/warnings/sv_escrow.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/warnings/sv_framework_checker.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/wrapper/sv_wrapper.js`
+```diff
+-const {Worker} = require('worker_threads')
+-const pathModule = require('path')
+-
+-const resourceName = GetCurrentResourceName()
+-
+-// FXServer refuses worker threads unless server.cfg has add_unsafe_worker_permission for this resource
+-function createWorker() {
+-	try {
+-		return new Worker(pathModule.join(GetResourcePath(resourceName), 'utils', 'wrapper', 'sv_fs_worker.js'))
+-	} catch(e) {
+```
+`~ resources/[jaksam_scripte]/jobs_creator/utils/wrapper/sv_wrapper.lua`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/client/carradio.lua`
+```diff
++local updateHud = function() end -- Anzeige links, siehe unten
+-local openMain
+-
+-    if not netId or netId ~= currentVehicleNetId then return end
+-    if lib.getOpenContextMenu() ~= 'rmc_carradio_main' then return end
+-    openMain()
++    if netId and netId == currentVehicleNetId then RmcMenu.refresh('radio') end
++    updateHud()
++    -- Pausiert und hier noch nicht geladen: erst starten, wenn es weitergeht
++    if nowPlayingByNet[netId] and nowPlayingByNet[netId].paused and not exports.xsound:soundExists(sid) then
+```
+`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
+```diff
++--   slider  = Regler: { min, max, step, value }, slide = Funktion(wert)
++-- Eine Seite liefert: Titel, Einträge, Text bei leerer Liste, Kopfzeile { icon, title, text, playing, cover }
+-        { id = 'radio', label = 'Auto-Radio', icon = 'radio', run = function() OpenCarRadio() end },
++        { id = 'radio', label = 'Auto-Radio', icon = 'radio', locked = RmcRadioLocked(), page = 'radio' },
++-- Seiten vom Auto-Radio (client/carradio.lua)
++for name, page in pairs(RmcRadioPages or {}) do Pages[name] = page end
++
+-    local title, items, empty = Pages[name]()
++    local title, items, empty, banner = Pages[name]()
+-            active = item.active, locked = item.locked, page = item.page and true or nil, actions = actions,
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++    -- Anzeige links mittig, wenn im eigenen Fahrzeug Musik läuft
++    -- Tasten gelten als Vorgabe; jeder Spieler kann sie unter Einstellungen > Tastenbelegung > FiveM ändern
++    Hud = {
++        Enabled = true,
++        Keys = { Previous = 'LEFT', Next = 'RIGHT', Pause = 'UP' },
++    },
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-28T20:11:19Z","webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","webhookId":"1551520460649406564","channelId":"1551519788675768410"},"charsystem":{"url":"https://discord.com/api/webhooks/1579573034908393602/***","webhookId":"15795730
++{"updatedAt":"2026-12-28T21:08:46Z","categoryId":"1551161549018759170","webhooks":{"frak":{"channelId":"1552971094267527169","webhookId":"1552971096847028264","url":"https://discord.com/api/webhooks/1552971096847028264/***"},"esx_useractions":{"channelId":"1557386339866120252","webhookId":"15573863
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
++    'html/photo/radiohud.js',
++    'html/photo/radiohud.css',
+```
+`~ resources/[selfcode]/rmc_core/html/photo/index.html`
+```diff
++    <link rel="stylesheet" href="radiohud.css" />
++    <script src="radiohud.js"></script>
+```
+`~ resources/[selfcode]/rmc_core/html/photo/personalmenu.css`
+```diff
++/* ---------- Kopfzeile einer Seite (läuft gerade, Nachfrage) ---------- */
++
++.pm-banner { display: none; align-items: center; gap: calc(var(--u) * 1.4); margin: calc(var(--u) * 0.2) calc(var(--u) * 2) calc(var(--u) * 1.4); }
++.pm-banner.show { display: flex; }
++.pm-disc { position: relative; overflow: hidden; flex: none; display: flex; align-items: center; justify-content: center; width: calc(var(--u) * 6.4); height: calc(var(--u) * 6.4); border-radius: calc(var(--u) * 0.9); background: var(--raised); color: var(--gold); }
++/* Cover füllt die Kachel, die Balken rücken klein in die Ecke */
++.pm-disc img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: pm-cover 0.2s ease-out; }
++@keyframes pm-cover { from { opacity: 0; } }
++.pm-bars { display: flex; align-items: flex-end; gap: calc(var(--u) * 0.4); }
++.has-cover .pm-bars { position: absolute; right: 0; bottom: 0; gap: calc(var(--u) * 0.25); padding: calc(var(--u) * 0.45) calc(var(--u) * 0.5); border-top-left-radius: calc(var(--u) * 0.6); background: var(--panel); }
+```
+`~ resources/[selfcode]/rmc_core/html/photo/personalmenu.js`
+```diff
+-// NUI -> Lua: POST https://<res>/personal { event: 'select', id, action } | { event: 'back' } | { event: 'close' }
++// NUI -> Lua: POST https://<res>/personal { event: 'select', id, action } | { event: 'slide', id, value } | { event: 'back' } | { event: 'close' }
++        'volume-2': '<path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/>',
++        'link': '<path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13"/><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11"/><path d="m9 15 6-6"/>',
++        'list-music': '<path d="M16 5H3"/><path d="M11 12H3"/><path d="M11 19H3"/><path d="M21 16V5"/><circle cx="18" cy="16" r="3"/>',
++        'skip-forward': '<path d="M21 4v16"/><path d="M6.029 4.285A2 2 0 0 0 3 6v12a2 2 0 0 0 3.029 1.715l9.997-5.998a2 2 0 0 0 .003-3.432z"/>',
++        'plus': '<path d="M5 12h14"/><path d="M12 5v14"/>',
++        'play': '<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/>',
++        'music': '<path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19"/><circle cx="18" cy="16" r="3"/><circle cx="6" cy="19" r="3"/>',
++        'trash-2': '<path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
+```
+`~ resources/[selfcode]/rmc_core/server/carradio.lua`
+```diff
++-- ---------- Cover ----------
++
++local COVER_HOSTS = { 'scdn%.co', 'spotifycdn%.com', 'sndcdn%.com', 'ytimg%.com' }
++
++-- Nur Bilder der bekannten Anbieter gehen an die Spieler
++local function safeCover(url)
++    if type(url) ~= 'string' or #url > 400 or url:find('[%s"\'<>]') then return nil end
++    local host = url:match('^https://([%w%.%-]+)/')
++    if not host then return nil end
++    for _, allowed in ipairs(COVER_HOSTS) do
+```
+`− resources/[selfcode]/rmc_jailsystem/client/activities.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/client/interactions.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/client/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/client/work.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/server/activities.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/server/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/server/security.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/server/work.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/server_config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/shared/callbacks.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_jailsystem/shared/utils.lua`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-28 21:21 Uhr
 **+0** neu · **~7** geändert · **-0** gelöscht
 `~ resources/[jaksam_scripte]/jobs_creator/current_config.json`
@@ -2468,20 +3285,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","updatedAt":"2026-12-22T19:32:12Z","webhooks":{"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***","channelId":"1570427413605781594"},"poster":{"webhookId":"1560007815156998144","url":"https://discord.co
 +{"updatedAt":"2026-12-22T22:16:23Z","webhooks":{"sperrzone":{"url":"https://discord.com/api/webhooks/1552971115209564220/***","webhookId":"1552971115209564220","channelId":"1552971110457286766"},"charsystem":{"url":"https://discord.com/api/webhooks/1579573034908393602/***","webhookId":"157957303490
-```
-
-## 2026-12-22 22:21 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[lb]/lb-phone/server/apiKeys.lua`
-```diff
--INSTAPIC_WEBHOOK = "https://discord.com/api/webhooks/"
-+INSTAPIC_WEBHOOK = "https://discord.com/api/webhooks/1475576188255867021/***"
--BIRDY_WEBHOOK = "https://discord.com/api/webhooks/"
-+BIRDY_WEBHOOK = "https://discord.com/api/webhooks/1475576440115433586/***"
-+-- We recommend https://fivemanage.com/ for logs. Use code "LBLOGS" for 20% off the Logs Pro plan
--    Default = "https://discord.com/api/webhooks/", -- set to false to disable
--    Calls = "https://discord.com/api/webhooks/",
--    Messages = "https://discord.com/api/webhooks/",
--    InstaPic = "https://discord.com/api/webhooks/",
--    Birdy = "https://discord.com/api/webhooks/",
 ```

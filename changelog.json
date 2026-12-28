@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-14T16:23:30+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80622
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"webhooks\":{\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"channelId\":\"1457180906816012401\",\"webhookId\":\"1457180941750632469\"},\"basicneeds\":{\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"channelId\":\"1417917687723724872\",\"webhookId\":\"1552971931869777932\"},\"esx_useractions\":{\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"channelId\":\"1557386339866120252\",\"webhookId\":\"1557386342755991582\"},\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"channelId\":\"1513950191936344245\",\"webhookId\":\"1513950212480307490\"},\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\"},\"faction\":{\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"channelId\":\"1551161570439208960\",\"webhookId\":\"1551161573194731652\"},\"frak\":{\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"channelId\":\"1552971094267527169\",\"webhookId\":\"1552971096847028264\"},\"esx_chat\":{\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"channelId\":\"1557386335512305664\",\"webhookId\":\"1557386337580220497\"},\"chopshop\":{\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"channelId\":\"1552971071882399744\",\"webhookId\":\"1552971074814218312\"},\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"channelId\":\"1420103430562910370\",\"webhookId\":\"1557386326951592027\"},\"esx_test\":{\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"channelId\":\"1557386329686413342\",\"webhookId\":\"1557386332483887194\"},\"join\":{\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"channelId\":\"1448120760391565352\",\"webhookId\":\"1552971091771924552\"},\"esx_resources\":{\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"channelId\":\"1557386346782265425\",\"webhookId\":\"1557386349395583076\"},\"sperrzone\":{\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"channelId\":\"1552971110457286766\",\"webhookId\":\"1552971115209564220\"},\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"channelId\":\"1559665845330907296\",\"webhookId\":\"1559665847771988080\"},\"clothing_strip\":{\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"channelId\":\"1551161585614061618\",\"webhookId\":\"1551161592467423353\"},\"willkommen\":{\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"channelId\":\"1551161595436990575\",\"webhookId\":\"1551161597853049005\"},\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\"},\"bell\":{\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"channelId\":\"1471556817061544068\",\"webhookId\":\"1471556835994767400\"},\"adminjail\":{\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"channelId\":\"1551161575690211428\",\"webhookId\":\"1551161578009796630\"},\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\"},\"staff\":{\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"channelId\":\"1552971120460828763\",\"webhookId\":\"1552971123233394708\"},\"afk\":{\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"channelId\":\"1512475286229356617\",\"webhookId\":\"1512475306554953789\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"channelId\":\"1557386361172918374\",\"webhookId\":\"1557386364578955274\"},\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"channelId\":\"1551161550096699392\",\"webhookId\":\"1551161552537653269\"},\"marriage\":{\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"channelId\":\"1467556343492640830\",\"webhookId\":\"1467556382038429901\"},\"esx_paycheck\":{\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"channelId\":\"1557386352226598913\",\"webhookId\":\"1557386357381533816\"},\"txadmin\":{\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"channelId\":\"1552989823604756600\",\"webhookId\":\"1552989826213617715\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"channelId\":\"1552971076718297200\",\"webhookId\":\"1552971079239077968\"},\"sozialstunden\":{\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"channelId\":\"1552971081491419187\",\"webhookId\":\"1552971083731181709\"},\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"channelId\":\"1474547082076622979\",\"webhookId\":\"1474547103081566412\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"channelId\":\"1551520126367572008\",\"webhookId\":\"1551520132319412284\"},\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"channelId\":\"1551161580324921455\",\"webhookId\":\"1551161582942158879\"}},\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-10-14T12:23:41Z\"}",
-            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-10-14T13:54:02Z\",\"webhooks\":{\"lager\":{\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"webhookId\":\"1551161582942158879\"},\"esx_jobs\":{\"channelId\":\"1557386361172918374\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"webhookId\":\"1557386364578955274\"},\"ausbluten\":{\"channelId\":\"1552971076718297200\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"webhookId\":\"1552971079239077968\"},\"freecam_photo\":{\"channelId\":\"1551520126367572008\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"webhookId\":\"1551520132319412284\"},\"join\":{\"channelId\":\"1448120760391565352\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"webhookId\":\"1552971091771924552\"},\"esx_resources\":{\"channelId\":\"1557386346782265425\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"webhookId\":\"1557386349395583076\"},\"support\":{\"channelId\":\"1552971099317211136\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"webhookId\":\"1552971101741654046\"},\"versicherung\":{\"channelId\":\"1457180906816012401\",\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"webhookId\":\"1457180941750632469\"},\"default\":{\"channelId\":\"1551161550096699392\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"webhookId\":\"1551161552537653269\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"webhookId\":\"1552971088328392714\"},\"sozialstunden\":{\"channelId\":\"1552971081491419187\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"1552971083731181709\"},\"txadmin\":{\"channelId\":\"1552989823604756600\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"webhookId\":\"1552989826213617715\"},\"esx_useractions\":{\"channelId\":\"1557386339866120252\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"webhookId\":\"1557386342755991582\"},\"esx_paycheck\":{\"channelId\":\"1557386352226598913\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"webhookId\":\"1557386357381533816\"},\"chopshop\":{\"channelId\":\"1552971071882399744\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"webhookId\":\"1552971074814218312\"},\"afk\":{\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\"},\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"webhookId\":\"1551161592467423353\"},\"willkommen\":{\"channelId\":\"1551161595436990575\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"webhookId\":\"1551161597853049005\"},\"basicneeds\":{\"channelId\":\"1417917687723724872\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"webhookId\":\"1552971931869777932\"},\"esx\":{\"channelId\":\"1420103430562910370\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"webhookId\":\"1557386326951592027\"},\"faction\":{\"channelId\":\"1551161570439208960\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\"},\"esx_chat\":{\"channelId\":\"1557386335512305664\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"webhookId\":\"1557386337580220497\"},\"esx_test\":{\"channelId\":\"1557386329686413342\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"webhookId\":\"1557386332483887194\"},\"hotdog\":{\"channelId\":\"1474547082076622979\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"webhookId\":\"1474547103081566412\"},\"me\":{\"channelId\":\"1513950191936344245\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\"},\"doors\":{\"channelId\":\"1559665845330907296\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"webhookId\":\"1559665847771988080\"},\"staff\":{\"channelId\":\"1552971120460828763\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"webhookId\":\"1552971123233394708\"},\"bell\":{\"channelId\":\"1471556817061544068\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"webhookId\":\"1471556835994767400\"},\"troll\":{\"channelId\":\"1552971103910236172\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"webhookId\":\"1552971107500433498\"},\"adminjail\":{\"channelId\":\"1551161575690211428\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"webhookId\":\"1551161578009796630\"},\"frak\":{\"channelId\":\"1552971094267527169\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"webhookId\":\"1552971096847028264\"},\"marriage\":{\"channelId\":\"1467556343492640830\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"webhookId\":\"1467556382038429901\"},\"sperrzone\":{\"channelId\":\"1552971110457286766\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"1552971115209564220\"}}}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-14T17:23:45+02:00",
       "initial": false,
       "counts": {
@@ -183526,6 +183500,1877 @@
             "+    TriggerClientEvent('rmc_core:vip:petDanceStart', d.target, index, d.netId)",
             "+end)",
             "+"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-28T22:21:42+01:00",
+      "initial": false,
+      "counts": {
+        "added": 2,
+        "modified": 146,
+        "deleted": 13,
+        "total": 68144
+      },
+      "truncated": false,
+      "added": [
+        "resources/[selfcode]/rmc_core/html/photo/radiohud.css",
+        "resources/[selfcode]/rmc_core/html/photo/radiohud.js"
+      ],
+      "modified": [
+        "cfg/inventar.cfg",
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[jaksam_scripte]/jobs_creator/.fxap",
+        "resources/[jaksam_scripte]/jobs_creator/_modules/stash/jaksam_inventory/sv_stash.lua",
+        "resources/[jaksam_scripte]/jobs_creator/_modules/stash/ox-inventory/sv_stash.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/actions.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/billing.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/checkidentity.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/checkvehicleowner.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/handcuffs.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/heal.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/impoundvehicle.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/licenses.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/lockpick.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/placeableobjects.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/repairvehicle.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/revive.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/rob.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/actions/washvehicle.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/main.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/armory.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/boss.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/crafting_table.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/delivery.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/harvest.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/job_outfit.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/job_shop.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/market.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/permanent_garage.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/process.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/safe.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/shop.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/stash.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/teleport.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/temporary_garage.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/wardrobe.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/markers/weapon_upgrader.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/multijob.lua",
+        "resources/[jaksam_scripte]/jobs_creator/client/nui_callbacks.lua",
+        "resources/[jaksam_scripte]/jobs_creator/current_config.json",
+        "resources/[jaksam_scripte]/jobs_creator/fxmanifest.lua",
+        "resources/[jaksam_scripte]/jobs_creator/html/index.js",
+        "resources/[jaksam_scripte]/jobs_creator/html/menu_translations/en.json",
+        "resources/[jaksam_scripte]/jobs_creator/html/menu_translations/it.json",
+        "resources/[jaksam_scripte]/jobs_creator/locales/en.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/actions.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/code_integrator.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/functions.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/gangs.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/main.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/armory.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/boss.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/crafting_table.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/delivery.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/duty.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/garage_owned.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/harvest.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/job_outfit.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/job_shop.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/market.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/permanent_garage.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/process.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/safe.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/shop.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/stash.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/teleport.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/temporary_garage.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/wardrobe.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/markers/weapon_upgrader.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/migration.lua",
+        "resources/[jaksam_scripte]/jobs_creator/server/sv_statistics.lua",
+        "resources/[jaksam_scripte]/jobs_creator/shared/shared.lua",
+        "resources/[jaksam_scripte]/jobs_creator/stream/L1_1.ydr",
+        "resources/[jaksam_scripte]/jobs_creator/utils/callbacks/cl_callbacks.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/callbacks/sv_callbacks.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/database/database.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/animations/cl_animations.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/announcements/cl_announcements.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/announcements/sv_announcements.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/blips.js",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/cl_blips.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/sv_blips.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/boss_menu.css",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/boss_menu.js",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/cl_boss_menu.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/choose_object/cl_choose_object.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/choose_object/sv_choose_object.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/cl_dialogs.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/controls/cl_controls.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/external_scripts_names/cl_external_scripts_names.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/external_scripts_names/sv_external_scripts_names.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/items/cl_items.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/items/sv_items.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/jobs/cl_jobs.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/jobs/sv_jobs.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/markers/cl_markers.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/markers/sv_markers.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/menu/cl_menu.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/misc/cl_misc.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/misc/sv_misc.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/missing_menu/cl_missing_menu.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/missing_menu/sv_missing_menu.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/modules/cl_modules.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/modules/sv_modules.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/multijob/cl_multijob.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/multijob/multijob.js",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/not_allowed/cl_not_allowed.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/not_allowed/sv_not_allowed.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/objects/cl_objects.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/objects/objects.js",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/cl_peds.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/peds.js",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/sv_peds.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/place_entity/cl_place_entity.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/progressbar/cl_progressbar.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/progressbar/sv_progressbar.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/single_job/cl_single_job.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/single_job/sv_single_job.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/skillcheck/cl_skillcheck.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/sv_dialogs.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/weapons/cl_weapons.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/weapons/sv_weapons.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/framework/cl_framework.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/framework/sh_framework.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/framework/sv_framework.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/cl_miscellaneous.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/sh_miscellaneous.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/sv_miscellaneous.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/settings/cl_settings.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/settings/default_config.json",
+        "resources/[jaksam_scripte]/jobs_creator/utils/settings/sv_settings.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/targeting/cl_targeting.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/warnings/sv_escrow.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/warnings/sv_framework_checker.lua",
+        "resources/[jaksam_scripte]/jobs_creator/utils/wrapper/sv_wrapper.js",
+        "resources/[jaksam_scripte]/jobs_creator/utils/wrapper/sv_wrapper.lua",
+        "resources/[selfcode]/rmc_core/client/carradio.lua",
+        "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/fxmanifest.lua",
+        "resources/[selfcode]/rmc_core/html/photo/index.html",
+        "resources/[selfcode]/rmc_core/html/photo/personalmenu.css",
+        "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+        "resources/[selfcode]/rmc_core/server/carradio.lua"
+      ],
+      "deleted": [
+        "resources/[selfcode]/rmc_jailsystem/client/activities.lua",
+        "resources/[selfcode]/rmc_jailsystem/client/interactions.lua",
+        "resources/[selfcode]/rmc_jailsystem/client/main.lua",
+        "resources/[selfcode]/rmc_jailsystem/client/work.lua",
+        "resources/[selfcode]/rmc_jailsystem/config.lua",
+        "resources/[selfcode]/rmc_jailsystem/fxmanifest.lua",
+        "resources/[selfcode]/rmc_jailsystem/server/activities.lua",
+        "resources/[selfcode]/rmc_jailsystem/server/main.lua",
+        "resources/[selfcode]/rmc_jailsystem/server/security.lua",
+        "resources/[selfcode]/rmc_jailsystem/server/work.lua",
+        "resources/[selfcode]/rmc_jailsystem/server_config.lua",
+        "resources/[selfcode]/rmc_jailsystem/shared/callbacks.lua",
+        "resources/[selfcode]/rmc_jailsystem/shared/utils.lua"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/radiohud.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/radiohud.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "cfg/inventar.cfg",
+          "status": "M",
+          "lines": [
+            "-set inventory:accounts [\"money\"]",
+            "+set inventory:accounts [\"money\",\"black_money\"]"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/.fxap",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/_modules/stash/jaksam_inventory/sv_stash.lua",
+          "status": "M",
+          "lines": [
+            "-    -- The inventory knows gangs by their bare name, the owner prefix stays inside jobs_creator\r",
+            "+    -- Gangs stay here too by their bare name: an inventory without allowedGangs keeps refusing them instead of opening them to everyone\r",
+            "-        gradeId = tonumber(gradeId)\r",
+            "+        local gradeId = tonumber(gradeId)\r",
+            "+-- Gang markers: the inventory checks them with its gangs module, { gang = true } for every grade or { gang = { [\"2\"] = true } }\r",
+            "+local function extractAllowedGangsFromMarker(marker)\r",
+            "+    local gangName = JobsCreator.getGangFromOwnerKey(marker.job_name)\r",
+            "+    if not gangName then return nil end\r",
+            "+\r",
+            "+    local grades = {}\r",
+            "+    if marker.grades_type == \"minimumGrade\" then\r",
+            "+        local minGrade = tonumber(marker.min_grade) or 0\r",
+            "+        if minGrade <= 0 then return { [gangName] = true } end\r",
+            "+\r",
+            "+        for grade in pairs(JobsCreator.Gangs[gangName]?.grades or {}) do\r",
+            "+            if tonumber(grade) and tonumber(grade) >= minGrade then grades[tostring(grade)] = true end\r",
+            "+        end\r",
+            "+    else\r",
+            "+        for grade in pairs(json.decode(marker.specific_grades)) do\r",
+            "+            grades[tostring(grade)] = true\r",
+            "+        end\r",
+            "+    end\r",
+            "+\r",
+            "+    return { [gangName] = grades }\r",
+            "+end\r",
+            "+\r",
+            "+            allowedGangs = extractAllowedGangsFromMarker(currentMarker),\r",
+            "-RegisterNetEvent(Utils.eventsPrefix .. \":refreshMarkers\", registerStashes)\r",
+            "-RegisterNetEvent(Utils.eventsPrefix .. \":serverConfigLoadedOnStart\", registerStashes)\r",
+            "+AddEventHandler(Utils.eventsPrefix .. \":refreshMarkers\", registerStashes)\r",
+            "+AddEventHandler(Utils.eventsPrefix .. \":serverConfigLoadedOnStart\", registerStashes)\r",
+            "-RegisterNetEvent(Utils.eventsPrefix .. \":framework:ready\", registerStashItemFilterHook)\r",
+            "+AddEventHandler(Utils.eventsPrefix .. \":framework:ready\", registerStashItemFilterHook)\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/_modules/stash/ox-inventory/sv_stash.lua",
+          "status": "M",
+          "lines": [
+            "-    weight = 10000000000,\r",
+            "+    weight = 1000000000,\r",
+            "-        gradeId = tonumber(gradeId)\r",
+            "+        local gradeId = tonumber(gradeId)\r",
+            "-RegisterNetEvent(Utils.eventsPrefix .. \":refreshMarkers\", registerStashes)\r",
+            "-RegisterNetEvent(Utils.eventsPrefix .. \":serverConfigLoadedOnStart\", registerStashes)\r",
+            "+AddEventHandler(Utils.eventsPrefix .. \":refreshMarkers\", registerStashes)\r",
+            "+AddEventHandler(Utils.eventsPrefix .. \":serverConfigLoadedOnStart\", registerStashes)\r",
+            "-RegisterNetEvent(Utils.eventsPrefix .. \":framework:ready\", registerStashItemFilterHook)\r",
+            "+AddEventHandler(Utils.eventsPrefix .. \":framework:ready\", registerStashItemFilterHook)\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/actions.lua",
+          "status": "M",
+          "lines": [
+            "-function getClosestPlayerId(maxDistance)\r",
+            "-    maxDistance = maxDistance or 2.0\r",
+            "-\r",
+            "-    local plyPed = PlayerPedId()\r",
+            "-    local plyCoords = GetEntityCoords(plyPed)\r",
+            "-\r",
+            "-    local closestPlayerId, closestDistance = ESX.Game.GetClosestPlayer(plyCoords)\r",
+            "-\r",
+            "-    if(closestPlayerId == PlayerId()) then\r",
+            "-        closestPlayerId, closestDistance = ESX.Game.GetClosestPlayer()\r",
+            "-    end\r",
+            "-    \r",
+            "-    if(closestPlayerId ~= -1 and closestDistance and closestDistance < maxDistance) then\r",
+            "-        return closestPlayerId\r",
+            "-    else\r",
+            "-        return false\r",
+            "-    end\r",
+            "-end\r",
+            "-\r",
+            "-function getClosestPed(maxDistance)\r",
+            "-    maxDistance = maxDistance or 2.0\r",
+            "-\r",
+            "-    local closestPlayer, closestDistance = ESX.Game.GetClosestPed()\r",
+            "-\r",
+            "-    if(closestPlayer ~= -1 and closestDistance and closestDistance < maxDistance) then\r",
+            "-        return closestPlayer\r",
+            "-    else\r",
+            "-        return false\r",
+            "-    end\r",
+            "-end\r",
+            "-\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/billing.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/checkidentity.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/checkvehicleowner.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/handcuffs.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/heal.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/impoundvehicle.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/licenses.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/lockpick.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/placeableobjects.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/repairvehicle.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/revive.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/rob.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/actions/washvehicle.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/main.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/armory.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/boss.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/crafting_table.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/delivery.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/harvest.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/job_outfit.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/job_shop.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/market.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/permanent_garage.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/process.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/safe.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/shop.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/stash.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/teleport.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/temporary_garage.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/wardrobe.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/markers/weapon_upgrader.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/multijob.lua",
+          "status": "M",
+          "lines": [
+            "-    local commandName = config.multijob.command\r",
+            "-    if not commandName or commandName == \"\" then return end\r",
+            "+    -- A typed \"/jobs\" would register a command literally named \"/jobs\", never reachable from chat\r",
+            "+    local commandName = (config.multijob.command or \"\"):gsub(\"^[%s/]+\", \"\"):gsub(\"%s+$\", \"\")\r",
+            "+    if commandName == \"\" then return end\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/client/nui_callbacks.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/current_config.json",
+          "status": "M",
+          "lines": [
+            "-{\"shared\":{\"resetEmployeeWorkTimeEveryNDays\":0,\"dutyToggleDistance\":20,\"locale\":\"de\",\"dutyFromActionsMenu\":false,\"externalScriptsNames\":{\"ox_inventory\":\"ox_inventory\",\"billing_ui\":\"billing_ui\",\"es_extended\":\"es_extended\",\"qb-clothing\":\"qb-clothing\",\"qb-target\":\"qb-target\",\"qb-vehiclekeys\":\"qb-vehic",
+            "+{\"shared\":{\"dutyCommand\":\"\",\"multijob\":{\"sharedAccess\":false,\"maxJobs\":3,\"switchGoesOnDuty\":true,\"allowLeaveJob\":true,\"command\":\"jobs\",\"enabled\":false,\"autoCapture\":true},\"dutyToggleArea\":\"marker\",\"externalScriptsNames\":{\"qb-clothing\":\"qb-clothing\",\"ox_target\":\"ox_target\",\"esx_skin\":\"esx_skin\",\"esx"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-version '9.0.2'\r",
+            "+version '9.1.2'\r",
+            "-data_file 'DLC_ITYP_REQUEST' 'stream/L1_1.ytyp' \r",
+            "+-- stream* is stream on Legacy and stream_enhanced on Enhanced: a fixed path breaks the other build\r",
+            "+data_file 'DLC_ITYP_REQUEST' 'stream*/L1_1.ytyp'\r",
+            "-    'stream/L1_1.ytyp',\r",
+            "-    'stream/L1_1.ydr',\r",
+            "+    'stream*/L1_1.ytyp',\r",
+            "+    'stream*/L1_1.ydr',\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/html/index.js",
+          "status": "M",
+          "lines": [
+            "-async function getCurrentCoordsAndHeading() {\r",
+            "-\treturn new Promise((resolve, reject) => {\r",
+            "-\t\t$.post(`https://${resName}/get-current-coords`, {}, function (coords) {\r",
+            "-\t\t\tresolve(coords);\r",
+            "-\t\t});\r",
+            "-\t});\r",
+            "-}\r",
+            "-\r",
+            "-function toggleNpcInputs(isEnabled) {\r",
+            "-\t$(\"#edit-marker-npc\").prop(\"checked\", isEnabled);\r",
+            "-\r",
+            "-\t$(\"#edit-marker-npc-inputs\").find(\".form-control\").each(function() {\r",
+            "-\t\t$(this).prop(\"disabled\", !isEnabled);\r",
+            "-\t\t$(this).prop(\"required\", isEnabled);\r",
+            "-\t})\r",
+            "-}\r",
+            "-\r",
+            "-function toggleObjectInputs(isEnabled) {\r",
+            "-\t$(\"#edit-marker-object\").prop(\"checked\", isEnabled);\r",
+            "-\r",
+            "-\t$(\"#edit-marker-object-inputs\").find(\".form-control\").each(function() {\r",
+            "-\t\t$(this).prop(\"disabled\", !isEnabled);\r",
+            "-\t\t$(this).prop(\"required\", isEnabled);\r",
+            "-\t})\r",
+            "-}\r",
+            "-\r",
+            "-$(\"#edit-marker-npc\").change(function(){\r",
+            "-\tlet isEnabled = $(this).prop(\"checked\");\r",
+            "-\r",
+            "-\ttoggleNpcInputs(isEnabled);\r",
+            "-})\r",
+            "-\r",
+            "-$(\"#edit-marker-object\").change(function(){\r",
+            "-\tlet isEnabled = $(this).prop(\"checked\");\r",
+            "-\r",
+            "-\ttoggleObjectInputs(isEnabled);\r",
+            "-})\r",
+            "-\r",
+            "-$(\"#edit-marker-current-coords-btn\").click(async function(){\r",
+            "-\tconst npcModel = $(\"#edit-marker-npc\").prop(\"checked\") ? $(\"#edit-marker-npc-model\").val() : null;\r",
+            "-\tconst objectModel = $(\"#edit-marker-object\") ? $(\"#edit-marker-object-model\").val() : null;\r",
+            "+function setMarkerCoordsFields(coords) {\r",
+            "+\t$(\"#edit-marker-coord-x\").val(coords.x);\r",
+            "+\t$(\"#edit-marker-coord-y\").val(coords.y);\r",
+            "+\t$(\"#edit-marker-coord-z\").val(coords.z);\r",
+            "+}\r",
+            "-\tif(npcModel) {\r",
+            "-\t\tvar data = await placeEntity(npcModel, \"ped\");\r",
+            "-\t} else if(objectModel) {\t\r",
+            "-\t\tvar data = await placeEntity(objectModel, \"object\");\r",
+            "-\t} else {\r",
+            "-\t\tvar data = await placeEntity();\r",
+            "+// The ped or object stands on the marker coords, so placing it moves the marker too\r",
+            "+$(\"#edit-marker-current-coords-btn\").click(async function(){\r",
+            "+\tconst pedBtn = $(\"#setup-ped-btn\");\r",
+            "+\tconst objectBtn = $(\"#setup-object-btn\");\r",
+            "+\tconst pedData = pedBtn.data(\"pedData\");\r",
+            "+\tconst objectData = objectBtn.data(\"objectData\");\r",
+            "+\r",
+            "+\tconst [btn, dataKey, entityType, entityData] =\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/html/menu_translations/en.json",
+          "status": "M",
+          "lines": [
+            "+    \"boss_menu:id_card\": \"ID card\",\r",
+            "+    \"boss_menu:id_card_give\": \"Give ID card\",\r",
+            "+    \"boss_menu:id_card_hint\": \"A photo ID with their current rank, any older one stops being valid\",\r",
+            "+    \"boss_menu:id_card_off_duty\": \"The employee has to be connected and on duty to get an ID card\",\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/html/menu_translations/it.json",
+          "status": "M",
+          "lines": [
+            "+    \"boss_menu:id_card\": \"Tesserino\",\r",
+            "+    \"boss_menu:id_card_give\": \"Dai il tesserino\",\r",
+            "+    \"boss_menu:id_card_hint\": \"Un documento con foto e il grado attuale, quello vecchio smette di valere\",\r",
+            "+    \"boss_menu:id_card_off_duty\": \"Il dipendente deve essere connesso e in servizio per ricevere il tesserino\",\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/locales/en.lua",
+          "status": "M",
+          "lines": [
+            "+    [\"boss:id_card_given\"] = \"You gave an ID card to ~b~%s~s~\",\r",
+            "+    [\"boss:id_card_received\"] = \"You received your ~b~employee ID card~s~\",\r",
+            "+    [\"boss:id_card_not_on_duty\"] = \"That employee has to be ~r~connected and on duty~s~\",\r",
+            "+    [\"boss:id_card_failed\"] = \"The ID card ~r~could not be printed~s~, try again in a moment\",\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/actions.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/code_integrator.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/functions.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/gangs.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/main.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/armory.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/boss.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/crafting_table.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/delivery.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/duty.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/garage_owned.lua",
+          "status": "M",
+          "lines": [
+            "-RegisterNetEvent(Utils.eventsPrefix .. \":framework:ready\", parkAllVehicles)\r",
+            "+AddEventHandler(Utils.eventsPrefix .. \":framework:ready\", parkAllVehicles)\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/harvest.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/job_outfit.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/job_shop.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/market.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/permanent_garage.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/process.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/safe.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/shop.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/stash.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/teleport.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/temporary_garage.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/wardrobe.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/markers/weapon_upgrader.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/migration.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/server/sv_statistics.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/shared/shared.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/stream/L1_1.ydr",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/callbacks/cl_callbacks.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/callbacks/sv_callbacks.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/database/database.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/animations/cl_animations.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/announcements/cl_announcements.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/announcements/sv_announcements.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/blips.js",
+          "status": "M",
+          "lines": [
+            "+        div.find(\".blip-enabled\").change(function() {\r",
+            "+            let isEnabled = $(this).prop(\"checked\");\r",
+            "+        \r",
+            "+            div.find(\"input, select\").not( $(this) )\r",
+            "+                .prop(\"disabled\", !isEnabled)\r",
+            "+                .prop(\"required\", isEnabled);\r",
+            "+        })\r",
+            "+\r",
+            "-        div.find(\".blip-enabled\").change(function() {\r",
+            "-            let isEnabled = $(this).prop(\"checked\");\r",
+            "-        \r",
+            "-            div.find(\"input, select\").not( $(this) )\r",
+            "-                .prop(\"disabled\", !isEnabled)\r",
+            "-                .prop(\"required\", isEnabled);\r",
+            "-        })\r",
+            "-\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/cl_blips.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/blips/sv_blips.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/boss_menu.css",
+          "status": "M",
+          "lines": [
+            "-.bossmenu-bonus .bossmenu-money-hint {\r",
+            "+.bossmenu-detail-side .bossmenu-money-hint {\r",
+            "+.bossmenu-detail-side {\r",
+            "+    display: flex;\r",
+            "+    flex-direction: column;\r",
+            "+    gap: 0.875rem;\r",
+            "+}\r",
+            "+\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/boss_menu.js",
+          "status": "M",
+          "lines": [
+            "+/* The card prints the job held right now, so an employee who is off duty or away cannot get one */\r",
+            "+function buildBossMenuIdCardBox(employee) {\r",
+            "+    const box = bossMenuEl(\"div\", \"bossmenu-id-card\");\r",
+            "+\r",
+            "+    box.appendChild(bossMenuEl(\"div\", \"bossmenu-detail-label\", getLocalizedText(\"boss_menu:id_card\")));\r",
+            "+\r",
+            "+    if (!employee.isOnDuty) {\r",
+            "+        box.appendChild(bossMenuEl(\"div\", \"bossmenu-money-hint\", getLocalizedText(\"boss_menu:id_card_off_duty\")));\r",
+            "+        return box;\r",
+            "+    }\r",
+            "+\r",
+            "+    const button = bossMenuEl(\"button\", \"btn btn-outline-primary w-100\", getLocalizedText(\"boss_menu:id_card_give\"));\r",
+            "+    button.type = \"button\";\r",
+            "+    button.addEventListener(\"click\", () => runBossMenuAction(button, \"boss:giveIdCard\", { identifier: employee.identifier }));\r",
+            "+    box.appendChild(button);\r",
+            "+\r",
+            "+    box.appendChild(bossMenuEl(\"div\", \"bossmenu-money-hint\", getLocalizedText(\"boss_menu:id_card_hint\")));\r",
+            "+\r",
+            "+    return box;\r",
+            "+}\r",
+            "+\r",
+            "-    if (bossMenuData.permissions.bonus) detail.appendChild(buildBossMenuBonusForm(employee));\r",
+            "+    const side = bossMenuEl(\"div\", \"bossmenu-detail-side\");\r",
+            "+    if (bossMenuData.permissions.bonus) side.appendChild(buildBossMenuBonusForm(employee));\r",
+            "+    if (bossMenuData.idCards) side.appendChild(buildBossMenuIdCardBox(employee));\r",
+            "+    detail.appendChild(side);\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/boss_menu/cl_boss_menu.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/choose_object/cl_choose_object.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/choose_object/sv_choose_object.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/cl_dialogs.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/controls/cl_controls.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/external_scripts_names/cl_external_scripts_names.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/external_scripts_names/sv_external_scripts_names.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/items/cl_items.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/items/sv_items.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/jobs/cl_jobs.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/jobs/sv_jobs.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/markers/cl_markers.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/markers/sv_markers.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/menu/cl_menu.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/misc/cl_misc.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/misc/sv_misc.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/missing_menu/cl_missing_menu.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/missing_menu/sv_missing_menu.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/modules/cl_modules.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/modules/sv_modules.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/multijob/cl_multijob.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/multijob/multijob.js",
+          "status": "M",
+          "lines": [
+            "-    subtitle.textContent = getLocalizedText(\"multijob:jobs_count\", jobs.length, data.maxJobs || jobs.length);\r",
+            "+    // Unemployed never takes a slot, and it is the only entry with canLeave false\r",
+            "+    const heldJobsCount = jobs.filter(job => job.canLeave !== false).length;\r",
+            "+    subtitle.textContent = getLocalizedText(\"multijob:jobs_count\", heldJobsCount, data.maxJobs || jobs.length);\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/not_allowed/cl_not_allowed.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/not_allowed/sv_not_allowed.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/objects/cl_objects.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/objects/objects.js",
+          "status": "M",
+          "lines": [
+            "-async function objectDialog(currentObjectData) {\r",
+            "+// placeInWorld(model) lets the player place the object with the mouse and resolves to its heading\r",
+            "+async function objectDialog(currentObjectData, placeInWorld) {\r",
+            "-                        <button type=\"button\" class=\"btn btn-secondary col-auto px-4 choose-heading\"><i class=\"bi bi-arrow-down-square\"></i></button>\t\t\t\t\t\t\t\r",
+            "+                        <button type=\"button\" class=\"btn btn-secondary col-auto px-3 choose-heading\"><i class=\"bi bi-cursor\"></i> ${getLocalizedText(\"menu:location:place\")}</button>\t\t\t\t\t\t\t\r",
+            "-        const data = await chooseCoords();\r",
+            "-\t\tif(!data) return;\r",
+            "+        const model = div.find(\".object-model\").val().trim();\r",
+            "+        if(!model) return div.find(\".object-model\").focus();\r",
+            "-        div.find(\".object-heading\").val(data.heading);\r",
+            "+        const heading = await placeInWorld(model);\r",
+            "+        if(heading === undefined) return;\r",
+            "+\r",
+            "+        div.find(\".object-heading\").val(heading);\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/cl_peds.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/peds.js",
+          "status": "M",
+          "lines": [
+            "-async function pedDialog(currentPedData) {\r",
+            "+// placeInWorld(model) lets the player place the ped with the mouse and resolves to its heading\r",
+            "+async function pedDialog(currentPedData, placeInWorld) {\r",
+            "-                        <button type=\"button\" class=\"btn btn-secondary col-auto px-4 choose-heading\"><i class=\"bi bi-arrow-down-square\"></i></button>\t\t\t\t\t\t\t\r",
+            "+                        <button type=\"button\" class=\"btn btn-secondary col-auto px-3 choose-heading\"><i class=\"bi bi-cursor\"></i> ${getLocalizedText(\"menu:location:place\")}</button>\t\t\t\t\t\t\t\r",
+            "-        const data = await chooseCoords();\r",
+            "-\t\tif(!data) return;\r",
+            "+        const model = div.find(\".ped-model\").val().trim();\r",
+            "+        if(!model) return div.find(\".ped-model\").focus();\r",
+            "-        div.find(\".ped-heading\").val(data.heading);\r",
+            "+        const heading = await placeInWorld(model);\r",
+            "+        if(heading === undefined) return;\r",
+            "+\r",
+            "+        div.find(\".ped-heading\").val(heading);\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/peds/sv_peds.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/place_entity/cl_place_entity.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/progressbar/cl_progressbar.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/progressbar/sv_progressbar.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/single_job/cl_single_job.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/single_job/sv_single_job.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/skillcheck/cl_skillcheck.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/sv_dialogs.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/weapons/cl_weapons.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/dialogs/weapons/sv_weapons.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/framework/cl_framework.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/framework/sh_framework.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/framework/sv_framework.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/cl_miscellaneous.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/sh_miscellaneous.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/miscellaneous/sv_miscellaneous.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/settings/cl_settings.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/settings/default_config.json",
+          "status": "M",
+          "lines": [
+            "-            \"ox_lib\": \"ox_lib\"       \r",
+            "+            \"ox_lib\": \"ox_lib\",\r",
+            "+            \"jksm_identity\": \"jksm_identity\"\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/settings/sv_settings.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/targeting/cl_targeting.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/warnings/sv_escrow.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/warnings/sv_framework_checker.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/wrapper/sv_wrapper.js",
+          "status": "M",
+          "lines": [
+            "-const {Worker} = require('worker_threads')",
+            "-const pathModule = require('path')",
+            "-",
+            "-const resourceName = GetCurrentResourceName()",
+            "-",
+            "-// FXServer refuses worker threads unless server.cfg has add_unsafe_worker_permission for this resource",
+            "-function createWorker() {",
+            "-\ttry {",
+            "-\t\treturn new Worker(pathModule.join(GetResourcePath(resourceName), 'utils', 'wrapper', 'sv_fs_worker.js'))",
+            "-\t} catch(e) {",
+            "-\t\tif (e.code !== 'ERR_ACCESS_DENIED') throw e",
+            "-",
+            "-\t\tconst lines = [",
+            "-\t\t\t'^1=====================================',",
+            "-\t\t\t`^1${resourceName} CAN'T SAVE ANY FILE, your server.cfg is missing a required line`,",
+            "-\t\t\t'^3Add the following line to server.cfg (before ^5ensure jobs_creator^3), then restart the server:',",
+            "-\t\t\t'',",
+            "-\t\t\t'^1    add_unsafe_worker_permission ' + resourceName + '^7 # <------ ADD THIS LINE', // Highlighted in red",
+            "-\t\t\t'^5    ensure jobs_creator^7', // Highlighted in purple",
+            "-\t\t\t'',",
+            "-\t\t\t'^3Without it settings are not saved and the code integrator can\\'t install anything.',",
+            "-\t\t\t'^1=====================================^7'",
+            "-\t\t]",
+            "-\t\tconst printWarning = () => lines.forEach((line) => console.log(line))",
+            "-",
+            "-\t\tprintWarning()",
+            "-\t\tsetInterval(printWarning, 10000)",
+            "-",
+            "-\t\treturn null",
+            "-\t}",
+            "-}",
+            "-",
+            "-const worker = createWorker()",
+            "-const signal = new SharedArrayBuffer(4)",
+            "-",
+            "-function workerCall(op, args) {",
+            "-\tconst view = new Int32Array(signal)",
+            "-\tAtomics.store(view, 0, 0)",
+            "-\tworker.postMessage({op, args, signal})",
+            "-\tAtomics.wait(view, 0, 0)",
+            "-\treturn Atomics.load(view, 0) === 1",
+            "-}",
+            "-",
+            "-exports('SaveResourceFile', (filePath, data) => {",
+            "-\tif (!filePath || !data || !worker) return false",
+            "-\treturn workerCall('writeFile', {path: filePath, data})",
+            "-})",
+            "+const {Worker} = require('worker_threads')\r",
+            "+const pathModule = require('path')\r",
+            "+\r",
+            "+const resourceName = GetCurrentResourceName()\r",
+            "+\r",
+            "+// FXServer refuses worker threads unless server.cfg has add_unsafe_worker_permission for this resource\r",
+            "+function createWorker() {\r",
+            "+\ttry {\r",
+            "+\t\treturn new Worker(pathModule.join(GetResourcePath(resourceName), 'utils', 'wrapper', 'sv_fs_worker.js'))\r",
+            "+\t} catch(e) {\r",
+            "+\t\tif (e.code !== 'ERR_ACCESS_DENIED') throw e\r",
+            "+\r",
+            "+\t\tconst lines = [\r"
+          ]
+        },
+        {
+          "path": "resources/[jaksam_scripte]/jobs_creator/utils/wrapper/sv_wrapper.lua",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/carradio.lua",
+          "status": "M",
+          "lines": [
+            "+local updateHud = function() end -- Anzeige links, siehe unten",
+            "-local openMain",
+            "-",
+            "-    if not netId or netId ~= currentVehicleNetId then return end",
+            "-    if lib.getOpenContextMenu() ~= 'rmc_carradio_main' then return end",
+            "-    openMain()",
+            "+    if netId and netId == currentVehicleNetId then RmcMenu.refresh('radio') end",
+            "+    updateHud()",
+            "+    -- Pausiert und hier noch nicht geladen: erst starten, wenn es weitergeht",
+            "+    if nowPlayingByNet[netId] and nowPlayingByNet[netId].paused and not exports.xsound:soundExists(sid) then",
+            "+        activeRadios[netId] = {",
+            "+            soundId = sid, url = url, volume = volume,",
+            "+            trackIndex = trackIndex, pending = true",
+            "+        }",
+            "+        return",
+            "+    end",
+            "+",
+            "+-- Pause und Weiter kommen vom Server, damit alle dasselbe hören",
+            "+local function applyPaused(netId, paused)",
+            "+    local entry = activeRadios[netId]",
+            "+    if not entry then return end",
+            "+    paused = paused == true",
+            "+    if (entry.paused or false) == paused then return end",
+            "+    entry.paused = paused",
+            "+    if entry.pending or not exports.xsound:soundExists(entry.soundId) then return end",
+            "+    if paused then exports.xsound:Pause(entry.soundId) else exports.xsound:Resume(entry.soundId) end",
+            "+end",
+            "+",
+            "+    -- Ein neuer Titel spielt immer, auch wenn der letzte pausiert war",
+            "+    if nowPlayingByNet[netId] then nowPlayingByNet[netId].paused = nil end",
+            "+    applyPaused(netId, false)",
+            "+    updateHud()",
+            "+        applyPaused(payload.netId, payload.paused)",
+            "-        startOrUpdateSound(item.netId, item.url, item.volume, idx)",
+            "+        startOrUpdateSound(item.netId, item.url, item.volume, idx)",
+            "+--  Seiten im Personalmenü (F5 → Fahrzeug → Auto-Radio)",
+            "+--  Aufbau der Einträge: siehe client/personalmenu.lua",
+            "-local notify = function(kind, msg)",
+            "+local SHOWN = 'shown' -- Seite wurde schon gewechselt, nicht noch einmal zeichnen",
+            "+local currentList = nil -- { id, name }",
+            "+local confirmData = nil -- { title, text, label, run }",
+            "+",
+            "+local function notify(kind, msg)",
+            "-local openPlaylistsMenu, openPlaylistMenu",
+            "-local openVolumeDialog, openQuickPlayDialog",
+            "-local promptNewPlaylist, promptAddTrack, promptRemoveTrack, confirmDeletePlaylist",
+            "+-- Server fragen (ESX-Callback), nil nach 8 Sekunden ohne Antwort",
+            "+local function request(name, ...)",
+            "+    local p = promise.new()",
+            "+    ESX.TriggerServerCallback(name, function(result)",
+            "+        if p.state == 0 then p:resolve(result == nil and false or result) end",
+            "+    end, ...)",
+            "+    SetTimeout(8000, function()",
+            "+        if p.state == 0 then p:resolve(false) end",
+            "+    end)",
+            "+    return Citizen.Await(p) or nil",
+            "+end",
+            "-function openMain()",
+            "+-- Grund, warum das Radio gerade nicht geht, sonst nil",
+            "+function RmcRadioLocked()"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+          "status": "M",
+          "lines": [
+            "+--   slider  = Regler: { min, max, step, value }, slide = Funktion(wert)",
+            "+-- Eine Seite liefert: Titel, Einträge, Text bei leerer Liste, Kopfzeile { icon, title, text, playing, cover }",
+            "-        { id = 'radio', label = 'Auto-Radio', icon = 'radio', run = function() OpenCarRadio() end },",
+            "+        { id = 'radio', label = 'Auto-Radio', icon = 'radio', locked = RmcRadioLocked(), page = 'radio' },",
+            "+-- Seiten vom Auto-Radio (client/carradio.lua)",
+            "+for name, page in pairs(RmcRadioPages or {}) do Pages[name] = page end",
+            "+",
+            "-    local title, items, empty = Pages[name]()",
+            "+    local title, items, empty, banner = Pages[name]()",
+            "-            active = item.active, locked = item.locked, page = item.page and true or nil, actions = actions,",
+            "+            active = item.active, locked = item.locked, page = item.page and true or nil, actions = actions, slider = item.slider,",
+            "-    SendNUIMessage({ action = 'personal:page', id = name, title = title, items = list, empty = empty, root = #menuStack == 1, direction = direction })",
+            "+    SendNUIMessage({ action = 'personal:page', id = name, title = title, items = list, empty = empty, banner = banner, root = #menuStack == 1, direction = direction })",
+            "-function OpenPersonalMenu()",
+            "-    if menuOpen then return closePersonalMenu() end",
+            "-    if IsPauseMenuActive() or IsNuiFocused() or RmcPhotoModeActive then return end",
+            "-",
+            "+local function openMenu(stack, direction)",
+            "-    menuStack = { 'main' }",
+            "+    menuStack = stack",
+            "-    showPage('main')",
+            "+    showPage(stack[#stack], direction)",
+            "+function OpenPersonalMenu()",
+            "+    if menuOpen then return closePersonalMenu() end",
+            "+    if IsPauseMenuActive() or IsNuiFocused() or RmcPhotoModeActive then return end",
+            "+    openMenu({ 'main' })",
+            "+end",
+            "+",
+            "+-- ---------- Schnittstelle für Seiten aus anderen Dateien ----------",
+            "+",
+            "+RmcMenu = {}",
+            "+",
+            "+function RmcMenu.isOpen()",
+            "+    return menuOpen",
+            "+end",
+            "+",
+            "+function RmcMenu.open(name)",
+            "+    if menuOpen or IsPauseMenuActive() or IsNuiFocused() or RmcPhotoModeActive then return end",
+            "+    openMenu({ name })",
+            "+end",
+            "+",
+            "+--- Seite neu zeichnen, falls sie gerade offen ist",
+            "+function RmcMenu.refresh(name)",
+            "+    if not menuOpen or menuStack[#menuStack] ~= name then return end",
+            "+    CreateThread(function() showPage(name) end)",
+            "+end",
+            "+",
+            "+function RmcMenu.go(name)",
+            "+    if not menuOpen then return end",
+            "+    menuStack[#menuStack + 1] = name",
+            "+    showPage(name, 'forward')",
+            "+end",
+            "+",
+            "+function RmcMenu.back()",
+            "+    if not menuOpen or #menuStack <= 1 then return closePersonalMenu() end",
+            "+    menuStack[#menuStack] = nil",
+            "+    showPage(menuStack[#menuStack], 'back')",
+            "+end",
+            "+",
+            "+--- Zurück bis zu einer bestimmten Seite"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "+    -- Anzeige links mittig, wenn im eigenen Fahrzeug Musik läuft",
+            "+    -- Tasten gelten als Vorgabe; jeder Spieler kann sie unter Einstellungen > Tastenbelegung > FiveM ändern",
+            "+    Hud = {",
+            "+        Enabled = true,",
+            "+        Keys = { Previous = 'LEFT', Next = 'RIGHT', Pause = 'UP' },",
+            "+    },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-28T20:11:19Z\",\"webhooks\":{\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"webhookId\":\"1551520460649406564\",\"channelId\":\"1551519788675768410\"},\"charsystem\":{\"url\":\"https://discord.com/api/webhooks/1579573034908393602/***\",\"webhookId\":\"15795730",
+            "+{\"updatedAt\":\"2026-12-28T21:08:46Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"frak\":{\"channelId\":\"1552971094267527169\",\"webhookId\":\"1552971096847028264\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\"},\"esx_useractions\":{\"channelId\":\"1557386339866120252\",\"webhookId\":\"15573863"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'html/photo/radiohud.js',",
+            "+    'html/photo/radiohud.css',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/index.html",
+          "status": "M",
+          "lines": [
+            "+    <link rel=\"stylesheet\" href=\"radiohud.css\" />",
+            "+    <script src=\"radiohud.js\"></script>"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/personalmenu.css",
+          "status": "M",
+          "lines": [
+            "+/* ---------- Kopfzeile einer Seite (läuft gerade, Nachfrage) ---------- */",
+            "+",
+            "+.pm-banner { display: none; align-items: center; gap: calc(var(--u) * 1.4); margin: calc(var(--u) * 0.2) calc(var(--u) * 2) calc(var(--u) * 1.4); }",
+            "+.pm-banner.show { display: flex; }",
+            "+.pm-disc { position: relative; overflow: hidden; flex: none; display: flex; align-items: center; justify-content: center; width: calc(var(--u) * 6.4); height: calc(var(--u) * 6.4); border-radius: calc(var(--u) * 0.9); background: var(--raised); color: var(--gold); }",
+            "+/* Cover füllt die Kachel, die Balken rücken klein in die Ecke */",
+            "+.pm-disc img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: pm-cover 0.2s ease-out; }",
+            "+@keyframes pm-cover { from { opacity: 0; } }",
+            "+.pm-bars { display: flex; align-items: flex-end; gap: calc(var(--u) * 0.4); }",
+            "+.has-cover .pm-bars { position: absolute; right: 0; bottom: 0; gap: calc(var(--u) * 0.25); padding: calc(var(--u) * 0.45) calc(var(--u) * 0.5); border-top-left-radius: calc(var(--u) * 0.6); background: var(--panel); }",
+            "+.has-cover .pm-bars i { width: calc(var(--u) * 0.3); height: calc(var(--u) * 1.1); }",
+            "+.pm-disc i { width: calc(var(--u) * 0.45); height: calc(var(--u) * 2.4); border-radius: calc(var(--u) * 0.2); background: var(--gold); transform-origin: bottom; animation: pm-level 0.9s ease-in-out infinite alternate; }",
+            "+.pm-disc i:nth-child(2) { animation-duration: 0.65s; }",
+            "+.pm-disc i:nth-child(3) { animation-duration: 1.15s; }",
+            "+@keyframes pm-level { from { transform: scaleY(0.25); } to { transform: scaleY(1); } }",
+            "+.pm-song { flex: 1; min-width: 0; }",
+            "+.pm-song b { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-weight: 600; font-size: calc(var(--u) * 1.7); line-height: 1.25; overflow-wrap: anywhere; }",
+            "+.pm-song small { display: block; margin-top: calc(var(--u) * 0.2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: calc(var(--u) * 1.4); color: var(--muted); }",
+            "+",
+            "-.pm-label { flex: 1; min-width: 0; font-size: calc(var(--u) * 1.75); }",
+            "+.pm-label { flex: 1; min-width: 0; overflow-wrap: anywhere; font-size: calc(var(--u) * 1.75); }",
+            "+.pm-bar { position: relative; width: calc(var(--u) * 12); height: calc(var(--u) * 0.7); border-radius: calc(var(--u) * 0.35); background: #4a433a; }",
+            "+.pm-bar::before { content: ''; position: absolute; inset: calc(var(--u) * -1.4) 0; } /* größere Klickfläche */",
+            "+.pm-bar i { display: block; height: 100%; border-radius: inherit; background: var(--gold); }",
+            "+.pm-row.sel:not(.locked) .pm-bar { background: rgba(27, 23, 19, 0.25); }",
+            "+.pm-row.sel:not(.locked) .pm-bar i { background: var(--ink); }",
+            "+.pm-num { min-width: calc(var(--u) * 4.4); text-align: right; font-variant-numeric: tabular-nums; }",
+            "+",
+            "+.pm-keys .pm-adjust, .pm.on-slider .pm-keys .pm-enter { display: none; }",
+            "+.pm.on-slider .pm-keys .pm-adjust { display: flex; }"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+          "status": "M",
+          "lines": [
+            "-// NUI -> Lua: POST https://<res>/personal { event: 'select', id, action } | { event: 'back' } | { event: 'close' }",
+            "+// NUI -> Lua: POST https://<res>/personal { event: 'select', id, action } | { event: 'slide', id, value } | { event: 'back' } | { event: 'close' }",
+            "+        'volume-2': '<path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\"/><path d=\"M16 9a5 5 0 0 1 0 6\"/><path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\"/>',",
+            "+        'link': '<path d=\"m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13\"/><path d=\"m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11\"/><path d=\"m9 15 6-6\"/>',",
+            "+        'list-music': '<path d=\"M16 5H3\"/><path d=\"M11 12H3\"/><path d=\"M11 19H3\"/><path d=\"M21 16V5\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/>',",
+            "+        'skip-forward': '<path d=\"M21 4v16\"/><path d=\"M6.029 4.285A2 2 0 0 0 3 6v12a2 2 0 0 0 3.029 1.715l9.997-5.998a2 2 0 0 0 .003-3.432z\"/>',",
+            "+        'plus': '<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>',",
+            "+        'play': '<path d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\"/>',",
+            "+        'music': '<path d=\"M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/><circle cx=\"6\" cy=\"19\" r=\"3\"/>',",
+            "+        'trash-2': '<path d=\"M10 11v6\"/><path d=\"M14 11v6\"/><path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\"/><path d=\"M3 6h18\"/><path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\"/>',",
+            "+        'x': '<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>',",
+            "+        'search': '<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>',",
+            "+        'pause': '<rect x=\"14\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\"/><rect x=\"5\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\"/>',",
+            "+        'skip-back': '<path d=\"M17.971 4.285A2 2 0 0 1 21 6v12a2 2 0 0 1-3.029 1.715l-9.997-5.998a2 2 0 0 1-.003-3.432z\"/><path d=\"M3 20V4\"/>',",
+            "+        <div class=\"pm-banner\"></div>",
+            "-        <div class=\"pm-keys\"><span><kbd>↑</kbd><kbd>↓</kbd>wählen</span><span><kbd>Enter</kbd>öffnen</span><span><kbd>Backspace</kbd><i></i></span></div>`;",
+            "+        <div class=\"pm-keys\"><span><kbd>↑</kbd><kbd>↓</kbd>wählen</span><span class=\"pm-enter\"><kbd>Enter</kbd>öffnen</span><span class=\"pm-adjust\"><kbd>←</kbd><kbd>→</kbd>ändern</span><span><kbd>Backspace</kbd><i></i></span></div>`;",
+            "+    const percentOf = (s) => Math.max(0, Math.min(100, ((s.value - s.min) / (s.max - s.min || 1)) * 100));",
+            "+",
+            "+    function sliderHtml(s) {",
+            "+        return `<span class=\"pm-bar\"><i style=\"width:${percentOf(s)}%\"></i></span><span class=\"pm-num\">${Math.round(s.value)} %</span>`;",
+            "+    }",
+            "+",
+            "+    function setSlider(i, value) {",
+            "+        const item = page.items[i];",
+            "+        if (!item || !item.slider || item.locked) return false;",
+            "+        const s = item.slider;",
+            "+        const next = Math.max(s.min, Math.min(s.max, Math.round(value / s.step) * s.step));",
+            "+        if (next === s.value) return true;",
+            "+        s.value = next;",
+            "+        const row = list.querySelectorAll('.pm-row')[i];",
+            "+        row.querySelector('.pm-bar i').style.width = percentOf(s) + '%';",
+            "+        row.querySelector('.pm-num').textContent = next + ' %';",
+            "+        post({ event: 'slide', id: item.id, value: next });",
+            "+        return true;",
+            "+    }",
+            "+",
+            "+    const stepSlider = (direction) => {",
+            "+        const item = page.items[index];",
+            "+        return item && item.slider ? setSlider(index, item.slider.value + direction * item.slider.step) : false;",
+            "+    };",
+            "+",
+            "+    let bannerKey = 'null';",
+            "+",
+            "+    function setBanner(b) {",
+            "+        const box = q('.pm-banner');",
+            "+        const key = JSON.stringify(b || null);",
+            "+        if (key === bannerKey) return; // unverändert: Cover nicht neu laden",
+            "+        bannerKey = key;",
+            "+        box.classList.toggle('show', !!b);",
+            "+        if (!b) return;",
+            "+        const bars = '<span class=\"pm-bars\"><i></i><i></i><i></i></span>';",
+            "+        box.innerHTML = `",
+            "+            <span class=\"pm-disc\">${b.playing ? bars : icon(b.icon)}</span>",
+            "+            <span class=\"pm-song\"><b>${esc(b.title)}</b>${b.text ? `<small>${esc(b.text)}</small>` : ''}</span>`;",
+            "+        if (typeof b.cover !== 'string' || !/^https:\\/\\/[^\\s\"'<>]+$/.test(b.cover)) return;",
+            "+        const disc = box.querySelector('.pm-disc');",
+            "+        const img = new Image();",
+            "+        img.alt = '';",
+            "+        img.onload = () => { // erst zeigen, wenn es wirklich da ist"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/carradio.lua",
+          "status": "M",
+          "lines": [
+            "+-- ---------- Cover ----------",
+            "+",
+            "+local COVER_HOSTS = { 'scdn%.co', 'spotifycdn%.com', 'sndcdn%.com', 'ytimg%.com' }",
+            "+",
+            "+-- Nur Bilder der bekannten Anbieter gehen an die Spieler",
+            "+local function safeCover(url)",
+            "+    if type(url) ~= 'string' or #url > 400 or url:find('[%s\"\\'<>]') then return nil end",
+            "+    local host = url:match('^https://([%w%.%-]+)/')",
+            "+    if not host then return nil end",
+            "+    for _, allowed in ipairs(COVER_HOSTS) do",
+            "+        if host:match('^' .. allowed .. '$') or host:match('%.' .. allowed .. '$') then return url end",
+            "+    end",
+            "+    return nil",
+            "+end",
+            "+",
+            "+local function youtubeCover(playUrl)",
+            "+    local id = type(playUrl) == 'string' and CarradioYoutubeId(playUrl)",
+            "+    return id and ('https://i.ytimg.com/vi/%s/mqdefault.jpg'):format(id) or nil",
+            "+end",
+            "+",
+            "+-- Kleinste Größe, die noch scharf aussieht (ab 200 px)",
+            "+local function pickImage(list)",
+            "+    if type(list) ~= 'table' then return nil end",
+            "+    local best, bestSize",
+            "+    for _, image in ipairs(list) do",
+            "+        local url = type(image) == 'table' and safeCover(image.url)",
+            "+        local size = url and (tonumber(image.maxWidth or image.width or image.maxHeight or image.height) or 300)",
+            "+        if url and (not best or (bestSize < 200 and size > bestSize) or (size >= 200 and size < bestSize)) then",
+            "+            best, bestSize = url, size",
+            "+        end",
+            "+    end",
+            "+    return best",
+            "+end",
+            "+",
+            "+local function spotifyCover(entity, raw)",
+            "+    local identity, art = entity.visualIdentity, entity.coverArt",
+            "+    return pickImage(type(identity) == 'table' and identity.image) or pickImage(type(art) == 'table' and art.sources)",
+            "+        or safeCover(raw:match('\"(https://[^\"]-/image/ab67616d[%w]+)\"')) -- falls Spotify den Aufbau ändert",
+            "+end",
+            "+",
+            "-    return title, artist",
+            "+    return title, artist, spotifyCover(entity, raw)",
+            "-        local title, artist = spotifyMetaFromEmbed(body)",
+            "+        local title, artist, cover = spotifyMetaFromEmbed(body)",
+            "+                cover = cover or youtubeCover(playUrl),",
+            "+                cover = safeCover(data.thumbnail_url) or youtubeCover(playUrl),",
+            "+            cover = youtubeCover('https://www.youtube.com/watch?v=' .. id),",
+            "-local function rateLimited(src)",
+            "+-- kind trennt die Sperren: Wer die Lautstärke schiebt, soll danach sofort ausschalten können",
+            "+local function rateLimited(src, kind, ms)",
+            "+    kind = kind or 'action'",
+            "-    local last = lastAction[src] or 0",
+            "-    if now - last < Config.RateLimitMs then return true end",
+            "-    lastAction[src] = now",
+            "+    local mine = lastAction[src] or {}",
+            "+    lastAction[src] = mine",
+            "+    if mine[kind] and now - mine[kind] < (ms or Config.RateLimitMs) then return true end",
+            "+    mine[kind] = now",
+            "+            cover        = r.cover,",
+            "+            paused       = r.paused or nil,"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/client/activities.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/client/interactions.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/client/main.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/client/work.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/config.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/server/activities.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/server/main.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/server/security.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/server/work.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/server_config.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/shared/callbacks.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_jailsystem/shared/utils.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]
