@@ -2,6 +2,262 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 13:21 Uhr
+**+17** neu · **~3** geändert · **-41** gelöscht
+`+ resources/[selfcode]/flurfunk/README.md`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/client/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/install.sql`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/server/bridge.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/server/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/assets/figtree-LICENSE.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/assets/figtree.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/assets/icon.svg`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/assets/screenshot-dark.png`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/assets/screenshot-light.png`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/dev.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/locales.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/script.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/styles.css`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char4:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
++    "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
+-            "reason": "Fahrzeugrückgabegebühr",
+-            "value": 500,
+-            "sender_identifier": "char4:dcdd8750773c33c2ce3ff658853fe0c909367dba",
+-            "type": "withdraw",
++            "sender_identifier": "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba",
+-            "date": "2026/10/18 - 18:10:21",
+-            "sender_name": "Dr. Vincent Fischer",
+-            "receiver_identifier": "cd_garage"
+```
+`− rmc_boom/Config.lua`
+```diff
+- Gelöscht
+```
+`− rmc_boom/client/Modules/Functions.lua`
+```diff
+- Gelöscht
+```
+`− rmc_boom/client/client.lua`
+```diff
+- Gelöscht
+```
+`− rmc_boom/client/client_edit.lua`
+```diff
+- Gelöscht
+```
+`− rmc_boom/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− rmc_boom/server/Modules/Functions.lua`
+```diff
+- Gelöscht
+```
+`− rmc_boom/server/server.lua`
+```diff
+- Gelöscht
+```
+`− rmc_boom/server/server_edit.lua`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/.gitignore`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/build/assets/index.24025d92.js`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/build/assets/index.2eb3bfef.css`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/build/index.html`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/index.html`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/package-lock.json`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/package.json`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/App.css`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/App.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Common/Cover.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Common/Cover.tsx.bak-playlistfix`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Main/DisplayPlaylist/DisplayPlaylist.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Main/DisplayPlaylist/DisplayPlaylist.tsx.bak-playlistfix`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Main/DisplayPlaylist/PlaylistMenu/AddModal/AddModal.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Main/DisplayPlaylist/PlaylistMenu/PlaylistMenu.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Main/Library/Library.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Main/Library/LibraryMenu/LibraryMenu.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Main/Library/LibraryMenu/ModalAddPlaylist/ModalAddPlaylist.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Main/Library/LibraryMenu/ModalImportPlaylist/ModalImportPlaylist.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Main/Main.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Main/Main.tsx.bak-playlistfix`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Navbar/Navbar.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/components/Repros/Repros.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/hooks/useNuiEvent.ts`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/main.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/providers/VisibilityProvider.tsx`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/utils/debugData.ts`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/utils/fetchNui.ts`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/utils/misc.ts`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/src/vite-env.d.ts`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/tsconfig.json`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/tsconfig.node.json`
+```diff
+- Gelöscht
+```
+`− rmc_boom/web/vite.config.ts`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-29 12:21 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -4155,12 +4411,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"willkommen":{"webhookId":"1551161597853049005","channelId":"1551161595436990575","url":"https://discord.com/api/webhooks/1551161597853049005/***"},"chopshop":{"webhookId":"1552971074814218312","channelId":"1552971071882399744","url":"https://discord.com/api/webhooks/155297107481421831
 +{"categoryId":"1551161549018759170","webhooks":{"esx_test":{"webhookId":"1557386332483887194","channelId":"1557386329686413342","url":"https://discord.com/api/webhooks/1557386332483887194/***"},"willkommen":{"webhookId":"1551161597853049005","channelId":"1551161595436990575","url":"https://discord.
-```
-
-## 2026-12-24 18:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-24T09:00:55Z","webhooks":{"minijobs":{"webhookId":"1570426351809335326","channelId":"1570426349213188196","url":"https://discord.com/api/webhooks/1570426351809335326/***"},"joinleave":{"webhookId":"1570427416076091415","channelId":"1570427413
-+{"webhooks":{"willkommen":{"webhookId":"1551161597853049005","channelId":"1551161595436990575","url":"https://discord.com/api/webhooks/1551161597853049005/***"},"chopshop":{"webhookId":"1552971074814218312","channelId":"1552971071882399744","url":"https://discord.com/api/webhooks/155297107481421831
 ```
