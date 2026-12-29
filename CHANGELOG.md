@@ -2,6 +2,183 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 15:21 Uhr
+**+2** neu · **~14** geändert · **-0** gelöscht
+`+ resources/[selfcode]/rmc_autopilot_taxi/ui/assets/manrope-LICENSE.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_autopilot_taxi/ui/assets/manrope.woff2`
+```diff
++ Neue Datei
+```
+`~ resources/[selfcode]/flurfunk/README.md`
+```diff
++## Nachrichten aus anderen Resources
++
++Andere Resources können serverseitig in einen Kanal schreiben, auf den der Empfänger nicht antworten kann:
++
++```lua
++exports.flurfunk:sendChannelMessage(phoneNumber, {
++    channel = "autopilot",          -- feste ID, max. 19 Zeichen (a-z, 0-9, _ und -)
++    name = "AutoPilot",
++    text = "Danke für deine Fahrt!",
++    avatar = "https://…",           -- optional
+```
+`~ resources/[selfcode]/flurfunk/client/client.lua`
+```diff
+-            local body = message.type == "text" and message.content or texts[message.type]
++            local body = info.preview or message.type == "text" and message.content or texts[message.type]
+```
+`~ resources/[selfcode]/flurfunk/server/server.lua`
+```diff
++    if chat.type == "channel" then return nil, "readOnly" end
++
++-- Kanäle ----------------------------------------------------------------------------
++
++---Nachricht eines Dienstes (Taxi, Bank, ...) an eine Nummer. Der Empfänger kann nicht antworten.
++---Nur serverseitig: exports.flurfunk:sendChannelMessage(number, { channel, name, text, avatar?, preview? })
++---@param number string
++---@param data { channel: string, name: string, text: string, avatar?: string, preview?: string }
++---@return boolean ok
++exports("sendChannelMessage", function(number, data)
+```
+`~ resources/[selfcode]/flurfunk/ui/dev.js`
+```diff
+-        5: [message(5, '5550133', 'text', 'Streife 2 übernimmt Vinewood.', 300)]
++        5: [message(5, '5550133', 'text', 'Streife 2 übernimmt Vinewood.', 300)],
++        6: [message(6, '@autopilot', 'text', 'Danke für deine Fahrt, Alex!\n\n📍 Von: Vespucci Blvd\n🏁 Nach: Legion Square\n💳 Preis: $184 (Bank)\n👤 Begleitet von: Omar Haddad\n⭐ Deine Bewertung: ★★★★★', 120)]
+-        { id: 5, type: 'group', work: true, name: 'LSPD', description: 'Interner Chat des Los Santos Police Department', role: 'admin', pinned: false, muted: false, unread: 1, createdAt: now, members: [member(ME, 'admin'), member('5550133'), member('5550144')] }
++        { id: 5, type: 'group', work: true, name: 'LSPD', description: 'Interner Chat des Los Santos Police Department', role: 'admin', pinned: false, muted: false, unread: 1, createdAt: now, members: [member(ME, 'admin'), member('5550133'), member('5550144')] },
++        { id: 6, type: 'channel', name: 'AutoPilot', role: 'member', description: '', pinned: false, muted: false, unread: 1, createdAt: now, members: [member(ME)] }
+```
+`~ resources/[selfcode]/flurfunk/ui/locales.js`
+```diff
+-        search: 'Suchen', all: 'Alle', unread: 'Ungelesen', groups: 'Gruppen', work: 'Arbeit', workGroup: 'Arbeitsgruppe', workHint: 'Mitglied wird man automatisch über den Job.',
++        search: 'Suchen', all: 'Alle', unread: 'Ungelesen', groups: 'Gruppen', work: 'Arbeit', workGroup: 'Arbeitsgruppe', channel: 'Offizieller Kanal', channelInfo: 'Über diesen Kanal bekommst du automatische Nachrichten.', readOnly: 'Auf diesen Kanal kannst du nicht antworten.', workHint: 'Mitgl
+-            notMember: 'Diese Person oder du ist nicht mehr in diesem Chat.', notAdmin: 'Das dürfen nur Admins.', nameMissing: 'Gib einen Namen ein.', noMembers: 'Wähle mindestens eine Person aus, die du hinzufügen kannst.', groupFull: 'Die Gruppe ist voll.',
++            notMember: 'Diese Person oder du ist nicht mehr in diesem Chat.', notAdmin: 'Das dürfen nur Admins.', readOnly: 'Auf diesen Kanal kannst du nicht antworten.', nameMissing: 'Gib einen Namen ein.', noMembers: 'Wähle mindestens eine Person aus, die du hinzufügen kannst.', groupFull: 'Di
+-        search: 'Search', all: 'All', unread: 'Unread', groups: 'Groups', work: 'Work', workGroup: 'Work group', workHint: 'Membership follows your job automatically.',
++        search: 'Search', all: 'All', unread: 'Unread', groups: 'Groups', work: 'Work', workGroup: 'Work group', channel: 'Official channel', channelInfo: 'This channel sends you automatic messages.', readOnly: 'You cannot reply to this channel.', workHint: 'Membership follows your job automaticall
+-            notMember: 'This person or you are no longer in this chat.', notAdmin: 'Only admins can do that.', nameMissing: 'Enter a name.', noMembers: 'Choose at least one person you can add.', groupFull: 'The group is full.',
++            notMember: 'This person or you are no longer in this chat.', notAdmin: 'Only admins can do that.', readOnly: 'You cannot reply to this channel.', nameMissing: 'Enter a name.', noMembers: 'Choose at least one person you can add.', groupFull: 'The group is full.',
+```
+`~ resources/[selfcode]/flurfunk/ui/script.js`
+```diff
+-    const titleOf = (chat) => (chat.type === 'group' ? chat.name : nameOf(peerOf(chat)));
++    const titleOf = (chat) => (chat.type === 'direct' ? nameOf(peerOf(chat)) : chat.name);
+-    const chatAvatar = (chat, size) => (chat.type === 'group' ? avatar({ key: 'g' + chat.id, name: chat.name, src: chat.avatar, group: true, work: chat.work }, size) : personAvatar(peerOf(chat), size));
++    const chatAvatar = (chat, size) => (chat.type === 'direct' ? personAvatar(peerOf(chat), size) : avatar({ key: 'g' + chat.id, name: chat.name, src: chat.avatar, group: true, work: chat.work }, size));
+-            const status = typing || (group ? current.members.map((member) => nameOf(member.number)).join(', ')
++            const status = current.type === 'channel' ? T.channel : typing || (group ? current.members.map((member) => nameOf(member.number)).join(', ')
+-            actions.replaceChildren(...(group ? [] : [iconButton('phone', T.call, () => createCall({ number: peerOf(current) }))]));
++            actions.replaceChildren(...(current.type !== 'direct' ? [] : [iconButton('phone', T.call, () => createCall({ number: peerOf(current) }))]));
+-            if (closed || !current || current.type === 'group' || !state.visible) return;
++            if (closed || !current || current.type !== 'direct' || !state.visible) return;
+```
+`~ resources/[selfcode]/rmc_autopilot_taxi/README.md`
+```diff
++- Optional: `flurfunk` für die Quittung nach der Fahrt (Nur-Lese-Kanal, `Config.Receipt`)
++
++8. Fahrt einmalig mit 1 bis 5 Sternen bewerten. Danach kommt die Quittung mit Strecke, Preis, Begleitung und Sternen in Flurfunk. Ohne Bewertung wird sie nach `Config.Receipt.autoSend` Sekunden ohne Sterne verschickt.
++
++## Fahr-KI
++- Bremst sanft vor Ziel, Kurven und Kreuzungen und sofort vor Autos, Fußgängern und Querverkehr.
++- Hält am rechten Fahrbahnrand mit Warnblinker und kommt nach, wenn der Fahrgast vor dem Einsteigen weiterläuft.
++- Steht etwas im Weg: warten (`blockPatience`), hupen, zurücksetzen, neu ansetzen. Umgesetzt wird erst beim dritten Mal.
+```
+`~ resources/[selfcode]/rmc_autopilot_taxi/client/app.lua`
+```diff
+-        ride = BuildTaxiPayload()
++        ride = BuildTaxiPayload(),
++        receipt = serverCallback('rmc_taxi:getReceipt')
++RegisterNUICallback('getReceipt', function(_, cb)
++    cb(serverCallback('rmc_taxi:getReceipt') or false)
++end)
++
++-- Ohne stars wird die Fahrt ohne Bewertung abgeschlossen
++RegisterNUICallback('rate', function(data, cb)
++    local ok, err = serverCallback('rmc_taxi:rate', type(data) == 'table' and data.stars or nil)
+```
+`~ resources/[selfcode]/rmc_autopilot_taxi/client/taxi.lua`
+```diff
++-- Haltepunkt am rechten Fahrbahnrand, aus Fahrtrichtung `from` gesehen. Ohne Treffer: Fahrbahnmitte.
++local function curbPoint(coords, from)
++    local found, node, heading = GetClosestVehicleNodeWithHeading(coords.x, coords.y, coords.z, NODE_ROAD, 3.0, 0)
++    if not found then return roadNode(coords) end
++    if not Config.Drive.curbside then return node end
++
++    local rad = math.rad(heading)
++    if -math.sin(rad) * (node.x - from.x) + math.cos(rad) * (node.y - from.y) < 0.0 then
++        heading = (heading + 180.0) % 360.0 -- wir kommen aus der anderen Richtung
++        rad = math.rad(heading)
+```
+`~ resources/[selfcode]/rmc_autopilot_taxi/config.lua`
+```diff
++-- ==============================
++--  Fahrtbegleitung + Quittung
++-- ==============================
++-- Jede Fahrt wird aus der Leitstelle von einer dieser Personen begleitet (Vorname Nachname)
++Config.Attendants = {
++    'Youssef Al-Masri',
++    'Omar Haddad',
++    'Karim Nassar',
++    'Layla Mansour',
++    'Samir Khalil',
+```
+`~ resources/[selfcode]/rmc_autopilot_taxi/server/main.lua`
+```diff
++-- rides[src] = { price, account, attendant, state = 'booked'|'riding', plate, netId, driverNetId, label, coords, shares }
++-- receipts[src] = abgeschlossene Fahrt, die noch nicht bewertet wurde. Genau eine Bewertung pro Fahrt.
++local receipts = {}
++local lastAttendant = {}
++-- ==============================
++--  Quittung + Bewertung
++-- ==============================
++
++local ACCOUNT_LABELS = { bank = 'Bank', money = 'Bar', black_money = 'Schwarzgeld' }
++
+```
+`~ resources/[selfcode]/rmc_autopilot_taxi/ui/app.js`
+```diff
++// Was der Autopilot gerade tut (payload.assist)
++const ASSIST = {
++    pedestrian: 'Bremst für Fußgänger',
++    crossing: 'Lässt Querverkehr vor',
++    traffic: 'Hält Abstand zum Verkehr',
++    blocked: 'Fahrbahn blockiert',
++    light: 'Wartet an der Ampel',
++    junction: 'Kreuzung voraus',
++    curve: 'Kurve voraus',
++    arriving: 'Gleich am Ziel'
+```
+`~ resources/[selfcode]/rmc_autopilot_taxi/ui/index.html`
+```diff
+-        <link rel="preconnect" href="https://fonts.googleapis.com" />
+-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet" />
+-        <div class="app" id="app" data-view="welcome">
+-            <div class="bg-glow"></div>
+-            <div class="bg-grain"></div>
++        <svg width="0" height="0" style="position: absolute" aria-hidden="true">
++            <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></symbol>
++            <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
++            <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 11-2.300-5.600M20 4v5h-5" /></symbol>
+```
+`~ resources/[selfcode]/rmc_autopilot_taxi/ui/style.css`
+```diff
+-* {
+-    margin: 0;
+-    padding: 0;
+-    box-sizing: border-box;
+-    -webkit-tap-highlight-color: transparent;
+-}
++@font-face { font-family: 'Manrope'; src: url('assets/manrope.woff2') format('woff2'); font-weight: 200 800; }
+-html,
+-body {
+-    width: 100%;
+```
+
 ## 2026-12-29 14:21 Uhr
 **+2** neu · **~10** geändert · **-0** gelöscht
 `+ resources/[selfcode]/flurfunk/ui/recorder.html`
@@ -4504,12 +4681,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"sozialstunden":{"url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"1552971083731181709","channelId":"1552971081491419187"},"basicneeds":{"url":"https://discord.com/api/webhooks/1552971931869777932/***","webhookId":"1552971931869777932","channelId":"141791768
 +{"webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652","channelId":"1551161570439208960"},"pepperspray":{"url":"https://discord.com/api/webhooks/1578547771214921769/***","webhookId":"1578547771214921769","channelId":"15785477690255
-```
-
-## 2026-12-25 06:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"esx_test":{"webhookId":"1557386332483887194","channelId":"1557386329686413342","url":"https://discord.com/api/webhooks/1557386332483887194/***"},"willkommen":{"webhookId":"1551161597853049005","channelId":"1551161595436990575","url":"https://discord.
-+{"webhooks":{"sozialstunden":{"url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"1552971083731181709","channelId":"1552971081491419187"},"basicneeds":{"url":"https://discord.com/api/webhooks/1552971931869777932/***","webhookId":"1552971931869777932","channelId":"141791768
 ```
