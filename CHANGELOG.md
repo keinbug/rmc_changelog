@@ -2,6 +2,18 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 10:20 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-29T01:09:20Z","webhooks":{"esx_jobs":{"webhookId":"1557386364578955274","url":"https://discord.com/api/webhooks/1557386364578955274/***","channelId":"1557386361172918374"},"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/157042741607609141
++{"updatedAt":"2026-12-29T09:00:56Z","webhooks":{"clothing_strip":{"channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***","webhookId":"1551161592467423353"},"esx_useractions":{"channelId":"1557386339866120252","url":"https://discord.com/api/webhooks/155738
+```
+
 ## 2026-12-29 03:21 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -4148,29 +4160,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"clothing_strip":{"channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***","webhookId":"1551161592467423353"},"sozialstunden":{"channelId":"1552971081491419187","url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"15529
 +{"categoryId":"1551161549018759170","updatedAt":"2026-12-24T09:00:55Z","webhooks":{"minijobs":{"webhookId":"1570426351809335326","channelId":"1570426349213188196","url":"https://discord.com/api/webhooks/1570426351809335326/***"},"joinleave":{"webhookId":"1570427416076091415","channelId":"1570427413
-```
-
-## 2026-12-24 00:20 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--            "backupTimestamp": 1797546375,
--            "id": 11,
--            "backupDate": "23_26_17_12_2026",
--            "backupFile": "banlist_23_26_17_12_2026.json"
--        },
--        {
--            "backupTimestamp": 1797632876,
-+            "backupDate": "23_29_19_12_2026",
--            "backupDate": "23_27_18_12_2026",
--            "backupFile": "banlist_23_27_18_12_2026.json"
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-23T17:01:30Z","categoryId":"1551161549018759170","webhooks":{"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879","channelId":"1551161580324921455"},"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/**
-+{"webhooks":{"clothing_strip":{"channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***","webhookId":"1551161592467423353"},"sozialstunden":{"channelId":"1552971081491419187","url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"15529
 ```
