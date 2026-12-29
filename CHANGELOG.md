@@ -2,6 +2,17 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 03:21 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+
 ## 2026-12-29 02:21 Uhr
 **+0** neu · **~21** geändert · **-11** gelöscht
 `~ ox.db-shm`
@@ -4162,28 +4173,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-12-23T17:01:30Z","categoryId":"1551161549018759170","webhooks":{"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879","channelId":"1551161580324921455"},"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/**
 +{"webhooks":{"clothing_strip":{"channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***","webhookId":"1551161592467423353"},"sozialstunden":{"channelId":"1552971081491419187","url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"15529
-```
-
-## 2026-12-23 21:21 Uhr
-**+0** neu · **~3** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char4:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c": [
-+    "char2:726b2e82f8613191a738a5158a2b2cd5c7dbeea1": [
--            "value": 300,
--            "receiver_name": "Bank (Kartenkauf)",
--            "type": "card_purchase",
--            "date": "2026/12/09 - 03:20:36",
--            "reason": "Kartenkauf: Gold Card",
--            "receiver_identifier": "bank",
--            "sender_name": "Damon Bourne",
--            "sender_identifier": "char4:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c"
 ```
