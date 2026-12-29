@@ -2,6 +2,18 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 18:20 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-29T09:00:56Z","webhooks":{"clothing_strip":{"channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***","webhookId":"1551161592467423353"},"esx_useractions":{"channelId":"1557386339866120252","url":"https://discord.com/api/webhooks/155738
++{"categoryId":"1551161549018759170","webhooks":{"marriage":{"webhookId":"1467556382038429901","url":"https://discord.com/api/webhooks/1467556382038429901/***","channelId":"1467556343492640830"},"frak":{"webhookId":"1552971096847028264","url":"https://discord.com/api/webhooks/1552971096847028264/***
+```
+
 ## 2026-12-29 15:21 Uhr
 **+2** neu · **~14** geändert · **-0** gelöscht
 `+ resources/[selfcode]/rmc_autopilot_taxi/ui/assets/manrope-LICENSE.txt`
@@ -4673,12 +4685,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652","channelId":"1551161570439208960"},"pepperspray":{"url":"https://discord.com/api/webhooks/1578547771214921769/***","webhookId":"1578547771214921769","channelId":"15785477690255
 +{"categoryId":"1551161549018759170","updatedAt":"2026-12-25T17:01:18Z","webhooks":{"hotdog":{"webhookId":"1474547103081566412","url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979"},"minijobs":{"webhookId":"1570426351809335326","url":"https://discord.com
-```
-
-## 2026-12-25 10:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"sozialstunden":{"url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"1552971083731181709","channelId":"1552971081491419187"},"basicneeds":{"url":"https://discord.com/api/webhooks/1552971931869777932/***","webhookId":"1552971931869777932","channelId":"141791768
-+{"webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652","channelId":"1551161570439208960"},"pepperspray":{"url":"https://discord.com/api/webhooks/1578547771214921769/***","webhookId":"1578547771214921769","channelId":"15785477690255
 ```
