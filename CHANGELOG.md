@@ -2,6 +2,30 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 21:21 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
++        {
++            "date": "2026/12/29 - 20:42:44",
++            "sender_identifier": "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5",
++            "type": "withdraw",
++            "receiver_name": "cd_garage",
++            "reason": "Fahrzeugrückgabegebühr",
++            "receiver_identifier": "cd_garage",
++            "sender_name": "Sofia Rossi",
++            "value": 500
++        },
+```
+
 ## 2026-12-29 20:21 Uhr
 **+8** neu · **~9** geändert · **-0** gelöscht
 `+ resources/[selfcode]/rmc_core/client/owner_panel.lua`
@@ -4761,12 +4785,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[stream]/[mlo]/[tstudio]/tstudio_zaddon_xmas/stream/ytyp/tstudio_parks_xmas_assets.ytyp`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-26 10:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"esx_chat":{"channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***","webhookId":"1557386337580220497"},"adminjail":{"channelId":"1551161575690211428","url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"155116157800979
-+{"updatedAt":"2026-12-26T09:00:42Z","webhooks":{"versicherung":{"channelId":"1535733166138990602","url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186921898004"},"default":{"channelId":"1551161550096699392","url":"https://discord.com/api/webhooks/1551161552537653
 ```
