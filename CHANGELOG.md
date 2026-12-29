@@ -2,6 +2,128 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 14:21 Uhr
+**+2** neu · **~10** geändert · **-0** gelöscht
+`+ resources/[selfcode]/flurfunk/ui/recorder.html`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/flurfunk/ui/recorder.js`
+```diff
++ Neue Datei
+```
+`~ resources/[selfcode]/flurfunk/README.md`
+```diff
+-- **`Config.AllowedMediaHosts` ausfüllen.** Ist die Liste leer, sind Bilder von jeder https-Adresse erlaubt. Ein Cheater könnte dann Links zu seinem eigenen Server verschicken und IP-Adressen von Mitspielern sammeln. Trag den Upload-Anbieter aus deiner LB-Phone-Config und den GIF-Anbieter ein.
++- **`Config.AllowedMediaHosts` ausfüllen.** Ist die Liste leer, sind Bilder von jeder https-Adresse erlaubt. Gruppenbilder lassen sich per URL setzen, und Cheater können beliebige Links verschicken. So könnte jemand auf seinen eigenen Server verlinken und IP-Adressen von Mitspielern sammeln. Tra
++- **Mikrofon:** Bei der ersten Sprachnachricht fragt FiveM jeden Spieler einmal pro Server, ob `flurfunk` das Mikrofon nutzen darf. Mit F8 öffnen und auf „Allow“ klicken.
++- **Arbeitsgruppen:** Jobnamen und Ränge in `Config.WorkGroups` mit deiner Tabelle `jobs`/`job_grades` abgleichen.
++## Arbeitsgruppen
++
++LSPD (`police`) und LSMD (`ambulance`) sind voreingestellt, weitere Jobs trägst du in `Config.WorkGroups` ein. Die Mitglieder folgen dem ESX-Job: Wer eingestellt wird, ist sofort drin, wer den Job verliert, sofort raus. War jemand beim Jobverlust offline, gilt das ab dem nächsten Login. Neue Mitg
++
++| `ui/recorder.js` | Sprachaufnahme im eigenen NUI-Fenster, weil LB Phone das Mikrofon nicht an Apps weitergibt |
+```
+`~ resources/[selfcode]/flurfunk/client/client.lua`
+```diff
+-    de = { image = "📷 Foto", video = "🎬 Video", gif = "GIF", voice = "🎤 Sprachnachricht", location = "📍 Standort", added = "%s hat dich zur Gruppe hinzugefügt" },
+-    en = { image = "📷 Photo", video = "🎬 Video", gif = "GIF", voice = "🎤 Voice message", location = "📍 Location", added = "%s added you to the group" }
++    de = { image = "📷 Foto", video = "🎬 Video", gif = "GIF", voice = "🎤 Sprachnachricht", location = "📍 Standort", added = "%s hat dich zur Gruppe hinzugefügt", work = "Du bist jetzt in dieser Arbeitsgruppe" },
++    en = { image = "📷 Photo", video = "🎬 Video", gif = "GIF", voice = "🎤 Voice message", location = "📍 Location", added = "%s added you to the group", work = "You are now in this work group" }
+-        notify(data.group, texts.added:format(data.by), data.avatar)
++        notify(data.group, data.by and texts.added:format(data.by) or texts.work, data.avatar)
+```
+`~ resources/[selfcode]/flurfunk/config.lua`
+```diff
++-- Arbeitsgruppen --------------------------------------------------------------
++-- Wer einen der Jobs hat, ist automatisch Mitglied und fliegt beim Jobwechsel
++-- wieder raus. Niemand kann von Hand hinzugefügt oder entfernt werden.
++--   id          eindeutig, nach dem Livegang nicht mehr ändern (max. 40 Zeichen)
++--   name        Anzeigename (max. 40 Zeichen)
++--   jobs        ESX-Jobnamen, auch Off-Duty-Jobs. Fehlt der Off-Duty-Job hier,
++--               verlässt man die Gruppe bei jedem Dienstende.
++--   adminGrades ESX-Rangnamen (grade_name), die Bild und Beschreibung ändern
++--               und fremde Nachrichten löschen dürfen
++Config.WorkGroups = {
+```
+`~ resources/[selfcode]/flurfunk/fxmanifest.lua`
+```diff
+-ui_page "ui/index.html"
++-- Unsichtbares Fenster nur für Sprachaufnahmen. Die App selbst lädt LB Phone aus ui/index.html.
++ui_page "ui/recorder.html"
+```
+`~ resources/[selfcode]/flurfunk/server/bridge.lua`
+```diff
+-function Bridge.GetCharacterName(src)
++local function getPlayer(src)
+-    local xPlayer = ESX and ESX.GetPlayerFromId(src)
++    return ESX and ESX.GetPlayerFromId(src)
++end
++
++---Charaktername aus ESX, dient als erster Profilname
++---@param src number
++---@return string?
++function Bridge.GetCharacterName(src)
+```
+`~ resources/[selfcode]/flurfunk/server/server.lua`
+```diff
++-- Arbeitsgruppen sind normale Gruppen mit festem direct_key, z. B. "job:police"
++local workGroups = {} -- [direct_key] = { chatId, jobs, adminGrades }
++
++-- Arbeitsgruppen ------------------------------------------------------------------
++
++local function toSet(list)
++    local set = {}
++    for _, value in ipairs(list or {}) do set[value] = true end
++    return set
++end
+```
+`~ resources/[selfcode]/flurfunk/ui/dev.js`
+```diff
++    document.head.append(Object.assign(document.createElement('script'), { src: 'recorder.js' }));
+-        4: [message(4, '5550133', 'text', 'Danke dir!', 86400 * 3)]
++        4: [message(4, '5550133', 'text', 'Danke dir!', 86400 * 3)],
++        5: [message(5, '5550133', 'text', 'Streife 2 übernimmt Vinewood.', 300)]
+-        { id: 4, type: 'direct', role: 'member', description: '', pinned: false, muted: false, unread: 0, createdAt: now, members: [member(ME), member('5550133')] }
++        { id: 4, type: 'direct', role: 'member', description: '', pinned: false, muted: false, unread: 0, createdAt: now, members: [member(ME), member('5550133')] },
++        { id: 5, type: 'group', work: true, name: 'LSPD', description: 'Interner Chat des Los Santos Police Department', role: 'admin', pinned: false, muted: false, unread: 1, createdAt: now, members: [member(ME, 'admin'), member('5550133'), member('5550144')] }
+-        updateGroup({ chatId, name, description }) { Object.assign(chat(chatId), { name, description }); return true; },
++        updateGroup({ chatId, name, description, avatar }) { Object.assign(chat(chatId), { name, description, avatar: avatar ?? chat(chatId).avatar }); return true; },
+```
+`~ resources/[selfcode]/flurfunk/ui/locales.js`
+```diff
+-        search: 'Suchen', all: 'Alle', unread: 'Ungelesen', groups: 'Gruppen',
++        search: 'Suchen', all: 'Alle', unread: 'Ungelesen', groups: 'Gruppen', work: 'Arbeit', workGroup: 'Arbeitsgruppe', workHint: 'Mitglied wird man automatisch über den Job.',
+-        profile: 'Profil', name: 'Name', about: 'Info', aboutHint: 'Was gibt’s Neues?', yourNumber: 'Deine Nummer', save: 'Speichern', saved: 'Gespeichert', cancel: 'Abbrechen', changePhoto: 'Foto ändern', removePhoto: 'Foto entfernen',
+-        recording: 'Aufnahme läuft', sending: 'Wird gesendet …', back: 'Zurück', send: 'Senden', attach: 'Anhängen', more: 'Mehr', close: 'Schließen', play: 'Abspielen', retry: 'Erneut versuchen', loadFailed: 'Flurfunk konnte nicht laden',
++        profile: 'Profil', name: 'Name', about: 'Info', aboutHint: 'Was gibt’s Neues?', yourNumber: 'Deine Nummer', save: 'Speichern', saved: 'Gespeichert', cancel: 'Abbrechen', changePhoto: 'Foto ändern', removePhoto: 'Foto entfernen', imageUrl: 'Bild per URL', apply: 'Übernehmen',
++        recording: 'Aufnahme läuft', micPrompt: 'Drück F8 und erlaube das Mikrofon.', sending: 'Wird gesendet …', back: 'Zurück', send: 'Senden', attach: 'Anhängen', more: 'Mehr', close: 'Schließen', play: 'Abspielen', retry: 'Erneut versuchen', loadFailed: 'Flurfunk konnte nicht laden',
+-            badLink: 'Medien aus dieser Quelle sind nicht erlaubt.', tooFast: 'Nicht so schnell. Warte ein paar Sekunden.', blocked: 'Du kannst dieser Person nicht schreiben.', youBlocked: 'Hebe zuerst die Blockierung auf.', empty: 'Die Nachricht ist leer.',
+-            mic: 'Kein Zugriff auf das Mikrofon.', upload: 'Die Aufnahme konnte nicht hochgeladen werden.', kicked: 'Du bist nicht mehr in dieser Gruppe.'
++            badLink: 'Medien aus dieser Quelle sind nicht erlaubt.', badUrl: 'Der Link muss mit https:// beginnen.', noImage: 'Unter diesem Link wurde kein Bild gefunden.', tooFast: 'Nicht so schnell. Warte ein paar Sekunden.', blocked: 'Du kannst dieser Person nicht schreiben.', youBlocked: 'Hebe 
++            mic: 'Kein Zugriff auf das Mikrofon. Erlaube es in der FiveM-Abfrage.', micMissing: 'Kein Mikrofon gefunden.', workGroup: 'Mitglieder dieser Gruppe bestimmt der Job.', upload: 'Die Aufnahme konnte nicht hochgeladen werden.', kicked: 'Du bist nicht mehr in dieser Gruppe.'
+```
+`~ resources/[selfcode]/flurfunk/ui/script.js`
+```diff
++        link: '<path d="M10 14a4 4 0 0 0 6 .5l3-3a4.200 4.200 0 0 0-6-6l-1.500 1.500M14 10a4 4 0 0 0-6-.5l-3 3a4.200 4.200 0 0 0 6 6l1.500-1.500"/>',
+-        const label = /^[+\d]/.test(entry.name) ? '#' : initials.join('').toUpperCase();
++        const label = entry.work ? [...words[0]].slice(0, 4).join('') : /^[+\d]/.test(entry.name) ? '#' : initials.join('').toUpperCase();
+-        return h('div.avatar', { class: `${size} ${entry.group ? 'group' : ''}`, style: `background:${COLORS[hash(entry.key) % COLORS.length]}` }, label, image);
++        return h('div.avatar', { class: `${size} ${entry.group ? 'group' : ''} ${entry.work ? 'work' : ''}`, style: `background:${COLORS[hash(entry.key) % COLORS.length]}` }, label, image);
+-    const chatAvatar = (chat, size) => (chat.type === 'group' ? avatar({ key: 'g' + chat.id, name: chat.name, src: chat.avatar, group: true }, size) : personAvatar(peerOf(chat), size));
++    const chatAvatar = (chat, size) => (chat.type === 'group' ? avatar({ key: 'g' + chat.id, name: chat.name, src: chat.avatar, group: true, work: chat.work }, size) : personAvatar(peerOf(chat), size));
+-            chips.replaceChildren(...['all', 'unread', 'groups'].map((key) =>
++            const hasWork = state.chats.some((chat) => chat.work);
++            if (!hasWork && state.filter === 'work') state.filter = 'all';
+```
+`~ resources/[selfcode]/flurfunk/ui/styles.css`
+```diff
++.note { padding: 0 1.1rem .5rem; font-size: .86rem; color: var(--muted); }
++.avatar.work { font-size: .92rem; }
++.avatar.s.work { font-size: .7rem; }
++.avatar.l.work { font-size: 1.9rem; }
+```
+
 ## 2026-12-29 13:21 Uhr
 **+17** neu · **~3** geändert · **-41** gelöscht
 `+ resources/[selfcode]/flurfunk/README.md`
@@ -4390,25 +4512,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"esx_test":{"webhookId":"1557386332483887194","channelId":"1557386329686413342","url":"https://discord.com/api/webhooks/1557386332483887194/***"},"willkommen":{"webhookId":"1551161597853049005","channelId":"1551161595436990575","url":"https://discord.
 +{"webhooks":{"sozialstunden":{"url":"https://discord.com/api/webhooks/1552971083731181709/***","webhookId":"1552971083731181709","channelId":"1552971081491419187"},"basicneeds":{"url":"https://discord.com/api/webhooks/1552971931869777932/***","webhookId":"1552971931869777932","channelId":"141791768
-```
-
-## 2026-12-25 00:20 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--            "backupDate": "23_29_19_12_2026",
--            "id": 11,
--            "backupTimestamp": 1797719349,
--            "backupFile": "banlist_23_29_19_12_2026.json"
--        },
--        {
--            "backupDate": "23_31_19_12_2026",
--            "id": 11,
--            "backupTimestamp": 1797719474,
--            "backupFile": "banlist_23_31_19_12_2026.json"
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"willkommen":{"webhookId":"1551161597853049005","channelId":"1551161595436990575","url":"https://discord.com/api/webhooks/1551161597853049005/***"},"chopshop":{"webhookId":"1552971074814218312","channelId":"1552971071882399744","url":"https://discord.com/api/webhooks/155297107481421831
-+{"categoryId":"1551161549018759170","webhooks":{"esx_test":{"webhookId":"1557386332483887194","channelId":"1557386329686413342","url":"https://discord.com/api/webhooks/1557386332483887194/***"},"willkommen":{"webhookId":"1551161597853049005","channelId":"1551161595436990575","url":"https://discord.
 ```
