@@ -2,6 +2,30 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 19:21 Uhr
+**+0** neu · **~3** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
+-        {
+-            "sender_identifier": "char1:dcdd8750773c33c2ce3ff658853fe0c909367dba",
+-            "receiver_name": "cd_garage",
+-            "type": "withdraw",
+-            "sender_name": "Jayden Anderson",
+-            "date": "2026/09/25 - 21:55:44",
+-            "receiver_identifier": "cd_garage",
+-            "value": 500,
+-            "reason": "Fahrzeugrückgabegebühr"
+```
+
 ## 2026-12-29 18:20 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -4677,12 +4701,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","updatedAt":"2026-12-25T17:01:18Z","webhooks":{"hotdog":{"webhookId":"1474547103081566412","url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979"},"minijobs":{"webhookId":"1570426351809335326","url":"https://discord.com
 +{"webhooks":{"esx_chat":{"channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***","webhookId":"1557386337580220497"},"adminjail":{"channelId":"1551161575690211428","url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"155116157800979
-```
-
-## 2026-12-25 18:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/***","webhookId":"1551161573194731652","channelId":"1551161570439208960"},"pepperspray":{"url":"https://discord.com/api/webhooks/1578547771214921769/***","webhookId":"1578547771214921769","channelId":"15785477690255
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-25T17:01:18Z","webhooks":{"hotdog":{"webhookId":"1474547103081566412","url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979"},"minijobs":{"webhookId":"1570426351809335326","url":"https://discord.com
 ```
