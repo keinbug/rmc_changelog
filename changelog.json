@@ -2,128 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-14T19:24:17+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 5,
-        "deleted": 0,
-        "total": 80622
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_core/client/troll.lua",
-        "resources/[selfcode]/rmc_core/config.lua",
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-        "resources/[selfcode]/rmc_core/fxmanifest.lua",
-        "resources/[selfcode]/rmc_core/server/troll.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_core/client/troll.lua",
-          "status": "M",
-          "lines": [
-            "+            {",
-            "+                title = 'NPC-Prügel',",
-            "+                description = 'Ein Passant in der Nähe wird aggressiv und schlägt das Ziel',",
-            "+                icon = 'hand-fist',",
-            "+                onSelect = function() openTargetMenu('npcpruegel', 'NPC-Prügel') end,",
-            "+            },",
-            "+",
-            "+local pruegelSession = 0",
-            "+local pruegelActive = nil",
-            "+",
-            "+local function isAmbientCivilian(ped, selfPed)",
-            "+    if not ped or ped == 0 or ped == selfPed or not DoesEntityExist(ped) then return false end",
-            "+    if IsPedAPlayer(ped) or not IsPedHuman(ped) then return false end",
-            "+    if IsPedDeadOrDying(ped, true) or IsPedInAnyVehicle(ped, false) then return false end",
-            "+    if IsEntityAMissionEntity(ped) then return false end",
-            "+    local ptype = GetPedType(ped)",
-            "+    return ptype == 4 or ptype == 5",
-            "+end",
-            "+",
-            "+local function findAmbientPed(origin, maxDist, selfPed)",
-            "+    local best, bestDist",
-            "+    local peds = GetGamePool('CPed')",
-            "+    for i = 1, #peds do",
-            "+        local ped = peds[i]",
-            "+        if isAmbientCivilian(ped, selfPed) then",
-            "+            local dist = #(GetEntityCoords(ped) - origin)",
-            "+            if dist <= maxDist and (not bestDist or dist < bestDist) then",
-            "+                best = ped",
-            "+                bestDist = dist",
-            "+            end",
-            "+        end",
-            "+    end",
-            "+    return best",
-            "+end",
-            "+",
-            "+local function releasePruegelPed()",
-            "+    local data = pruegelActive",
-            "+    pruegelActive = nil",
-            "+    if not data then return end",
-            "+    local ped = data.ped",
-            "+    if not ped or ped == 0 or not DoesEntityExist(ped) then return end",
-            "+    ClearPedTasks(ped)",
-            "+    SetEntityInvincible(ped, false)",
-            "+    SetPedCanRagdoll(ped, true)",
-            "+    SetPedKeepTask(ped, false)",
-            "+    SetBlockingOfNonTemporaryEvents(ped, false)",
-            "+    if data.relGroup then",
-            "+        SetPedRelationshipGroupHash(ped, data.relGroup)",
-            "+    end",
-            "+    SetPedAsNoLongerNeeded(ped)",
-            "+end",
-            "+",
-            "+RegisterNetEvent('rmc_core:troll:npcpruegel', function()",
-            "+    CreateThread(function()",
-            "+        local cfg = C.NpcPruegel or {}",
-            "+        local durationMs = math.max(1, tonumber(cfg.DurationSec) or 45) * 1000",
-            "+        local radius = tonumber(cfg.SearchRadius) or 80.0",
-            "+",
-            "+        releasePruegelPed()",
-            "+        pruegelSession = pruegelSession + 1"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_core/config.lua",
-          "status": "M",
-          "lines": [
-            "-    -- NPC-Prügel: ein vernetzter NPC schlägt das Ziel (für alle in der Nähe sichtbar)",
-            "+    -- NPC-Prügel: ein Passant in der Nähe wird aggressiv (kein Spawn, für alle sichtbar)",
-            "-        Model = 'mp_m_freemode_01',",
-            "-        SpawnDistance = 2.5,",
-            "+        SearchRadius = 80.0,"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"webhooks\":{\"afk\":{\"webhookId\":\"1512475306554953789\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"channelId\":\"1512475286229356617\"},\"esx_chat\":{\"webhookId\":\"1557386337580220497\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"channelId\":\"1557386335512305664\"},\"versicherung\":{\"webhookId\":\"1457180941750632469\",\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"channelId\":\"1457180906816012401\"},\"esx_resources\":{\"webhookId\":\"1557386349395583076\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"channelId\":\"1557386346782265425\"},\"adminjail\":{\"webhookId\":\"1551161578009796630\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"channelId\":\"1551161575690211428\"},\"basicneeds\":{\"webhookId\":\"1552971931869777932\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"channelId\":\"1417917687723724872\"},\"support\":{\"webhookId\":\"1552971101741654046\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"channelId\":\"1552971099317211136\"},\"esx_test\":{\"webhookId\":\"1557386332483887194\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"channelId\":\"1557386329686413342\"},\"doors\":{\"webhookId\":\"1559665847771988080\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"channelId\":\"1559665845330907296\"},\"freecam_photo\":{\"webhookId\":\"1551520132319412284\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"channelId\":\"1551520126367572008\"},\"einreise\":{\"webhookId\":\"1552971088328392714\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"channelId\":\"1552971085937381431\"},\"chopshop\":{\"webhookId\":\"1552971074814218312\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"channelId\":\"1552971071882399744\"},\"esx_jobs\":{\"webhookId\":\"1557386364578955274\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"channelId\":\"1557386361172918374\"},\"frak\":{\"webhookId\":\"1552971096847028264\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"channelId\":\"1552971094267527169\"},\"hotdog\":{\"webhookId\":\"1474547103081566412\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"channelId\":\"1474547082076622979\"},\"faction\":{\"webhookId\":\"1551161573194731652\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"channelId\":\"1551161570439208960\"},\"esx_paycheck\":{\"webhookId\":\"1557386357381533816\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"channelId\":\"1557386352226598913\"},\"willkommen\":{\"webhookId\":\"1551161597853049005\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"channelId\":\"1551161595436990575\"},\"troll\":{\"webhookId\":\"1552971107500433498\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"channelId\":\"1552971103910236172\"},\"me\":{\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"channelId\":\"1513950191936344245\"},\"ausbluten\":{\"webhookId\":\"1552971079239077968\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"channelId\":\"1552971076718297200\"},\"clothing_strip\":{\"webhookId\":\"1551161592467423353\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"channelId\":\"1551161585614061618\"},\"esx_useractions\":{\"webhookId\":\"1557386342755991582\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"channelId\":\"1557386339866120252\"},\"sperrzone\":{\"webhookId\":\"1552971115209564220\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"channelId\":\"1552971110457286766\"},\"lager\":{\"webhookId\":\"1551161582942158879\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"channelId\":\"1551161580324921455\"},\"join\":{\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"channelId\":\"1448120760391565352\"},\"default\":{\"webhookId\":\"1551161552537653269\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"channelId\":\"1551161550096699392\"},\"bell\":{\"webhookId\":\"1471556835994767400\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"channelId\":\"1471556817061544068\"},\"staff\":{\"webhookId\":\"1552971123233394708\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"channelId\":\"1552971120460828763\"},\"sozialstunden\":{\"webhookId\":\"1552971083731181709\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"channelId\":\"1552971081491419187\"},\"esx\":{\"webhookId\":\"1557386326951592027\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"channelId\":\"1420103430562910370\"},\"txadmin\":{\"webhookId\":\"1552989826213617715\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"channelId\":\"1552989823604756600\"},\"marriage\":{\"webhookId\":\"1467556382038429901\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"channelId\":\"1467556343492640830\"}},\"updatedAt\":\"2026-10-14T16:02:40Z\",\"categoryId\":\"1551161549018759170\"}",
-            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-10-14T16:53:04Z\",\"webhooks\":{\"staff\":{\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"webhookId\":\"1552971123233394708\",\"channelId\":\"1552971120460828763\"},\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\",\"channelId\":\"1513950191936344245\"},\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"webhookId\":\"1474547103081566412\",\"channelId\":\"1474547082076622979\"},\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"webhookId\":\"1559665847771988080\",\"channelId\":\"1559665845330907296\"},\"bell\":{\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"webhookId\":\"1471556835994767400\",\"channelId\":\"1471556817061544068\"},\"esx_chat\":{\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"webhookId\":\"1557386337580220497\",\"channelId\":\"1557386335512305664\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"webhookId\":\"1557386364578955274\",\"channelId\":\"1557386361172918374\"},\"sperrzone\":{\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"1552971115209564220\",\"channelId\":\"1552971110457286766\"},\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"webhookId\":\"1551161582942158879\",\"channelId\":\"1551161580324921455\"},\"willkommen\":{\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"webhookId\":\"1551161597853049005\",\"channelId\":\"1551161595436990575\"},\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"webhookId\":\"1551161552537653269\",\"channelId\":\"1551161550096699392\"},\"afk\":{\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\",\"channelId\":\"1512475286229356617\"},\"adminjail\":{\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"webhookId\":\"1551161578009796630\",\"channelId\":\"1551161575690211428\"},\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"webhookId\":\"1557386326951592027\",\"channelId\":\"1420103430562910370\"},\"frak\":{\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"webhookId\":\"1552971096847028264\",\"channelId\":\"1552971094267527169\"},\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"webhookId\":\"1552971107500433498\",\"channelId\":\"1552971103910236172\"},\"marriage\":{\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"webhookId\":\"1467556382038429901\",\"channelId\":\"1467556343492640830\"},\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"webhookId\":\"1552971088328392714\",\"channelId\":\"1552971085937381431\"},\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"webhookId\":\"1552971101741654046\",\"channelId\":\"1552971099317211136\"},\"clothing_strip\":{\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"webhookId\":\"1551161592467423353\",\"channelId\":\"1551161585614061618\"},\"chopshop\":{\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"webhookId\":\"1552971074814218312\",\"channelId\":\"1552971071882399744\"},\"join\":{\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"webhookId\":\"1552971091771924552\",\"channelId\":\"1448120760391565352\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"webhookId\":\"1552971079239077968\",\"channelId\":\"1552971076718297200\"},\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1457180941750632469/***\",\"webhookId\":\"1457180941750632469\",\"channelId\":\"1457180906816012401\"},\"esx_test\":{\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"webhookId\":\"1557386332483887194\",\"channelId\":\"1557386329686413342\"},\"esx_paycheck\":{\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"webhookId\":\"1557386357381533816\",\"channelId\":\"1557386352226598913\"},\"faction\":{\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\",\"channelId\":\"1551161570439208960\"},\"txadmin\":{\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"webhookId\":\"1552989826213617715\",\"channelId\":\"1552989823604756600\"},\"basicneeds\":{\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"webhookId\":\"1552971931869777932\",\"channelId\":\"1417917687723724872\"},\"esx_useractions\":{\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"webhookId\":\"1557386342755991582\",\"channelId\":\"1557386339866120252\"},\"esx_resources\":{\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"webhookId\":\"1557386349395583076\",\"channelId\":\"1557386346782265425\"},\"sozialstunden\":{\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"1552971083731181709\",\"channelId\":\"1552971081491419187\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"webhookId\":\"1551520132319412284\",\"channelId\":\"1551520126367572008\"}}}"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua",
-          "status": "M",
-          "lines": [
-            "-author 'RMC'\r",
-            "+author 'Kein_Bug'\r"
-          ]
-        },
-        {
-          "path": "resources/[selfcode]/rmc_core/server/troll.lua",
-          "status": "M",
-          "lines": [
-            "+    npcpruegel     = true,"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-14T20:24:18+02:00",
       "initial": false,
       "counts": {
@@ -186687,6 +186565,471 @@
           "status": "D",
           "lines": [
             "- Gelöscht"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-29T01:21:19+01:00",
+      "initial": false,
+      "counts": {
+        "added": 7,
+        "modified": 22,
+        "deleted": 0,
+        "total": 68131
+      },
+      "truncated": false,
+      "added": [
+        "resources/[manuell_start]/ox_inventory/modules/rmc/client.lua",
+        "resources/[selfcode]/rmc_core/client/interact.lua",
+        "resources/[selfcode]/rmc_core/client/kontextmenu.lua",
+        "resources/[selfcode]/rmc_core/client/taskbar.lua",
+        "resources/[selfcode]/rmc_core/html/photo/interact.css",
+        "resources/[selfcode]/rmc_core/html/photo/interact.js",
+        "resources/[selfcode]/rmc_core/server/interact.lua"
+      ],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[manuell_start]/ox_inventory/client.lua",
+        "resources/[manuell_start]/ox_inventory/data/items.lua",
+        "resources/[manuell_start]/ox_inventory/data/shops.lua",
+        "resources/[manuell_start]/ox_inventory/fxmanifest.lua",
+        "resources/[manuell_start]/ox_inventory/init.lua",
+        "resources/[manuell_start]/ox_inventory/modules/crafting/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/inventory/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/ownedshops/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/shops/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/throw/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/utils/client.lua",
+        "resources/[okok]/okokBanking/cl_utils.lua",
+        "resources/[okok]/okokBanking/config.lua",
+        "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/fxmanifest.lua",
+        "resources/[selfcode]/rmc_core/html/photo/index.html",
+        "resources/[selfcode]/rmc_core/html/photo/personalmenu.css",
+        "resources/[selfcode]/rmc_core/html/photo/personalmenu.js"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/rmc/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/interact.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/kontextmenu.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/taskbar.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/interact.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/interact.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/interact.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/client.lua",
+          "status": "M",
+          "lines": [
+            "+require 'modules.rmc.client' -- Menüs, Texte und Schilder von rmc_core",
+            "-\t\t\tif not shared.target and entityType == 3 then",
+            "+\t\t\tif entityType == 3 then"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/items.lua",
+          "status": "M",
+          "lines": [
+            "-['redpods'] = {",
+            "+\t['redpods'] = {",
+            "+\t['powerbank'] = {",
+            "+    label = 'PowerBank',",
+            "+    weight = 60,",
+            "+    stack = false, -- alle PowerBanks haben ihren eigenen Akku",
+            "+    close = true,",
+            "+    description = 'Portable Auflader für elektronische Geräte.',",
+            "+\t},",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/data/shops.lua",
+          "status": "M",
+          "lines": [
+            "+\t\t\t{ name = 'redpods', price = 1000 },",
+            "+\t\t\t{ name = 'powerbank', price = 250 },"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-    'interact',"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/init.lua",
+          "status": "M",
+          "lines": [
+            "-if shared.target and GetResourceState('ox_target') ~= 'started' then",
+            "-    shared.target = false",
+            "-    warn('ox_target is not loaded - it should start before ox_inventory')",
+            "-end",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/crafting/client.lua",
+          "status": "M",
+          "lines": [
+            "+local Target = require 'modules.rmc.client'",
+            "-    \t\t\t\texports.ox_target:addBoxZone(zone)",
+            "+    \t\t\t\tTarget:addBoxZone(zone)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/inventory/client.lua",
+          "status": "M",
+          "lines": [
+            "+local Target = require 'modules.rmc.client'",
+            "-if shared.target then",
+            "-    exports.ox_target:addModel(Inventory.Dumpsters, {",
+            "-        icon = 'fas fa-dumpster',",
+            "-        label = locale('search_dumpster'),",
+            "-        onSelect = function(data) return Inventory.OpenDumpster(data.entity) end,",
+            "-        distance = 2",
+            "-    })",
+            "+Target:addModel(Inventory.Dumpsters, {",
+            "+    icon = 'fas fa-dumpster',",
+            "+    label = locale('search_dumpster'),",
+            "+    onSelect = function(data) return Inventory.OpenDumpster(data.entity) end,",
+            "+    distance = 2",
+            "+})",
+            "-    exports.ox_target:addGlobalVehicle({",
+            "+if shared.target then",
+            "+    Target:addGlobalVehicle({",
+            "-                exports.ox_target:removeZone(evidence.zoneId)",
+            "+                Target:removeZone(evidence.zoneId)",
+            "-                exports.ox_target:removeZone(stash.zoneId)",
+            "+                Target:removeZone(stash.zoneId)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/ownedshops/client.lua",
+          "status": "M",
+          "lines": [
+            "-    Kaufbare Shops – Clientteil (Verwaltung über ox_lib)",
+            "+    Kaufbare Shops – Clientteil (Menüs über rmc_core, siehe modules/rmc/client.lua)",
+            "+                arrow = true,",
+            "+            arrow = true,",
+            "+            arrow = true,"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/shops/client.lua",
+          "status": "M",
+          "lines": [
+            "+local Target = require 'modules.rmc.client'\r",
+            "-        exports['interact']:Close()\r",
+            "+        lib.hideTextUI()\r",
+            "-            if activeShopPoint then exports['interact']:Close() end\r",
+            "-            exports['interact']:Open('E', point.shopLabel)\r",
+            "+            lib.showTextUI(('[E] %s'):format(point.shopLabel))\r",
+            "+\tshop.model = shopData.model -- Automaten gehen immer, auch ohne inventory:target\r",
+            "+\r",
+            "-\t\tshop.model = shopData.model\r",
+            "-\t\texports.ox_target:addLocalEntity(entity, {\r",
+            "+\t\tTarget:addLocalEntity(entity, {\r",
+            "-\texports.ox_target:removeLocalEntity(entity)\r",
+            "+\tTarget:removeLocalEntity(entity)\r",
+            "-            exports.ox_target:removeZone(shop.zoneId)\r",
+            "+            Target:removeZone(shop.zoneId)\r",
+            "-\t\tif shared.target then\r",
+            "-\t\t\tif shop.model then\r",
+            "-\t\t\t\tif not hasShopAccess(shop) then goto skipLoop end\r",
+            "-\r",
+            "-\t\t\t\texports.ox_target:removeModel(shop.model, shop.name)\r",
+            "-\t\t\t\texports.ox_target:addModel(shop.model, {\r",
+            "-                    {\r",
+            "-                        name = shop.name,\r",
+            "-                        icon = shop.icon or 'fas fa-shopping-basket',\r",
+            "-                        label = label,\r",
+            "-                        onSelect = function()\r",
+            "-                            client.shopInteract(type, nil)\r",
+            "-                        end,\r",
+            "-                        distance = 2\r",
+            "-                    },\r",
+            "-\t\t\t\t})\r",
+            "-\t\t\telseif shop.targets then\r",
+            "+\t\tif shop.model then\r",
+            "+\t\t\tif not hasShopAccess(shop) then goto skipLoop end\r",
+            "+\r",
+            "+\t\t\tTarget:removeModel(shop.model, shop.name)\r",
+            "+\t\t\tTarget:addModel(shop.model, {\r",
+            "+                {\r",
+            "+                    name = shop.name,\r",
+            "+                    icon = shop.icon or 'fas fa-shopping-basket',\r",
+            "+                    label = label,\r",
+            "+                    onSelect = function()\r",
+            "+                        client.shopInteract(type, nil)\r",
+            "+                    end,\r",
+            "+                    distance = 2\r",
+            "+                },\r",
+            "+\t\t\t})\r",
+            "+\t\telseif shared.target then\r",
+            "+\t\t\tif shop.targets then\r"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/throw/client.lua",
+          "status": "M",
+          "lines": [
+            "-    - Geworfene Items liegen 10 Minuten und können per ox_target aufgehoben werden",
+            "+    - Geworfene Items liegen 10 Minuten und werden mit E am Schild aufgehoben",
+            "-local useTarget = GetResourceState('ox_target') == 'started'",
+            "+local Target = require 'modules.rmc.client'",
+            "-    if not entry.entity or not useTarget then return end",
+            "+    if not entry.entity then return end",
+            "-    exports.ox_target:addLocalEntity(entry.entity, {",
+            "+    Target:addLocalEntity(entry.entity, {",
+            "-        if useTarget then exports.ox_target:removeLocalEntity(entry.entity) end",
+            "+        Target:removeLocalEntity(entry.entity)",
+            "-    local hasTextUi = false",
+            "-",
+            "-",
+            "-            if hasTextUi then",
+            "-                hasTextUi = false",
+            "-                lib.hideTextUI()",
+            "-            end",
+            "-        -- ohne ox_target: E zum Aufheben",
+            "-        nearby = not useTarget and function(point)",
+            "-            if point.currentDistance < 1.6 then",
+            "-                if not hasTextUi then",
+            "-                    hasTextUi = true",
+            "-                    lib.showTextUI(('[E] %s'):format(locale('throw_pickup', entry.count, entry.label)), { icon = 'hand' })",
+            "-                end",
+            "-",
+            "-                if IsControlJustReleased(0, 38) then",
+            "-                    CreateThread(function() pickup(entry.id) end)",
+            "-                end",
+            "-            elseif hasTextUi then",
+            "-                hasTextUi = false",
+            "-                lib.hideTextUI()",
+            "-            end",
+            "-        end or nil,"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/utils/client.lua",
+          "status": "M",
+          "lines": [
+            "+local Target = require 'modules.rmc.client'\r",
+            "+-- Alte Meldungen von ox_inventory (backwards compatibility)\r",
+            "-    return exports.ox_target:addBoxZone(data)\r",
+            "+    return Target:addBoxZone(data)\r"
+          ]
+        },
+        {
+          "path": "resources/[okok]/okokBanking/cl_utils.lua",
+          "status": "M",
+          "lines": [
+            "-        if Config.okokTextUI then",
+            "-            exports['okokTextUI']:Open(_L(localKey).text, _L(localKey).color, _L(localKey).position, false)",
+            "-        else",
+            "-            ESX.ShowHelpNotification(_L(localKey).text)",
+            "-        end",
+            "+        exports['rmc_core']:ShowTextUI(_L(localKey).text)",
+            "-        if Config.okokTextUI then",
+            "-            exports['okokTextUI']:Close()",
+            "-        end",
+            "+        exports['rmc_core']:HideTextUI()"
+          ]
+        },
+        {
+          "path": "resources/[okok]/okokBanking/config.lua",
+          "status": "M",
+          "lines": [
+            "-Config.UseTargetOnBank = true       -- use target system instead of TextUI on Banks",
+            "+Config.UseTargetOnBank = false       -- use target system instead of TextUI on Banks"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+          "status": "M",
+          "lines": [
+            "+    local top = menuStack[#menuStack]",
+            "+    if RmcMenu and RmcMenu.onClose then RmcMenu.onClose(top) end",
+            "-    local title, items, empty, banner = Pages[name]()",
+            "+    local title, items, empty, banner, options = Pages[name]()",
+            "+    options = options or {}",
+            "-            active = item.active, locked = item.locked, page = item.page and true or nil, actions = actions, slider = item.slider,",
+            "+            active = item.active, locked = item.locked, page = item.page and true or nil, actions = actions, slider = item.slider, image = item.image, info = item.info,",
+            "-    SendNUIMessage({ action = 'personal:page', id = name, title = title, items = list, empty = empty, banner = banner, root = #menuStack == 1, direction = direction })",
+            "+    SendNUIMessage({ action = 'personal:page', id = options.id or name, title = title, items = list, empty = empty, banner = banner, root = options.root == nil and #menuStack == 1 or options.root == true, direction = direction })",
+            "+function RmcMenu.close()",
+            "+    closePersonalMenu()",
+            "+end",
+            "+",
+            "+--- Inhalt der offenen Seite austauschen (client/kontextmenu.lua)",
+            "+function RmcMenu.show(name, direction)",
+            "+    if not menuOpen or menuStack[#menuStack] ~= name then return end",
+            "+    showPage(name, direction)",
+            "+end",
+            "+",
+            "+        if RmcMenu.onBack and RmcMenu.onBack(menuStack[#menuStack]) then return end"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "+-- Interact-Schild im Raum und Taskbar (client/interact.lua, client/taskbar.lua; Beispiele stehen dort oben)",
+            "+Config.Interact = {",
+            "+    Distance = 2.0,                      -- so nah muss man sein, damit das Schild aufgeht",
+            "+    ShowDistance = 6.0,                  -- ab hier sieht man den kleinen Punkt",
+            "+    Tilt = 14.0,                         -- wie schräg das Schild steht (Grad), 0 = gerade",
+            "+    TestCommand = 'uitest',              -- stellt einen Test-NPC vor dich, false = aus",
+            "+    TestGroups = { owner = true },",
+            "+}",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-28T20:11:19Z\",\"webhooks\":{\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"webhookId\":\"1551520460649406564\",\"channelId\":\"1551519788675768410\"},\"charsystem\":{\"url\":\"https://discord.com/api/webhooks/1579573034908393602/***\",\"webhookId\":\"15795730",
+            "+{\"webhooks\":{\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\"},\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"channelId\":\"1474547082076622979\",\"webhookId\":\"1474547103081566412\"}"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "+    'html/photo/interact.js',",
+            "+    'html/photo/interact.css',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/index.html",
+          "status": "M",
+          "lines": [
+            "+    <link rel=\"stylesheet\" href=\"interact.css\" />",
+            "+    <script src=\"interact.js\"></script>"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/personalmenu.css",
+          "status": "M",
+          "lines": [
+            "+/* Nachfrage: ganzer Text statt zwei Zeilen */",
+            "+.pm-banner.note { align-items: flex-start; }",
+            "+.pm-banner.note .pm-disc { width: calc(var(--u) * 4.4); height: calc(var(--u) * 4.4); }",
+            "+.pm-banner.note b { display: block; overflow: visible; font-size: calc(var(--u) * 1.6); }",
+            "+",
+            "+.pm-icon.has-image { width: calc(var(--u) * 3.6); height: calc(var(--u) * 3.6); }",
+            "+.pm-icon img { display: block; width: 100%; height: 100%; object-fit: contain; }",
+            "+.pm-row.info { color: var(--text); }",
+            "+.pm-row.info .pm-icon { color: var(--gold); }"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/html/photo/personalmenu.js",
+          "status": "M",
+          "lines": [
+            "+        'shopping-basket': '<path d=\"m15 11-1 9\"/><path d=\"m19 11-4-7\"/><path d=\"M2 11h20\"/><path d=\"m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4\"/><path d=\"M4.5 15.5h15\"/><path d=\"m5 11 4-7\"/><path d=\"m9 11 1 9\"/>',",
+            "+        'store': '<path d=\"M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5\"/><path d=\"M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.",
+            "+        'clipboard-list': '<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"M12 11h4\"/><path d=\"M12 16h4\"/><path d=\"M8 11h.01\"/><path d=\"M8 16h.01\"/>',",
+            "+        'package-open': '<path d=\"M12 22v-9\"/><path d=\"M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.66 1.66 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z\"/><path d=\"M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V",
+            "+        'banknote': '<rect width=\"20\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M6 12h.01M18 12h.01\"/>',",
+            "+        'credit-card': '<rect width=\"20\" height=\"14\" x=\"2\" y=\"5\" rx=\"2\"/><line x1=\"2\" x2=\"22\" y1=\"10\" y2=\"10\"/><path d=\"M6 14h2\"/>',",
+            "+        'tag': '<path d=\"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>',",
+            "+        'arrow-down': '<path d=\"M12 5v14\"/><path d=\"m19 12-7 7-7-7\"/>',",
+            "+        'arrow-up': '<path d=\"m5 12 7-7 7 7\"/><path d=\"M12 19V5\"/>',",
+            "+        'boxes': '<path d=\"M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z\"/><path d=\"m7 16.5-4.74-2.85\"/><path d=\"m7 16.5 5-3\"/><path d=\"M7 16.5v5.17\"/><path d=\"M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17",
+            "+        'truck': '<path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\"/><path d=\"M15 18H9\"/><path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/>',",
+            "+        'handshake': '<path d=\"m11 17 2 2a1 1 0 1 0 3-3\"/><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"/><path d=\"m21 3 1 11h-2\"/><path d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\"/><path d=\"M3 4h8\"/>",
+            "+        'circle-check': '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m16 9-5.5 5.5L8 12\"/>',",
+            "+        'clock': '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>',",
+            "+        'package-check': '<path d=\"M12 22V12\"/><path d=\"m16 17 2 2 4-4\"/><path d=\"M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753\"/><path d=\"M3.29 7 12 12l8.71-5\"/><path d=\"m7.5 4.27 8.997 5.148\"/>',",
+            "+        'toggle-left': '<circle cx=\"9\" cy=\"12\" r=\"3\"/><rect width=\"20\" height=\"14\" x=\"2\" y=\"5\" rx=\"7\"/>',",
+            "+        'toggle-right': '<circle cx=\"15\" cy=\"12\" r=\"3\"/><rect width=\"20\" height=\"14\" x=\"2\" y=\"5\" rx=\"7\"/>',",
+            "+        'dollar-sign': '<path d=\"M12 3v18\"/><path d=\"M17 5H9.5a1 1 0 0 0 0 7h5a1 1 0 0 1 0 7H6\"/>',",
+            "+        'door-closed': '<path d=\"M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16\"/><path d=\"M2 21h20\"/><path d=\"M9 12h.01\"/>',",
+            "+        'sliders-horizontal': '<path d=\"M10 5H3\"/><path d=\"M12 19H3\"/><path d=\"M14 3v4\"/><path d=\"M16 17v4\"/><path d=\"M21 12h-9\"/><path d=\"M21 19h-5\"/><path d=\"M21 5h-7\"/><path d=\"M8 10v4\"/><path d=\"M8 12H3\"/>',",
+            "+        'ban': '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M4.929 4.929 19.07 19.071\"/>',",
+            "+        'user-x': '<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><line x1=\"17\" x2=\"22\" y1=\"8\" y2=\"13\"/><line x1=\"22\" x2=\"17\" y1=\"8\" y2=\"13\"/>',",
+            "+        'images': '<path d=\"m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16\"/><path d=\"M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2\"/><circle cx=\"13\" cy=\"7\" r=\"1\" fill=\"currentColor\"/><rect x=\"8\" y=\"2\" width=\"14\" height=\"14\" rx=\"2\"/>',",
+            "+        'image': '<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/>',",
+            "+        'hand': '<path d=\"M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2\"/><path d=\"M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2\"/><path d=\"M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8\"/><path d=\"M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15\"/>',",
+            "+        'calculator': '<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\"/><line x1=\"8\" x2=\"16\" y1=\"6\" y2=\"6\"/><line x1=\"16\" x2=\"16\" y1=\"14\" y2=\"18\"/><path d=\"M16 10h.01\"/><path d=\"M12 10h.01\"/><path d=\"M8 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M8 14h.01\"/><path d=\"M12 18h.01\"/><path d=\"M8 18h.01\"/>'",
+            "+        'wrench': '<path d=\"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z\"/>',",
+            "+        'warehouse': '<path d=\"M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11\"/><path d=\"M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z\"/><path d=\"M6 13h12\"/><path d=\"M6 17h12\"/>',",
+            "+        'check': '<path d=\"M20 6 9 17l-5-5\"/>',",
+            "+        box.classList.toggle('note', !!(b && b.note));",
+            "+        if (item.info) return item.value ? `<span class=\"pm-value\">${esc(item.value)}</span>` : '';",
+            "+    // Bild (z. B. Item aus dem Inventar), sonst Icon",
+            "+    function rowIcon(item) {",
+            "+        const safe = typeof item.image === 'string' && /^(https|nui):\\/\\/[^\\s\"'<>]+$/.test(item.image);",
+            "+        if (!item.icon && !safe) return '';",
+            "+        return `<span class=\"pm-icon ${safe ? 'has-image' : ''}\">${safe ? `<img src=\"${item.image}\" alt=\"\" />` : icon(item.icon)}</span>`;",
+            "+    }",
+            "+",
+            "-                <div class=\"pm-row ${item.locked ? 'locked' : ''}\" data-index=\"${i}\">",
+            "-                    ${item.icon ? `<span class=\"pm-icon\">${icon(item.icon)}</span>` : ''}",
+            "+                <div class=\"pm-row ${item.info ? 'locked info' : item.locked ? 'locked' : ''}\" data-index=\"${i}\">",
+            "+                    ${rowIcon(item)}",
+            "+        list.querySelectorAll('.pm-icon img').forEach((img) => { img.onerror = () => { img.parentNode.innerHTML = icon('package'); }; });"
           ]
         }
       ]

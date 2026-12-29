@@ -2,6 +2,224 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 01:21 Uhr
+**+7** neu · **~22** geändert · **-0** gelöscht
+`+ resources/[manuell_start]/ox_inventory/modules/rmc/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/interact.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/kontextmenu.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/taskbar.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/interact.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/interact.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/interact.lua`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[manuell_start]/ox_inventory/client.lua`
+```diff
++require 'modules.rmc.client' -- Menüs, Texte und Schilder von rmc_core
+-			if not shared.target and entityType == 3 then
++			if entityType == 3 then
+```
+`~ resources/[manuell_start]/ox_inventory/data/items.lua`
+```diff
+-['redpods'] = {
++	['redpods'] = {
++	['powerbank'] = {
++    label = 'PowerBank',
++    weight = 60,
++    stack = false, -- alle PowerBanks haben ihren eigenen Akku
++    close = true,
++    description = 'Portable Auflader für elektronische Geräte.',
++	},
++
+```
+`~ resources/[manuell_start]/ox_inventory/data/shops.lua`
+```diff
++			{ name = 'redpods', price = 1000 },
++			{ name = 'powerbank', price = 250 },
+```
+`~ resources/[manuell_start]/ox_inventory/fxmanifest.lua`
+```diff
+-    'interact',
+```
+`~ resources/[manuell_start]/ox_inventory/init.lua`
+```diff
+-if shared.target and GetResourceState('ox_target') ~= 'started' then
+-    shared.target = false
+-    warn('ox_target is not loaded - it should start before ox_inventory')
+-end
+-
+```
+`~ resources/[manuell_start]/ox_inventory/modules/crafting/client.lua`
+```diff
++local Target = require 'modules.rmc.client'
+-    				exports.ox_target:addBoxZone(zone)
++    				Target:addBoxZone(zone)
+```
+`~ resources/[manuell_start]/ox_inventory/modules/inventory/client.lua`
+```diff
++local Target = require 'modules.rmc.client'
+-if shared.target then
+-    exports.ox_target:addModel(Inventory.Dumpsters, {
+-        icon = 'fas fa-dumpster',
+-        label = locale('search_dumpster'),
+-        onSelect = function(data) return Inventory.OpenDumpster(data.entity) end,
+-        distance = 2
+-    })
++Target:addModel(Inventory.Dumpsters, {
++    icon = 'fas fa-dumpster',
+```
+`~ resources/[manuell_start]/ox_inventory/modules/ownedshops/client.lua`
+```diff
+-    Kaufbare Shops – Clientteil (Verwaltung über ox_lib)
++    Kaufbare Shops – Clientteil (Menüs über rmc_core, siehe modules/rmc/client.lua)
++                arrow = true,
++            arrow = true,
++            arrow = true,
+```
+`~ resources/[manuell_start]/ox_inventory/modules/shops/client.lua`
+```diff
++local Target = require 'modules.rmc.client'
+-        exports['interact']:Close()
++        lib.hideTextUI()
+-            if activeShopPoint then exports['interact']:Close() end
+-            exports['interact']:Open('E', point.shopLabel)
++            lib.showTextUI(('[E] %s'):format(point.shopLabel))
++	shop.model = shopData.model -- Automaten gehen immer, auch ohne inventory:target
++
+-		shop.model = shopData.model
+-		exports.ox_target:addLocalEntity(entity, {
+```
+`~ resources/[manuell_start]/ox_inventory/modules/throw/client.lua`
+```diff
+-    - Geworfene Items liegen 10 Minuten und können per ox_target aufgehoben werden
++    - Geworfene Items liegen 10 Minuten und werden mit E am Schild aufgehoben
+-local useTarget = GetResourceState('ox_target') == 'started'
++local Target = require 'modules.rmc.client'
+-    if not entry.entity or not useTarget then return end
++    if not entry.entity then return end
+-    exports.ox_target:addLocalEntity(entry.entity, {
++    Target:addLocalEntity(entry.entity, {
+-        if useTarget then exports.ox_target:removeLocalEntity(entry.entity) end
++        Target:removeLocalEntity(entry.entity)
+```
+`~ resources/[manuell_start]/ox_inventory/modules/utils/client.lua`
+```diff
++local Target = require 'modules.rmc.client'
++-- Alte Meldungen von ox_inventory (backwards compatibility)
+-    return exports.ox_target:addBoxZone(data)
++    return Target:addBoxZone(data)
+```
+`~ resources/[okok]/okokBanking/cl_utils.lua`
+```diff
+-        if Config.okokTextUI then
+-            exports['okokTextUI']:Open(_L(localKey).text, _L(localKey).color, _L(localKey).position, false)
+-        else
+-            ESX.ShowHelpNotification(_L(localKey).text)
+-        end
++        exports['rmc_core']:ShowTextUI(_L(localKey).text)
+-        if Config.okokTextUI then
+-            exports['okokTextUI']:Close()
+-        end
++        exports['rmc_core']:HideTextUI()
+```
+`~ resources/[okok]/okokBanking/config.lua`
+```diff
+-Config.UseTargetOnBank = true       -- use target system instead of TextUI on Banks
++Config.UseTargetOnBank = false       -- use target system instead of TextUI on Banks
+```
+`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
+```diff
++    local top = menuStack[#menuStack]
++    if RmcMenu and RmcMenu.onClose then RmcMenu.onClose(top) end
+-    local title, items, empty, banner = Pages[name]()
++    local title, items, empty, banner, options = Pages[name]()
++    options = options or {}
+-            active = item.active, locked = item.locked, page = item.page and true or nil, actions = actions, slider = item.slider,
++            active = item.active, locked = item.locked, page = item.page and true or nil, actions = actions, slider = item.slider, image = item.image, info = item.info,
+-    SendNUIMessage({ action = 'personal:page', id = name, title = title, items = list, empty = empty, banner = banner, root = #menuStack == 1, direction = direction })
++    SendNUIMessage({ action = 'personal:page', id = options.id or name, title = title, items = list, empty = empty, banner = banner, root = options.root == nil and #menuStack == 1 or options.root == true, direction = direction })
++function RmcMenu.close()
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++-- Interact-Schild im Raum und Taskbar (client/interact.lua, client/taskbar.lua; Beispiele stehen dort oben)
++Config.Interact = {
++    Distance = 2.0,                      -- so nah muss man sein, damit das Schild aufgeht
++    ShowDistance = 6.0,                  -- ab hier sieht man den kleinen Punkt
++    Tilt = 14.0,                         -- wie schräg das Schild steht (Grad), 0 = gerade
++    TestCommand = 'uitest',              -- stellt einen Test-NPC vor dich, false = aus
++    TestGroups = { owner = true },
++}
++
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-28T20:11:19Z","webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","webhookId":"1551520460649406564","channelId":"1551519788675768410"},"charsystem":{"url":"https://discord.com/api/webhooks/1579573034908393602/***","webhookId":"15795730
++{"webhooks":{"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","channelId":"1552971103910236172","webhookId":"1552971107500433498"},"hotdog":{"url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979","webhookId":"1474547103081566412"}
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
++    'html/photo/interact.js',
++    'html/photo/interact.css',
+```
+`~ resources/[selfcode]/rmc_core/html/photo/index.html`
+```diff
++    <link rel="stylesheet" href="interact.css" />
++    <script src="interact.js"></script>
+```
+`~ resources/[selfcode]/rmc_core/html/photo/personalmenu.css`
+```diff
++/* Nachfrage: ganzer Text statt zwei Zeilen */
++.pm-banner.note { align-items: flex-start; }
++.pm-banner.note .pm-disc { width: calc(var(--u) * 4.4); height: calc(var(--u) * 4.4); }
++.pm-banner.note b { display: block; overflow: visible; font-size: calc(var(--u) * 1.6); }
++
++.pm-icon.has-image { width: calc(var(--u) * 3.6); height: calc(var(--u) * 3.6); }
++.pm-icon img { display: block; width: 100%; height: 100%; object-fit: contain; }
++.pm-row.info { color: var(--text); }
++.pm-row.info .pm-icon { color: var(--gold); }
+```
+`~ resources/[selfcode]/rmc_core/html/photo/personalmenu.js`
+```diff
++        'shopping-basket': '<path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="M4.5 15.5h15"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/>',
++        'store': '<path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.
++        'clipboard-list': '<rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/>',
++        'package-open': '<path d="M12 22v-9"/><path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.66 1.66 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z"/><path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V
++        'banknote': '<rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/>',
++        'credit-card': '<rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/><path d="M6 14h2"/>',
++        'tag': '<path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/>',
++        'arrow-down': '<path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>',
++        'arrow-up': '<path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>',
++        'boxes': '<path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17
+```
+
 ## 2026-12-29 00:21 Uhr
 **+2** neu · **~17** geändert · **-29** gelöscht
 `+ resources/[manuell_start]/ox_inventory/web/images/redpods.png`
@@ -3743,16 +3961,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"basicneeds":{"webhookId":"1552971931869777932","channelId":"1417917687723724872","url":"https://discord.com/api/webhooks/1552971931869777932/***"},"lager":{"webhookId":"1551161582942158879","channelId":"1551161580324921455","url":"https://discord.com
 +{"updatedAt":"2026-12-23T17:01:30Z","categoryId":"1551161549018759170","webhooks":{"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879","channelId":"1551161580324921455"},"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/**
-```
-
-## 2026-12-23 10:20 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-22T22:16:23Z","webhooks":{"sperrzone":{"url":"https://discord.com/api/webhooks/1552971115209564220/***","webhookId":"1552971115209564220","channelId":"1552971110457286766"},"charsystem":{"url":"https://discord.com/api/webhooks/1579573034908393602/***","webhookId":"157957303490
-+{"categoryId":"1551161549018759170","webhooks":{"basicneeds":{"webhookId":"1552971931869777932","channelId":"1417917687723724872","url":"https://discord.com/api/webhooks/1552971931869777932/***"},"lager":{"webhookId":"1551161582942158879","channelId":"1551161580324921455","url":"https://discord.com
 ```
