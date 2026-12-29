@@ -2,6 +2,239 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 02:21 Uhr
+**+0** neu · **~21** geändert · **-11** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[manuell_start]/ox_inventory/client.lua`
+```diff
+-			if entityType == 3 then
++			if not shared.target and entityType == 3 then
+```
+`~ resources/[manuell_start]/ox_inventory/init.lua`
+```diff
++-- No we're not going to support qtarget any longer.
++if shared.target and GetResourceState('ox_target') ~= 'started' then
++    shared.target = false
++    warn('ox_target is not loaded - it should start before ox_inventory')
++end
++
+```
+`~ resources/[manuell_start]/ox_inventory/modules/crafting/client.lua`
+```diff
+-local Target = require 'modules.rmc.client'
+-    				Target:addBoxZone(zone)
++    				exports.ox_target:addBoxZone(zone)
+```
+`~ resources/[manuell_start]/ox_inventory/modules/inventory/client.lua`
+```diff
+-local Target = require 'modules.rmc.client'
+-Target:addModel(Inventory.Dumpsters, {
+-    icon = 'fas fa-dumpster',
+-    label = locale('search_dumpster'),
+-    onSelect = function(data) return Inventory.OpenDumpster(data.entity) end,
+-    distance = 2
+-})
+-
+-    Target:addGlobalVehicle({
++    exports.ox_target:addModel(Inventory.Dumpsters, {
+```
+`~ resources/[manuell_start]/ox_inventory/modules/rmc/client.lua`
+```diff
+-    Oberfläche von rmc_core statt ox_target und ox_lib
++    Oberfläche von rmc_core für die Shops und Menüs
+-    - ox_target:                    Schild im Raum mit Taste E
++    - Shops:                        Schild im Raum mit Taste E
++      (Automaten, Mülltonnen, Kofferraum, Spinde, Werkbänke und geworfene Items bleiben bei ox_target)
++-- Schilder im Raum für Shops
+-local models = {}  -- [name] = { hashes, options, live = { [Objekt] = id } }
+-local globals = {} -- Einträge für Fahrzeuge
+-function Target:removeModel(_, name)
+-    local entry = models[name]
+```
+`~ resources/[manuell_start]/ox_inventory/modules/shops/client.lua`
+```diff
+-	shop.model = shopData.model -- Automaten gehen immer, auch ohne inventory:target
++	shop.model = shopData.model -- Automaten laufen über ox_target
+-		if shop.model then
++		if shop.model and GetResourceState('ox_target') == 'started' then
+-			Target:removeModel(shop.model, shop.name)
+-			Target:addModel(shop.model, {
++			exports.ox_target:removeModel(shop.model, shop.name)
++			exports.ox_target:addModel(shop.model, {
+-                            }),
++                            }, Target),
+```
+`~ resources/[manuell_start]/ox_inventory/modules/throw/client.lua`
+```diff
+-    - Geworfene Items liegen 10 Minuten und werden mit E am Schild aufgehoben
++    - Geworfene Items liegen 10 Minuten und können per ox_target aufgehoben werden
+-local Target = require 'modules.rmc.client'
++local useTarget = GetResourceState('ox_target') == 'started'
+-    if not entry.entity then return end
++    if not entry.entity or not useTarget then return end
+-    Target:addLocalEntity(entry.entity, {
++    exports.ox_target:addLocalEntity(entry.entity, {
+-        Target:removeLocalEntity(entry.entity)
++        if useTarget then exports.ox_target:removeLocalEntity(entry.entity) end
+```
+`~ resources/[manuell_start]/ox_inventory/modules/utils/client.lua`
+```diff
+-local Target = require 'modules.rmc.client'
++-- Replace ox_inventory notify with ox_lib (backwards compatibility)
++---@param target? table anderer Anbieter statt ox_target (Shops: modules/rmc/client.lua)
+-function Utils.CreateBoxZone(data, options)
++function Utils.CreateBoxZone(data, options, target)
+-    return Target:addBoxZone(data)
++    return (target or exports.ox_target):addBoxZone(data)
+```
+`~ resources/[prsim]/prism_loadingscreen/web/dist/music.mp3`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_charsystem/client/execution.lua`
+```diff
+-    CharCreator.stopMusic()
+```
+`~ resources/[selfcode]/rmc_charsystem/client/main.lua`
+```diff
+-            music = Config.Music,
+-local function stopMusic()
+-    SendNUIMessage({ action = 'stopMusic' })
+-end
+-CharCreator.stopMusic = stopMusic
+-
+-    stopMusic()
+-        stopMusic()
+```
+`~ resources/[selfcode]/rmc_charsystem/config.lua`
+```diff
+-Config.Music = {
+-    volume = 0.3,                -- start volume 0.0 - 1.0 (the player remembers the last setting)
+-    shuffle = false,
+-    tracks = {
+-        { title = 'Chill Musik', artist = 'RMC', file = 'music/music.mp3' },
+-    },
+-}
+-
+```
+`~ resources/[selfcode]/rmc_charsystem/fxmanifest.lua`
+```diff
+-    'html/music/*.mp3',
+```
+`~ resources/[selfcode]/rmc_charsystem/html/css/style.css`
+```diff
+-.btn:focus-visible, .link:focus-visible, .slot-card:focus-visible, .scene:focus-visible, .player-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
++.btn:focus-visible, .link:focus-visible, .slot-card:focus-visible, .scene:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+-/* ---------- Musik ---------- */
+-
+-.player { position: absolute; top: 3.2rem; right: 4.4rem; width: 36rem; padding: 1.3rem 1.6rem 1.4rem; border-radius: 1.4rem; background: var(--panel); transition: opacity 0.3s; }
+-#app.registering .player { opacity: 0; pointer-events: none; }
+-.player-head { display: flex; align-items: center; gap: 1.3rem; }
+-
+-.cover { flex: none; display: flex; align-items: center; gap: 0.3rem; height: 2.6rem; }
+-.cover span { width: 0.35rem; height: 100%; border-radius: 0.2rem; background: var(--accent); transform: scaleY(0.2); }
+```
+`~ resources/[selfcode]/rmc_charsystem/html/index.html`
+```diff
+-        <!-- music player: compact card top right, progress + volume open on hover -->
+-        <section class="player hidden" id="player">
+-            <div class="player-head">
+-                <div class="cover" id="cover">
+-                    <span></span><span></span><span></span><span></span>
+-                </div>
+-                <div class="player-info">
+-                    <div class="player-title" id="trackTitle"></div>
+-                    <div class="player-artist" id="trackArtist"></div>
+-                </div>
+```
+`~ resources/[selfcode]/rmc_charsystem/html/js/app.js`
+```diff
+-// rmc_charsystem NUI: character selection (slots), identity form and music player.
++// rmc_charsystem NUI: character selection (slots) and identity form.
+-    // no music from the identity form on, it starts again with 'open'
+-    music.off = true;
+-    if (!music.audio.paused) stopMusic();
+-
+-// ---------------------------------------------------------------------------
+-// Music player (top right). Keeps playing while the selection is open and
+-// fades out with 'stopMusic' when the player spawns.
+-// ---------------------------------------------------------------------------
+```
+`~ resources/[selfcode]/rmc_core/client/kontextmenu.lua`
+```diff
++local VERSION = 3
++local opening = nil -- Menü, das gerade aufgeht
++    opening = nil
+-    local menu = current
+-    if not menu then return '', {} end
++    local menu = current or opening
++    if not menu then
++        -- Nie ein leeres Menü stehen lassen
++        print('^3[rmc_core:kontextmenu]^7 Menü ohne Inhalt geschlossen')
++        SetTimeout(0, function() if not current then RmcMenu.close() end end)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"troll":{"url":"https://discord.com/api/webhooks/1552971107500433498/***","channelId":"1552971103910236172","webhookId":"1552971107500433498"},"hotdog":{"url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979","webhookId":"1474547103081566412"}
++{"updatedAt":"2026-12-29T01:09:20Z","webhooks":{"esx_jobs":{"webhookId":"1557386364578955274","url":"https://discord.com/api/webhooks/1557386364578955274/***","channelId":"1557386361172918374"},"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/157042741607609141
+```
+`~ resources/[selfcode]/rmc_core/server/arkser_config.lua`
+```diff
+-    ApiKey = '',
++    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj', -- API-Key vom Typ „Media“ (arkser.com → Dashboard → API-Key)
+```
+`− resources/[selfcode]/MugShotBase64/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/MugShotBase64/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/MugShotBase64/html/img/failSafe.png`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/MugShotBase64/html/index.html`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/MugShotBase64/html/js/body-pix@2.0`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/MugShotBase64/html/js/models/group1-shard1of1.bin`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/MugShotBase64/html/js/models/model-stride16.json`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/MugShotBase64/html/js/script.js`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/MugShotBase64/html/js/tfjs@1.2`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_charsystem/html/music/README.txt`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_charsystem/html/music/music.mp3`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-29 01:21 Uhr
 **+7** neu · **~22** geändert · **-0** gelöscht
 `+ resources/[manuell_start]/ox_inventory/modules/rmc/client.lua`
@@ -3953,12 +4186,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -            "receiver_identifier": "bank",
 -            "sender_name": "Damon Bourne",
 -            "sender_identifier": "char4:5d9a7aa1b89a5c67108c44299d6b73c6e39c062c"
-```
-
-## 2026-12-23 18:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"basicneeds":{"webhookId":"1552971931869777932","channelId":"1417917687723724872","url":"https://discord.com/api/webhooks/1552971931869777932/***"},"lager":{"webhookId":"1551161582942158879","channelId":"1551161580324921455","url":"https://discord.com
-+{"updatedAt":"2026-12-23T17:01:30Z","categoryId":"1551161549018759170","webhooks":{"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","webhookId":"1551161582942158879","channelId":"1551161580324921455"},"faction":{"url":"https://discord.com/api/webhooks/1551161573194731652/**
 ```

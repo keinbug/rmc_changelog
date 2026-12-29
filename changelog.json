@@ -2,90 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-14T20:24:18+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80622
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[okok]/okokBanking/transactions.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[okok]/okokBanking/transactions.json",
-          "status": "M",
-          "lines": [
-            "-    \"char2:51a4fca1e0d1af9e02314c787e76ada4e063cd38\": [",
-            "+    \"char1:95e98569cca18ee079f5fe27ab54152ede42f277\": [",
-            "-            \"receiver_identifier\": \"char2:51a4fca1e0d1af9e02314c787e76ada4e063cd38\",",
-            "-            \"type\": \"interest_savings\",",
-            "-            \"sender_identifier\": \"bank\",",
-            "-            \"value\": 3,",
-            "-            \"receiver_name\": \"Savings Account\",",
-            "-            \"reason\": \"Savings account interest payment (Period 39)\",",
-            "-            \"date\": \"2026/10/09 - 10:01:07\",",
-            "-            \"sender_name\": \"Savings Interest\"",
-            "+            \"reason\": \"Auszahlung vom Bankkonto\",",
-            "+            \"type\": \"withdraw\",",
-            "+            \"date\": \"2026/10/14 - 19:34:57\",",
-            "+            \"value\": 500,",
-            "+            \"sender_name\": \"Mellie Melone\",",
-            "+            \"receiver_identifier\": \"bank\",",
-            "+            \"sender_identifier\": \"char1:95e98569cca18ee079f5fe27ab54152ede42f277\",",
-            "+            \"receiver_name\": \"Geldbörse\"",
-            "-            \"receiver_identifier\": \"char2:51a4fca1e0d1af9e02314c787e76ada4e063cd38\",",
-            "+            \"reason\": \"Savings account interest payment (Period 39)\",",
-            "+            \"sender_name\": \"Savings Interest\",",
-            "+            \"date\": \"2026/10/09 - 10:01:07\",",
-            "-            \"value\": 3,",
-            "-            \"receiver_name\": \"Savings Account\",",
-            "-            \"reason\": \"Savings account interest payment (Period 38)\",",
-            "-            \"date\": \"2026/10/01 - 10:00:31\",",
-            "-            \"sender_name\": \"Savings Interest\"",
-            "+            \"receiver_identifier\": \"char1:95e98569cca18ee079f5fe27ab54152ede42f277\",",
-            "+            \"value\": 894,",
-            "+            \"receiver_name\": \"Savings Account\"",
-            "-            \"receiver_identifier\": \"char2:51a4fca1e0d1af9e02314c787e76ada4e063cd38\",",
-            "+            \"reason\": \"Savings account interest payment (Period 38)\",",
-            "+            \"sender_name\": \"Savings Interest\",",
-            "+            \"date\": \"2026/10/01 - 10:00:31\",",
-            "-            \"value\": 3,",
-            "-            \"receiver_name\": \"Savings Account\",",
-            "-            \"reason\": \"Savings account interest payment (Period 37)\",",
-            "-            \"date\": \"2026/09/23 - 10:00:53\",",
-            "-            \"sender_name\": \"Savings Interest\"",
-            "+            \"receiver_identifier\": \"char1:95e98569cca18ee079f5fe27ab54152ede42f277\",",
-            "+            \"value\": 882,",
-            "+            \"receiver_name\": \"Savings Account\"",
-            "-            \"receiver_identifier\": \"char2:51a4fca1e0d1af9e02314c787e76ada4e063cd38\",",
-            "-            \"type\": \"interest_savings\",",
-            "-            \"sender_identifier\": \"bank\",",
-            "-            \"value\": 3,",
-            "-            \"receiver_name\": \"Savings Account\",",
-            "-            \"reason\": \"Savings account interest payment (Period 36)\",",
-            "-            \"date\": \"2026/09/15 - 10:00:45\",",
-            "-            \"sender_name\": \"Savings Interest\"",
-            "+            \"reason\": \"Auszahlung vom Sparkonto\",",
-            "+            \"type\": \"withdraw_savings\",",
-            "+            \"sender_name\": \"Mellie Melone\",",
-            "+            \"date\": \"2026/09/28 - 20:32:31\",",
-            "+            \"sender_identifier\": \"char1:95e98569cca18ee079f5fe27ab54152ede42f277\",",
-            "+            \"receiver_identifier\": \"bank\",",
-            "+            \"value\": 534,",
-            "+            \"receiver_name\": \"Geldbörse\"",
-            "-            \"receiver_identifier\": \"char2:51a4fca1e0d1af9e02314c787e76ada4e063cd38\",",
-            "-            \"type\": \"interest_savings\","
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-14T21:24:21+02:00",
       "initial": false,
       "counts": {
@@ -187030,6 +186946,602 @@
             "+                <div class=\"pm-row ${item.info ? 'locked info' : item.locked ? 'locked' : ''}\" data-index=\"${i}\">",
             "+                    ${rowIcon(item)}",
             "+        list.querySelectorAll('.pm-icon img').forEach((img) => { img.onerror = () => { img.parentNode.innerHTML = icon('package'); }; });"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-29T02:21:18+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 21,
+        "deleted": 11,
+        "total": 68120
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "ox.db-wal",
+        "resources/[manuell_start]/ox_inventory/client.lua",
+        "resources/[manuell_start]/ox_inventory/init.lua",
+        "resources/[manuell_start]/ox_inventory/modules/crafting/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/inventory/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/rmc/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/shops/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/throw/client.lua",
+        "resources/[manuell_start]/ox_inventory/modules/utils/client.lua",
+        "resources/[prsim]/prism_loadingscreen/web/dist/music.mp3",
+        "resources/[selfcode]/rmc_charsystem/client/execution.lua",
+        "resources/[selfcode]/rmc_charsystem/client/main.lua",
+        "resources/[selfcode]/rmc_charsystem/config.lua",
+        "resources/[selfcode]/rmc_charsystem/fxmanifest.lua",
+        "resources/[selfcode]/rmc_charsystem/html/css/style.css",
+        "resources/[selfcode]/rmc_charsystem/html/index.html",
+        "resources/[selfcode]/rmc_charsystem/html/js/app.js",
+        "resources/[selfcode]/rmc_core/client/kontextmenu.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/server/arkser_config.lua"
+      ],
+      "deleted": [
+        "resources/[selfcode]/MugShotBase64/client.lua",
+        "resources/[selfcode]/MugShotBase64/fxmanifest.lua",
+        "resources/[selfcode]/MugShotBase64/html/img/failSafe.png",
+        "resources/[selfcode]/MugShotBase64/html/index.html",
+        "resources/[selfcode]/MugShotBase64/html/js/body-pix@2.0",
+        "resources/[selfcode]/MugShotBase64/html/js/models/group1-shard1of1.bin",
+        "resources/[selfcode]/MugShotBase64/html/js/models/model-stride16.json",
+        "resources/[selfcode]/MugShotBase64/html/js/script.js",
+        "resources/[selfcode]/MugShotBase64/html/js/tfjs@1.2",
+        "resources/[selfcode]/rmc_charsystem/html/music/README.txt",
+        "resources/[selfcode]/rmc_charsystem/html/music/music.mp3"
+      ],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "ox.db-wal",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/client.lua",
+          "status": "M",
+          "lines": [
+            "-\t\t\tif entityType == 3 then",
+            "+\t\t\tif not shared.target and entityType == 3 then"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/init.lua",
+          "status": "M",
+          "lines": [
+            "+-- No we're not going to support qtarget any longer.",
+            "+if shared.target and GetResourceState('ox_target') ~= 'started' then",
+            "+    shared.target = false",
+            "+    warn('ox_target is not loaded - it should start before ox_inventory')",
+            "+end",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/crafting/client.lua",
+          "status": "M",
+          "lines": [
+            "-local Target = require 'modules.rmc.client'",
+            "-    \t\t\t\tTarget:addBoxZone(zone)",
+            "+    \t\t\t\texports.ox_target:addBoxZone(zone)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/inventory/client.lua",
+          "status": "M",
+          "lines": [
+            "-local Target = require 'modules.rmc.client'",
+            "-Target:addModel(Inventory.Dumpsters, {",
+            "-    icon = 'fas fa-dumpster',",
+            "-    label = locale('search_dumpster'),",
+            "-    onSelect = function(data) return Inventory.OpenDumpster(data.entity) end,",
+            "-    distance = 2",
+            "-})",
+            "-",
+            "-    Target:addGlobalVehicle({",
+            "+    exports.ox_target:addModel(Inventory.Dumpsters, {",
+            "+        icon = 'fas fa-dumpster',",
+            "+        label = locale('search_dumpster'),",
+            "+        onSelect = function(data) return Inventory.OpenDumpster(data.entity) end,",
+            "+        distance = 2",
+            "+    })",
+            "+",
+            "+    exports.ox_target:addGlobalVehicle({",
+            "-                Target:removeZone(evidence.zoneId)",
+            "+                exports.ox_target:removeZone(evidence.zoneId)",
+            "-                Target:removeZone(stash.zoneId)",
+            "+                exports.ox_target:removeZone(stash.zoneId)"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/rmc/client.lua",
+          "status": "M",
+          "lines": [
+            "-    Oberfläche von rmc_core statt ox_target und ox_lib",
+            "+    Oberfläche von rmc_core für die Shops und Menüs",
+            "-    - ox_target:                    Schild im Raum mit Taste E",
+            "+    - Shops:                        Schild im Raum mit Taste E",
+            "+      (Automaten, Mülltonnen, Kofferraum, Spinde, Werkbänke und geworfene Items bleiben bei ox_target)",
+            "+-- Schilder im Raum für Shops",
+            "-local models = {}  -- [name] = { hashes, options, live = { [Objekt] = id } }",
+            "-local globals = {} -- Einträge für Fahrzeuge",
+            "-function Target:removeModel(_, name)",
+            "-    local entry = models[name]",
+            "-",
+            "-    if not entry then return end",
+            "-",
+            "-    for _, id in pairs(entry.live) do drop(id) end",
+            "-",
+            "-    models[name] = nil",
+            "-end",
+            "-",
+            "-function Target:addModel(list, options)",
+            "-    local option = options[1] or options",
+            "-    local name = option.name or option.label",
+            "-    self:removeModel(nil, name)",
+            "-",
+            "-    if type(list) ~= 'table' then list = { list } end",
+            "-",
+            "-    local hashes = {}",
+            "-",
+            "-    for _, model in ipairs(list) do",
+            "-        hashes[(type(model) == 'string' and (tonumber(model) or joaat(model)) or model) & 0xFFFFFFFF] = true",
+            "-    end",
+            "-",
+            "-    models[name] = { hashes = hashes, option = option, live = {} }",
+            "-end",
+            "-",
+            "-function Target:addGlobalVehicle(option)",
+            "-    globals[#globals + 1] = option",
+            "-end",
+            "-",
+            "-CreateThread(function()",
+            "-    while true do",
+            "-        Wait(700)",
+            "-",
+            "-        if next(models) and PlayerData.loaded and not cache.vehicle then",
+            "-            local coords = GetEntityCoords(cache.ped)",
+            "-            local near = {}",
+            "-",
+            "-            for _, object in ipairs(GetGamePool('CObject')) do",
+            "-                if #(coords - GetEntityCoords(object)) < 8.0 then near[object] = GetEntityModel(object) & 0xFFFFFFFF end",
+            "-            end",
+            "-",
+            "-            for _, entry in pairs(models) do",
+            "-                for object, id in pairs(entry.live) do",
+            "-                    if not near[object] or not entry.hashes[near[object]] then",
+            "-                        drop(id)",
+            "-                        entry.live[object] = nil",
+            "-                    end",
+            "-                end",
+            "-",
+            "-                for object, model in pairs(near) do",
+            "-                    if entry.hashes[model] and not entry.live[object] then"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/shops/client.lua",
+          "status": "M",
+          "lines": [
+            "-\tshop.model = shopData.model -- Automaten gehen immer, auch ohne inventory:target\r",
+            "+\tshop.model = shopData.model -- Automaten laufen über ox_target\r",
+            "-\t\tif shop.model then\r",
+            "+\t\tif shop.model and GetResourceState('ox_target') == 'started' then\r",
+            "-\t\t\tTarget:removeModel(shop.model, shop.name)\r",
+            "-\t\t\tTarget:addModel(shop.model, {\r",
+            "+\t\t\texports.ox_target:removeModel(shop.model, shop.name)\r",
+            "+\t\t\texports.ox_target:addModel(shop.model, {\r",
+            "-                            }),\r",
+            "+                            }, Target),\r"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/throw/client.lua",
+          "status": "M",
+          "lines": [
+            "-    - Geworfene Items liegen 10 Minuten und werden mit E am Schild aufgehoben",
+            "+    - Geworfene Items liegen 10 Minuten und können per ox_target aufgehoben werden",
+            "-local Target = require 'modules.rmc.client'",
+            "+local useTarget = GetResourceState('ox_target') == 'started'",
+            "-    if not entry.entity then return end",
+            "+    if not entry.entity or not useTarget then return end",
+            "-    Target:addLocalEntity(entry.entity, {",
+            "+    exports.ox_target:addLocalEntity(entry.entity, {",
+            "-        Target:removeLocalEntity(entry.entity)",
+            "+        if useTarget then exports.ox_target:removeLocalEntity(entry.entity) end",
+            "+    local hasTextUi = false",
+            "+",
+            "+",
+            "+            if hasTextUi then",
+            "+                hasTextUi = false",
+            "+                lib.hideTextUI()",
+            "+            end",
+            "+        -- ohne ox_target: E zum Aufheben",
+            "+        nearby = not useTarget and function(point)",
+            "+            if point.currentDistance < 1.6 then",
+            "+                if not hasTextUi then",
+            "+                    hasTextUi = true",
+            "+                    lib.showTextUI(('[E] %s'):format(locale('throw_pickup', entry.count, entry.label)), { icon = 'hand' })",
+            "+                end",
+            "+",
+            "+                if IsControlJustReleased(0, 38) then",
+            "+                    CreateThread(function() pickup(entry.id) end)",
+            "+                end",
+            "+            elseif hasTextUi then",
+            "+                hasTextUi = false",
+            "+                lib.hideTextUI()",
+            "+            end",
+            "+        end or nil,"
+          ]
+        },
+        {
+          "path": "resources/[manuell_start]/ox_inventory/modules/utils/client.lua",
+          "status": "M",
+          "lines": [
+            "-local Target = require 'modules.rmc.client'\r",
+            "+-- Replace ox_inventory notify with ox_lib (backwards compatibility)\r",
+            "+---@param target? table anderer Anbieter statt ox_target (Shops: modules/rmc/client.lua)\r",
+            "-function Utils.CreateBoxZone(data, options)\r",
+            "+function Utils.CreateBoxZone(data, options, target)\r",
+            "-    return Target:addBoxZone(data)\r",
+            "+    return (target or exports.ox_target):addBoxZone(data)\r"
+          ]
+        },
+        {
+          "path": "resources/[prsim]/prism_loadingscreen/web/dist/music.mp3",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/client/execution.lua",
+          "status": "M",
+          "lines": [
+            "-    CharCreator.stopMusic()"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/client/main.lua",
+          "status": "M",
+          "lines": [
+            "-            music = Config.Music,",
+            "-local function stopMusic()",
+            "-    SendNUIMessage({ action = 'stopMusic' })",
+            "-end",
+            "-CharCreator.stopMusic = stopMusic",
+            "-",
+            "-    stopMusic()",
+            "-        stopMusic()"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/config.lua",
+          "status": "M",
+          "lines": [
+            "-Config.Music = {",
+            "-    volume = 0.3,                -- start volume 0.0 - 1.0 (the player remembers the last setting)",
+            "-    shuffle = false,",
+            "-    tracks = {",
+            "-        { title = 'Chill Musik', artist = 'RMC', file = 'music/music.mp3' },",
+            "-    },",
+            "-}",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-    'html/music/*.mp3',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/css/style.css",
+          "status": "M",
+          "lines": [
+            "-.btn:focus-visible, .link:focus-visible, .slot-card:focus-visible, .scene:focus-visible, .player-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }",
+            "+.btn:focus-visible, .link:focus-visible, .slot-card:focus-visible, .scene:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }",
+            "-/* ---------- Musik ---------- */",
+            "-",
+            "-.player { position: absolute; top: 3.2rem; right: 4.4rem; width: 36rem; padding: 1.3rem 1.6rem 1.4rem; border-radius: 1.4rem; background: var(--panel); transition: opacity 0.3s; }",
+            "-#app.registering .player { opacity: 0; pointer-events: none; }",
+            "-.player-head { display: flex; align-items: center; gap: 1.3rem; }",
+            "-",
+            "-.cover { flex: none; display: flex; align-items: center; gap: 0.3rem; height: 2.6rem; }",
+            "-.cover span { width: 0.35rem; height: 100%; border-radius: 0.2rem; background: var(--accent); transform: scaleY(0.2); }",
+            "-.cover.playing span { animation: eq 0.9s ease-in-out infinite alternate; }",
+            "-.cover.playing span:nth-child(2) { animation-duration: 0.65s; animation-delay: -0.3s; }",
+            "-.cover.playing span:nth-child(3) { animation-duration: 0.8s; animation-delay: -0.5s; }",
+            "-.cover.playing span:nth-child(4) { animation-duration: 0.7s; animation-delay: -0.1s; }",
+            "-@keyframes eq { from { transform: scaleY(0.2); } to { transform: scaleY(1); } }",
+            "-",
+            "-.player-info { flex: 1; min-width: 0; }",
+            "-.player-title, .player-artist { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }",
+            "-.player-title { font-size: 1.55rem; line-height: 1.3; }",
+            "-.player-artist { font-size: 1.3rem; font-weight: 500; line-height: 1.3; color: var(--muted); }",
+            "-.player-controls { display: flex; align-items: center; gap: 0.2rem; }",
+            "-",
+            "-.player-btn { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; border: 0; border-radius: 50%; background: none; color: var(--text); cursor: pointer; transition: background-color 0.15s; }",
+            "-.player-btn:hover { background: var(--raised); }",
+            "-.player-btn-main, .player-btn-main:hover { background: var(--accent); color: var(--accent-ink); }",
+            "-",
+            "-.player-foot { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }",
+            "-.time { font-size: 1.25rem; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--muted); }",
+            "-.progress { position: relative; flex: 1; height: 0.4rem; border-radius: 0.2rem; background: #3a342d; cursor: pointer; }",
+            "-.progress::before { content: ''; position: absolute; inset: -0.9rem 0; }",
+            "-.progress-fill { width: 0; height: 100%; border-radius: inherit; background: var(--accent); }",
+            "-.volume { display: flex; align-items: center; gap: 0.3rem; margin-right: -0.2rem; }",
+            "-.volume .player-btn { width: 2.8rem; height: 2.8rem; }",
+            "-",
+            "-.volume input { -webkit-appearance: none; appearance: none; width: 6.5rem; height: 0.4rem; border-radius: 0.2rem; outline: 0; background: linear-gradient(to right, var(--text) var(--vol, 30%), #3a342d var(--vol, 30%)); cursor: pointer; }",
+            "-.volume input::-webkit-slider-thumb { -webkit-appearance: none; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: var(--text); }",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/index.html",
+          "status": "M",
+          "lines": [
+            "-        <!-- music player: compact card top right, progress + volume open on hover -->",
+            "-        <section class=\"player hidden\" id=\"player\">",
+            "-            <div class=\"player-head\">",
+            "-                <div class=\"cover\" id=\"cover\">",
+            "-                    <span></span><span></span><span></span><span></span>",
+            "-                </div>",
+            "-                <div class=\"player-info\">",
+            "-                    <div class=\"player-title\" id=\"trackTitle\"></div>",
+            "-                    <div class=\"player-artist\" id=\"trackArtist\"></div>",
+            "-                </div>",
+            "-                <div class=\"player-controls\">",
+            "-                    <button class=\"player-btn\" id=\"prevBtn\">",
+            "-                        <svg viewBox=\"0 0 24 24\" class=\"icon\"><path d=\"M6 6h2v12H6zm3.5 6 8.5 6V6z\"/></svg>",
+            "-                    </button>",
+            "-                    <button class=\"player-btn player-btn-main\" id=\"pauseBtn\">",
+            "-                        <svg viewBox=\"0 0 24 24\" class=\"icon\" id=\"iconPause\"><path d=\"M6 5h4v14H6zm8 0h4v14h-4z\"/></svg>",
+            "-                        <svg viewBox=\"0 0 24 24\" class=\"icon hidden\" id=\"iconPlay\"><path d=\"M8 5v14l11-7z\"/></svg>",
+            "-                    </button>",
+            "-                    <button class=\"player-btn\" id=\"nextBtn\">",
+            "-                        <svg viewBox=\"0 0 24 24\" class=\"icon\"><path d=\"M16 6h2v12h-2zM6 18l8.5-6L6 6z\"/></svg>",
+            "-                    </button>",
+            "-                </div>",
+            "-            </div>",
+            "-",
+            "-            <div class=\"player-foot\">",
+            "-                <span class=\"time\" id=\"timeCurrent\">0:00</span>",
+            "-                <div class=\"progress\" id=\"progress\">",
+            "-                    <div class=\"progress-fill\" id=\"progressFill\"></div>",
+            "-                </div>",
+            "-                <span class=\"time\" id=\"timeTotal\">0:00</span>",
+            "-                <div class=\"volume\">",
+            "-                    <button class=\"player-btn\" id=\"muteBtn\">",
+            "-                        <svg viewBox=\"0 0 24 24\" class=\"icon\" id=\"iconVolume\"><path d=\"M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z\"/></svg>",
+            "-                        <svg viewBox=\"0 0 24 24\" class=\"icon hidden\" id=\"iconMuted\"><path d=\"M3 9v6h4l5 5V4L7 9H3zm18.3 6.9-1.4 1.4-2.9-2.9-2.9 2.9-1.4-1.4 2.9-2.9-2.9-2.9 1.4-1.4 2.9 2.9 2.9-2.9 1.4 1.4-2.9 2.9z\"/></svg>",
+            "-                    </button>",
+            "-                    <input type=\"range\" id=\"volume\" min=\"0\" max=\"100\" value=\"30\">",
+            "-                </div>",
+            "-            </div>",
+            "-            <audio id=\"audio\" preload=\"auto\"></audio>",
+            "-        </section>",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/js/app.js",
+          "status": "M",
+          "lines": [
+            "-// rmc_charsystem NUI: character selection (slots), identity form and music player.",
+            "+// rmc_charsystem NUI: character selection (slots) and identity form.",
+            "-    // no music from the identity form on, it starts again with 'open'",
+            "-    music.off = true;",
+            "-    if (!music.audio.paused) stopMusic();",
+            "-",
+            "-// ---------------------------------------------------------------------------",
+            "-// Music player (top right). Keeps playing while the selection is open and",
+            "-// fades out with 'stopMusic' when the player spawns.",
+            "-// ---------------------------------------------------------------------------",
+            "-const music = {",
+            "-    audio: $('audio'),",
+            "-    tracks: [],",
+            "-    index: 0,",
+            "-    volume: 0.3,",
+            "-    muted: false,",
+            "-    started: false,",
+            "-    fadeTimer: null,",
+            "-    off: false, // off from the identity form on, until the selection opens again",
+            "-    userPaused: false,",
+            "-};",
+            "-",
+            "-function storageGet(key) {",
+            "-    try { return localStorage.getItem(key); } catch { return null; }",
+            "-}",
+            "-",
+            "-function storageSet(key, value) {",
+            "-    try { localStorage.setItem(key, value); } catch {}",
+            "-}",
+            "-",
+            "-function applyVolume() {",
+            "-    music.audio.volume = music.muted ? 0 : music.volume;",
+            "-    $('volume').value = Math.round(music.volume * 100);",
+            "-    $('volume').style.setProperty('--vol', `${music.muted ? 0 : Math.round(music.volume * 100)}%`);",
+            "-    $('iconVolume').classList.toggle('hidden', music.muted || music.volume === 0);",
+            "-    $('iconMuted').classList.toggle('hidden', !(music.muted || music.volume === 0));",
+            "-}",
+            "-",
+            "-function updatePauseIcon() {",
+            "-    const paused = music.audio.paused;",
+            "-    $('iconPause').classList.toggle('hidden', paused);",
+            "-    $('iconPlay').classList.toggle('hidden', !paused);",
+            "-    $('cover').classList.toggle('playing', !paused);",
+            "-}",
+            "-",
+            "-function formatTime(seconds) {",
+            "-    if (!Number.isFinite(seconds) || seconds < 0) return '0:00';",
+            "-    const m = Math.floor(seconds / 60);",
+            "-    const s = Math.floor(seconds % 60);",
+            "-    return `${m}:${String(s).padStart(2, '0')}`;",
+            "-}",
+            "-",
+            "-function updateProgress() {",
+            "-    const { currentTime, duration } = music.audio;",
+            "-    const percent = duration ? (currentTime / duration) * 100 : 0;",
+            "-    $('progressFill').style.width = `${percent}%`;",
+            "-    $('timeCurrent').textContent = formatTime(currentTime);",
+            "-    $('timeTotal').textContent = formatTime(duration);",
+            "-}",
+            "-"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/kontextmenu.lua",
+          "status": "M",
+          "lines": [
+            "+local VERSION = 3",
+            "+local opening = nil -- Menü, das gerade aufgeht",
+            "+    opening = nil",
+            "-    local menu = current",
+            "-    if not menu then return '', {} end",
+            "+    local menu = current or opening",
+            "+    if not menu then",
+            "+        -- Nie ein leeres Menü stehen lassen",
+            "+        print('^3[rmc_core:kontextmenu]^7 Menü ohne Inhalt geschlossen')",
+            "+        SetTimeout(0, function() if not current then RmcMenu.close() end end)",
+            "+        return '', {}",
+            "+    end",
+            "+    current = menu",
+            "+    print(('^2[rmc_core]^7 Menü für andere Scripts bereit (Version %d)'):format(VERSION))",
+            "-        current = nil",
+            "+        current, opening = nil, nil",
+            "-    current = menu",
+            "+    current, opening = menu, menu",
+            "-    if current ~= menu then return false end",
+            "-    CreateThread(function() RmcMenu.open(PAGE) end)",
+            "-    Wait(0)",
+            "-    if current == menu and not RmcMenu.isOpen() then",
+            "-        current = nil",
+            "-        menu.cb('close')",
+            "-        return false",
+            "-    end",
+            "+    if opening ~= menu then return false end -- inzwischen kam ein neueres Menü",
+            "+    CreateThread(function()",
+            "+        if opening ~= menu then return end",
+            "+        current = menu",
+            "+        SetTimeout(500, function() if opening == menu then opening = nil end end)",
+            "+        RmcMenu.open(PAGE)",
+            "+        -- Durfte das Menü nicht aufgehen (Pausemenü, anderes Fenster), dem Script Bescheid geben",
+            "+        if current == menu and not RmcMenu.isOpen() then",
+            "+            current, opening = nil, nil",
+            "+            menu.cb('close')",
+            "+        end",
+            "+    end)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\"},\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"channelId\":\"1474547082076622979\",\"webhookId\":\"1474547103081566412\"}",
+            "+{\"updatedAt\":\"2026-12-29T01:09:20Z\",\"webhooks\":{\"esx_jobs\":{\"webhookId\":\"1557386364578955274\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"channelId\":\"1557386361172918374\"},\"joinleave\":{\"webhookId\":\"1570427416076091415\",\"url\":\"https://discord.com/api/webhooks/157042741607609141"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/arkser_config.lua",
+          "status": "M",
+          "lines": [
+            "-    ApiKey = '',",
+            "+    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj', -- API-Key vom Typ „Media“ (arkser.com → Dashboard → API-Key)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/MugShotBase64/client.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/MugShotBase64/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/MugShotBase64/html/img/failSafe.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/MugShotBase64/html/index.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/MugShotBase64/html/js/body-pix@2.0",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/MugShotBase64/html/js/models/group1-shard1of1.bin",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/MugShotBase64/html/js/models/model-stride16.json",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/MugShotBase64/html/js/script.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/MugShotBase64/html/js/tfjs@1.2",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/music/README.txt",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_charsystem/html/music/music.mp3",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]
