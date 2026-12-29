@@ -2,6 +2,95 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-29 20:21 Uhr
+**+8** neu · **~9** geändert · **-0** gelöscht
+`+ resources/[selfcode]/rmc_core/client/owner_panel.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/config.lua.bak-owner-20261229`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/fxmanifest.lua.bak-owner-20261229`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/index.html.bak-owner-20261229`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/ownerpanel.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/html/photo/ownerpanel.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/owner_panel.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/webhook_links.lua.bak-pawn-20261229`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[jaksam_scripte]/drugs_creator/current_config.json`
+```diff
+-{"client":{"heightToSell":600,"sellUseWholeOcean":{"plane":true,"boat":true},"alarmPoliceInBoat":true,"narcosBlip":{"color":1,"sprite":480,"name":"Narcos","scale":1},"sellArea":{"plane":{"radius":5,"coords":{"z":39.51,"x":1602.84,"y":3207.02}},"boat":{"radius":1,"coords":{"z":39.51,"x":1602.84,"y":
++{"server":{"canNPCAttackPlayer":true,"npcSellingMinimumPolice":2,"minNPCSellQuantity":2,"narcosSellingMinimumPolice":0,"drugsEffects":{"apexin":{"intensityContribution":0,"maxPuffs":0,"timeline":[{"params":{"multiplier":1.3},"start":0,"type":"sprint_speed","id":"tlmsxdu6zw1","duration":30},{"params
+```
+`~ resources/[jaksam_scripte]/robberies_creator/current_config.json`
+```diff
+-{"shared":{"modules":{"textui":"ox_lib","dispatch":"codesign","progressbar":"ox_lib","logs":"jaksam"},"isNpcMuggingEnabled":true,"secondsToMug":45,"locale":"de"},"server":{"specificWebhooks":[],"maxMinutesDifferenceForCargoRobberies":10,"drill":{"requiredForCargoRobbery":true,"loseOnUse":true,"name
++{"server":{"canReceiveMultipleTimesTheSameItem":true,"gasMask":{"loseOnUse":true,"duration":120,"name":"gas_mask"},"canAlwaysCarryItem":false,"maxMinutesDifferenceForCargoRobberies":10,"globalMinutesTimeout":0,"svNpcMugging":{"minimumPolice":2,"minutesAfterAutomaticallyRunAway":15,"maximumObjectsAm
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++-- NPC-Ankauf und Fraktions-Lager. Eigener Webhook (nicht Config.Webhook), URL in server/webhook_links.lua.
+-        Url    = 'https://discord.com/api/webhooks/1512466608293941378/***',
++        Url    = '',  -- URL serverseitig in server/webhook_links.lua (Key: pawn)
++
++-- ====== OWNER-BEREICH ======
++-- /owner: Spielerinfos, Kick und Bann (Server und Discord), Timeout, Rollen, Bannlisten, Protokoll.
++-- Token und GuildId kommen aus server/discord_config.lua. Der Bot braucht dafür auf Discord die Rechte
++-- „Mitglieder kicken“, „Mitglieder bannen“, „Mitglieder im Timeout“ und „Rollen verwalten“,
++-- und seine Rolle muss über den Rollen der Spieler stehen.
++Config.OwnerPanel = {
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"marriage":{"webhookId":"1467556382038429901","url":"https://discord.com/api/webhooks/1467556382038429901/***","channelId":"1467556343492640830"},"frak":{"webhookId":"1552971096847028264","url":"https://discord.com/api/webhooks/1552971096847028264/***
++{"webhooks":{"basicneeds":{"webhookId":"1552971931869777932","url":"https://discord.com/api/webhooks/1552971931869777932/***","channelId":"1417917687723724872"},"clothing_strip":{"webhookId":"1551161592467423353","url":"https://discord.com/api/webhooks/1551161592467423353/***","channelId":"15511615
+```
+`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
+```diff
++    'html/photo/ownerpanel.js',
++    'html/photo/ownerpanel.css',
+```
+`~ resources/[selfcode]/rmc_core/html/photo/index.html`
+```diff
++    <link rel="stylesheet" href="ownerpanel.css" />
++    <script src="ownerpanel.js"></script>
+```
+`~ resources/[selfcode]/rmc_core/server/webhook_links.lua`
+```diff
++    pawn           = 'https://discord.com/api/webhooks/1512466608293941378/***',
++
++    if Config.Pawn then
++        ensureTable(Config.Pawn, 'Webhook').Url = Links.pawn or ''
++    end
+```
+
 ## 2026-12-29 19:21 Uhr
 **+0** neu · **~3** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -4680,25 +4769,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"webhooks":{"esx_chat":{"channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***","webhookId":"1557386337580220497"},"adminjail":{"channelId":"1551161575690211428","url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"155116157800979
 +{"updatedAt":"2026-12-26T09:00:42Z","webhooks":{"versicherung":{"channelId":"1535733166138990602","url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186921898004"},"default":{"channelId":"1551161550096699392","url":"https://discord.com/api/webhooks/1551161552537653
-```
-
-## 2026-12-26 00:20 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
-+    "lastBackup": 1798239068,
--        {
--            "backupTimestamp": 1797805977,
--            "backupDate": "23_32_20_12_2026",
--            "backupFile": "banlist_23_32_20_12_2026.json",
--            "id": 11
--        },
--        {
--            "backupTimestamp": 1797806102,
--            "backupDate": "23_35_20_12_2026",
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-25T17:01:18Z","webhooks":{"hotdog":{"webhookId":"1474547103081566412","url":"https://discord.com/api/webhooks/1474547103081566412/***","channelId":"1474547082076622979"},"minijobs":{"webhookId":"1570426351809335326","url":"https://discord.com
-+{"webhooks":{"esx_chat":{"channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***","webhookId":"1557386337580220497"},"adminjail":{"channelId":"1551161575690211428","url":"https://discord.com/api/webhooks/1551161578009796630/***","webhookId":"155116157800979
 ```
