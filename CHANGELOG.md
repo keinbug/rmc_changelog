@@ -2,6 +2,19 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-30 22:21 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/sits.json`
+```diff
+-[{"label":"Sit Chair 4","z":68.0417,"dict":"timetable@ron@ig_3_couch","h":255.6565,"x":1225.8873,"anim":"base","id":"sit_1791572244_8861","y":-420.7482},{"label":"Sit Chair 2","z":68.0817,"dict":"timetable@ron@ig_5_p3","h":271.1957,"x":1226.4694,"anim":"ig_5_p3_base","id":"sit_1791572300_6917","y":
++[{"label":"Sit Chair 4","h":255.6565,"id":"sit_1791572244_8861","dict":"timetable@ron@ig_3_couch","x":1225.8873,"anim":"base","z":68.0417,"y":-420.7482},{"label":"Sit Chair 2","h":271.1957,"id":"sit_1791572300_6917","dict":"timetable@ron@ig_5_p3","x":1226.4694,"anim":"ig_5_p3_base","z":68.0817,"y":
+```
+`~ resources/[selfcode]/rmc_funk/config.lua`
+```diff
+-    { from = 1.0,  to = 9.9,  jobs = { 'police', 'sheriff' },              label = 'LSPD' },
++    { from = 1.0,  to = 9.9,  jobs = { 'police', 'sheriff', 'ambulance' },              label = 'LSPD' },
+```
+
 ## 2026-12-30 21:23 Uhr
 **+1654** neu · **~12** geändert · **-166** gelöscht
 `+ resources/[esx_addons]/EasyAdmin/fxmanifest.lua.bak-owner-20261230`
@@ -12108,16 +12121,4 @@ _… Liste gekürzt, siehe changelog.json_
 ```diff
 -    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',
 +    ApiKey = '',
-```
-
-## 2026-12-28 17:20 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"poster":{"url":"https://discord.com/api/webhooks/1560007815156998144/***","webhookId":"1560007815156998144","channelId":"1560007812342489120"},"me":{"url":"https://discord.com/api/webhooks/1513950212480307490/***","webhookId":"1513950212480307490","c
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-28T16:13:50Z","webhooks":{"charsystem":{"webhookId":"1579573034908393602","url":"https://discord.com/api/webhooks/1579573034908393602/***","channelId":"1579573031792148490"},"esx":{"webhookId":"1557386326951592027","url":"https://discord.com/
 ```
