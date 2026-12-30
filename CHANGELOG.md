@@ -2,6 +2,29 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-30 14:20 Uhr
+**+0** neu · **~0** geändert · **-5** gelöscht
+`− resources/[selfcode]/rmc_aduty_test/README.md`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_aduty_test/client/main.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_aduty_test/config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_aduty_test/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_aduty_test/server/main.lua`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-30 10:20 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ ox.db-shm`
@@ -4513,12 +4536,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"sozialstunden":{"webhookId":"1552971083731181709","url":"https://discord.com/api/webhooks/1552971083
 +{"updatedAt":"2026-12-27T23:00:39Z","categoryId":"1551161549018759170","webhooks":{"join":{"webhookId":"1552971091771924552","channelId":"1448120760391565352","url":"https://discord.com/api/webhooks/1552971091771924552/***"},"poster":{"webhookId":"1560007815156998144","channelId":"15600078123424891
-```
-
-## 2026-12-27 18:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-27T09:01:19Z","webhooks":{"freecam_photo":{"webhookId":"1551520460649406564","url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410"},"esx":{"webhookId":"1557386326951592027","url":"https://discord.c
-+{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"sozialstunden":{"webhookId":"1552971083731181709","url":"https://discord.com/api/webhooks/1552971083
 ```
