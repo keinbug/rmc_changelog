@@ -2,6 +2,125 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-30 15:21 Uhr
+**+27** neu · **~2** geändert · **-0** gelöscht
+`+ resources/[selfcode]/rmc_dispatch/client/calls.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/client/detect.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/client/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/client/photo.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/html/app.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/html/fonts/barlow-600.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/html/fonts/barlow-condensed-700.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/html/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/html/logo.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/html/style.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/server/blitzer.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/server/fivemanage_config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/server/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/html/app.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/html/fonts/barlow-600.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/html/fonts/barlow-condensed-700.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/html/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/html/logo.webp`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/html/style.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/items/funk_einbau.png`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/items/items.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/server.lua`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+
 ## 2026-12-30 14:20 Uhr
 **+0** neu · **~0** geändert · **-5** gelöscht
 `− resources/[selfcode]/rmc_aduty_test/README.md`
@@ -4515,25 +4634,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-12-27T23:00:39Z","categoryId":"1551161549018759170","webhooks":{"join":{"webhookId":"1552971091771924552","channelId":"1448120760391565352","url":"https://discord.com/api/webhooks/1552971091771924552/***"},"poster":{"webhookId":"1560007815156998144","channelId":"15600078123424891
 +{"categoryId":"1551161549018759170","webhooks":{"poster":{"webhookId":"1560007815156998144","channelId":"1560007812342489120","url":"https://discord.com/api/webhooks/1560007815156998144/***"},"support":{"webhookId":"1552971101741654046","channelId":"1552971099317211136","url":"https://discord.com/a
-```
-
-## 2026-12-28 00:20 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
-+            "backupTimestamp": 1798065779,
--            "backupTimestamp": 1797979140,
--            "backupFile": "banlist_23_39_22_12_2026.json",
--            "backupDate": "23_39_22_12_2026"
-+            "backupDate": "23_42_23_12_2026",
-+            "backupFile": "banlist_23_42_23_12_2026.json"
-+            "backupTimestamp": 1798065904,
--            "backupTimestamp": 1797979265,
--            "backupFile": "banlist_23_41_22_12_2026.json",
--            "backupDate": "23_41_22_12_2026"
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"webhookId":"1557386357381533816","url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913"},"sozialstunden":{"webhookId":"1552971083731181709","url":"https://discord.com/api/webhooks/1552971083
-+{"updatedAt":"2026-12-27T23:00:39Z","categoryId":"1551161549018759170","webhooks":{"join":{"webhookId":"1552971091771924552","channelId":"1448120760391565352","url":"https://discord.com/api/webhooks/1552971091771924552/***"},"poster":{"webhookId":"1560007815156998144","channelId":"15600078123424891
 ```
