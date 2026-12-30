@@ -2,6 +2,22 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-30 02:21 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[okok]/okokBanking/transactions.json`
+```diff
+-    "char2:95e98569cca18ee079f5fe27ab54152ede42f277": [
++    "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5": [
++        {
++            "sender_identifier": "char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5",
++            "value": 500,
++            "receiver_identifier": "cd_garage",
++            "type": "withdraw",
++            "sender_name": "Sofia Rossi",
++            "reason": "Fahrzeugrückgabegebühr",
++            "receiver_name": "cd_garage",
+```
+
 ## 2026-12-30 01:21 Uhr
 **+9** neu · **~5** geändert · **-12** gelöscht
 `+ resources/[selfcode]/rmc_aduty_test/README.md`
@@ -4501,25 +4517,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913","webhookId":"1557386357381533816"},"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","channelId":"15511615803249
 +{"categoryId":"1551161549018759170","updatedAt":"2026-12-27T09:01:19Z","webhooks":{"freecam_photo":{"webhookId":"1551520460649406564","url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788675768410"},"esx":{"webhookId":"1557386326951592027","url":"https://discord.c
-```
-
-## 2026-12-27 00:20 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
-```diff
--    "lastBackup": 1798239068,
--            "backupTimestamp": 1797892592,
--            "backupDate": "23_36_21_12_2026",
--            "backupFile": "banlist_23_36_21_12_2026.json"
--        },
--        {
--            "backupTimestamp": 1797892717,
--            "id": 11,
--            "backupDate": "23_38_21_12_2026",
--            "backupFile": "banlist_23_38_21_12_2026.json"
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-26T17:00:55Z","webhooks":{"esx_useractions":{"webhookId":"1557386342755991582","channelId":"1557386339866120252","url":"https://discord.com/api/webhooks/1557386342755991582/***"},"troll":{"webhookId":"1552971107500433498","channelId":"1552971103910236172","url":"https://discor
-+{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913","webhookId":"1557386357381533816"},"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","channelId":"15511615803249
 ```
