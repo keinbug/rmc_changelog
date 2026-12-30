@@ -2,6 +2,247 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-30 23:21 Uhr
+**+3** neu · **~22** geändert · **-0** gelöscht
+`+ resources/[selfcode]/rmc_funk/backup_30_12/app.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/backup_30_12/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_funk/backup_30_12/style.css`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_aduty/client/client.lua`
+```diff
++-- Screenshot über den Einmal-Upload-Link vom Server hochladen, danach nur Erfolg/Misserfolg melden
+-AddEventHandler('rmc_aduty:TakeScreenshot', function(uploadUrl, apiKey)
+-    if not uploadUrl or not apiKey then return end
++AddEventHandler('rmc_aduty:TakeScreenshot', function(uploadUrl)
++    if not uploadUrl then return end
+-    exports[resource]:requestScreenshotUpload(uploadUrl, "file", {
+-        headers = {
+-            Authorization = apiKey
+-        }
+-    }, function(data)
+```
+`~ resources/[selfcode]/rmc_aduty/config/sv_config.lua`
+```diff
+-sv_config.fivemanage = {
+-    upload_url = "https://api.fivemanage.com/api/v3/file",
+-    api_key = "***"  -- Dein FiveManage API Token
++-- RMC Upload-API (api.rmc-rp.de): Screenshots landen auf der Storagebox im Ordner des API-Keys.
++-- Key im Panel anlegen: https://api.rmc-rp.de/panel (Ordner z.B. "aduty").
++-- Der Key bleibt auf dem Server, der Client bekommt nur einen Einmal-Upload-Link.
++sv_config.upload = {
++    url = "https://api.rmc-rp.de",
++    api_key = "***"  -- hier den API-Key (rmc_...) eintragen, leer = Logs ohne Screenshot
+```
+`~ resources/[selfcode]/rmc_aduty/server/server.lua`
+```diff
++--- @param imageUrl string|nil  Screenshot-URL (Upload-API)
+-            -- Bild-URL abgelehnt (z.B. nicht von FiveManage) -> Log trotzdem ohne Bild speichern
++            -- Bild-URL abgelehnt (z.B. Host nicht erlaubt) -> Log trotzdem ohne Bild speichern
++local function screenshotsEnabled()
++    local cfg = sv_config.upload
++    return cl_config.general.screenshot.enable and cfg and cfg.url and cfg.url ~= "" and cfg.api_key and cfg.api_key ~= ""
++end
++
++-- Schließt den Vorgang ab, falls er noch offen ist (token verhindert Verwechslung mit einem neueren).
++local function finishScreenshot(src, token, imageUrl)
+```
+`~ resources/[selfcode]/rmc_core/data/sits.json`
+```diff
+-[{"label":"Sit Chair 4","h":255.6565,"id":"sit_1791572244_8861","dict":"timetable@ron@ig_3_couch","x":1225.8873,"anim":"base","z":68.0417,"y":-420.7482},{"label":"Sit Chair 2","h":271.1957,"id":"sit_1791572300_6917","dict":"timetable@ron@ig_5_p3","x":1226.4694,"anim":"ig_5_p3_base","z":68.0817,"y":
++[{"label":"Sit Chair 4","h":255.6565,"id":"sit_1791572244_8861","dict":"timetable@ron@ig_3_couch","x":1225.8873,"anim":"base","z":68.0417,"y":-420.7482},{"label":"Sit Chair 2","h":271.1957,"id":"sit_1791572300_6917","dict":"timetable@ron@ig_5_p3","x":1226.4694,"anim":"ig_5_p3_base","z":68.0817,"y":
+```
+`~ resources/[selfcode]/rmc_dispatch/client/calls.lua`
+```diff
++-- rmc_dispatch – Einsätze: Meldung rechts, Punkt auf der Karte, annehmen
++local lastOrder = 0   -- neueste Meldung steht in der Liste oben
+-        count = call.count, responders = call.responders, mine = call.mine, canReply = call.canReply, caller = call.caller, plate = call.plate, track = call.track, cam = call.cam, dist = distanceTo(call),
++        count = call.count, responders = call.responders, mine = call.mine, canReply = call.canReply, caller = call.caller, plate = call.plate, plateStyle = call.plateStyle, dist = distanceTo(call),
+-    table.sort(list, function(a, b) return a.id > b.id end)
++    table.sort(list, function(a, b) return (calls[a.id].order or a.id) > (calls[b.id].order or b.id) end)
+-    local moved = {}
+-                    call.place = PlaceName(unit.x, unit.y, unit.z)
+-                    moved[#moved + 1] = { id = id, dist = distanceTo(call), place = call.place }
+-    if #moved > 0 then Send('panicMove', { calls = moved }) end
+```
+`~ resources/[selfcode]/rmc_dispatch/client/detect.lua`
+```diff
++--- Kennzeichen, Aussehen des Schilds (0 bis 5 wie im Spiel) und ob er darin sitzt
++local function shooterPlate(ped)
++    if not SHOTS.Plate then return end
++    local vehicle = GetVehiclePedIsIn(ped, false)
++    local inside = vehicle ~= 0
++    if not inside and SHOTS.PlateRange > 0 then
++        vehicle = GetVehiclePedIsIn(ped, true)
++        if vehicle ~= 0 and (not DoesEntityExist(vehicle) or #(GetEntityCoords(vehicle) - GetEntityCoords(ped)) > SHOTS.PlateRange) then vehicle = 0 end
++    end
++    if vehicle == 0 then return end
+```
+`~ resources/[selfcode]/rmc_dispatch/client/main.lua`
+```diff
++function Notify(text, kind) ESX.ShowNotification(text, kind or 'info', nil, 'Leitstelle') end
++
+-function Notify(text, kind, title) Send('toast', { text = text, kind = kind or 'info', title = title or 'Leitstelle' }) end
+-RegisterNetEvent('rmc_dispatch:toast', function(text, kind, title) Notify(text, kind, title) end)
+-
+-        StopWatching()
+-    Send('config', { statuses = Config.Status, jobs = jobs, cops = cop, keys = Config.Keys, seconds = Config.Ui.PopupSeconds, toastSeconds = Config.Ui.ToastSeconds, top = Config.Ui.Top, blips = showBlips, sound = sound, volumes = Config.Ui.Sounds, blitzer = Config.Blitzer.Enabled, cctv = Config.Cct
++    Send('config', { statuses = Config.Status, jobs = jobs, cops = cop, keys = Config.Keys, seconds = Config.Ui.PopupSeconds, blips = showBlips, sound = sound, blitzer = Config.Blitzer.Enabled })
+-AddStateBagChangeHandler('rmcMenu', nil, function(bag, _, value)
+-    if bag == ('player:%d'):format(GetPlayerServerId(PlayerId())) then Send('beside', { on = value == true }) end
+```
+`~ resources/[selfcode]/rmc_dispatch/client/photo.lua`
+```diff
+-        if data.cctv then return TriggerLatentServerEvent('rmc_dispatch:cctvPhoto', 250000, tonumber(data.id), data.image) end
+```
+`~ resources/[selfcode]/rmc_dispatch/config.lua`
+```diff
+-    Delay = 4,                 -- Sekunden, bis die Meldung rausgeht
+-    PlayerCooldown = 45,       -- pro Schütze
+-    MergeRadius = 120.0,       -- weitere Schüsse in der Nähe zählen zum selben Einsatz
+-    MergeTime = 90,            -- Sekunden
+-    Blur = 45.0,               -- so ungenau ist die Position (Meter)
++    Delay = 0,                 -- Sekunden, bis die Meldung rausgeht, 0 = sofort
++    PlayerCooldown = 3,        -- so oft meldet derselbe Schütze seine neue Position (Sekunden)
++    RemindSeconds = 20,        -- wird weiter geschossen, erscheint die Meldung mit Ton frühestens nach so vielen Sekunden wieder
++    MergeRadius = 120.0,       -- weitere Schüsse in der Nähe zählen zum selben Einsatz, der Punkt springt dabei zur neuesten Stelle
++    MergeTime = 90,            -- Sekunden seit dem letzten Schuss
+```
+`~ resources/[selfcode]/rmc_dispatch/fxmanifest.lua`
+```diff
+-version '1.4.0'
++version '1.1.0'
+-    'client/cctv.lua',
+-    'server/upload.lua',
+-    'server/cctv.lua',
+-    'html/sounds/*.mp3',
+-    'html/sounds/*.ogg',
+```
+`~ resources/[selfcode]/rmc_dispatch/html/app.js`
+```diff
+-    'cctv': '<path d="M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97"/><path d="M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z"/><path d="M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15"/
+-    'trash': '<path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
+-    'eye': '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>',
+-    'bell': '<path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/>',
+-const state = { me: null, statuses: [], jobs: {}, cops: {}, keys: {}, seconds: 12, calls: [], units: [], selected: null, tab: 'calls', photos: null, cams: [], cam: null, camRemove: false, sound: true, volumes: {}, blips: true, panic: false, filter: 'all' };
++const state = { me: null, statuses: [], jobs: {}, cops: {}, keys: {}, seconds: 12, calls: [], units: [], selected: null, tab: 'calls', photos: null, sound: true, blips: true, panic: false, filter: 'all' };
+-const sounds = {};
+-for (const name of ['dispatch', 'panic']) {
+-    const audio = new Audio();
+-    audio.src = `sounds/${name}.${audio.canPlayType('audio/mpeg') ? 'mp3' : 'ogg'}`;
+```
+`~ resources/[selfcode]/rmc_dispatch/html/index.html`
+```diff
+-    <div id="left" aria-live="polite">
+-        <section id="panics"></section>
+-        <section id="pops"></section>
+-        <section id="toasts"></section>
+-    </div>
+-
+-    <div id="watch">
+-        <div class="watch-info"><b id="watch-name"></b><small id="watch-place"></small></div>
+-        <div class="watch-live"><span class="live">LIVE</span><b id="watch-time"></b><small><span id="watch-count"></span>, Zoom <span id="watch-zoom">1,0x</span></small></div>
+-        <div id="watch-keys" class="keys"></div>
+```
+`~ resources/[selfcode]/rmc_dispatch/html/style.css`
+```diff
+-/* ---------- Oben links: Panic, Einsätze, Hinweise ---------- */
++/* ---------- Meldungen rechts ---------- */
+-#left { position: fixed; left: calc(var(--u) * 2.4); top: var(--top, 2.5vh); z-index: 10; width: calc(var(--u) * 38); pointer-events: none; transition: transform 0.25s cubic-bezier(0.2, 0.85, 0.25, 1); }
+-#left.beside { transform: translateX(calc(var(--u) * 46)); } /* neben dem Menü aus rmc_core */
+-#left section { display: flex; flex-direction: column; gap: calc(var(--u) * 0.9); }
+-#left section:not(:empty) { margin-bottom: calc(var(--u) * 0.9); }
++#pops { position: fixed; right: calc(var(--u) * 2.4); top: 20vh; /* Höhe der Meldungen */ width: calc(var(--u) * 38); display: flex; flex-direction: column; gap: calc(var(--u) * 1); pointer-events: none; }
+-@keyframes pop-in { from { opacity: 0; transform: translateX(calc(var(--u) * -5)); } }
+-.pop.out { opacity: 0; transform: translateX(calc(var(--u) * -4)); transition: opacity 0.2s, transform 0.2s ease-in; }
++@keyframes pop-in { from { opacity: 0; transform: translateX(calc(var(--u) * 5)); } }
+```
+`~ resources/[selfcode]/rmc_dispatch/server/blitzer.lua`
+```diff
+-exports('GetBlitzer', cameraList)
+-
+-local apiKey = Dispatch.apiKey -- Hochladen: server/upload.lua
++local API = 'https://api.arkser.com/api/v3/file/base64' -- Fivemanage heißt jetzt Arkser
++local MAX_BYTES = 400 * 1024
++local HINTS = {
++    [0] = 'der Server erreicht api.arkser.com nicht (Firewall/DNS?)', [400] = 'die Anfrage wurde abgelehnt', [401] = 'Schlüssel falsch oder abgelaufen',
++    [403] = 'Schlüssel hat keine Rechte für Medien oder der Speicher ist voll', [413] = 'Bild zu groß',
++}
++
+```
+`~ resources/[selfcode]/rmc_dispatch/server/fivemanage_config.lua`
+```diff
+-    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',
++    ApiKey = 'jGJKxDO4SgioDYOfJjAHZj1OTOryeyT1',
+```
+`~ resources/[selfcode]/rmc_dispatch/server/main.lua`
+```diff
+-    if src and src > 0 then TriggerClientEvent('rmc_dispatch:toast', src, text, kind or 'info', title or 'Leitstelle') end
++    if src and src > 0 then TriggerClientEvent('esx:showNotification', src, text, kind or 'info', nil, title or 'Leitstelle') end
+-        responders = call.responders, canReply = call.caller ~= nil, caller = call.callerName, track = call.track, plate = call.plate, cam = call.cam,
++        responders = call.responders, fresh = call.fresh, canReply = call.caller ~= nil, caller = call.callerName, track = call.track, plate = call.plate, plateStyle = call.plateStyle,
++local function cleanPlate(plate)
++    plate = plate and clean(plate, 10) or ''
++    return plate ~= '' and plate or nil
++end
++
++-- Schilder wie im Spiel: 0 Standard, 1 Schwarz/Gelb, 2 Blau/Gelb, 3 Klassik, 4 Behörde, 5 North Yankton
+```
+`~ resources/[selfcode]/rmc_funk/client.lua`
+```diff
++-- ============================================================ Platz neben der Musikanzeige
++
++-- rmc_core zeigt im Auto die Musik an derselben Stelle, die Sprechanzeige rückt dann darunter
++AddEventHandler('rmc_core:radioHud', function(on) send('music', { on = on == true }) end)
++AddEventHandler('onClientResourceStop', function(name)
++    if name == 'rmc_core' then send('music', { on = false }) end
++end)
++
++    send('music', { on = GetResourceState('rmc_core') == 'started' and LocalPlayer.state.radioHud == true })
+```
+`~ resources/[selfcode]/rmc_funk/config.lua`
+```diff
+-    { from = 1.0,  to = 9.9,  jobs = { 'police', 'sheriff', 'ambulance' },              label = 'LSPD' },
++    { from = 1.0,  to = 9.9,  jobs = { 'police', 'sheriff' },              label = 'LSPD' },
+```
+`~ resources/[selfcode]/rmc_funk/html/app.js`
+```diff
+-// ---------- Anzeige unten rechts ----------
++// ---------- Anzeige links mittig ----------
+-    for (const t of talkers.values()) rows.push(['rx', t.label || t.freq, t.name]);
+-    $('hud').replaceChildren(...rows.slice(0, 4).map(([kind, freq, name]) => {
++    if (!rows.length && talkers.size) rows.push(['tx free', '', 'Du sprichst']); // andere stehen immer unter dem eigenen Platz
++    for (const t of [...talkers.values()].slice(0, 4)) rows.push(['rx', t.label || t.freq, t.name]);
++    $('hud').replaceChildren(...rows.map(([kind, freq, name]) => {
+-        text.append(el('b', '', name), el('small', '', freq));
++        text.append(el('b', '', name), el('small', '', freq || '\u00a0'));
++        case 'music': $('hud').classList.toggle('below-music', !!data.on); break;
+```
+`~ resources/[selfcode]/rmc_funk/html/style.css`
+```diff
+-#hud { position: fixed; right: calc(var(--u) * 2.4); bottom: 24vh; /* Höhe der Anzeige */ display: flex; flex-direction: column; align-items: flex-end; gap: calc(var(--u) * 0.6); transition: right 0.3s; }
+-.open #hud { right: calc(var(--u) * 32.4); }
++/* Links mittig: Die eigene Zeile steht genau auf halber Höhe, andere Sprecher darunter */
++#hud { position: fixed; left: calc(var(--u) * 4); top: calc(50% - var(--u) * 2.5); display: flex; flex-direction: column; align-items: flex-start; gap: calc(var(--u) * 0.6); transition: top 0.2s; }
++#hud.below-music { top: calc(50% + var(--u) * 7.8); } /* unter der Musikanzeige aus rmc_core */
++.talk.free { visibility: hidden; } /* hält den eigenen Platz frei, damit nichts springt */
+```
+
 ## 2026-12-30 22:21 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/sits.json`
@@ -11871,254 +12112,4 @@ _… Liste gekürzt, siehe changelog.json_
 `− resources/[esx_addons]/EasyAdmin/src/package.json`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-28 18:21 Uhr
-**+15** neu · **~22** geändert · **-0** gelöscht
-`+ resources/[manuell_start]/oxmysql/LICENSE`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/oxmysql/README.md`
-```diff
-+ Neue Datei
-```
-`+ resources/[manuell_start]/oxmysql/lib/Builder.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/fonts/LICENSE.txt`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/fonts/barlow-500.woff2`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/fonts/barlow-600-ext.woff2`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/fonts/barlow-600.woff2`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/fonts/barlow-condensed-700-ext.woff2`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/fonts/barlow-condensed-700.woff2`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_charsystem/html/img/logo.webp`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/client/personalmenu.lua.bak-menu-20261228`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/html/photo/logo.webp`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/html/photo/personalmenu.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/html/photo/personalmenu.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/server/personalmenu.lua`
-```diff
-+ Neue Datei
-```
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[manuell_start]/ox_lib/dist/server/server.js`
-```diff
-+// src/framework/common.ts
-+const frameworks = {
-+	es_extended: ["users", "identifier"],
-+	qbx_core: ["players", "citizenid"],
-+	"qb-core": ["players", "citizenid"],
-+	ox_core: ["characters", "charId"]
-+};
-+const framework = {
-+	name: Object.keys(frameworks).find((name) => {
-+		return GetResourceState(name) !== "missing";
-```
-`~ resources/[manuell_start]/ox_lib/fxmanifest.lua`
-```diff
--version '3.43.1'
-+version '3.43.2'
-```
-`~ resources/[manuell_start]/oxmysql/dist/build.js`
-```diff
--// node_modules/lru.min/lib/index.js
-+// node_modules/sql-escaper/lib/index.js
--  "node_modules/lru.min/lib/index.js"(exports3) {
-+  "node_modules/sql-escaper/lib/index.js"(exports3) {
--    exports3.createLRU = void 0;
--    var createLRU = /* @__PURE__ */ __name((options) => {
--      let { max } = options;
--      if (!(Number.isInteger(max) && max > 0))
--        throw new TypeError("`max` must be a positive integer");
--      let size = 0;
-```
-`~ resources/[manuell_start]/oxmysql/fxmanifest.lua`
-```diff
--version '2.14.4'
-+version '2.15.0'
-```
-`~ resources/[manuell_start]/oxmysql/lib/MySQL.lua`
-```diff
-+
-+return MySQL
-```
-`~ resources/[selfcode]/rmc_charsystem/config.lua`
-```diff
--    accentColor = '#B04DFF',
-+    accentColor = '#E4C48A',
-```
-`~ resources/[selfcode]/rmc_charsystem/fxmanifest.lua`
-```diff
-+    'html/fonts/*.woff2',
-+    'html/img/*.webp',
-```
-`~ resources/[selfcode]/rmc_charsystem/html/css/execution.css`
-```diff
--    letter-spacing: 0.25em;
--    color: rgba(255, 60, 60, 0.85);
--    text-shadow: 0 0 0.6vh rgba(255, 0, 0, 0.6);
-+    letter-spacing: 0.08em;
-+    color: #ee7a68;
--    background: #e3142b;
--    box-shadow: 0 0 1.5vh rgba(227, 20, 43, 0.8);
-+    background: var(--moon);
--    font-size: 7.5vh;
--    font-weight: 800;
-```
-`~ resources/[selfcode]/rmc_charsystem/html/css/fonts.css`
-```diff
--/* Outfit (SIL Open Font License) from Google Fonts. Without internet the UI falls back to Segoe UI / sans-serif. */
--@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
-+/* Barlow + Barlow Condensed (SIL Open Font License, siehe fonts/LICENSE.txt). Liegen lokal, kein Internet nötig. */
-+@font-face { font-family: 'Barlow'; font-weight: 500; src: url('../fonts/barlow-500.woff2') format('woff2'); }
-+@font-face { font-family: 'Barlow'; font-weight: 600; src: url('../fonts/barlow-600.woff2') format('woff2'); }
-+@font-face { font-family: 'Barlow'; font-weight: 600; src: url('../fonts/barlow-600-ext.woff2') format('woff2'); unicode-range: U+0100-02AF, U+1E00-1EFF; }
-+@font-face { font-family: 'Barlow Condensed'; font-weight: 700; src: url('../fonts/barlow-condensed-700.woff2') format('woff2'); }
-+@font-face { font-family: 'Barlow Condensed'; font-weight: 700; src: url('../fonts/barlow-condensed-700-ext.woff2') format('woff2'); unicode-range: U+0100-02AF, U+1E00-1EFF; }
-```
-`~ resources/[selfcode]/rmc_charsystem/html/css/intro.css`
-```diff
--    font-family: 'Outfit', 'Segoe UI', sans-serif;
-+    font-family: var(--body);
--    font-size: 1.15vh;
-+    font-size: 1.7vh;
--    letter-spacing: .35em;
--    text-transform: uppercase;
--    filter: brightness(1.25);
-+    text-shadow: 0 0 .4vh #000;
--/* short lines left and right of the speaker */
--#intro .in-who:not(:empty)::before,
-```
-`~ resources/[selfcode]/rmc_charsystem/html/css/style.css`
-```diff
-+/* rmc_charsystem – Redmoon City
-+   Dunkle Tafel mit Gold, die Registrierung ist eine Einreisekarte aus Papier.
-+   Maße in rem: 1rem = 10px bei 900px Bildschirmhöhe, skaliert mit der Auflösung. */
-+
--    --accent: #b04dff;
--    --text: #ffffff;
--    --muted: rgba(255, 255, 255, 0.72);
--    --panel: rgba(12, 16, 26, 0.72);
--    --border: rgba(255, 255, 255, 0.14);
--    --danger: #ff5c6c;
-```
-`~ resources/[selfcode]/rmc_charsystem/html/index.html`
-```diff
--<html lang="en">
-+<html lang="de">
--    <link rel="stylesheet" href="css/fonts.css?v=152">
--    <link rel="stylesheet" href="css/style.css?v=152">
--    <link rel="stylesheet" href="css/intro.css?v=152">
--    <link rel="stylesheet" href="css/execution.css?v=152">
-+    <link rel="stylesheet" href="css/fonts.css?v=202">
-+    <link rel="stylesheet" href="css/style.css?v=202">
-+    <link rel="stylesheet" href="css/intro.css?v=202">
-+    <link rel="stylesheet" href="css/execution.css?v=202">
-```
-`~ resources/[selfcode]/rmc_charsystem/html/js/app.js`
-```diff
-+    $('regIssuer').textContent = CONFIG.serverName || '';
-+// long names shrink onto one line instead of breaking in the middle of a word
-+function setFitted(id, text, maxChars) {
-+    const node = $(id);
-+    node.textContent = text ?? '';
-+    const length = node.textContent.length;
-+    node.style.fontSize = '';
-+    if (length > maxChars) node.style.fontSize = `${parseFloat(getComputedStyle(document.documentElement).fontSize) * (id === 'lastname' ? 7 : 3.4) * maxChars / length}px`;
-+}
-+
-```
-`~ resources/[selfcode]/rmc_charsystem/locales/de.lua`
-```diff
--    reg_title = 'Deine Identität',
-+    reg_title = 'Einreisekarte',
-```
-`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
-```diff
-+-- PERSONALMENÜ (eigene Oberfläche: html/photo/personalmenu.js + .css)
--
--local MENU_NS    = 'rmc_core'
--local MENU_ALIGN = 'left'
--
--local OpenMainMenu, OpenPersonalienMenu, OpenSettingsMenu, OpenVehicleMenu, OpenGpsMenu, OpenHydraulikMenu
--
--local function OnOff(state)
--    return state and 'AN' or 'AUS'
--end
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
-+-- ====== PERSONALMENÜ (F5) ======
-+Config.PersonalMenu = {
-+    -- „Rechnungen“ öffnet die Übersicht von okokBilling. Command hat Vorrang vor Event.
-+    -- Öffnet sich nichts: hier den Befehl aus der okokBilling-Config eintragen, z. B. Command = 'invoices'
-+    Invoices = {
-+        Enabled = true,
-+        Resource = 'okokBilling',
-+        Command = nil,
-+        Event = 'okokBilling:ToggleMyInvoices',
-+    },
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-28T16:13:50Z","webhooks":{"charsystem":{"webhookId":"1579573034908393602","url":"https://discord.com/api/webhooks/1579573034908393602/***","channelId":"1579573031792148490"},"esx":{"webhookId":"1557386326951592027","url":"https://discord.com/
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-28T17:17:31Z","webhooks":{"support":{"url":"https://discord.com/api/webhooks/1552971101741654046/***","channelId":"1552971099317211136","webhookId":"1552971101741654046"},"charsystem":{"url":"https://discord.com/api/webhooks/15795730349083936
-```
-`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
-```diff
-+    'html/photo/personalmenu.js',
-+    'html/photo/personalmenu.css',
-+    'html/photo/logo.webp',
-```
-`~ resources/[selfcode]/rmc_core/html/photo/index.html`
-```diff
-+    <link rel="stylesheet" href="personalmenu.css" />
-+    <script src="personalmenu.js"></script>
-```
-`~ resources/[selfcode]/rmc_core/server/arkser_config.lua`
-```diff
--    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',
-+    ApiKey = '',
 ```
