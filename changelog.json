@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-16T18:23:06+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80627
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"updatedAt\":\"2026-10-16T08:00:37Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"webhookId\":\"1474547103081566412\",\"channelId\":\"1474547082076622979\"},\"poster\":{\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"webhookId\":\"1560007815156998144\",\"channelId\":\"1560007812342489120\"},\"staff\":{\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"webhookId\":\"1552971123233394708\",\"channelId\":\"1552971120460828763\"},\"esx_paycheck\":{\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"webhookId\":\"1557386357381533816\",\"channelId\":\"1557386352226598913\"},\"support\":{\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"webhookId\":\"1552971101741654046\",\"channelId\":\"1552971099317211136\"},\"basicneeds\":{\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"webhookId\":\"1552971931869777932\",\"channelId\":\"1417917687723724872\"},\"adminjail\":{\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"webhookId\":\"1551161578009796630\",\"channelId\":\"1551161575690211428\"},\"esx_useractions\":{\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"webhookId\":\"1557386342755991582\",\"channelId\":\"1557386339866120252\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"webhookId\":\"1551520132319412284\",\"channelId\":\"1551520126367572008\"},\"join\":{\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"webhookId\":\"1552971091771924552\",\"channelId\":\"1448120760391565352\"},\"sperrzone\":{\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"1552971115209564220\",\"channelId\":\"1552971110457286766\"},\"txadmin\":{\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"webhookId\":\"1552989826213617715\",\"channelId\":\"1552989823604756600\"},\"marriage\":{\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"webhookId\":\"1467556382038429901\",\"channelId\":\"1467556343492640830\"},\"lager\":{\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"webhookId\":\"1551161582942158879\",\"channelId\":\"1551161580324921455\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"webhookId\":\"1557386364578955274\",\"channelId\":\"1557386361172918374\"},\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"webhookId\":\"1552971088328392714\",\"channelId\":\"1552971085937381431\"},\"faction\":{\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\",\"channelId\":\"1551161570439208960\"},\"sozialstunden\":{\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"1552971083731181709\",\"channelId\":\"1552971081491419187\"},\"chopshop\":{\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"webhookId\":\"1552971074814218312\",\"channelId\":\"1552971071882399744\"},\"troll\":{\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"webhookId\":\"1552971107500433498\",\"channelId\":\"1552971103910236172\"},\"bell\":{\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"webhookId\":\"1471556835994767400\",\"channelId\":\"1471556817061544068\"},\"frak\":{\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"webhookId\":\"1552971096847028264\",\"channelId\":\"1552971094267527169\"},\"afk\":{\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\",\"channelId\":\"1512475286229356617\"},\"versicherung\":{\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\",\"webhookId\":\"1535733186921898004\",\"channelId\":\"1535733166138990602\"},\"esx_test\":{\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"webhookId\":\"1557386332483887194\",\"channelId\":\"1557386329686413342\"},\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"webhookId\":\"1557386326951592027\",\"channelId\":\"1420103430562910370\"},\"willkommen\":{\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"webhookId\":\"1551161597853049005\",\"channelId\":\"1551161595436990575\"},\"me\":{\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\",\"channelId\":\"1513950191936344245\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"webhookId\":\"1552971079239077968\",\"channelId\":\"1552971076718297200\"},\"esx_chat\":{\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"webhookId\":\"1557386337580220497\",\"channelId\":\"1557386335512305664\"},\"default\":{\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"webhookId\":\"1551161552537653269\",\"channelId\":\"1551161550096699392\"},\"esx_resources\":{\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"webhookId\":\"1557386349395583076\",\"channelId\":\"1557386346782265425\"},\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"webhookId\":\"1559665847771988080\",\"channelId\":\"1559665845330907296\"},\"clothing_strip\":{\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"webhookId\":\"1551161592467423353\",\"channelId\":\"1551161585614061618\"}}}",
-            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-10-16T16:00:49Z\",\"webhooks\":{\"txadmin\":{\"channelId\":\"1552989823604756600\",\"webhookId\":\"1552989826213617715\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\"},\"adminjail\":{\"channelId\":\"1551161575690211428\",\"webhookId\":\"1551161578009796630\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\"},\"esx_paycheck\":{\"channelId\":\"1557386352226598913\",\"webhookId\":\"1557386357381533816\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\"},\"freecam_photo\":{\"channelId\":\"1551520126367572008\",\"webhookId\":\"1551520132319412284\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\"},\"esx_chat\":{\"channelId\":\"1557386335512305664\",\"webhookId\":\"1557386337580220497\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\"},\"esx\":{\"channelId\":\"1420103430562910370\",\"webhookId\":\"1557386326951592027\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\"},\"poster\":{\"channelId\":\"1560007812342489120\",\"webhookId\":\"1560007815156998144\",\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\"},\"esx_useractions\":{\"channelId\":\"1557386339866120252\",\"webhookId\":\"1557386342755991582\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\"},\"doors\":{\"channelId\":\"1559665845330907296\",\"webhookId\":\"1559665847771988080\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\"},\"esx_resources\":{\"channelId\":\"1557386346782265425\",\"webhookId\":\"1557386349395583076\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\"},\"chopshop\":{\"channelId\":\"1552971071882399744\",\"webhookId\":\"1552971074814218312\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\"},\"default\":{\"channelId\":\"1551161550096699392\",\"webhookId\":\"1551161552537653269\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\"},\"versicherung\":{\"channelId\":\"1535733166138990602\",\"webhookId\":\"1535733186921898004\",\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\"},\"ausbluten\":{\"channelId\":\"1552971076718297200\",\"webhookId\":\"1552971079239077968\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\"},\"join\":{\"channelId\":\"1448120760391565352\",\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\"},\"esx_jobs\":{\"channelId\":\"1557386361172918374\",\"webhookId\":\"1557386364578955274\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\"},\"afk\":{\"channelId\":\"1512475286229356617\",\"webhookId\":\"1512475306554953789\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\"},\"me\":{\"channelId\":\"1513950191936344245\",\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\"},\"willkommen\":{\"channelId\":\"1551161595436990575\",\"webhookId\":\"1551161597853049005\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\"},\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"webhookId\":\"1551161592467423353\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\"},\"marriage\":{\"channelId\":\"1467556343492640830\",\"webhookId\":\"1467556382038429901\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\"},\"hotdog\":{\"channelId\":\"1474547082076622979\",\"webhookId\":\"1474547103081566412\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\"},\"faction\":{\"channelId\":\"1551161570439208960\",\"webhookId\":\"1551161573194731652\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\"},\"sperrzone\":{\"channelId\":\"1552971110457286766\",\"webhookId\":\"1552971115209564220\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\"},\"frak\":{\"channelId\":\"1552971094267527169\",\"webhookId\":\"1552971096847028264\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\"},\"troll\":{\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\"},\"basicneeds\":{\"channelId\":\"1417917687723724872\",\"webhookId\":\"1552971931869777932\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\"},\"lager\":{\"channelId\":\"1551161580324921455\",\"webhookId\":\"1551161582942158879\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\"},\"sozialstunden\":{\"channelId\":\"1552971081491419187\",\"webhookId\":\"1552971083731181709\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\"},\"bell\":{\"channelId\":\"1471556817061544068\",\"webhookId\":\"1471556835994767400\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\"},\"esx_test\":{\"channelId\":\"1557386329686413342\",\"webhookId\":\"1557386332483887194\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\"},\"staff\":{\"channelId\":\"1552971120460828763\",\"webhookId\":\"1552971123233394708\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\"},\"support\":{\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\"}}}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-16T20:23:04+02:00",
       "initial": false,
       "counts": {
@@ -188055,6 +188029,315 @@
           "lines": [
             "-{\"webhooks\":{\"basicneeds\":{\"webhookId\":\"1552971931869777932\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"channelId\":\"1417917687723724872\"},\"clothing_strip\":{\"webhookId\":\"1551161592467423353\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"channelId\":\"15511615",
             "+{\"updatedAt\":\"2026-12-29T22:36:07Z\",\"webhooks\":{\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"channelId\":\"1551519788"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-30T01:21:18+01:00",
+      "initial": false,
+      "counts": {
+        "added": 9,
+        "modified": 5,
+        "deleted": 12,
+        "total": 68117
+      },
+      "truncated": false,
+      "added": [
+        "resources/[selfcode]/rmc_aduty_test/README.md",
+        "resources/[selfcode]/rmc_aduty_test/client/main.lua",
+        "resources/[selfcode]/rmc_aduty_test/config.lua",
+        "resources/[selfcode]/rmc_aduty_test/fxmanifest.lua",
+        "resources/[selfcode]/rmc_aduty_test/server/main.lua",
+        "resources/[selfcode]/rmc_core/client/personalmenu.lua.bak-hornboost-20261230",
+        "resources/[selfcode]/rmc_core/client/vip.lua.bak-hornboost-20261230",
+        "resources/[selfcode]/rmc_core/config.lua.bak-hornboost-20261230",
+        "resources/[selfcode]/rmc_core/server/vip.lua.bak-hornboost-20261230"
+      ],
+      "modified": [
+        "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+        "resources/[selfcode]/rmc_core/client/vip.lua",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/server/vip.lua"
+      ],
+      "deleted": [
+        "resources/[selfcode]/rmc_funk/client.lua",
+        "resources/[selfcode]/rmc_funk/config.lua",
+        "resources/[selfcode]/rmc_funk/fxmanifest.lua",
+        "resources/[selfcode]/rmc_funk/html/app.js",
+        "resources/[selfcode]/rmc_funk/html/fonts/barlow-600.woff2",
+        "resources/[selfcode]/rmc_funk/html/fonts/barlow-condensed-700.woff2",
+        "resources/[selfcode]/rmc_funk/html/index.html",
+        "resources/[selfcode]/rmc_funk/html/logo.webp",
+        "resources/[selfcode]/rmc_funk/html/style.css",
+        "resources/[selfcode]/rmc_funk/items/funk_einbau.png",
+        "resources/[selfcode]/rmc_funk/items/items.lua",
+        "resources/[selfcode]/rmc_funk/server.lua"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_aduty_test/README.md",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_aduty_test/client/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_aduty_test/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_aduty_test/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_aduty_test/server/main.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/personalmenu.lua.bak-hornboost-20261230",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/vip.lua.bak-hornboost-20261230",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua.bak-hornboost-20261230",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/vip.lua.bak-hornboost-20261230",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/personalmenu.lua",
+          "status": "M",
+          "lines": [
+            "+        { id = 'hornboost', label = 'Hornboost', icon = 'gauge', keep = true, locked = vipLocked('hornboost'),",
+            "+            desc = owned.hornboost and ('Hupen gibt Schub, %s'):format(owned.hornboost) or 'Hupen gibt Schub',",
+            "+            toggle = RmcVip.hornBoostEnabled(), run = RmcVip.toggleHornBoost },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/client/vip.lua",
+          "status": "M",
+          "lines": [
+            "-    rmc_core – VIP (Client): Haustier, Neon-Show, Feuerwerk",
+            "+    rmc_core – VIP (Client): Haustier, Neon-Show, Feuerwerk, Hornboost",
+            "+-- ============================================================ Hornboost",
+            "+-- Hupen (INPUT_VEH_HORN) gibt einen kurzen Schub. Die Schleife läuft nur, wenn freigeschaltet und eingeschaltet.",
+            "+",
+            "+local HB = C.HornBoost or {}",
+            "+local HB_KVP = 'rmc_vip_hornboost'",
+            "+local HB_BLOCKED = HB.BlockedClasses or {}",
+            "+local hornBoostOn = GetResourceKvpString(HB_KVP) ~= '0'",
+            "+local hornLoop = nil      -- Token der laufenden Schleife",
+            "+local nextHornBoost = 0   -- GetGameTimer()",
+            "+local hornTest = false    -- /hornboost: sagt bei jedem Hupen, was passiert",
+            "+",
+            "+local function hornBoostVehicle()",
+            "+    local ped = PlayerPedId()",
+            "+    local veh = GetVehiclePedIsIn(ped, false)",
+            "+    if veh == 0 or GetPedInVehicleSeat(veh, -1) ~= ped then return nil end",
+            "+    return veh",
+            "+end",
+            "+",
+            "+-- Höchsttempo in m/s; ein gesetztes Tempolimit (F5 → Fahrzeug) gilt auch hier",
+            "+local function hornBoostCap()",
+            "+    local kmh = tonumber(HB.MaxSpeedKmh) or 350",
+            "+    local limit = RmcExtras and RmcExtras.limit()",
+            "+    return (limit and math.min(limit, kmh) or kmh) / 3.6",
+            "+end",
+            "+",
+            "+-- nil = Boost möglich, sonst der Grund dagegen",
+            "+local function hornBoostBlocker(veh)",
+            "+    local speed = GetEntitySpeedVector(veh, true).y -- vorwärts, rückwärts ist negativ",
+            "+    local wait = nextHornBoost - GetGameTimer()",
+            "+    if HB_BLOCKED[GetVehicleClass(veh)] then return 'Diese Fahrzeugklasse ist gesperrt.' end",
+            "+    if wait > 0 then return ('Noch %d Sekunden Pause.'):format(math.ceil(wait / 1000)) end",
+            "+    if speed * 3.6 < (tonumber(HB.MinSpeedKmh) or 10) then return 'Zu langsam.' end",
+            "+    if speed >= hornBoostCap() then return 'Höchsttempo erreicht.' end",
+            "+    if not GetIsVehicleEngineRunning(veh) then return 'Der Motor ist aus.' end",
+            "+    if not IsVehicleOnAllWheels(veh) then return 'Nicht alle Räder sind am Boden.' end",
+            "+    if not NetworkHasControlOfEntity(veh) then return 'Keine Kontrolle über das Fahrzeug.' end",
+            "+end",
+            "+",
+            "+-- Schub über mehrere Frames verteilt, damit es nicht ruckt.",
+            "+-- SetVehicleForwardSpeed nimmt die Räder mit; bei SetEntityVelocity bremsen die Reifen den Schub wieder weg.",
+            "+-- Danach kurz mehr Motorleistung, damit das Tempo nicht sofort wieder abfällt.",
+            "+local function startHornBoost(veh)",
+            "+    local from = GetEntitySpeedVector(veh, true).y",
+            "+    nextHornBoost = GetGameTimer() + (tonumber(HB.CooldownSeconds) or 0) * 1000",
+            "+    if HB.ScreenEffect ~= false then AnimpostfxPlay('RaceTurbo', 0, false) end",
+            "+    SetVehicleBoostActive(veh, true)",
+            "+    return { veh = veh, from = from, top = from, started = GetGameTimer(), kicking = true }",
+            "+end",
+            "+",
+            "+local function stopHornBoost(boost)",
+            "+    if DoesEntityExist(boost.veh) then",
+            "+        SetVehicleBoostActive(boost.veh, false)",
+            "+        SetVehicleCheatPowerIncrease(boost.veh, 1.0)",
+            "+    end",
+            "+    if hornTest then",
+            "+        notify(('Hornboost: %d → %d km/h'):format(math.floor(boost.from * 3.6 + 0.5), math.floor(boost.top * 3.6 + 0.5)))",
+            "+    end",
+            "+end"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "+-- Vergeben:  /vip geben [ID] [haustier|neon|feuerwerk|hornboost|alle] [Tage]   ohne Tage = für immer",
+            "+    -- F5 → VIP → Hornboost: jedes Hupen (E) gibt dem Auto einen Schub",
+            "+    HornBoost = {",
+            "+        GainKmh = 70,            -- so viel schneller wird das Auto pro Boost",
+            "+        DurationMs = 350,        -- über diese Zeit verteilt (kleiner = ruckartiger)",
+            "+        HoldMs = 1500,           -- danach so lange mehr Motorleistung, damit das Tempo bleibt",
+            "+        HoldPower = 3.0,         -- 1.0 = normal, Nitro hat 2.2",
+            "+        ScreenEffect = true,     -- Turbo-Effekt wie in GTA-Rennen",
+            "+        CooldownSeconds = 0,     -- Pause zwischen zwei Boosts, 0 = so oft man will",
+            "+        MinSpeedKmh = 10,        -- im Stand und rückwärts passiert nichts",
+            "+        MaxSpeedKmh = 350,       -- darüber schiebt der Boost nicht weiter",
+            "+        -- Motorrad, Fahrrad, Boot, Heli, Flugzeug, Einsatzfahrzeug, Zug",
+            "+        BlockedClasses = { [8] = true, [13] = true, [14] = true, [15] = true, [16] = true, [18] = true, [21] = true },",
+            "+    },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-29T22:36:07Z\",\"webhooks\":{\"einreise\":{\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"channelId\":\"1551519788",
+            "+{\"updatedAt\":\"2026-12-30T00:12:00Z\",\"webhooks\":{\"afk\":{\"webhookId\":\"1512475306554953789\",\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\"},\"esx_paycheck\":{\"webhookId\":\"1557386357381533816\",\"channelId\":\"1557386352226598913\",\"url\":\"https://discord.com"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/vip.lua",
+          "status": "M",
+          "lines": [
+            "-    /vip geben [ID] [haustier|neon|feuerwerk|alle] [Tage]    Tage weglassen oder 0 = für immer",
+            "-    /vip nehmen [ID] [haustier|neon|feuerwerk|alle]",
+            "+    /vip geben [ID] [haustier|neon|feuerwerk|hornboost|alle] [Tage]    Tage weglassen oder 0 = für immer",
+            "+    /vip nehmen [ID] [haustier|neon|feuerwerk|hornboost|alle]",
+            "-local ORDER = { 'haustier', 'neon', 'feuerwerk' }",
+            "+local ORDER = { 'haustier', 'neon', 'feuerwerk', 'hornboost' }",
+            "-local USAGE = ('Benutzung: /%s geben [ID] [haustier|neon|feuerwerk|alle] [Tage], /%s nehmen [ID] [Funktion], /%s liste [ID]'):format(COMMAND, COMMAND, COMMAND)",
+            "+local USAGE = ('Benutzung: /%s geben [ID] [haustier|neon|feuerwerk|hornboost|alle] [Tage], /%s nehmen [ID] [Funktion], /%s liste [ID]'):format(COMMAND, COMMAND, COMMAND)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/client.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/config.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/fxmanifest.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/html/app.js",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/html/fonts/barlow-600.woff2",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/html/fonts/barlow-condensed-700.woff2",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/html/index.html",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/html/logo.webp",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/html/style.css",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/items/funk_einbau.png",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/items/items.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_funk/server.lua",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]

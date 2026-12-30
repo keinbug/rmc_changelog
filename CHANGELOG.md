@@ -2,6 +2,141 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-30 01:21 Uhr
+**+9** neu · **~5** geändert · **-12** gelöscht
+`+ resources/[selfcode]/rmc_aduty_test/README.md`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_aduty_test/client/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_aduty_test/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_aduty_test/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_aduty_test/server/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/personalmenu.lua.bak-hornboost-20261230`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/client/vip.lua.bak-hornboost-20261230`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/config.lua.bak-hornboost-20261230`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_core/server/vip.lua.bak-hornboost-20261230`
+```diff
++ Neue Datei
+```
+`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
+```diff
++        { id = 'hornboost', label = 'Hornboost', icon = 'gauge', keep = true, locked = vipLocked('hornboost'),
++            desc = owned.hornboost and ('Hupen gibt Schub, %s'):format(owned.hornboost) or 'Hupen gibt Schub',
++            toggle = RmcVip.hornBoostEnabled(), run = RmcVip.toggleHornBoost },
+```
+`~ resources/[selfcode]/rmc_core/client/vip.lua`
+```diff
+-    rmc_core – VIP (Client): Haustier, Neon-Show, Feuerwerk
++    rmc_core – VIP (Client): Haustier, Neon-Show, Feuerwerk, Hornboost
++-- ============================================================ Hornboost
++-- Hupen (INPUT_VEH_HORN) gibt einen kurzen Schub. Die Schleife läuft nur, wenn freigeschaltet und eingeschaltet.
++
++local HB = C.HornBoost or {}
++local HB_KVP = 'rmc_vip_hornboost'
++local HB_BLOCKED = HB.BlockedClasses or {}
++local hornBoostOn = GetResourceKvpString(HB_KVP) ~= '0'
++local hornLoop = nil      -- Token der laufenden Schleife
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++-- Vergeben:  /vip geben [ID] [haustier|neon|feuerwerk|hornboost|alle] [Tage]   ohne Tage = für immer
++    -- F5 → VIP → Hornboost: jedes Hupen (E) gibt dem Auto einen Schub
++    HornBoost = {
++        GainKmh = 70,            -- so viel schneller wird das Auto pro Boost
++        DurationMs = 350,        -- über diese Zeit verteilt (kleiner = ruckartiger)
++        HoldMs = 1500,           -- danach so lange mehr Motorleistung, damit das Tempo bleibt
++        HoldPower = 3.0,         -- 1.0 = normal, Nitro hat 2.2
++        ScreenEffect = true,     -- Turbo-Effekt wie in GTA-Rennen
++        CooldownSeconds = 0,     -- Pause zwischen zwei Boosts, 0 = so oft man will
++        MinSpeedKmh = 10,        -- im Stand und rückwärts passiert nichts
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"updatedAt":"2026-12-29T22:36:07Z","webhooks":{"einreise":{"url":"https://discord.com/api/webhooks/1552971088328392714/***","channelId":"1552971085937381431","webhookId":"1552971088328392714"},"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","channelId":"1551519788
++{"updatedAt":"2026-12-30T00:12:00Z","webhooks":{"afk":{"webhookId":"1512475306554953789","channelId":"1512475286229356617","url":"https://discord.com/api/webhooks/1512475306554953789/***"},"esx_paycheck":{"webhookId":"1557386357381533816","channelId":"1557386352226598913","url":"https://discord.com
+```
+`~ resources/[selfcode]/rmc_core/server/vip.lua`
+```diff
+-    /vip geben [ID] [haustier|neon|feuerwerk|alle] [Tage]    Tage weglassen oder 0 = für immer
+-    /vip nehmen [ID] [haustier|neon|feuerwerk|alle]
++    /vip geben [ID] [haustier|neon|feuerwerk|hornboost|alle] [Tage]    Tage weglassen oder 0 = für immer
++    /vip nehmen [ID] [haustier|neon|feuerwerk|hornboost|alle]
+-local ORDER = { 'haustier', 'neon', 'feuerwerk' }
++local ORDER = { 'haustier', 'neon', 'feuerwerk', 'hornboost' }
+-local USAGE = ('Benutzung: /%s geben [ID] [haustier|neon|feuerwerk|alle] [Tage], /%s nehmen [ID] [Funktion], /%s liste [ID]'):format(COMMAND, COMMAND, COMMAND)
++local USAGE = ('Benutzung: /%s geben [ID] [haustier|neon|feuerwerk|hornboost|alle] [Tage], /%s nehmen [ID] [Funktion], /%s liste [ID]'):format(COMMAND, COMMAND, COMMAND)
+```
+`− resources/[selfcode]/rmc_funk/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/html/app.js`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/html/fonts/barlow-600.woff2`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/html/fonts/barlow-condensed-700.woff2`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/html/index.html`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/html/logo.webp`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/html/style.css`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/items/funk_einbau.png`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/items/items.lua`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_funk/server.lua`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-30 00:21 Uhr
 **+12** neu · **~4** geändert · **-0** gelöscht
 `+ resources/[selfcode]/rmc_funk/client.lua`
@@ -4387,12 +4522,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 -{"updatedAt":"2026-12-26T17:00:55Z","webhooks":{"esx_useractions":{"webhookId":"1557386342755991582","channelId":"1557386339866120252","url":"https://discord.com/api/webhooks/1557386342755991582/***"},"troll":{"webhookId":"1552971107500433498","channelId":"1552971103910236172","url":"https://discor
 +{"categoryId":"1551161549018759170","webhooks":{"esx_paycheck":{"url":"https://discord.com/api/webhooks/1557386357381533816/***","channelId":"1557386352226598913","webhookId":"1557386357381533816"},"lager":{"url":"https://discord.com/api/webhooks/1551161582942158879/***","channelId":"15511615803249
-```
-
-## 2026-12-26 18:20 Uhr
-**+0** neu · **~1** geändert · **-0** gelöscht
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-26T09:00:42Z","webhooks":{"versicherung":{"channelId":"1535733166138990602","url":"https://discord.com/api/webhooks/1535733186921898004/***","webhookId":"1535733186921898004"},"default":{"channelId":"1551161550096699392","url":"https://discord.com/api/webhooks/1551161552537653
-+{"updatedAt":"2026-12-26T17:00:55Z","webhooks":{"esx_useractions":{"webhookId":"1557386342755991582","channelId":"1557386339866120252","url":"https://discord.com/api/webhooks/1557386342755991582/***"},"troll":{"webhookId":"1552971107500433498","channelId":"1552971103910236172","url":"https://discor
 ```
