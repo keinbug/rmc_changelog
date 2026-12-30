@@ -2,6 +2,141 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-30 16:21 Uhr
+**+20** neu · **~7** geändert · **-0** gelöscht
+`+ resources/[selfcode]/rmc_blitzerapp/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/config.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/app.css`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/app.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/fonts/barlow-600.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/fonts/barlow-condensed-700.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/icon.svg`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/icons.js`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/overlay.html`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/sounds/blitzer.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/sounds/blitzer.ogg`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/sounds/warn_sound.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_blitzerapp/ui/sounds/warn_sound.ogg`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/html/sounds/dispatch.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/html/sounds/dispatch.ogg`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/html/sounds/panic.mp3`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/html/sounds/panic.ogg`
+```diff
++ Neue Datei
+```
+`~ resources/[selfcode]/rmc_dispatch/client/detect.lua`
+```diff
++local cameraList = {} -- wie vom Server geschickt, für andere Scripts
++
++-- Alle Blitzer: { { id, x, y, z, limit, name }, … }   (nutzt die BlitzerApp)
++exports('GetBlitzer', function() return cameraList end)
++    cameraList = list or {}
+```
+`~ resources/[selfcode]/rmc_dispatch/client/main.lua`
+```diff
+-    Send('config', { statuses = Config.Status, jobs = jobs, cops = cop, keys = Config.Keys, seconds = Config.Ui.PopupSeconds, toastSeconds = Config.Ui.ToastSeconds, top = Config.Ui.Top, blips = showBlips, sound = sound, blitzer = Config.Blitzer.Enabled })
++    Send('config', { statuses = Config.Status, jobs = jobs, cops = cop, keys = Config.Keys, seconds = Config.Ui.PopupSeconds, toastSeconds = Config.Ui.ToastSeconds, top = Config.Ui.Top, blips = showBlips, sound = sound, volumes = Config.Ui.Sounds, blitzer = Config.Blitzer.Enabled })
+```
+`~ resources/[selfcode]/rmc_dispatch/config.lua`
+```diff
++    Sounds = {                 -- html/sounds/dispatch.mp3 und panic.mp3
++        Dispatch = 50,         -- Lautstärke in Prozent: neuer Einsatz
++        Panic = 60,            -- Lautstärke in Prozent: Panic und Kollege am Boden
++        DispatchSeconds = 7,   -- der Einsatz-Ton dauert gut 6 Sekunden, mit z. B. 2 wird er früher beendet
++    },
+```
+`~ resources/[selfcode]/rmc_dispatch/fxmanifest.lua`
+```diff
+-version '1.1.0'
++version '1.2.0'
++    'html/sounds/*.mp3',
++    'html/sounds/*.ogg',
+```
+`~ resources/[selfcode]/rmc_dispatch/html/app.js`
+```diff
+-const state = { me: null, statuses: [], jobs: {}, cops: {}, keys: {}, seconds: 12, calls: [], units: [], selected: null, tab: 'calls', photos: null, sound: true, blips: true, panic: false, filter: 'all' };
++const state = { me: null, statuses: [], jobs: {}, cops: {}, keys: {}, seconds: 12, calls: [], units: [], selected: null, tab: 'calls', photos: null, sound: true, volumes: {}, blips: true, panic: false, filter: 'all' };
+-let audio = null;
+-function tone(freq, start, length, volume, type) {
+-    const osc = audio.createOscillator(), gain = audio.createGain(), at = audio.currentTime + start;
+-    osc.type = type || 'sine';
+-    osc.frequency.setValueAtTime(freq, at);
+-    gain.gain.setValueAtTime(0.0001, at);
+-    gain.gain.exponentialRampToValueAtTime(volume, at + 0.015);
+-    gain.gain.setValueAtTime(volume, at + length * 0.7);
+```
+`~ resources/[selfcode]/rmc_dispatch/server/blitzer.lua`
+```diff
++-- Alle Blitzer für andere Server-Scripts: { { id, x, y, z, limit, name }, … }
++exports('GetBlitzer', cameraList)
++
+```
+`~ resources/[selfcode]/rmc_dispatch/server/main.lua`
+```diff
+-print('^2[rmc_dispatch]^7 Leitstelle bereit (Version 3)')
++print('^2[rmc_dispatch]^7 Leitstelle bereit (Version 5)')
+```
+
 ## 2026-12-30 15:21 Uhr
 **+27** neu · **~2** geändert · **-0** gelöscht
 `+ resources/[selfcode]/rmc_dispatch/client/calls.lua`
@@ -4613,25 +4748,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 `− resources/[selfcode]/rmc_carphotos/server/main.lua`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-28 10:20 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char2:726b2e82f8613191a738a5158a2b2cd5c7dbeea1": [
-+    "char1:66c02ef36d33a8fd6b8a8025e2fbb923addd21cb": [
--            "sender_identifier": "bank",
--            "value": 1,
--            "receiver_identifier": "char2:726b2e82f8613191a738a5158a2b2cd5c7dbeea1",
--            "sender_name": "Geldbörse",
--            "reason": "Einzahlung auf Bankkonto",
--            "type": "deposit",
--            "date": "2026/11/26 - 18:43:47",
--            "receiver_name": "Michael Auer"
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-27T23:00:39Z","categoryId":"1551161549018759170","webhooks":{"join":{"webhookId":"1552971091771924552","channelId":"1448120760391565352","url":"https://discord.com/api/webhooks/1552971091771924552/***"},"poster":{"webhookId":"1560007815156998144","channelId":"15600078123424891
-+{"categoryId":"1551161549018759170","webhooks":{"poster":{"webhookId":"1560007815156998144","channelId":"1560007812342489120","url":"https://discord.com/api/webhooks/1560007815156998144/***"},"support":{"webhookId":"1552971101741654046","channelId":"1552971099317211136","url":"https://discord.com/a
 ```

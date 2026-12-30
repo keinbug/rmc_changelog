@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-17T18:24:55+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80627
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"afk\":{\"webhookId\":\"1512475306554953789\",\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\"},\"join\":{\"webhookId\":\"1552971091771924552\",\"channelId\":\"1448120760391565352\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\"},\"chopshop\":{\"webhookId\":\"1552971074814218312\",\"channelId\":\"1552971071882399744\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\"},\"me\":{\"webhookId\":\"1513950212480307490\",\"channelId\":\"1513950191936344245\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\"},\"esx_jobs\":{\"webhookId\":\"1557386364578955274\",\"channelId\":\"1557386361172918374\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\"},\"ausbluten\":{\"webhookId\":\"1552971079239077968\",\"channelId\":\"1552971076718297200\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\"},\"sperrzone\":{\"webhookId\":\"1552971115209564220\",\"channelId\":\"1552971110457286766\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\"},\"txadmin\":{\"webhookId\":\"1552989826213617715\",\"channelId\":\"1552989823604756600\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\"},\"faction\":{\"webhookId\":\"1551161573194731652\",\"channelId\":\"1551161570439208960\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\"},\"sozialstunden\":{\"webhookId\":\"1552971083731181709\",\"channelId\":\"1552971081491419187\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\"},\"esx\":{\"webhookId\":\"1557386326951592027\",\"channelId\":\"1420103430562910370\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\"},\"bell\":{\"webhookId\":\"1471556835994767400\",\"channelId\":\"1471556817061544068\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\"},\"basicneeds\":{\"webhookId\":\"1552971931869777932\",\"channelId\":\"1417917687723724872\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\"},\"willkommen\":{\"webhookId\":\"1551161597853049005\",\"channelId\":\"1551161595436990575\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\"},\"einreise\":{\"webhookId\":\"1552971088328392714\",\"channelId\":\"1552971085937381431\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\"},\"poster\":{\"webhookId\":\"1560007815156998144\",\"channelId\":\"1560007812342489120\",\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\"},\"troll\":{\"webhookId\":\"1552971107500433498\",\"channelId\":\"1552971103910236172\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\"},\"default\":{\"webhookId\":\"1551161552537653269\",\"channelId\":\"1551161550096699392\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\"},\"esx_useractions\":{\"webhookId\":\"1557386342755991582\",\"channelId\":\"1557386339866120252\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\"},\"staff\":{\"webhookId\":\"1552971123233394708\",\"channelId\":\"1552971120460828763\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\"},\"frak\":{\"webhookId\":\"1552971096847028264\",\"channelId\":\"1552971094267527169\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\"},\"esx_resources\":{\"webhookId\":\"1557386349395583076\",\"channelId\":\"1557386346782265425\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\"},\"esx_chat\":{\"webhookId\":\"1557386337580220497\",\"channelId\":\"1557386335512305664\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\"},\"lager\":{\"webhookId\":\"1551161582942158879\",\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\"},\"support\":{\"webhookId\":\"1552971101741654046\",\"channelId\":\"1552971099317211136\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\"},\"adminjail\":{\"webhookId\":\"1551161578009796630\",\"channelId\":\"1551161575690211428\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\"},\"esx_paycheck\":{\"webhookId\":\"1557386357381533816\",\"channelId\":\"1557386352226598913\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\"},\"clothing_strip\":{\"webhookId\":\"1551161592467423353\",\"channelId\":\"1551161585614061618\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\"},\"versicherung\":{\"webhookId\":\"1535733186921898004\",\"channelId\":\"1535733166138990602\",\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\"},\"freecam_photo\":{\"webhookId\":\"1551520132319412284\",\"channelId\":\"1551520126367572008\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\"},\"doors\":{\"webhookId\":\"1559665847771988080\",\"channelId\":\"1559665845330907296\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\"},\"marriage\":{\"webhookId\":\"1467556382038429901\",\"channelId\":\"1467556343492640830\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\"},\"hotdog\":{\"webhookId\":\"1474547103081566412\",\"channelId\":\"1474547082076622979\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\"},\"esx_test\":{\"webhookId\":\"1557386332483887194\",\"channelId\":\"1557386329686413342\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\"}},\"updatedAt\":\"2026-10-17T08:01:19Z\"}",
-            "+{\"updatedAt\":\"2026-10-17T16:01:36Z\",\"webhooks\":{\"esx_jobs\":{\"channelId\":\"1557386361172918374\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"webhookId\":\"1557386364578955274\"},\"ausbluten\":{\"channelId\":\"1552971076718297200\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"webhookId\":\"1552971079239077968\"},\"sperrzone\":{\"channelId\":\"1552971110457286766\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"1552971115209564220\"},\"esx\":{\"channelId\":\"1420103430562910370\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"webhookId\":\"1557386326951592027\"},\"chopshop\":{\"channelId\":\"1552971071882399744\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"webhookId\":\"1552971074814218312\"},\"poster\":{\"channelId\":\"1560007812342489120\",\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"webhookId\":\"1560007815156998144\"},\"staff\":{\"channelId\":\"1552971120460828763\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"webhookId\":\"1552971123233394708\"},\"hotdog\":{\"channelId\":\"1474547082076622979\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"webhookId\":\"1474547103081566412\"},\"sozialstunden\":{\"channelId\":\"1552971081491419187\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"1552971083731181709\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"webhookId\":\"1552971088328392714\"},\"versicherung\":{\"channelId\":\"1535733166138990602\",\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\",\"webhookId\":\"1535733186921898004\"},\"willkommen\":{\"channelId\":\"1551161595436990575\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"webhookId\":\"1551161597853049005\"},\"frak\":{\"channelId\":\"1552971094267527169\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"webhookId\":\"1552971096847028264\"},\"freecam_photo\":{\"channelId\":\"1551520126367572008\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"webhookId\":\"1551520132319412284\"},\"lager\":{\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"webhookId\":\"1551161582942158879\"},\"faction\":{\"channelId\":\"1551161570439208960\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\"},\"esx_resources\":{\"channelId\":\"1557386346782265425\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"webhookId\":\"1557386349395583076\"},\"afk\":{\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\"},\"default\":{\"channelId\":\"1551161550096699392\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"webhookId\":\"1551161552537653269\"},\"support\":{\"channelId\":\"1552971099317211136\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"webhookId\":\"1552971101741654046\"},\"marriage\":{\"channelId\":\"1467556343492640830\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"webhookId\":\"1467556382038429901\"},\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"webhookId\":\"1551161592467423353\"},\"basicneeds\":{\"channelId\":\"1417917687723724872\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"webhookId\":\"1552971931869777932\"},\"bell\":{\"channelId\":\"1471556817061544068\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"webhookId\":\"1471556835994767400\"},\"esx_chat\":{\"channelId\":\"1557386335512305664\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"webhookId\":\"1557386337580220497\"},\"adminjail\":{\"channelId\":\"1551161575690211428\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"webhookId\":\"1551161578009796630\"},\"join\":{\"channelId\":\"1448120760391565352\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"webhookId\":\"1552971091771924552\"},\"esx_useractions\":{\"channelId\":\"1557386339866120252\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"webhookId\":\"1557386342755991582\"},\"txadmin\":{\"channelId\":\"1552989823604756600\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"webhookId\":\"1552989826213617715\"},\"troll\":{\"channelId\":\"1552971103910236172\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"webhookId\":\"1552971107500433498\"},\"esx_paycheck\":{\"channelId\":\"1557386352226598913\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"webhookId\":\"1557386357381533816\"},\"me\":{\"channelId\":\"1513950191936344245\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\"},\"esx_test\":{\"channelId\":\"1557386329686413342\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"webhookId\":\"1557386332483887194\"},\"doors\":{\"channelId\":\"1559665845330907296\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"webhookId\":\"1559665847771988080\"}},\"categoryId\":\"1551161549018759170\"}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-17T21:24:46+02:00",
       "initial": false,
       "counts": {
@@ -188534,6 +188508,297 @@
           "status": "M",
           "lines": [
             "(Binärdatei / kein Text-Diff)"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-30T16:21:13+01:00",
+      "initial": false,
+      "counts": {
+        "added": 20,
+        "modified": 7,
+        "deleted": 0,
+        "total": 68159
+      },
+      "truncated": false,
+      "added": [
+        "resources/[selfcode]/rmc_blitzerapp/client.lua",
+        "resources/[selfcode]/rmc_blitzerapp/config.lua",
+        "resources/[selfcode]/rmc_blitzerapp/fxmanifest.lua",
+        "resources/[selfcode]/rmc_blitzerapp/server.lua",
+        "resources/[selfcode]/rmc_blitzerapp/ui/app.css",
+        "resources/[selfcode]/rmc_blitzerapp/ui/app.js",
+        "resources/[selfcode]/rmc_blitzerapp/ui/fonts/barlow-600.woff2",
+        "resources/[selfcode]/rmc_blitzerapp/ui/fonts/barlow-condensed-700.woff2",
+        "resources/[selfcode]/rmc_blitzerapp/ui/icon.svg",
+        "resources/[selfcode]/rmc_blitzerapp/ui/icons.js",
+        "resources/[selfcode]/rmc_blitzerapp/ui/index.html",
+        "resources/[selfcode]/rmc_blitzerapp/ui/overlay.html",
+        "resources/[selfcode]/rmc_blitzerapp/ui/sounds/blitzer.mp3",
+        "resources/[selfcode]/rmc_blitzerapp/ui/sounds/blitzer.ogg",
+        "resources/[selfcode]/rmc_blitzerapp/ui/sounds/warn_sound.mp3",
+        "resources/[selfcode]/rmc_blitzerapp/ui/sounds/warn_sound.ogg",
+        "resources/[selfcode]/rmc_dispatch/html/sounds/dispatch.mp3",
+        "resources/[selfcode]/rmc_dispatch/html/sounds/dispatch.ogg",
+        "resources/[selfcode]/rmc_dispatch/html/sounds/panic.mp3",
+        "resources/[selfcode]/rmc_dispatch/html/sounds/panic.ogg"
+      ],
+      "modified": [
+        "resources/[selfcode]/rmc_dispatch/client/detect.lua",
+        "resources/[selfcode]/rmc_dispatch/client/main.lua",
+        "resources/[selfcode]/rmc_dispatch/config.lua",
+        "resources/[selfcode]/rmc_dispatch/fxmanifest.lua",
+        "resources/[selfcode]/rmc_dispatch/html/app.js",
+        "resources/[selfcode]/rmc_dispatch/server/blitzer.lua",
+        "resources/[selfcode]/rmc_dispatch/server/main.lua"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/config.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/fxmanifest.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/app.css",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/app.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/fonts/barlow-600.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/fonts/barlow-condensed-700.woff2",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/icon.svg",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/icons.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/index.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/overlay.html",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/sounds/blitzer.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/sounds/blitzer.ogg",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/sounds/warn_sound.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/sounds/warn_sound.ogg",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/html/sounds/dispatch.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/html/sounds/dispatch.ogg",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/html/sounds/panic.mp3",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/html/sounds/panic.ogg",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/client/detect.lua",
+          "status": "M",
+          "lines": [
+            "+local cameraList = {} -- wie vom Server geschickt, für andere Scripts",
+            "+",
+            "+-- Alle Blitzer: { { id, x, y, z, limit, name }, … }   (nutzt die BlitzerApp)",
+            "+exports('GetBlitzer', function() return cameraList end)",
+            "+    cameraList = list or {}"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/client/main.lua",
+          "status": "M",
+          "lines": [
+            "-    Send('config', { statuses = Config.Status, jobs = jobs, cops = cop, keys = Config.Keys, seconds = Config.Ui.PopupSeconds, toastSeconds = Config.Ui.ToastSeconds, top = Config.Ui.Top, blips = showBlips, sound = sound, blitzer = Config.Blitzer.Enabled })",
+            "+    Send('config', { statuses = Config.Status, jobs = jobs, cops = cop, keys = Config.Keys, seconds = Config.Ui.PopupSeconds, toastSeconds = Config.Ui.ToastSeconds, top = Config.Ui.Top, blips = showBlips, sound = sound, volumes = Config.Ui.Sounds, blitzer = Config.Blitzer.Enabled })"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/config.lua",
+          "status": "M",
+          "lines": [
+            "+    Sounds = {                 -- html/sounds/dispatch.mp3 und panic.mp3",
+            "+        Dispatch = 50,         -- Lautstärke in Prozent: neuer Einsatz",
+            "+        Panic = 60,            -- Lautstärke in Prozent: Panic und Kollege am Boden",
+            "+        DispatchSeconds = 7,   -- der Einsatz-Ton dauert gut 6 Sekunden, mit z. B. 2 wird er früher beendet",
+            "+    },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-version '1.1.0'",
+            "+version '1.2.0'",
+            "+    'html/sounds/*.mp3',",
+            "+    'html/sounds/*.ogg',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/html/app.js",
+          "status": "M",
+          "lines": [
+            "-const state = { me: null, statuses: [], jobs: {}, cops: {}, keys: {}, seconds: 12, calls: [], units: [], selected: null, tab: 'calls', photos: null, sound: true, blips: true, panic: false, filter: 'all' };",
+            "+const state = { me: null, statuses: [], jobs: {}, cops: {}, keys: {}, seconds: 12, calls: [], units: [], selected: null, tab: 'calls', photos: null, sound: true, volumes: {}, blips: true, panic: false, filter: 'all' };",
+            "-let audio = null;",
+            "-function tone(freq, start, length, volume, type) {",
+            "-    const osc = audio.createOscillator(), gain = audio.createGain(), at = audio.currentTime + start;",
+            "-    osc.type = type || 'sine';",
+            "-    osc.frequency.setValueAtTime(freq, at);",
+            "-    gain.gain.setValueAtTime(0.0001, at);",
+            "-    gain.gain.exponentialRampToValueAtTime(volume, at + 0.015);",
+            "-    gain.gain.setValueAtTime(volume, at + length * 0.7);",
+            "-    gain.gain.exponentialRampToValueAtTime(0.0001, at + length);",
+            "-    osc.connect(gain).connect(audio.destination);",
+            "-    osc.start(at);",
+            "-    osc.stop(at + length + 0.02);",
+            "+const sounds = {};",
+            "+for (const name of ['dispatch', 'panic']) {",
+            "+    const audio = new Audio();",
+            "+    audio.src = `sounds/${name}.${audio.canPlayType('audio/mpeg') ? 'mp3' : 'ogg'}`;",
+            "+    audio.preload = 'auto';",
+            "+    sounds[name] = audio;",
+            "+let soundTimer = 0;",
+            "+function stopSounds() {",
+            "+    clearTimeout(soundTimer);",
+            "+    Object.values(sounds).forEach((s) => s.pause());",
+            "+}",
+            "+// Alarm (Panic, Kollege am Boden) hat Vorrang: ein normaler Einsatz unterbricht ihn nicht",
+            "-    try {",
+            "-        audio = audio || new AudioContext();",
+            "-        if (priority >= 3) for (let i = 0; i < 5; i++) { tone(960, i * 0.36, 0.17, 0.09, 'square'); tone(720, i * 0.36 + 0.18, 0.17, 0.09, 'square'); }",
+            "-        else { tone(880, 0, 0.12, 0.12); tone(1175, 0.14, 0.2, 0.12); if (priority === 2) tone(1175, 0.4, 0.2, 0.12); }",
+            "-    } catch (e) { /* ohne Ton weiter */ }",
+            "+    const alarm = priority >= 3;",
+            "+    if (!alarm && !sounds.panic.paused && !sounds.panic.ended) return;",
+            "+    stopSounds();",
+            "+    const audio = alarm ? sounds.panic : sounds.dispatch, volume = Number(alarm ? state.volumes.Panic : state.volumes.Dispatch);",
+            "+    audio.volume = Math.min(1, Math.max(0, (Number.isFinite(volume) ? volume : 60) / 100));",
+            "+    audio.currentTime = 0;",
+            "+    audio.play().catch(() => {});",
+            "+    if (!alarm) soundTimer = setTimeout(() => audio.pause(), (Number(state.volumes.DispatchSeconds) || 7) * 1000);",
+            "-$('set-sound').onclick = () => { state.sound = !state.sound; post('sound', { on: state.sound }); drawHeader(); };",
+            "+$('set-sound').onclick = () => { state.sound = !state.sound; if (!state.sound) stopSounds(); post('sound', { on: state.sound }); drawHeader(); };",
+            "-        case 'config': Object.assign(state, { statuses: list(data.statuses), jobs: data.jobs || {}, cops: data.cops || {}, keys: data.keys || {}, seconds: data.seconds || 12, toastSeconds: data.toastSeconds || 6, blips: !!data.blips, sound: !!data.sound, blitzer: !!data.blitzer }); if (Number.isFin",
+            "+        case 'config': Object.assign(state, { statuses: list(data.statuses), jobs: data.jobs || {}, cops: data.cops || {}, keys: data.keys || {}, seconds: data.seconds || 12, toastSeconds: data.toastSeconds || 6, blips: !!data.blips, sound: !!data.sound, volumes: data.volumes || {}, blitzer: !!data"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/server/blitzer.lua",
+          "status": "M",
+          "lines": [
+            "+-- Alle Blitzer für andere Server-Scripts: { { id, x, y, z, limit, name }, … }",
+            "+exports('GetBlitzer', cameraList)",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/server/main.lua",
+          "status": "M",
+          "lines": [
+            "-print('^2[rmc_dispatch]^7 Leitstelle bereit (Version 3)')",
+            "+print('^2[rmc_dispatch]^7 Leitstelle bereit (Version 5)')"
           ]
         }
       ]
