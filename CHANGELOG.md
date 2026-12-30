@@ -2,6 +2,99 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-30 18:20 Uhr
+**+1** neu · **~10** geändert · **-0** gelöscht
+`+ resources/[esx_addons]/EasyAdmin/plugins/expose/expose_http_server.js`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[esx_addons]/EasyAdmin/fxmanifest.lua`
+```diff
+-    "plugins/**/*_server.lua"
++    "plugins/**/*_server.lua",
++    "plugins/**/*_server.js"
+```
+`~ resources/[esx_addons]/EasyAdmin/html/app.js`
+```diff
++//             POST https://<res>/clipFinished { id, copied, opened }
++        area.style.cssText = 'position:fixed;top:0;left:0;opacity:0;user-select:text';
++        area.focus();
+-        document.execCommand('copy');
++        let copied = false;
++        try { copied = document.execCommand('copy'); } catch (error) { /* bleibt false */ }
++        return copied;
++    }
++
++    // Öffnet den Standardbrowser des Spielers (FiveM-Funktion)
+```
+`~ resources/[esx_addons]/EasyAdmin/language/de.json`
+```diff
+-    "exposecopylink": "Enter kopiert den Link.",
++    "exposeopenlink": "Enter öffnet den Link im Browser und kopiert ihn.",
++    "uilinkopened": "Link im Browser geöffnet und kopiert.",
++    "uicopyfailed": "Kopieren hat nicht geklappt.",
+```
+`~ resources/[esx_addons]/EasyAdmin/language/en.json`
+```diff
+-    "exposecopylink": "Press Enter to copy the link.",
++    "exposeopenlink": "Press Enter to open the link in your browser and copy it.",
++    "uilinkopened": "Link opened in your browser and copied.",
++    "uicopyfailed": "Copying failed.",
+```
+`~ resources/[esx_addons]/EasyAdmin/plugins/expose/expose_client.lua`
+```diff
+-local function addError(menu, key, title)
+-	addRow(menu, title or GetLocalisedText("exposefailed"), title and "~o~" .. GetLocalisedText("exposefailed") or "", GetLocalisedText(key))
++local function addError(menu, key, title, detail)
++	local description = GetLocalisedText(key) .. (detail and " (" .. detail .. ")" or "")
++	addRow(menu, title or GetLocalisedText("exposefailed"), title and "~o~" .. GetLocalisedText("exposefailed") or "", description)
+-		addError(menu, exposes.error, GetLocalisedText("exposeexposes"))
++		addError(menu, exposes.error, GetLocalisedText("exposeexposes"), exposes.detail)
+-		addError(menu, customers.error, GetLocalisedText("exposecustomers"))
++		addError(menu, customers.error, GetLocalisedText("exposecustomers"), customers.detail)
+-		addError(menu, enty.error, GetLocalisedText("exposeenty"))
+```
+`~ resources/[esx_addons]/EasyAdmin/plugins/expose/expose_config_server.lua`
+```diff
+-	apiKey = "***",
++	apiKey = "***",
+```
+`~ resources/[esx_addons]/EasyAdmin/plugins/expose/expose_server.lua`
+```diff
+-local API_URL = "https://api.expose-bots.de/v1/"
++local API_PATH = "/v1/" -- Host und TLS: expose_http_server.js
++-- cb(data) bei Erfolg, cb(nil, Sprachschlüssel, Detail) bei Fehler. cb läuft genau einmal.
+-	local function finish(data, err)
++	local function finish(data, err, detail, raw)
+-		cb(data, err)
++		if err then
++			-- Immer in die Konsole, sonst ist die Ursache nicht zu finden. Der Key steht nie mit drin.
++			local text = tostring(raw or ""):gsub(key:gsub("%p", "%%%0"), "***")
++			print(("^3EasyAdmin EXPOSE: /%s fehlgeschlagen: %s %s^7"):format(endpoint, detail, clean(text, 200)))
+```
+`~ resources/[esx_addons]/EasyAdmin/shared/util_shared.lua`
+```diff
++	RegisterNUICallback("clipFinished", function(data, cb)
++		finishClip(data)
++		cb('ok')
++	end)
++
++-- Kopieren klappt im NUI nur zuverlässig mit Fokus. Den bekommt es kurz und gibt ihn sofort zurück.
++local clipId, clipPending = 0, false
++
++local function sendClip(text, open)
++	if alreadyTyping then return end -- Eingabefenster hat den Fokus gerade selbst
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","webhookId":"1557386326951592027","channelId":"1420103430562910370"},"esx_jobs":{"url":"https://discord.com/api/webhooks/1557386364578955274/***","webhookId":"1557386364578955274","channelId":"1557386361172918374"}
++{"updatedAt":"2026-12-30T17:00:44Z","categoryId":"1551161549018759170","webhooks":{"housing":{"channelId":"1570424980183842916","webhookId":"1570424984998912021","url":"https://discord.com/api/webhooks/1570424984998912021/***"},"marriage":{"channelId":"1467556343492640830","webhookId":"146755638203
+```
+
 ## 2026-12-30 17:21 Uhr
 **+36** neu · **~23** geändert · **-3** gelöscht
 `+ resources/[esx_addons]/EasyAdmin/LICENSE.md`
@@ -4755,85 +4848,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 -    -- Latent, weil das Foto (Base64) für ein normales Event zu groß sein kann
 -    TriggerLatentClientEvent('rmc_core:dokument:show', receiver, 1000000, doc)
 +    TriggerClientEvent('rmc_core:dokument:show', receiver, doc)
-```
-
-## 2026-12-28 14:21 Uhr
-**+7** neu · **~7** geändert · **-0** gelöscht
-`+ resources/[selfcode]/rmc_core/client/dokumente.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/client/personalmenu.lua.bak-dokumente-20261228`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/html/photo/dokumente.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/html/photo/dokumente.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/html/photo/fonts/barlow-600.woff2`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/html/photo/fonts/barlow-condensed-700.woff2`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/server/dokumente.lua`
-```diff
-+ Neue Datei
-```
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
-```diff
-+        if RmcOpenDocument then
-+            RmcOpenDocument(docType or 'id', GetPlayerServerId(player))
-+            return -- Rückmeldung kommt vom Server
-+        end
-+--- Eigenes Dokument ansehen (Karten: client/dokumente.lua, sonst jsfour-idcard)
-+local function ViewOwnDocument(docType)
-+    if RmcOpenDocument then
-+        RmcOpenDocument(docType or 'id')
-+        return
-+    end
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
-+-- ====== DOKUMENTE (F5 → Personalien) ======
-+-- Eigene Karten für Personalausweis, Führerschein, Waffenschein, LSPD- und LSMD-Ausweis.
-+-- Foto kommt aus Config.MugShot. Enabled = false → wieder jsfour-idcard.
-+Config.Dokumente = {
-+    Enabled = true,
-+    City = 'Redmoon City',      -- steht oben rechts auf den Karten
-+    ShowSeconds = 15,           -- danach schließt die Karte von selbst (Backspace geht immer)
-+    ShowDistance = 3.0,         -- Abstand beim Zeigen (Meter)
-+    -- Wohnort auf dem Personalausweis (Schlüssel wie in Config.Ausweis.Places)
-+    Places = {
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","updatedAt":"2026-12-28T12:15:08Z","webhooks":{"support":{"channelId":"1552971099317211136","webhookId":"1552971101741654046","url":"https://discord.com/api/webhooks/1552971101741654046/***"},"einreise":{"channelId":"1552971085937381431","webhookId":"155297108832
-+{"updatedAt":"2026-12-28T12:59:02Z","categoryId":"1551161549018759170","webhooks":{"esx_chat":{"channelId":"1557386335512305664","url":"https://discord.com/api/webhooks/1557386337580220497/***","webhookId":"1557386337580220497"},"sozialstunden":{"channelId":"1552971081491419187","url":"https://disc
-```
-`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
-```diff
-+    'html/photo/dokumente.js',
-+    'html/photo/dokumente.css',
-+    'html/photo/fonts/*.woff2',
-```
-`~ resources/[selfcode]/rmc_core/html/photo/index.html`
-```diff
-+    <link rel="stylesheet" href="dokumente.css" />
-+    <script src="dokumente.js"></script>
 ```

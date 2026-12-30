@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-18T00:24:49+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80627
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"updatedAt\":\"2026-10-17T16:01:36Z\",\"webhooks\":{\"esx_jobs\":{\"channelId\":\"1557386361172918374\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"webhookId\":\"1557386364578955274\"},\"ausbluten\":{\"channelId\":\"1552971076718297200\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\",\"webhookId\":\"1552971079239077968\"},\"sperrzone\":{\"channelId\":\"1552971110457286766\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\",\"webhookId\":\"1552971115209564220\"},\"esx\":{\"channelId\":\"1420103430562910370\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"webhookId\":\"1557386326951592027\"},\"chopshop\":{\"channelId\":\"1552971071882399744\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\",\"webhookId\":\"1552971074814218312\"},\"poster\":{\"channelId\":\"1560007812342489120\",\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\",\"webhookId\":\"1560007815156998144\"},\"staff\":{\"channelId\":\"1552971120460828763\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\",\"webhookId\":\"1552971123233394708\"},\"hotdog\":{\"channelId\":\"1474547082076622979\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"webhookId\":\"1474547103081566412\"},\"sozialstunden\":{\"channelId\":\"1552971081491419187\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"webhookId\":\"1552971083731181709\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\",\"webhookId\":\"1552971088328392714\"},\"versicherung\":{\"channelId\":\"1535733166138990602\",\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\",\"webhookId\":\"1535733186921898004\"},\"willkommen\":{\"channelId\":\"1551161595436990575\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"webhookId\":\"1551161597853049005\"},\"frak\":{\"channelId\":\"1552971094267527169\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\",\"webhookId\":\"1552971096847028264\"},\"freecam_photo\":{\"channelId\":\"1551520126367572008\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\",\"webhookId\":\"1551520132319412284\"},\"lager\":{\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"webhookId\":\"1551161582942158879\"},\"faction\":{\"channelId\":\"1551161570439208960\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\",\"webhookId\":\"1551161573194731652\"},\"esx_resources\":{\"channelId\":\"1557386346782265425\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\",\"webhookId\":\"1557386349395583076\"},\"afk\":{\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\",\"webhookId\":\"1512475306554953789\"},\"default\":{\"channelId\":\"1551161550096699392\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\",\"webhookId\":\"1551161552537653269\"},\"support\":{\"channelId\":\"1552971099317211136\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\",\"webhookId\":\"1552971101741654046\"},\"marriage\":{\"channelId\":\"1467556343492640830\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\",\"webhookId\":\"1467556382038429901\"},\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\",\"webhookId\":\"1551161592467423353\"},\"basicneeds\":{\"channelId\":\"1417917687723724872\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\",\"webhookId\":\"1552971931869777932\"},\"bell\":{\"channelId\":\"1471556817061544068\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\",\"webhookId\":\"1471556835994767400\"},\"esx_chat\":{\"channelId\":\"1557386335512305664\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\",\"webhookId\":\"1557386337580220497\"},\"adminjail\":{\"channelId\":\"1551161575690211428\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\",\"webhookId\":\"1551161578009796630\"},\"join\":{\"channelId\":\"1448120760391565352\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"webhookId\":\"1552971091771924552\"},\"esx_useractions\":{\"channelId\":\"1557386339866120252\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\",\"webhookId\":\"1557386342755991582\"},\"txadmin\":{\"channelId\":\"1552989823604756600\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"webhookId\":\"1552989826213617715\"},\"troll\":{\"channelId\":\"1552971103910236172\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\",\"webhookId\":\"1552971107500433498\"},\"esx_paycheck\":{\"channelId\":\"1557386352226598913\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\",\"webhookId\":\"1557386357381533816\"},\"me\":{\"channelId\":\"1513950191936344245\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\",\"webhookId\":\"1513950212480307490\"},\"esx_test\":{\"channelId\":\"1557386329686413342\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\",\"webhookId\":\"1557386332483887194\"},\"doors\":{\"channelId\":\"1559665845330907296\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"webhookId\":\"1559665847771988080\"}},\"categoryId\":\"1551161549018759170\"}",
-            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-10-17T22:00:49Z\",\"webhooks\":{\"chopshop\":{\"channelId\":\"1552971071882399744\",\"webhookId\":\"1552971074814218312\",\"url\":\"https://discord.com/api/webhooks/1552971074814218312/***\"},\"freecam_photo\":{\"channelId\":\"1551520126367572008\",\"webhookId\":\"1551520132319412284\",\"url\":\"https://discord.com/api/webhooks/1551520132319412284/***\"},\"hotdog\":{\"channelId\":\"1474547082076622979\",\"webhookId\":\"1474547103081566412\",\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\"},\"join\":{\"channelId\":\"1448120760391565352\",\"webhookId\":\"1552971091771924552\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\"},\"esx_chat\":{\"channelId\":\"1557386335512305664\",\"webhookId\":\"1557386337580220497\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\"},\"sperrzone\":{\"channelId\":\"1552971110457286766\",\"webhookId\":\"1552971115209564220\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\"},\"sozialstunden\":{\"channelId\":\"1552971081491419187\",\"webhookId\":\"1552971083731181709\",\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\"},\"troll\":{\"channelId\":\"1552971103910236172\",\"webhookId\":\"1552971107500433498\",\"url\":\"https://discord.com/api/webhooks/1552971107500433498/***\"},\"frak\":{\"channelId\":\"1552971094267527169\",\"webhookId\":\"1552971096847028264\",\"url\":\"https://discord.com/api/webhooks/1552971096847028264/***\"},\"esx_paycheck\":{\"channelId\":\"1557386352226598913\",\"webhookId\":\"1557386357381533816\",\"url\":\"https://discord.com/api/webhooks/1557386357381533816/***\"},\"willkommen\":{\"channelId\":\"1551161595436990575\",\"webhookId\":\"1551161597853049005\",\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\"},\"bell\":{\"channelId\":\"1471556817061544068\",\"webhookId\":\"1471556835994767400\",\"url\":\"https://discord.com/api/webhooks/1471556835994767400/***\"},\"poster\":{\"channelId\":\"1560007812342489120\",\"webhookId\":\"1560007815156998144\",\"url\":\"https://discord.com/api/webhooks/1560007815156998144/***\"},\"me\":{\"channelId\":\"1513950191936344245\",\"webhookId\":\"1513950212480307490\",\"url\":\"https://discord.com/api/webhooks/1513950212480307490/***\"},\"doors\":{\"channelId\":\"1559665845330907296\",\"webhookId\":\"1559665847771988080\",\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\"},\"versicherung\":{\"channelId\":\"1535733166138990602\",\"webhookId\":\"1535733186921898004\",\"url\":\"https://discord.com/api/webhooks/1535733186921898004/***\"},\"esx_useractions\":{\"channelId\":\"1557386339866120252\",\"webhookId\":\"1557386342755991582\",\"url\":\"https://discord.com/api/webhooks/1557386342755991582/***\"},\"esx_test\":{\"channelId\":\"1557386329686413342\",\"webhookId\":\"1557386332483887194\",\"url\":\"https://discord.com/api/webhooks/1557386332483887194/***\"},\"einreise\":{\"channelId\":\"1552971085937381431\",\"webhookId\":\"1552971088328392714\",\"url\":\"https://discord.com/api/webhooks/1552971088328392714/***\"},\"esx_jobs\":{\"channelId\":\"1557386361172918374\",\"webhookId\":\"1557386364578955274\",\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\"},\"clothing_strip\":{\"channelId\":\"1551161585614061618\",\"webhookId\":\"1551161592467423353\",\"url\":\"https://discord.com/api/webhooks/1551161592467423353/***\"},\"ausbluten\":{\"channelId\":\"1552971076718297200\",\"webhookId\":\"1552971079239077968\",\"url\":\"https://discord.com/api/webhooks/1552971079239077968/***\"},\"faction\":{\"channelId\":\"1551161570439208960\",\"webhookId\":\"1551161573194731652\",\"url\":\"https://discord.com/api/webhooks/1551161573194731652/***\"},\"esx\":{\"channelId\":\"1420103430562910370\",\"webhookId\":\"1557386326951592027\",\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\"},\"default\":{\"channelId\":\"1551161550096699392\",\"webhookId\":\"1551161552537653269\",\"url\":\"https://discord.com/api/webhooks/1551161552537653269/***\"},\"basicneeds\":{\"channelId\":\"1417917687723724872\",\"webhookId\":\"1552971931869777932\",\"url\":\"https://discord.com/api/webhooks/1552971931869777932/***\"},\"esx_resources\":{\"channelId\":\"1557386346782265425\",\"webhookId\":\"1557386349395583076\",\"url\":\"https://discord.com/api/webhooks/1557386349395583076/***\"},\"lager\":{\"channelId\":\"1551161580324921455\",\"webhookId\":\"1551161582942158879\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\"},\"afk\":{\"channelId\":\"1512475286229356617\",\"webhookId\":\"1512475306554953789\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\"},\"staff\":{\"channelId\":\"1552971120460828763\",\"webhookId\":\"1552971123233394708\",\"url\":\"https://discord.com/api/webhooks/1552971123233394708/***\"},\"support\":{\"channelId\":\"1552971099317211136\",\"webhookId\":\"1552971101741654046\",\"url\":\"https://discord.com/api/webhooks/1552971101741654046/***\"},\"marriage\":{\"channelId\":\"1467556343492640830\",\"webhookId\":\"1467556382038429901\",\"url\":\"https://discord.com/api/webhooks/1467556382038429901/***\"},\"adminjail\":{\"channelId\":\"1551161575690211428\",\"webhookId\":\"1551161578009796630\",\"url\":\"https://discord.com/api/webhooks/1551161578009796630/***\"},\"txadmin\":{\"channelId\":\"1552989823604756600\",\"webhookId\":\"1552989826213617715\",\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\"}}}"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-18T10:24:56+02:00",
       "initial": false,
       "counts": {
@@ -189682,6 +189656,237 @@
           "status": "D",
           "lines": [
             "- Gelöscht"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-30T18:20:46+01:00",
+      "initial": false,
+      "counts": {
+        "added": 1,
+        "modified": 10,
+        "deleted": 0,
+        "total": 68193
+      },
+      "truncated": false,
+      "added": [
+        "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_http_server.js"
+      ],
+      "modified": [
+        "ox.db-shm",
+        "resources/[esx_addons]/EasyAdmin/fxmanifest.lua",
+        "resources/[esx_addons]/EasyAdmin/html/app.js",
+        "resources/[esx_addons]/EasyAdmin/language/de.json",
+        "resources/[esx_addons]/EasyAdmin/language/en.json",
+        "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_client.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_config_server.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_server.lua",
+        "resources/[esx_addons]/EasyAdmin/shared/util_shared.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_http_server.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-    \"plugins/**/*_server.lua\"",
+            "+    \"plugins/**/*_server.lua\",",
+            "+    \"plugins/**/*_server.js\""
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/app.js",
+          "status": "M",
+          "lines": [
+            "+//             POST https://<res>/clipFinished { id, copied, opened }",
+            "+        area.style.cssText = 'position:fixed;top:0;left:0;opacity:0;user-select:text';",
+            "+        area.focus();",
+            "-        document.execCommand('copy');",
+            "+        let copied = false;",
+            "+        try { copied = document.execCommand('copy'); } catch (error) { /* bleibt false */ }",
+            "+        return copied;",
+            "+    }",
+            "+",
+            "+    // Öffnet den Standardbrowser des Spielers (FiveM-Funktion)",
+            "+    function openUrl(url) {",
+            "+        if (!/^https:\\/\\/\\S+$/.test(url) || typeof window.invokeNative !== 'function') return false;",
+            "+        try { window.invokeNative('openUrl', url); return true; } catch (error) { return false; }",
+            "+    }",
+            "+",
+            "+    function clip(data) {",
+            "+        setTimeout(() => { // kurz warten, bis der Fokus wirklich hier ist",
+            "+            const copied = copy(data.text);",
+            "+            const opened = !!data.open && openUrl(data.text);",
+            "+            fetch(`https://${resource}/clipFinished`, {",
+            "+                method: 'POST',",
+            "+                headers: { 'Content-Type': 'application/json' },",
+            "+                body: JSON.stringify({ id: data.id, copied: copied, opened: opened }),",
+            "+            }).catch(function () {});",
+            "+        }, 80);",
+            "-            case 'clip': copy(data.text); break;",
+            "+            case 'clip': clip(data); break;"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/de.json",
+          "status": "M",
+          "lines": [
+            "-    \"exposecopylink\": \"Enter kopiert den Link.\",",
+            "+    \"exposeopenlink\": \"Enter öffnet den Link im Browser und kopiert ihn.\",",
+            "+    \"uilinkopened\": \"Link im Browser geöffnet und kopiert.\",",
+            "+    \"uicopyfailed\": \"Kopieren hat nicht geklappt.\","
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/en.json",
+          "status": "M",
+          "lines": [
+            "-    \"exposecopylink\": \"Press Enter to copy the link.\",",
+            "+    \"exposeopenlink\": \"Press Enter to open the link in your browser and copy it.\",",
+            "+    \"uilinkopened\": \"Link opened in your browser and copied.\",",
+            "+    \"uicopyfailed\": \"Copying failed.\","
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_client.lua",
+          "status": "M",
+          "lines": [
+            "-local function addError(menu, key, title)",
+            "-\taddRow(menu, title or GetLocalisedText(\"exposefailed\"), title and \"~o~\" .. GetLocalisedText(\"exposefailed\") or \"\", GetLocalisedText(key))",
+            "+local function addError(menu, key, title, detail)",
+            "+\tlocal description = GetLocalisedText(key) .. (detail and \" (\" .. detail .. \")\" or \"\")",
+            "+\taddRow(menu, title or GetLocalisedText(\"exposefailed\"), title and \"~o~\" .. GetLocalisedText(\"exposefailed\") or \"\", description)",
+            "-\t\taddError(menu, exposes.error, GetLocalisedText(\"exposeexposes\"))",
+            "+\t\taddError(menu, exposes.error, GetLocalisedText(\"exposeexposes\"), exposes.detail)",
+            "-\t\taddError(menu, customers.error, GetLocalisedText(\"exposecustomers\"))",
+            "+\t\taddError(menu, customers.error, GetLocalisedText(\"exposecustomers\"), customers.detail)",
+            "-\t\taddError(menu, enty.error, GetLocalisedText(\"exposeenty\"))",
+            "+\t\taddError(menu, enty.error, GetLocalisedText(\"exposeenty\"), enty.detail)",
+            "-\t\tlocal item = addRow(menu, entry.server, entry.date, entry.link and GetLocalisedText(\"exposecopylink\") or \"\")",
+            "+\t\tlocal item = addRow(menu, entry.server, entry.date, entry.link and GetLocalisedText(\"exposeopenlink\") or \"\")",
+            "-\t\t\titem.Activated = function() copyToClipboard(entry.link) end",
+            "+\t\t\titem.Activated = function() openLink(entry.link) end"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_config_server.lua",
+          "status": "M",
+          "lines": [
+            "-\tapiKey = \"***\",",
+            "+\tapiKey = \"***\","
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_server.lua",
+          "status": "M",
+          "lines": [
+            "-local API_URL = \"https://api.expose-bots.de/v1/\"",
+            "+local API_PATH = \"/v1/\" -- Host und TLS: expose_http_server.js",
+            "+-- cb(data) bei Erfolg, cb(nil, Sprachschlüssel, Detail) bei Fehler. cb läuft genau einmal.",
+            "-\tlocal function finish(data, err)",
+            "+\tlocal function finish(data, err, detail, raw)",
+            "-\t\tcb(data, err)",
+            "+\t\tif err then",
+            "+\t\t\t-- Immer in die Konsole, sonst ist die Ursache nicht zu finden. Der Key steht nie mit drin.",
+            "+\t\t\tlocal text = tostring(raw or \"\"):gsub(key:gsub(\"%p\", \"%%%0\"), \"***\")",
+            "+\t\t\tprint((\"^3EasyAdmin EXPOSE: /%s fehlgeschlagen: %s %s^7\"):format(endpoint, detail, clean(text, 200)))",
+            "+\t\tend",
+            "+\t\tcb(data, err, detail)",
+            "-\tSetTimeout(TIMEOUT_MS, function() finish(nil, \"exposeerrapi\") end)",
+            "+\tSetTimeout(TIMEOUT_MS, function() finish(nil, \"exposeerrapi\", \"Timeout\") end)",
+            "-\tPerformHttpRequest(API_URL .. endpoint .. \"?discordId=\" .. discordId, function(status, body, _, errorData)",
+            "-\t\tstatus = tonumber(status) or 0",
+            "-\t\tif status == 200 then",
+            "-\t\t\tlocal ok, data = pcall(json.decode, body or \"\")",
+            "-\t\t\tif ok and type(data) == \"table\" then return finish(data) end",
+            "-\t\tend",
+            "-\t\t-- Bei Fehlern steckt die Antwort je nach Artifact in body oder errorData",
+            "-\t\tlocal code = (tostring(body or \"\") .. tostring(errorData or \"\")):match('\"code\"%s*:%s*\"([%w_]+)\"')",
+            "-\t\tPrintDebugMessage(\"EXPOSE API /\" .. endpoint .. \" failed: HTTP \" .. status .. \" \" .. (code or \"\"), 2)",
+            "-\t\tfinish(nil, errorKey(status, code))",
+            "-\tend, \"GET\", \"\", { [\"Authorization\"] = \"Bearer \" .. key, [\"Accept\"] = \"application/json\" })",
+            "+\tlocal ok, err = pcall(function()",
+            "+\t\texports[GetCurrentResourceName()]:exposeHttpGet(API_PATH .. endpoint .. \"?discordId=\" .. discordId, key, function(status, text)",
+            "+\t\t\tstatus, text = tonumber(status) or 0, tostring(text or \"\")",
+            "+\t\t\tif status == 200 then",
+            "+\t\t\t\tlocal decoded, data = pcall(json.decode, text)",
+            "+\t\t\t\tif decoded and type(data) == \"table\" then return finish(data) end",
+            "+\t\t\tend",
+            "+\t\t\tlocal code = text:match('\"code\"%s*:%s*\"([%w_]+)\"')",
+            "+\t\t\tfinish(nil, errorKey(status, code), \"HTTP \" .. status .. (code and \" \" .. code or \"\"), text)",
+            "+\t\tend)",
+            "+\tend)",
+            "+\tif not ok then finish(nil, \"exposeerrapi\", \"expose_http_server.js\", err) end",
+            "-\t\trequest(endpoint, discordId, key, function(data, err)",
+            "+\t\trequest(endpoint, discordId, key, function(data, err, detail)",
+            "-\t\t\t\tresult[endpoint] = { error = err }",
+            "+\t\t\t\tresult[endpoint] = { error = err, detail = detail }"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/shared/util_shared.lua",
+          "status": "M",
+          "lines": [
+            "+\tRegisterNUICallback(\"clipFinished\", function(data, cb)",
+            "+\t\tfinishClip(data)",
+            "+\t\tcb('ok')",
+            "+\tend)",
+            "+",
+            "+-- Kopieren klappt im NUI nur zuverlässig mit Fokus. Den bekommt es kurz und gibt ihn sofort zurück.",
+            "+local clipId, clipPending = 0, false",
+            "+",
+            "+local function sendClip(text, open)",
+            "+\tif alreadyTyping then return end -- Eingabefenster hat den Fokus gerade selbst",
+            "+\tclipId, clipPending = clipId + 1, true",
+            "+\tlocal id = clipId",
+            "+\tSetNuiFocus(true, false)",
+            "+\tSendNUIMessage({action= \"clip\", id=id, text=tostring(text), open=open == true})",
+            "+\tSetTimeout(1000, function() -- falls das NUI nicht antwortet, darf der Fokus nicht hängen bleiben",
+            "+\t\tif clipPending and clipId == id then finishClip({ id = id }) end",
+            "+\tend)",
+            "+end",
+            "+",
+            "+function finishClip(data)",
+            "+\tif not clipPending or data.id ~= clipId then return end",
+            "+\tclipPending = false",
+            "+\tif not alreadyTyping then SetNuiFocus(false, false) end",
+            "+\tlocal key = data.opened and \"uilinkopened\" or data.copied and \"copiedtoclipboard\" or \"uicopyfailed\"",
+            "+\tTriggerEvent(\"EasyAdmin:showNotification\", GetLocalisedText(key))",
+            "+end",
+            "+",
+            "-\tSendNUIMessage({action= \"clip\", text=text})",
+            "-\tTriggerEvent(\"EasyAdmin:showNotification\", GetLocalisedText(\"copiedtoclipboard\"))",
+            "+\tsendClip(text, false)",
+            "+end",
+            "+",
+            "+---Öffnet einen https-Link im Browser des Spielers und kopiert ihn zusätzlich.",
+            "+function openLink(url)",
+            "+\tif type(url) ~= \"string\" or not url:match(\"^https://[^%s]+$\") then return end",
+            "+\tsendClip(url, true)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"webhookId\":\"1557386326951592027\",\"channelId\":\"1420103430562910370\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"webhookId\":\"1557386364578955274\",\"channelId\":\"1557386361172918374\"}",
+            "+{\"updatedAt\":\"2026-12-30T17:00:44Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"housing\":{\"channelId\":\"1570424980183842916\",\"webhookId\":\"1570424984998912021\",\"url\":\"https://discord.com/api/webhooks/1570424984998912021/***\"},\"marriage\":{\"channelId\":\"1467556343492640830\",\"webhookId\":\"146755638203"
           ]
         }
       ]
