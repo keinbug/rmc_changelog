@@ -2,90 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-16T21:23:08+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80627
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
-          "status": "M",
-          "lines": [
-            "-            \"backupDate\": \"20_43_11_10_2026\",",
-            "-            \"backupFile\": \"banlist_20_43_11_10_2026.json\",",
-            "-            \"backupTimestamp\": 1791744185,",
-            "-            \"id\": 11",
-            "-        },",
-            "-        {",
-            "-            \"backupDate\": \"20_45_11_10_2026\",",
-            "-            \"backupFile\": \"banlist_20_45_11_10_2026.json\",",
-            "-            \"backupTimestamp\": 1791744310,",
-            "-            \"id\": 11",
-            "-        },",
-            "-        {",
-            "-            \"backupDate\": \"20_45_12_10_2026\",",
-            "-            \"backupTimestamp\": 1791830725,",
-            "-            \"id\": 11",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"20_45_12_10_2026\",",
-            "+            \"backupTimestamp\": 1791830725",
-            "-            \"backupDate\": \"20_47_12_10_2026\",",
-            "-            \"backupTimestamp\": 1791830851,",
-            "-            \"id\": 11",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"20_47_12_10_2026\",",
-            "+            \"backupTimestamp\": 1791830851",
-            "-            \"backupDate\": \"20_49_13_10_2026\",",
-            "-            \"backupTimestamp\": 1791917372,",
-            "-            \"id\": 11",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"20_49_13_10_2026\",",
-            "+            \"backupTimestamp\": 1791917372",
-            "-            \"backupDate\": \"20_51_13_10_2026\",",
-            "-            \"backupTimestamp\": 1791917497,",
-            "-            \"id\": 11",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"20_51_13_10_2026\",",
-            "+            \"backupTimestamp\": 1791917497",
-            "-            \"id\": 11,",
-            "-            \"backupTimestamp\": 1792003995,",
-            "-            \"backupDate\": \"20_53_14_10_2026\"",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"20_53_14_10_2026\",",
-            "+            \"backupTimestamp\": 1792003995",
-            "-            \"id\": 11,",
-            "-            \"backupTimestamp\": 1792004120,",
-            "-            \"backupDate\": \"20_55_14_10_2026\"",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"20_55_14_10_2026\",",
-            "+            \"backupTimestamp\": 1792004120",
-            "-            \"id\": 11,",
-            "-            \"backupTimestamp\": 1792090560,",
-            "-            \"backupDate\": \"20_56_15_10_2026\"",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"20_56_15_10_2026\",",
-            "+            \"backupTimestamp\": 1792090560",
-            "-            \"backupDate\": \"20_58_15_10_2026\",",
-            "-            \"backupTimestamp\": 1792090685,",
-            "-            \"id\": 11",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"20_58_15_10_2026\",",
-            "+            \"backupTimestamp\": 1792090685"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-17T00:25:16+02:00",
       "initial": false,
       "counts": {
@@ -188396,6 +188312,40 @@
             "+            \"date\": \"2026/10/24 - 21:00:02\",",
             "+            \"type\": \"withdraw\",",
             "+            \"sender_name\": \"Jasmin Rossi\","
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-30T10:20:47+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 68117
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-30T00:12:00Z\",\"webhooks\":{\"afk\":{\"webhookId\":\"1512475306554953789\",\"channelId\":\"1512475286229356617\",\"url\":\"https://discord.com/api/webhooks/1512475306554953789/***\"},\"esx_paycheck\":{\"webhookId\":\"1557386357381533816\",\"channelId\":\"1557386352226598913\",\"url\":\"https://discord.com",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-30T09:01:32Z\",\"webhooks\":{\"pepperspray\":{\"url\":\"https://discord.com/api/webhooks/1578547771214921769/***\",\"webhookId\":\"1578547771214921769\",\"channelId\":\"1578547769025503283\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/15529710792390"
           ]
         }
       ]
