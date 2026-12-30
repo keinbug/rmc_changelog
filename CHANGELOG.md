@@ -2,6 +2,400 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-30 17:21 Uhr
+**+36** neu · **~23** geändert · **-3** gelöscht
+`+ resources/[esx_addons]/EasyAdmin/LICENSE.md`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_42_23_12_2026.json`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_45_23_12_2026.json`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_46_24_12_2026.json`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/backups/banlist_23_48_24_12_2026.json`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/bot.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/chat_bridge.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/announce.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/ban.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/baninfo.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/cleanup.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/freeze.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/kick.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/mute.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/playerinfo.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/playerlist.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/refreshperms.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/screenshot.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/slap.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/unban.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/unfreeze.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/unmute.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/commands/warn.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/functions.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/logging.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/player_events.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/reports.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/roles.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/dist/server_status.js`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/plugins/expose/expose_client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/plugins/expose/expose_config_server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/plugins/expose/expose_server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[esx_addons]/EasyAdmin/plugins/expose/expose_shared.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/client/cctv.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/server/cctv.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[selfcode]/rmc_dispatch/server/upload.lua`
+```diff
++ Neue Datei
+```
+`~ resources/[esx_addons]/EasyAdmin/html/menu.lua`
+```diff
++	exposecheck = "shield", exposeexposes = "flag", exposecustomers = "user-x", exposeenty = "radar", exposeloading = "clock", exposefailed = "triangle-alert",
+```
+`~ resources/[esx_addons]/EasyAdmin/language/de.json`
+```diff
++    "exposecheck": "Expose-Check",
++    "exposecheckguide": "Fragt Exposes, Cheat-Käufe und Enty-Einträge zur Discord-ID des Spielers ab.",
++    "exposeloading": "Wird abgefragt …",
++    "exposefailed": "Fehler",
++    "exposeexposes": "Exposes",
++    "exposecustomers": "Cheat-Käufer",
++    "exposeenty": "Enty",
++    "exposeproducts": "Produkte: %s",
++    "exposeservers": "Aufgefallen auf: %s",
++    "exposebans": "Anticheat-Banns: %s",
+```
+`~ resources/[esx_addons]/EasyAdmin/language/en.json`
+```diff
++    "exposecheck": "Expose check",
++    "exposecheckguide": "Looks up exposes, cheat purchases and Enty records for the player's Discord ID.",
++    "exposeloading": "Looking up …",
++    "exposefailed": "Error",
++    "exposeexposes": "Exposes",
++    "exposecustomers": "Cheat customer",
++    "exposeenty": "Enty",
++    "exposeproducts": "Products: %s",
++    "exposeservers": "Caught on: %s",
++    "exposebans": "Anticheat bans: %s",
+```
+`~ resources/[selfcode]/rmc_blitzerapp/client.lua`
+```diff
++local abo = { ends = 0, date = nil } -- ends: GetGameTimer(), bis zu dem bezahlt ist
++
++local function hasAbo() return not Config.Abo.Enabled or GetGameTimer() < abo.ends end
+-        if not settings.blips or not targets[key] then
++        if not settings.blips or not targets[key] or not hasAbo() then
+-    if not settings.blips then return end
++    if not settings.blips or not hasAbo() then return end
+-    if not style or not settings.warn or by == GetPlayerServerId(PlayerId()) or not hasPhone() then return end
++    if not style or not settings.warn or not hasAbo() or by == GetPlayerServerId(PlayerId()) or not hasPhone() then return end
++local function phoneNote(title, content)
+```
+`~ resources/[selfcode]/rmc_blitzerapp/config.lua`
+```diff
++-- ============================================================ Abo
++
++Config.Abo = {
++    Enabled = true,                    -- false = App ist kostenlos
++    Price = 5000,                      -- Preis für einen Monat
++    Days = 30,                         -- so viele echte Tage läuft ein Monat
++    Account = 'bank',                  -- 'bank' oder 'money' (Bargeld)
++    RenewDays = 5,                     -- so viele Tage vor Ablauf kann man verlängern
++}
++
+```
+`~ resources/[selfcode]/rmc_blitzerapp/fxmanifest.lua`
+```diff
+-version '1.0.0'
++version '1.1.0'
+-server_script 'server.lua'
++server_scripts {
++    '@oxmysql/lib/MySQL.lua',
++    'server.lua',
++}
++
++dependencies {
++    'es_extended',
+```
+`~ resources/[selfcode]/rmc_blitzerapp/server.lua`
+```diff
++        exports.rmc_blitzerapp:HasAbo(spieler)                        -- true / false
++local ESX = exports['es_extended']:getSharedObject()
++local ABO = Config.Abo
++
+-local function sync(target) TriggerClientEvent('rmc_blitzerapp:reports', target or -1, list()) end
++-- ============================================================ Abo
++
++local subs = {}       -- [source] = { identifier, untilTime }
++local buying = {}     -- [source] = true, solange ein Kauf läuft
++local ready = false
+```
+`~ resources/[selfcode]/rmc_blitzerapp/ui/app.css`
+```diff
++/* ---------- Abo ---------- */
++
++.hero { display: grid; justify-items: center; gap: 0.3rem; margin-top: 1.5rem; text-align: center; }
++.hero .icon { width: 6rem; height: 6rem; margin-bottom: 0.8rem; padding: 1.5rem; border-radius: 1.6rem; background: #e4c48a; color: #1b1713; }
++.perks { display: grid; gap: 0.9rem; margin: 2.2rem 0; list-style: none; }
++.perks li { display: flex; gap: 0.8rem; }
++.perks .icon { color: var(--gold); }
++.price { margin-bottom: 1rem; text-align: center; color: var(--muted); }
++.price b { font: 700 2.6rem/1 'Barlow Condensed', sans-serif; color: var(--text); }
++.buy, .back { width: 100%; min-height: 3.4rem; border-radius: 1rem; }
+```
+`~ resources/[selfcode]/rmc_blitzerapp/ui/app.js`
+```diff
+-const state = { page: 'home', settings: {}, items: [], place: '', distances: [], open: null, ready: false };
++const state = { page: 'home', settings: {}, items: [], place: '', distances: [], open: null, ready: false, abo: { active: true }, confirm: false };
++// Kaufen immer in zwei Schritten, damit niemand aus Versehen bezahlt
++function buyNodes(label) {
++    const price = `${Number(state.abo.price || 0).toLocaleString('de-DE')} $`, from = state.abo.cash ? 'in bar' : 'von deinem Konto';
++    const main = el('button', 'buy', state.confirm ? `Ja, ${price} bezahlen` : `${label} für ${price}`);
++    main.onclick = () => {
++        if (!state.confirm) { state.confirm = true; return draw(); }
++        state.confirm = false;
++        call('buy');
+```
+`~ resources/[selfcode]/rmc_core/config.lua`
+```diff
++            { key = 'expose',         name = 'expose-treffer',  topic = 'EasyAdmin: EXPOSE-Treffer beim Joinen', label = 'Expose' },
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2026-12-30T09:01:32Z","webhooks":{"pepperspray":{"url":"https://discord.com/api/webhooks/1578547771214921769/***","webhookId":"1578547771214921769","channelId":"1578547769025503283"},"ausbluten":{"url":"https://discord.com/api/webhooks/15529710792390
++{"webhooks":{"esx":{"url":"https://discord.com/api/webhooks/1557386326951592027/***","webhookId":"1557386326951592027","channelId":"1420103430562910370"},"esx_jobs":{"url":"https://discord.com/api/webhooks/1557386364578955274/***","webhookId":"1557386364578955274","channelId":"1557386361172918374"}
+```
+`~ resources/[selfcode]/rmc_core/server/webhook_links.lua`
+```diff
++
++    -- EasyAdmin EXPOSE-Treffer (leer = Auto-Setup legt #expose-treffer + Webhook an)
++    expose         = '',
+```
+`~ resources/[selfcode]/rmc_dispatch/client/calls.lua`
+```diff
+-        count = call.count, responders = call.responders, mine = call.mine, canReply = call.canReply, caller = call.caller, plate = call.plate, track = call.track, dist = distanceTo(call),
++        count = call.count, responders = call.responders, mine = call.mine, canReply = call.canReply, caller = call.caller, plate = call.plate, track = call.track, cam = call.cam, dist = distanceTo(call),
+```
+`~ resources/[selfcode]/rmc_dispatch/client/main.lua`
+```diff
++        StopWatching()
+-    Send('config', { statuses = Config.Status, jobs = jobs, cops = cop, keys = Config.Keys, seconds = Config.Ui.PopupSeconds, toastSeconds = Config.Ui.ToastSeconds, top = Config.Ui.Top, blips = showBlips, sound = sound, volumes = Config.Ui.Sounds, blitzer = Config.Blitzer.Enabled })
++    Send('config', { statuses = Config.Status, jobs = jobs, cops = cop, keys = Config.Keys, seconds = Config.Ui.PopupSeconds, toastSeconds = Config.Ui.ToastSeconds, top = Config.Ui.Top, blips = showBlips, sound = sound, volumes = Config.Ui.Sounds, blitzer = Config.Blitzer.Enabled, cctv = Config.Cct
+-function OpenTablet()
++function OpenTablet(tab)
++    if Watching then return StopWatching() end -- danach geht das Tablet von selbst wieder auf
+-    Send('open', { panic = panicOn })
++    SendCctv()
++    Send('open', { panic = panicOn, tab = tab })
+-RegisterCommand('dispatch', OpenTablet, false)
+```
+`~ resources/[selfcode]/rmc_dispatch/client/photo.lua`
+```diff
++        if data.cctv then return TriggerLatentServerEvent('rmc_dispatch:cctvPhoto', 250000, tonumber(data.id), data.image) end
+```
+`~ resources/[selfcode]/rmc_dispatch/config.lua`
+```diff
++-- ============================================================ Überwachungskameras
++
++-- Setzen: Tablet, Reiter „Kameras“ oder /kamera Name. Entfernen: im Tablet oder /kameraweg (nächste im Umkreis von 20 m)
++Config.Cctv = {
++    Enabled = true,
++    MinGrade = 0,              -- ab diesem Rang darf die Polizei Kameras setzen und entfernen (zuschauen dürfen alle Polizisten)
++    AdminGroups = { owner = true },
++    Max = 60,                  -- so viele Kameras insgesamt
++    Model = 'prop_cctv_cam_01a',
++    ModelHeading = 180.0,      -- zeigt das Gehäuse in die falsche Richtung: 0.0, 90.0 oder 270.0 probieren. Das Bild ändert sich dadurch nicht
+```
+`~ resources/[selfcode]/rmc_dispatch/fxmanifest.lua`
+```diff
+-version '1.2.0'
++version '1.4.0'
++    'client/cctv.lua',
++    'server/upload.lua',
++    'server/cctv.lua',
+```
+`~ resources/[selfcode]/rmc_dispatch/html/app.js`
+```diff
++    'cctv': '<path d="M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97"/><path d="M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z"/><path d="M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15"/
++    'trash': '<path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
++    'eye': '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>',
++    'bell': '<path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/>',
+-const state = { me: null, statuses: [], jobs: {}, cops: {}, keys: {}, seconds: 12, calls: [], units: [], selected: null, tab: 'calls', photos: null, sound: true, volumes: {}, blips: true, panic: false, filter: 'all' };
++const state = { me: null, statuses: [], jobs: {}, cops: {}, keys: {}, seconds: 12, calls: [], units: [], selected: null, tab: 'calls', photos: null, cams: [], cam: null, camRemove: false, sound: true, volumes: {}, blips: true, panic: false, filter: 'all' };
+-    const isCop = !!state.cops[me.job] && state.blitzer;
+-    $('tab-photos').hidden = !isCop;
+-    if (!isCop && state.tab === 'photos') setTab('calls');
++    const cop = !!state.cops[me.job], tabs = { photos: cop && state.blitzer, cctv: cop && state.cctv };
+```
+`~ resources/[selfcode]/rmc_dispatch/html/index.html`
+```diff
++    <div id="watch">
++        <div class="watch-info"><b id="watch-name"></b><small id="watch-place"></small></div>
++        <div class="watch-live"><span class="live">LIVE</span><b id="watch-time"></b><small><span id="watch-count"></span>, Zoom <span id="watch-zoom">1,0x</span></small></div>
++        <div id="watch-keys" class="keys"></div>
++    </div>
++    <div id="place"><b id="place-title"></b><div id="place-keys" class="keys"></div></div>
++
++            <button id="tab-cctv">Kameras</button>
++        <div id="view-cctv" class="view" hidden>
++            <section class="col-list">
+```
+`~ resources/[selfcode]/rmc_dispatch/html/style.css`
+```diff
++/* ---------- Kameras ---------- */
++
++#view-cctv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
++#view-cctv .line:first-child { margin-bottom: calc(var(--u) * 1.1); }
++#cam-new { padding-top: calc(var(--u) * 1.3); border-top: 1px solid var(--line); }
++#cam-detail h2 { font-size: calc(var(--u) * 2.9); line-height: 1.1; overflow-wrap: anywhere; }
++.watch-card { width: 100%; display: grid; place-items: center; align-content: center; gap: calc(var(--u) * 0.3); height: calc(var(--u) * 24); margin-top: calc(var(--u) * 1.4); border-radius: calc(var(--u) * 1.2); background: var(--raised); transition: background-color 0.12s; }
++.watch-card:hover { background: #37312a; }
++.watch-card .icon { width: calc(var(--u) * 7); height: calc(var(--u) * 7); margin-bottom: calc(var(--u) * 0.8); padding: calc(var(--u) * 1.7); border-radius: 50%; background: var(--gold); color: var(--ink); }
++.watch-card b { font: 700 calc(var(--u) * 2.3)/1.1 'Barlow Condensed', sans-serif; }
+```
+`~ resources/[selfcode]/rmc_dispatch/server/blitzer.lua`
+```diff
+-local API = 'https://api.arkser.com/api/v3/file/base64' -- Fivemanage heißt jetzt Arkser
+-local MAX_BYTES = 400 * 1024
+-local HINTS = {
+-    [0] = 'der Server erreicht api.arkser.com nicht (Firewall/DNS?)', [400] = 'die Anfrage wurde abgelehnt', [401] = 'Schlüssel falsch oder abgelaufen',
+-    [403] = 'Schlüssel hat keine Rechte für Medien oder der Speicher ist voll', [413] = 'Bild zu groß',
+-}
+-
+-local function apiKey()
+-    local key = FivemanageConfig and FivemanageConfig.ApiKey or ''
+-    if key == '' then key = GetConvar('RMC_BLITZER_KEY', '') end
+```
+`~ resources/[selfcode]/rmc_dispatch/server/fivemanage_config.lua`
+```diff
+-    ApiKey = '',
++    ApiKey = 'jGJKxDO4SgioDYOfJjAHZj1OTOryeyT1',
+```
+`~ resources/[selfcode]/rmc_dispatch/server/main.lua`
+```diff
+-        responders = call.responders, canReply = call.caller ~= nil, caller = call.callerName, track = call.track, plate = call.plate,
++        responders = call.responders, canReply = call.caller ~= nil, caller = call.callerName, track = call.track, plate = call.plate, cam = call.cam,
+-        responders = {}, caller = data.caller, callerName = data.callerName and clean(data.callerName, 40) or nil, track = data.track, plate = data.plate, kind = data.kind,
++        responders = {}, caller = data.caller, callerName = data.callerName and clean(data.callerName, 40) or nil, track = data.track, plate = data.plate, kind = data.kind, cam = data.cam,
+-Dispatch = { ESX = ESX, notify = notify, limited = limited, clean = clean, units = units, coordsOf = coordsOf }
++-- Für server/blitzer.lua und server/cctv.lua
++Dispatch = { ESX = ESX, notify = notify, limited = limited, clean = clean, units = units, coordsOf = coordsOf, sendCall = sendCall }
+-print('^2[rmc_dispatch]^7 Leitstelle bereit (Version 5)')
++print('^2[rmc_dispatch]^7 Leitstelle bereit (Version 7)')
+```
+`− resources/[selfcode]/rmc_core/config.lua.bak-hornboost-20261230`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_core/config.lua.bak-owner-20261229`
+```diff
+- Gelöscht
+```
+`− resources/[selfcode]/rmc_core/fxmanifest.lua.bak-owner-20261229`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-30 16:21 Uhr
 **+20** neu · **~7** geändert · **-0** gelöscht
 `+ resources/[selfcode]/rmc_blitzerapp/client.lua`
@@ -4442,310 +4836,4 @@ Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 ```diff
 +    <link rel="stylesheet" href="dokumente.css" />
 +    <script src="dokumente.js"></script>
-```
-
-## 2026-12-28 13:21 Uhr
-**+6** neu · **~8** geändert · **-54** gelöscht
-`+ resources/[selfcode]/rmc_core/client/freecam.lua.bak-photo-20261228`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/client/saltychat_status.lua`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/html/photo/saltychat.css`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/html/photo/saltychat.js`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/html/photo/saltychat.png`
-```diff
-+ Neue Datei
-```
-`+ resources/[selfcode]/rmc_core/server/freecam_photo.lua.bak-photo-20261228`
-```diff
-+ Neue Datei
-```
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/client/freecam.lua`
-```diff
-+local vehicleFrozen = false
-+-- Foto: Upload-Daten werden beim Öffnen geholt, damit das Bild sofort beim Auslösen entsteht
-+local uploading = false
-+local uploadOpts = nil
-+local pendingShot = false
-+local shotId = 0
-+local shotLockUntil = 0 -- solange steht die Kamera still
-+local lastShotAt = nil
-+
-+-- Fahrzeuge, die ein anderer Spieler steuert, nie lokal bewegen/einfrieren:
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
--            { name = 'MP_Bull_tox',   label = 'Rausch' },
-+            { name = 'MP_Bull_tost',  label = 'Rausch' },
-+            -- Weitere Film-Looks
-+            { name = 'cinema_001',                  label = 'Kino 2' },
-+            { name = 'NG_filmic06',                 label = 'Filmic 6' },
-+            { name = 'NG_filmic07',                 label = 'Filmic 7' },
-+            { name = 'NG_filmic08',                 label = 'Filmic 8' },
-+            { name = 'NG_filmic09',                 label = 'Filmic 9' },
-+            { name = 'NG_filmic10',                 label = 'Filmic 10' },
-+            { name = 'NG_filmic11',                 label = 'Filmic 11' },
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"categoryId":"1551161549018759170","webhooks":{"poster":{"webhookId":"1560007815156998144","channelId":"1560007812342489120","url":"https://discord.com/api/webhooks/1560007815156998144/***"},"support":{"webhookId":"1552971101741654046","channelId":"1552971099317211136","url":"https://discord.com/a
-+{"categoryId":"1551161549018759170","updatedAt":"2026-12-28T12:15:08Z","webhooks":{"support":{"channelId":"1552971099317211136","webhookId":"1552971101741654046","url":"https://discord.com/api/webhooks/1552971101741654046/***"},"einreise":{"channelId":"1552971085937381431","webhookId":"155297108832
-```
-`~ resources/[selfcode]/rmc_core/fxmanifest.lua`
-```diff
-+    'html/photo/saltychat.js',
-+    'html/photo/saltychat.css',
-+    'html/photo/saltychat.png',
-```
-`~ resources/[selfcode]/rmc_core/html/photo/index.html`
-```diff
-+    <link rel="stylesheet" href="saltychat.css" />
-+    <script src="saltychat.js"></script>
-```
-`~ resources/[selfcode]/rmc_core/server/freecam_photo.lua`
-```diff
-+local shotAllowed = {}
--RegisterNetEvent('rmc_core:freecam:photo:begin', function()
-+-- Beim Öffnen von /photo: Upload-Daten vorab holen, damit beim Auslösen
-+-- keine Server-Laufzeit zwischen Tastendruck und Bild liegt.
-+RegisterNetEvent('rmc_core:freecam:photo:prepare', function()
--        notify(src, 'error', 'Foto', 'Upload ist deaktiviert.')
-+        TriggerClientEvent('rmc_core:freecam:photo:prepared', src, false, 'Upload ist deaktiviert.')
--        notify(src, 'error', 'Foto', 'Upload-Key fehlt (rmc_fotos_api_key).')
--        return
--    end
-```
-`− resources/[selfcode]/rmc_advent/client.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_advent/client_tree.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_advent/config.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_advent/fxmanifest.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_advent/html/index.html`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_advent/html/script.js`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_advent/html/style.css`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_advent/server.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_advent/server_tree.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/client/main.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/config.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/fxmanifest.lua`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/html/app.js`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/html/index.html`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/aleutianxl.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/batic.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/benefacgt.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/brkout.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/caracara6x6.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/comets2c.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/emsbuffalo4.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/emscara.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/emspmp.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/killereuros.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/killerr8.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/killersentinel5.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/komodai.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/kurumac.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/mxls.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/nkscout.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/onx_poldom.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/patriots.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/patriots2.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/senhart.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/severo.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/sp1.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/sp4.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/sp8.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/spb.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/spb1.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/sultanrsv8.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/t20gtr.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/tempestafr.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/tgrcara.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/toros2.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/trubuffalo2widebody.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/trubuffalowidebody.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/umkbuffalowidebody.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/vigerozxwb.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/vigremake.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/xls_grovados.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/output/zx10r.webp`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/server/files.js`
-```diff
-- Gelöscht
-```
-`− resources/[selfcode]/rmc_carphotos/server/main.lua`
-```diff
-- Gelöscht
 ```

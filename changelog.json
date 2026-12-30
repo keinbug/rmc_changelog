@@ -2,56 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-17T21:24:46+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80627
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
-          "status": "M",
-          "lines": [
-            "-        {",
-            "-            \"backupFile\": \"banlist_20_45_12_10_2026.json\",",
-            "-            \"id\": 11,",
-            "-            \"backupDate\": \"20_45_12_10_2026\",",
-            "-            \"backupTimestamp\": 1791830725",
-            "-        },",
-            "-        {",
-            "-            \"backupFile\": \"banlist_20_47_12_10_2026.json\",",
-            "-            \"id\": 11,",
-            "-            \"backupDate\": \"20_47_12_10_2026\",",
-            "-            \"backupTimestamp\": 1791830851",
-            "-        },",
-            "+        },",
-            "+        {",
-            "+            \"backupFile\": \"banlist_21_02_17_10_2026.json\",",
-            "+            \"id\": 11,",
-            "+            \"backupDate\": \"21_02_17_10_2026\",",
-            "+            \"backupTimestamp\": 1792263757",
-            "+        },",
-            "+        {",
-            "+            \"backupFile\": \"banlist_21_04_17_10_2026.json\",",
-            "+            \"backupDate\": \"21_04_17_10_2026\",",
-            "+            \"id\": 11,",
-            "+            \"backupTimestamp\": 1792263882",
-            "-    \"lastBackup\": 1792177238",
-            "+    \"lastBackup\": 1792263882"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-18T00:24:49+02:00",
       "initial": false,
       "counts": {
@@ -188799,6 +188749,939 @@
           "lines": [
             "-print('^2[rmc_dispatch]^7 Leitstelle bereit (Version 3)')",
             "+print('^2[rmc_dispatch]^7 Leitstelle bereit (Version 5)')"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-30T17:21:25+01:00",
+      "initial": false,
+      "counts": {
+        "added": 36,
+        "modified": 23,
+        "deleted": 3,
+        "total": 68192
+      },
+      "truncated": false,
+      "added": [
+        "resources/[esx_addons]/EasyAdmin/LICENSE.md",
+        "resources/[esx_addons]/EasyAdmin/backups/banlist_23_42_23_12_2026.json",
+        "resources/[esx_addons]/EasyAdmin/backups/banlist_23_45_23_12_2026.json",
+        "resources/[esx_addons]/EasyAdmin/backups/banlist_23_46_24_12_2026.json",
+        "resources/[esx_addons]/EasyAdmin/backups/banlist_23_48_24_12_2026.json",
+        "resources/[esx_addons]/EasyAdmin/dist/bot.js",
+        "resources/[esx_addons]/EasyAdmin/dist/chat_bridge.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/announce.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/ban.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/baninfo.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/cleanup.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/freeze.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/kick.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/mute.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/playerinfo.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/playerlist.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/refreshperms.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/screenshot.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/slap.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/unban.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/unfreeze.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/unmute.js",
+        "resources/[esx_addons]/EasyAdmin/dist/commands/warn.js",
+        "resources/[esx_addons]/EasyAdmin/dist/functions.js",
+        "resources/[esx_addons]/EasyAdmin/dist/logging.js",
+        "resources/[esx_addons]/EasyAdmin/dist/player_events.js",
+        "resources/[esx_addons]/EasyAdmin/dist/reports.js",
+        "resources/[esx_addons]/EasyAdmin/dist/roles.js",
+        "resources/[esx_addons]/EasyAdmin/dist/server_status.js",
+        "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_client.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_config_server.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_server.lua",
+        "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_shared.lua",
+        "resources/[selfcode]/rmc_dispatch/client/cctv.lua",
+        "resources/[selfcode]/rmc_dispatch/server/cctv.lua",
+        "resources/[selfcode]/rmc_dispatch/server/upload.lua"
+      ],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/html/menu.lua",
+        "resources/[esx_addons]/EasyAdmin/language/de.json",
+        "resources/[esx_addons]/EasyAdmin/language/en.json",
+        "resources/[selfcode]/rmc_blitzerapp/client.lua",
+        "resources/[selfcode]/rmc_blitzerapp/config.lua",
+        "resources/[selfcode]/rmc_blitzerapp/fxmanifest.lua",
+        "resources/[selfcode]/rmc_blitzerapp/server.lua",
+        "resources/[selfcode]/rmc_blitzerapp/ui/app.css",
+        "resources/[selfcode]/rmc_blitzerapp/ui/app.js",
+        "resources/[selfcode]/rmc_core/config.lua",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+        "resources/[selfcode]/rmc_core/server/webhook_links.lua",
+        "resources/[selfcode]/rmc_dispatch/client/calls.lua",
+        "resources/[selfcode]/rmc_dispatch/client/main.lua",
+        "resources/[selfcode]/rmc_dispatch/client/photo.lua",
+        "resources/[selfcode]/rmc_dispatch/config.lua",
+        "resources/[selfcode]/rmc_dispatch/fxmanifest.lua",
+        "resources/[selfcode]/rmc_dispatch/html/app.js",
+        "resources/[selfcode]/rmc_dispatch/html/index.html",
+        "resources/[selfcode]/rmc_dispatch/html/style.css",
+        "resources/[selfcode]/rmc_dispatch/server/blitzer.lua",
+        "resources/[selfcode]/rmc_dispatch/server/fivemanage_config.lua",
+        "resources/[selfcode]/rmc_dispatch/server/main.lua"
+      ],
+      "deleted": [
+        "resources/[selfcode]/rmc_core/config.lua.bak-hornboost-20261230",
+        "resources/[selfcode]/rmc_core/config.lua.bak-owner-20261229",
+        "resources/[selfcode]/rmc_core/fxmanifest.lua.bak-owner-20261229"
+      ],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/LICENSE.md",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_23_42_23_12_2026.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_23_45_23_12_2026.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_23_46_24_12_2026.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/banlist_23_48_24_12_2026.json",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/bot.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/chat_bridge.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/announce.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/ban.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/baninfo.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/cleanup.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/freeze.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/kick.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/mute.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/playerinfo.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/playerlist.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/refreshperms.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/screenshot.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/slap.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/unban.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/unfreeze.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/unmute.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/commands/warn.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/functions.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/logging.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/player_events.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/reports.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/roles.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/dist/server_status.js",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_client.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_config_server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_server.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/plugins/expose/expose_shared.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/client/cctv.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/server/cctv.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/server/upload.lua",
+          "status": "A",
+          "lines": [
+            "+ Neue Datei"
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/html/menu.lua",
+          "status": "M",
+          "lines": [
+            "+\texposecheck = \"shield\", exposeexposes = \"flag\", exposecustomers = \"user-x\", exposeenty = \"radar\", exposeloading = \"clock\", exposefailed = \"triangle-alert\","
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/de.json",
+          "status": "M",
+          "lines": [
+            "+    \"exposecheck\": \"Expose-Check\",",
+            "+    \"exposecheckguide\": \"Fragt Exposes, Cheat-Käufe und Enty-Einträge zur Discord-ID des Spielers ab.\",",
+            "+    \"exposeloading\": \"Wird abgefragt …\",",
+            "+    \"exposefailed\": \"Fehler\",",
+            "+    \"exposeexposes\": \"Exposes\",",
+            "+    \"exposecustomers\": \"Cheat-Käufer\",",
+            "+    \"exposeenty\": \"Enty\",",
+            "+    \"exposeproducts\": \"Produkte: %s\",",
+            "+    \"exposeservers\": \"Aufgefallen auf: %s\",",
+            "+    \"exposebans\": \"Anticheat-Banns: %s\",",
+            "+    \"exposecopylink\": \"Enter kopiert den Link.\",",
+            "+    \"exposejoinalert\": \"~r~EXPOSE-Treffer~w~ [%s] %s\\n%s\",",
+            "+    \"exposeerrnokey\": \"Kein API-Key hinterlegt. Er gehört in plugins/expose/expose_config_server.lua.\",",
+            "+    \"exposeerrkey\": \"Der API-Key ist ungültig, abgelaufen oder gesperrt.\",",
+            "+    \"exposeerrrestricted\": \"Für dieses Konto gibt die API keine Daten heraus.\",",
+            "+    \"exposeerrblocked\": \"Die API verweigert diesem Server den Zugriff.\",",
+            "+    \"exposeerrlimit\": \"Zu viele Abfragen. Bitte kurz warten.\",",
+            "+    \"exposeerrapi\": \"Die API ist gerade nicht erreichbar.\","
+          ]
+        },
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/language/en.json",
+          "status": "M",
+          "lines": [
+            "+    \"exposecheck\": \"Expose check\",",
+            "+    \"exposecheckguide\": \"Looks up exposes, cheat purchases and Enty records for the player's Discord ID.\",",
+            "+    \"exposeloading\": \"Looking up …\",",
+            "+    \"exposefailed\": \"Error\",",
+            "+    \"exposeexposes\": \"Exposes\",",
+            "+    \"exposecustomers\": \"Cheat customer\",",
+            "+    \"exposeenty\": \"Enty\",",
+            "+    \"exposeproducts\": \"Products: %s\",",
+            "+    \"exposeservers\": \"Caught on: %s\",",
+            "+    \"exposebans\": \"Anticheat bans: %s\",",
+            "+    \"exposecopylink\": \"Press Enter to copy the link.\",",
+            "+    \"exposejoinalert\": \"~r~EXPOSE hit~w~ [%s] %s\\n%s\",",
+            "+    \"exposeerrnokey\": \"No API key configured. Set it in plugins/expose/expose_config_server.lua.\",",
+            "+    \"exposeerrkey\": \"The API key is invalid, expired or suspended.\",",
+            "+    \"exposeerrrestricted\": \"The API does not release data for this account.\",",
+            "+    \"exposeerrblocked\": \"The API denies access to this server.\",",
+            "+    \"exposeerrlimit\": \"Too many requests. Please wait a moment.\",",
+            "+    \"exposeerrapi\": \"The API is currently unreachable.\","
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/client.lua",
+          "status": "M",
+          "lines": [
+            "+local abo = { ends = 0, date = nil } -- ends: GetGameTimer(), bis zu dem bezahlt ist",
+            "+",
+            "+local function hasAbo() return not Config.Abo.Enabled or GetGameTimer() < abo.ends end",
+            "-        if not settings.blips or not targets[key] then",
+            "+        if not settings.blips or not targets[key] or not hasAbo() then",
+            "-    if not settings.blips then return end",
+            "+    if not settings.blips or not hasAbo() then return end",
+            "-    if not style or not settings.warn or by == GetPlayerServerId(PlayerId()) or not hasPhone() then return end",
+            "+    if not style or not settings.warn or not hasAbo() or by == GetPlayerServerId(PlayerId()) or not hasPhone() then return end",
+            "+local function phoneNote(title, content)",
+            "+    pcall(function() exports[Config.Phone]:SendNotification({ app = APP, title = title, content = content }) end)",
+            "+end",
+            "+",
+            "+-- Der Server meldet, wie viele Sekunden noch bezahlt sind",
+            "+RegisterNetEvent('rmc_blitzerapp:abo', function(left, date, why)",
+            "+    abo = { ends = GetGameTimer() + left * 1000, date = date }",
+            "+    refreshBlips()",
+            "+    if why == 'expired' then",
+            "+        phoneNote('Abo abgelaufen', 'Die BlitzerApp warnt dich nicht mehr. In der App kannst du neu buchen.')",
+            "+    elseif why == 'load' and Config.Abo.Enabled and left > 0 and left < 2 * 86400 then",
+            "+        phoneNote('Abo läuft bald ab', ('Es endet am %s Uhr.'):format(date))",
+            "+    end",
+            "+end)",
+            "+",
+            "-        if class == 13 or class == 14 or class == 15 or class == 16 or class == 21 or not next(targets) or not hasPhone() then",
+            "+        if class == 13 or class == 14 or class == 15 or class == 16 or class == 21 or not next(targets) or not hasAbo() or not hasPhone() then",
+            "-    for _, target in pairs(targets) do",
+            "+    for _, target in pairs(hasAbo() and targets or {}) do",
+            "-    cb({ settings = settings, items = list, place = streetName(pos), distances = Config.Distances, answer = message, voteDistance = Config.Reports.VoteDistance })",
+            "+    cb({ settings = settings, items = list, place = streetName(pos), distances = Config.Distances, answer = message, abo = {",
+            "+        active = hasAbo(), enabled = Config.Abo.Enabled, price = Config.Abo.Price, days = Config.Abo.Days, cash = Config.Abo.Account == 'money', date = abo.date,",
+            "+        renew = Config.Abo.Enabled and hasAbo() and abo.ends - GetGameTimer() <= Config.Abo.RenewDays * 86400000,",
+            "+    } })",
+            "+RegisterNUICallback('buy', function(_, cb)",
+            "+    TriggerServerEvent('rmc_blitzerapp:buy')",
+            "+    cb({ ok = true })",
+            "+end)",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/config.lua",
+          "status": "M",
+          "lines": [
+            "+-- ============================================================ Abo",
+            "+",
+            "+Config.Abo = {",
+            "+    Enabled = true,                    -- false = App ist kostenlos",
+            "+    Price = 5000,                      -- Preis für einen Monat",
+            "+    Days = 30,                         -- so viele echte Tage läuft ein Monat",
+            "+    Account = 'bank',                  -- 'bank' oder 'money' (Bargeld)",
+            "+    RenewDays = 5,                     -- so viele Tage vor Ablauf kann man verlängern",
+            "+}",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-version '1.0.0'",
+            "+version '1.1.0'",
+            "-server_script 'server.lua'",
+            "+server_scripts {",
+            "+    '@oxmysql/lib/MySQL.lua',",
+            "+    'server.lua',",
+            "+}",
+            "+",
+            "+dependencies {",
+            "+    'es_extended',",
+            "+    'oxmysql',",
+            "+}"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/server.lua",
+          "status": "M",
+          "lines": [
+            "+        exports.rmc_blitzerapp:HasAbo(spieler)                        -- true / false",
+            "+local ESX = exports['es_extended']:getSharedObject()",
+            "+local ABO = Config.Abo",
+            "+",
+            "-local function sync(target) TriggerClientEvent('rmc_blitzerapp:reports', target or -1, list()) end",
+            "+-- ============================================================ Abo",
+            "+",
+            "+local subs = {}       -- [source] = { identifier, untilTime }",
+            "+local buying = {}     -- [source] = true, solange ein Kauf läuft",
+            "+local ready = false",
+            "+",
+            "+local function hasAbo(src)",
+            "+    return not ABO.Enabled or (subs[src] ~= nil and subs[src].untilTime > os.time())",
+            "+end",
+            "+",
+            "+-- Meldungen bekommt nur, wer bezahlt hat",
+            "+local function sync(target)",
+            "+    local data = list()",
+            "+    if target then return TriggerClientEvent('rmc_blitzerapp:reports', target, hasAbo(target) and data or {}) end",
+            "+    for _, id in ipairs(GetPlayers()) do",
+            "+        if hasAbo(tonumber(id)) then TriggerClientEvent('rmc_blitzerapp:reports', tonumber(id), data) end",
+            "+    end",
+            "+end",
+            "+",
+            "+local function sendAbo(src, why)",
+            "+    local untilTime = subs[src] and subs[src].untilTime or 0",
+            "+    TriggerClientEvent('rmc_blitzerapp:abo', src, math.max(0, untilTime - os.time()), untilTime > 0 and os.date('%d.%m.%Y, %H:%M', untilTime) or nil, why)",
+            "+    sync(src)",
+            "+end",
+            "+",
+            "+local function loadAbo(src)",
+            "+    local xPlayer = ESX.GetPlayerFromId(src)",
+            "+    if not xPlayer then return end",
+            "+    while not ready do Wait(100) end",
+            "+    local identifier = xPlayer.identifier",
+            "+    local untilTime = ABO.Enabled and MySQL.scalar.await('SELECT until_time FROM rmc_blitzer_abo WHERE identifier = ?', { identifier }) or 0",
+            "+    if not GetPlayerName(src) or buying[src] then return end",
+            "+    subs[src] = { identifier = identifier, untilTime = tonumber(untilTime) or 0 }",
+            "+    sendAbo(src, 'load')",
+            "+end",
+            "+",
+            "+CreateThread(function()",
+            "+    MySQL.query.await([[",
+            "+        CREATE TABLE IF NOT EXISTS rmc_blitzer_abo (",
+            "+            identifier VARCHAR(80) NOT NULL PRIMARY KEY,",
+            "+            until_time BIGINT NOT NULL",
+            "+        )",
+            "+    ]])",
+            "+    ready = true",
+            "+end)",
+            "+",
+            "+AddEventHandler('esx:playerLoaded', function(src) loadAbo(src) end)",
+            "+AddEventHandler('esx:playerLogout', function(src)",
+            "+    subs[src] = nil",
+            "+    sendAbo(src)",
+            "+end)",
+            "+",
+            "+RegisterNetEvent('rmc_blitzerapp:buy', function()",
+            "+    local src = source",
+            "+    local sub = subs[src]"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/app.css",
+          "status": "M",
+          "lines": [
+            "+/* ---------- Abo ---------- */",
+            "+",
+            "+.hero { display: grid; justify-items: center; gap: 0.3rem; margin-top: 1.5rem; text-align: center; }",
+            "+.hero .icon { width: 6rem; height: 6rem; margin-bottom: 0.8rem; padding: 1.5rem; border-radius: 1.6rem; background: #e4c48a; color: #1b1713; }",
+            "+.perks { display: grid; gap: 0.9rem; margin: 2.2rem 0; list-style: none; }",
+            "+.perks li { display: flex; gap: 0.8rem; }",
+            "+.perks .icon { color: var(--gold); }",
+            "+.price { margin-bottom: 1rem; text-align: center; color: var(--muted); }",
+            "+.price b { font: 700 2.6rem/1 'Barlow Condensed', sans-serif; color: var(--text); }",
+            "+.buy, .back { width: 100%; min-height: 3.4rem; border-radius: 1rem; }",
+            "+.buy { margin-top: 0.6rem; background: #e4c48a; color: #1b1713; font-size: 1.1rem; }",
+            "+.back { margin-top: 0.5rem; background: var(--soft); }",
+            "+.ask { margin-top: 0.8rem; text-align: center; }",
+            "+.note { margin-top: 1rem; text-align: center; font-size: 0.9rem; color: var(--muted); }",
+            "+.locked #hint { bottom: 2.6rem; }",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_blitzerapp/ui/app.js",
+          "status": "M",
+          "lines": [
+            "-const state = { page: 'home', settings: {}, items: [], place: '', distances: [], open: null, ready: false };",
+            "+const state = { page: 'home', settings: {}, items: [], place: '', distances: [], open: null, ready: false, abo: { active: true }, confirm: false };",
+            "+// Kaufen immer in zwei Schritten, damit niemand aus Versehen bezahlt",
+            "+function buyNodes(label) {",
+            "+    const price = `${Number(state.abo.price || 0).toLocaleString('de-DE')} $`, from = state.abo.cash ? 'in bar' : 'von deinem Konto';",
+            "+    const main = el('button', 'buy', state.confirm ? `Ja, ${price} bezahlen` : `${label} für ${price}`);",
+            "+    main.onclick = () => {",
+            "+        if (!state.confirm) { state.confirm = true; return draw(); }",
+            "+        state.confirm = false;",
+            "+        call('buy');",
+            "+        draw();",
+            "+        setTimeout(load, 500);",
+            "+    };",
+            "+    if (!state.confirm) return [main];",
+            "+    const back = el('button', 'back', 'Abbrechen');",
+            "+    back.onclick = () => { state.confirm = false; draw(); };",
+            "+    return [el('p', 'ask', `${price} werden ${from} abgezogen.`), main, back];",
+            "+}",
+            "+",
+            "+    shop() {",
+            "+        const hero = el('div', 'hero'), icon = iconNode('home');",
+            "+        hero.append(icon, el('h1', '', 'BlitzerApp'), el('p', 'sub', state.abo.date ? 'Dein Abo ist abgelaufen.' : 'Fahr entspannt, wir passen auf.'));",
+            "+        const perks = el('ul', 'perks');",
+            "+        for (const text of ['Ansage und Warnton vor jedem Blitzer', 'Alle Blitzer auf deiner Karte', 'Mobile Blitzer und Polizeikontrollen sehen und melden']) { const li = el('li'); li.append(iconNode('check'), el('span', '', text)); perks.append(li); }",
+            "+        const price = el('p', 'price');",
+            "+        price.append(el('b', '', `${Number(state.abo.price || 0).toLocaleString('de-DE')} $`), el('span', '', ` für ${state.abo.days} Tage`));",
+            "+        return [hero, perks, price, ...buyNodes(state.abo.date ? 'Neu buchen' : 'Kaufen'), el('p', 'note', 'Endet von selbst, es wird nichts automatisch abgebucht.')];",
+            "+    },",
+            "+        if (state.abo.enabled) {",
+            "+            nodes.push(el('h2', '', 'Abo'), el('p', 'sub', `Bezahlt bis ${state.abo.date} Uhr`));",
+            "+            if (state.abo.renew) nodes.push(...buyNodes('Verlängern'));",
+            "+        }",
+            "+    const locked = !state.abo.active;",
+            "+    $('nav').hidden = locked;",
+            "+    $('app').classList.toggle('locked', locked);",
+            "-        b.onclick = () => { state.page = id; state.open = null; $('page').scrollTop = 0; draw(); };",
+            "+        b.onclick = () => { state.page = id; state.open = null; state.confirm = false; $('page').scrollTop = 0; draw(); };",
+            "-    $('page').replaceChildren(...VIEWS[state.page]());",
+            "+    $('page').replaceChildren(...VIEWS[locked ? 'shop' : state.page]());",
+            "-    const now = JSON.stringify([data.settings, data.items, data.place]);",
+            "+    const now = JSON.stringify([data.settings, data.items, data.place, data.abo]);",
+            "-    Object.assign(state, { settings: data.settings, items: list(data.items), place: data.place || '', distances: list(data.distances), ready: true });",
+            "+    if (data.abo && data.abo.active !== state.abo.active) { state.page = 'home'; state.confirm = false; $('page').scrollTop = 0; }",
+            "+    Object.assign(state, { abo: data.abo || { active: true }, settings: data.settings, items: list(data.items), place: data.place || '', distances: list(data.distances), ready: true });"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua",
+          "status": "M",
+          "lines": [
+            "+            { key = 'expose',         name = 'expose-treffer',  topic = 'EasyAdmin: EXPOSE-Treffer beim Joinen', label = 'Expose' },"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-30T09:01:32Z\",\"webhooks\":{\"pepperspray\":{\"url\":\"https://discord.com/api/webhooks/1578547771214921769/***\",\"webhookId\":\"1578547771214921769\",\"channelId\":\"1578547769025503283\"},\"ausbluten\":{\"url\":\"https://discord.com/api/webhooks/15529710792390",
+            "+{\"webhooks\":{\"esx\":{\"url\":\"https://discord.com/api/webhooks/1557386326951592027/***\",\"webhookId\":\"1557386326951592027\",\"channelId\":\"1420103430562910370\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578955274/***\",\"webhookId\":\"1557386364578955274\",\"channelId\":\"1557386361172918374\"}"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/server/webhook_links.lua",
+          "status": "M",
+          "lines": [
+            "+",
+            "+    -- EasyAdmin EXPOSE-Treffer (leer = Auto-Setup legt #expose-treffer + Webhook an)",
+            "+    expose         = '',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/client/calls.lua",
+          "status": "M",
+          "lines": [
+            "-        count = call.count, responders = call.responders, mine = call.mine, canReply = call.canReply, caller = call.caller, plate = call.plate, track = call.track, dist = distanceTo(call),",
+            "+        count = call.count, responders = call.responders, mine = call.mine, canReply = call.canReply, caller = call.caller, plate = call.plate, track = call.track, cam = call.cam, dist = distanceTo(call),"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/client/main.lua",
+          "status": "M",
+          "lines": [
+            "+        StopWatching()",
+            "-    Send('config', { statuses = Config.Status, jobs = jobs, cops = cop, keys = Config.Keys, seconds = Config.Ui.PopupSeconds, toastSeconds = Config.Ui.ToastSeconds, top = Config.Ui.Top, blips = showBlips, sound = sound, volumes = Config.Ui.Sounds, blitzer = Config.Blitzer.Enabled })",
+            "+    Send('config', { statuses = Config.Status, jobs = jobs, cops = cop, keys = Config.Keys, seconds = Config.Ui.PopupSeconds, toastSeconds = Config.Ui.ToastSeconds, top = Config.Ui.Top, blips = showBlips, sound = sound, volumes = Config.Ui.Sounds, blitzer = Config.Blitzer.Enabled, cctv = Config.Cct",
+            "-function OpenTablet()",
+            "+function OpenTablet(tab)",
+            "+    if Watching then return StopWatching() end -- danach geht das Tablet von selbst wieder auf",
+            "-    Send('open', { panic = panicOn })",
+            "+    SendCctv()",
+            "+    Send('open', { panic = panicOn, tab = tab })",
+            "-RegisterCommand('dispatch', OpenTablet, false)",
+            "+RegisterCommand('dispatch', function() OpenTablet() end, false)",
+            "-exports('OpenTablet', OpenTablet)",
+            "+exports('OpenTablet', function() OpenTablet() end)",
+            "+    cctvPlace = function(data) TriggerServerEvent('rmc_dispatch:cctvAsk', data.label) end,",
+            "+    cctvRemove = function(data) TriggerServerEvent('rmc_dispatch:cctvRemove', data.id) end,",
+            "+    cctvAlarm = function(data) TriggerServerEvent('rmc_dispatch:cctvAlarm', data.id, data.on == true) end,",
+            "+    cctvWatch = function(data) WatchCamera(data.id) end,",
+            "+    cctvWaypoint = function(data) CameraWaypoint(data.id) end,"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/client/photo.lua",
+          "status": "M",
+          "lines": [
+            "+        if data.cctv then return TriggerLatentServerEvent('rmc_dispatch:cctvPhoto', 250000, tonumber(data.id), data.image) end"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/config.lua",
+          "status": "M",
+          "lines": [
+            "+-- ============================================================ Überwachungskameras",
+            "+",
+            "+-- Setzen: Tablet, Reiter „Kameras“ oder /kamera Name. Entfernen: im Tablet oder /kameraweg (nächste im Umkreis von 20 m)",
+            "+Config.Cctv = {",
+            "+    Enabled = true,",
+            "+    MinGrade = 0,              -- ab diesem Rang darf die Polizei Kameras setzen und entfernen (zuschauen dürfen alle Polizisten)",
+            "+    AdminGroups = { owner = true },",
+            "+    Max = 60,                  -- so viele Kameras insgesamt",
+            "+    Model = 'prop_cctv_cam_01a',",
+            "+    ModelHeading = 180.0,      -- zeigt das Gehäuse in die falsche Richtung: 0.0, 90.0 oder 270.0 probieren. Das Bild ändert sich dadurch nicht",
+            "+    PlaceDistance = 12.0,      -- so weit weg darf die Wand sein (Meter)",
+            "+    Fov = 60.0,                -- Bildwinkel ohne Zoom",
+            "+    ZoomFov = 12.0,            -- Bildwinkel bei vollem Zoom, kleiner = näher",
+            "+    Pan = 75.0,                -- so weit kann man nach links und rechts schwenken (Grad)",
+            "+    Tilt = 40.0,               -- so weit nach oben und unten",
+            "+    Effect = 0.6,              -- Stärke des Kamerabilds mit Streifen, 0.0 = klares Bild",
+            "+    -- Enter beim Zuschauen: Foto in die Galerie des eigenen Handys (LB Phone).",
+            "+    -- Braucht screenshot-basic und den Schlüssel in server/fivemanage_config.lua, wie die Blitzerfotos",
+            "+    Photo = { Enabled = true, Phone = 'lb-phone', Cooldown = 5 },",
+            "+    LoadMs = 700,              -- schwarzes Bild beim Umschalten, damit die Gegend laden kann",
+            "+    -- Wer vor einer Kamera eine Waffe in der Hand hält, wird gemeldet",
+            "+    Weapons = {",
+            "+        Enabled = true,",
+            "+        Jobs = 'cops',         -- wer die Meldung bekommt",
+            "+        Range = 35.0,          -- so weit erkennt die Kamera Waffen (Meter)",
+            "+        Angle = 55.0,          -- so weit links und rechts der Mitte",
+            "+        Seconds = 2,           -- so lange muss die Waffe zu sehen sein",
+            "+        PersonCooldown = 60,   -- Sekunden, bis dieselbe Person wieder gemeldet wird",
+            "+        MergeTime = 90,        -- weitere Personen an derselben Kamera zählen so lange zum selben Einsatz",
+            "+        IgnoreJobs = { police = true, sheriff = true },",
+            "+        -- Schusswaffen und Sprengstoff zählen immer (außer Config.Shots.IgnoreWeapons), dazu diese Nahkampfwaffen",
+            "+        Melee = { 'WEAPON_KNIFE', 'WEAPON_SWITCHBLADE', 'WEAPON_DAGGER', 'WEAPON_MACHETE', 'WEAPON_HATCHET', 'WEAPON_BATTLEAXE', 'WEAPON_STONE_HATCHET', 'WEAPON_BAT', 'WEAPON_BOTTLE', 'WEAPON_KNUCKLE' },",
+            "+    },",
+            "+}",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/fxmanifest.lua",
+          "status": "M",
+          "lines": [
+            "-version '1.2.0'",
+            "+version '1.4.0'",
+            "+    'client/cctv.lua',",
+            "+    'server/upload.lua',",
+            "+    'server/cctv.lua',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/html/app.js",
+          "status": "M",
+          "lines": [
+            "+    'cctv': '<path d=\"M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97\"/><path d=\"M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z\"/><path d=\"M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15\"/",
+            "+    'trash': '<path d=\"M10 11v6\"/><path d=\"M14 11v6\"/><path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\"/><path d=\"M3 6h18\"/><path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\"/>',",
+            "+    'eye': '<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>',",
+            "+    'bell': '<path d=\"M10.268 21a2 2 0 0 0 3.464 0\"/><path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\"/>',",
+            "-const state = { me: null, statuses: [], jobs: {}, cops: {}, keys: {}, seconds: 12, calls: [], units: [], selected: null, tab: 'calls', photos: null, sound: true, volumes: {}, blips: true, panic: false, filter: 'all' };",
+            "+const state = { me: null, statuses: [], jobs: {}, cops: {}, keys: {}, seconds: 12, calls: [], units: [], selected: null, tab: 'calls', photos: null, cams: [], cam: null, camRemove: false, sound: true, volumes: {}, blips: true, panic: false, filter: 'all' };",
+            "-    const isCop = !!state.cops[me.job] && state.blitzer;",
+            "-    $('tab-photos').hidden = !isCop;",
+            "-    if (!isCop && state.tab === 'photos') setTab('calls');",
+            "+    const cop = !!state.cops[me.job], tabs = { photos: cop && state.blitzer, cctv: cop && state.cctv };",
+            "+    for (const tab in tabs) {",
+            "+        $(`tab-${tab}`).hidden = !tabs[tab];",
+            "+        if (!tabs[tab] && state.tab === tab) setTab('calls');",
+            "+    }",
+            "+        call.cam && state.cams.some((c) => c.id === call.cam) ? button('', 'eye', 'Kamera ansehen', () => post('cctvWatch', { id: call.cam })) : '',",
+            "-        const parts = [info.date, info.plate, `${info.speed} km/h`, `erlaubt ${info.limit}`, info.place];",
+            "+        const parts = info.caption || [info.date, info.plate, `${info.speed} km/h`, `erlaubt ${info.limit}`, info.place];",
+            "-        fetch(`https://${typeof GetParentResourceName === 'function' ? GetParentResourceName() : 'rmc_dispatch'}/photo`, { method: 'POST', body: JSON.stringify({ id: info.photo, image: out }) }).catch(() => {});",
+            "+        fetch(`https://${typeof GetParentResourceName === 'function' ? GetParentResourceName() : 'rmc_dispatch'}/photo`, { method: 'POST', body: JSON.stringify({ id: info.photo, image: out, cctv: !!info.cctv }) }).catch(() => {});",
+            "+// ---------- Kameras ----------",
+            "+",
+            "+function drawCams() {",
+            "+    const rows = state.cams.filter((c) => !state.camSearch || `${c.name} ${c.place}`.toLowerCase().includes(state.camSearch));",
+            "+    if (!rows.some((c) => c.id === state.cam)) { state.cam = rows.length ? rows[0].id : null; state.camRemove = false; }",
+            "+    const box = $('cam-rows'), top = box.scrollTop;",
+            "+    box.replaceChildren(...(rows.length ? rows.map((cam) => {",
+            "+        const n = el('button', 'call' + (cam.id === state.cam ? ' on' : ''));",
+            "+        const mid = el('span', 'call-mid'), side = el('span', 'call-side');",
+            "+        mid.append(el('b', '', cam.name), el('small', '', cam.place));",
+            "+        side.append(el('b', '', meters(cam.dist)));",
+            "+        if (state.camWeapons) side.append(el('small', '', cam.alarm ? 'Alarm an' : 'Alarm aus'));",
+            "+        n.append(icon('cctv'), mid, side);",
+            "+        n.onclick = () => { state.cam = cam.id; state.camRemove = false; drawCams(); };",
+            "+        n.ondblclick = () => post('cctvWatch', { id: cam.id });",
+            "+        return n;",
+            "+    }) : [el('p', 'empty', state.camSearch ? 'Nichts gefunden.' : 'Noch keine Kamera. Setz unten die erste.')]));",
+            "+    box.scrollTop = top;",
+            "+",
+            "+    const cam = rows.find((c) => c.id === state.cam);",
+            "+    if (!cam) { $('cam-detail').replaceChildren(el('p', 'empty', 'Hier siehst du die Kamera, die du links auswählst.')); return; }",
+            "+    const watch = el('button', 'watch-card');",
+            "+    watch.append(icon('eye'), el('b', '', 'Zuschauen'), el('small', '', 'Livebild dieser Kamera'));",
+            "+    watch.onclick = () => post('cctvWatch', { id: cam.id });",
+            "+    const facts = el('dl', 'facts');",
+            "+    for (const [name, value] of [['Ort', cam.place], ['Entfernung', meters(cam.dist)], ['Waffen-Alarm', !state.camWeapons ? '' : cam.alarm ? 'An: Personen mit Waffe in der Hand werden gemeldet' : 'Aus']]) {",
+            "+        if (!value) continue;",
+            "+        const line = el('div');",
+            "+        line.append(el('dt', '', name), el('dd', '', value));",
+            "+        facts.append(line);",
+            "+    }",
+            "+    const actions = el('div', 'actions');",
+            "+    if (state.camRemove) {",
+            "+        actions.append(el('span', 'ask', 'Kamera wirklich entfernen?'), button('red', 'trash', 'Ja, entfernen', () => { state.camRemove = false; post('cctvRemove', { id: cam.id }); drawCams(); }), button('', '', 'Abbrechen', () => { state.camRemove = false; drawCams(); }));",
+            "+    } else {",
+            "+        if (state.camWeapons) actions.append(button('', 'bell', cam.alarm ? 'Alarm ausschalten' : 'Alarm einschalten', () => post('cctvAlarm', { id: cam.id, on: !cam.alarm })));",
+            "+        actions.append(button('', 'pin', 'Wegpunkt', () => post('cctvWaypoint', { id: cam.id })), button('', 'trash', 'Entfernen', () => { state.camRemove = true; drawCams(); }));",
+            "+    }",
+            "+    const head = el('h2', '', cam.name);",
+            "+    $('cam-detail').replaceChildren(head, watch, facts, actions);",
+            "+}"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/html/index.html",
+          "status": "M",
+          "lines": [
+            "+    <div id=\"watch\">",
+            "+        <div class=\"watch-info\"><b id=\"watch-name\"></b><small id=\"watch-place\"></small></div>",
+            "+        <div class=\"watch-live\"><span class=\"live\">LIVE</span><b id=\"watch-time\"></b><small><span id=\"watch-count\"></span>, Zoom <span id=\"watch-zoom\">1,0x</span></small></div>",
+            "+        <div id=\"watch-keys\" class=\"keys\"></div>",
+            "+    </div>",
+            "+    <div id=\"place\"><b id=\"place-title\"></b><div id=\"place-keys\" class=\"keys\"></div></div>",
+            "+",
+            "+            <button id=\"tab-cctv\">Kameras</button>",
+            "+        <div id=\"view-cctv\" class=\"view\" hidden>",
+            "+            <section class=\"col-list\">",
+            "+                <div class=\"line\"><input id=\"cam-search\" maxlength=\"40\" placeholder=\"Name oder Ort suchen\" /></div>",
+            "+                <div id=\"cam-rows\" class=\"scroll\"></div>",
+            "+                <form id=\"cam-new\" class=\"line\">",
+            "+                    <input id=\"cam-name\" maxlength=\"40\" placeholder=\"Name der neuen Kamera\" />",
+            "+                    <button class=\"btn gold\" data-icon=\"cctv\"><span>Platzieren</span></button>",
+            "+                </form>",
+            "+            </section>",
+            "+            <section><div id=\"cam-detail\" class=\"scroll\"></div></section>",
+            "+        </div>",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/html/style.css",
+          "status": "M",
+          "lines": [
+            "+/* ---------- Kameras ---------- */",
+            "+",
+            "+#view-cctv { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }",
+            "+#view-cctv .line:first-child { margin-bottom: calc(var(--u) * 1.1); }",
+            "+#cam-new { padding-top: calc(var(--u) * 1.3); border-top: 1px solid var(--line); }",
+            "+#cam-detail h2 { font-size: calc(var(--u) * 2.9); line-height: 1.1; overflow-wrap: anywhere; }",
+            "+.watch-card { width: 100%; display: grid; place-items: center; align-content: center; gap: calc(var(--u) * 0.3); height: calc(var(--u) * 24); margin-top: calc(var(--u) * 1.4); border-radius: calc(var(--u) * 1.2); background: var(--raised); transition: background-color 0.12s; }",
+            "+.watch-card:hover { background: #37312a; }",
+            "+.watch-card .icon { width: calc(var(--u) * 7); height: calc(var(--u) * 7); margin-bottom: calc(var(--u) * 0.8); padding: calc(var(--u) * 1.7); border-radius: 50%; background: var(--gold); color: var(--ink); }",
+            "+.watch-card b { font: 700 calc(var(--u) * 2.3)/1.1 'Barlow Condensed', sans-serif; }",
+            "+.btn.red { background: var(--red); color: #fff; }",
+            "+.btn.red:hover { background: #dd4e39; }",
+            "+.ask { align-self: center; margin-right: calc(var(--u) * 0.6); }",
+            "+",
+            "+#watch, #place { position: fixed; inset: 0; z-index: 5; display: none; pointer-events: none; }",
+            "+.watching #watch, .placing #place { display: block; }",
+            "+.watch-info, .watch-live, .keys, #place-title { position: absolute; padding: calc(var(--u) * 1.1) calc(var(--u) * 1.6); border-radius: calc(var(--u) * 1.1); background: var(--panel); }",
+            "+.watch-info { left: 50%; top: calc(var(--u) * 2.4); max-width: calc(var(--u) * 52); transform: translateX(-50%); text-align: center; }",
+            "+.watch-info b, .watch-live b { display: block; font: 700 calc(var(--u) * 2.4)/1.1 'Barlow Condensed', sans-serif; font-variant-numeric: tabular-nums; }",
+            "+.watch-info b, .watch-info small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }",
+            "+.watch-info small { display: block; }",
+            "+.watch-live { right: calc(var(--u) * 2.4); top: calc(var(--u) * 2.4); text-align: right; font-variant-numeric: tabular-nums; }",
+            "+.live { display: inline-flex; align-items: center; gap: calc(var(--u) * 0.6); font-size: calc(var(--u) * 1.4); color: var(--red-text); }",
+            "+.live::before { content: ''; width: calc(var(--u) * 0.9); height: calc(var(--u) * 0.9); border-radius: 50%; background: var(--red-text); animation: blink 1s steps(2, jump-none) infinite; }",
+            "+@keyframes blink { to { opacity: 0.15; } }",
+            "+.keys { left: 50%; bottom: calc(var(--u) * 3); display: flex; gap: calc(var(--u) * 1.8); transform: translateX(-50%); white-space: nowrap; }",
+            "+.hint { display: flex; align-items: center; gap: calc(var(--u) * 0.7); }",
+            "+#place-title { left: 50%; bottom: calc(var(--u) * 8.4); transform: translateX(-50%); font: 700 calc(var(--u) * 2.3)/1.1 'Barlow Condensed', sans-serif; white-space: nowrap; }",
+            "+"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/server/blitzer.lua",
+          "status": "M",
+          "lines": [
+            "-local API = 'https://api.arkser.com/api/v3/file/base64' -- Fivemanage heißt jetzt Arkser",
+            "-local MAX_BYTES = 400 * 1024",
+            "-local HINTS = {",
+            "-    [0] = 'der Server erreicht api.arkser.com nicht (Firewall/DNS?)', [400] = 'die Anfrage wurde abgelehnt', [401] = 'Schlüssel falsch oder abgelaufen',",
+            "-    [403] = 'Schlüssel hat keine Rechte für Medien oder der Speicher ist voll', [413] = 'Bild zu groß',",
+            "-}",
+            "-",
+            "-local function apiKey()",
+            "-    local key = FivemanageConfig and FivemanageConfig.ApiKey or ''",
+            "-    if key == '' then key = GetConvar('RMC_BLITZER_KEY', '') end",
+            "-    key = key:gsub('[%s\"\\']+', ''):gsub('^[Bb]earer', '') -- mitkopierte Zeichen entfernen",
+            "-    return key ~= '' and key or nil",
+            "-end",
+            "-",
+            "-local function validImage(image)",
+            "-    if type(image) ~= 'string' or #image > MAX_BYTES then return false end",
+            "-    local body = image:match('^data:image/webp;base64,(.+)$') or image:match('^data:image/jpeg;base64,(.+)$')",
+            "-    return body ~= nil and #body > 1000 and body:find('[^A-Za-z0-9+/=]') == nil",
+            "-end",
+            "+local apiKey = Dispatch.apiKey -- Hochladen: server/upload.lua",
+            "-    local key = apiKey()",
+            "-    if not key or not validImage(image) then return end",
+            "-    PerformHttpRequest(API, function(code, body, _, errorData)",
+            "-        code = tonumber(code) or 0",
+            "-        local ok, data = pcall(json.decode, body or '')",
+            "-        local url = ok and type(data) == 'table' and type(data.data) == 'table' and data.data.url",
+            "-        if code < 200 or code >= 300 or type(url) ~= 'string' or not url:find('^https://') or #url > 512 then",
+            "-            print(('^1[rmc_dispatch]^7 Blitzerfoto nicht hochgeladen: HTTP %d, %s | Antwort: %s'):format(code, HINTS[code] or 'unerwartete Antwort', tostring(errorData or body or '-'):sub(1, 200)))",
+            "-            return",
+            "-        end",
+            "-        MySQL.update('UPDATE rmc_blitzer_fotos SET photo = ? WHERE id = ?', { url, photoId })",
+            "-    end, 'POST', json.encode({ base64 = image, filename = ('blitzer_%d.%s'):format(photoId, image:find('^data:image/webp') and 'webp' or 'jpg') }), {",
+            "-        ['Content-Type'] = 'application/json', Authorization = key,",
+            "-    })",
+            "+    Dispatch.upload(image, ('blitzer_%d'):format(photoId), function(url)",
+            "+        if url then MySQL.update('UPDATE rmc_blitzer_fotos SET photo = ? WHERE id = ?', { url, photoId }) end",
+            "+    end)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/server/fivemanage_config.lua",
+          "status": "M",
+          "lines": [
+            "-    ApiKey = '',",
+            "+    ApiKey = 'jGJKxDO4SgioDYOfJjAHZj1OTOryeyT1',"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_dispatch/server/main.lua",
+          "status": "M",
+          "lines": [
+            "-        responders = call.responders, canReply = call.caller ~= nil, caller = call.callerName, track = call.track, plate = call.plate,",
+            "+        responders = call.responders, canReply = call.caller ~= nil, caller = call.callerName, track = call.track, plate = call.plate, cam = call.cam,",
+            "-        responders = {}, caller = data.caller, callerName = data.callerName and clean(data.callerName, 40) or nil, track = data.track, plate = data.plate, kind = data.kind,",
+            "+        responders = {}, caller = data.caller, callerName = data.callerName and clean(data.callerName, 40) or nil, track = data.track, plate = data.plate, kind = data.kind, cam = data.cam,",
+            "-Dispatch = { ESX = ESX, notify = notify, limited = limited, clean = clean, units = units, coordsOf = coordsOf }",
+            "+-- Für server/blitzer.lua und server/cctv.lua",
+            "+Dispatch = { ESX = ESX, notify = notify, limited = limited, clean = clean, units = units, coordsOf = coordsOf, sendCall = sendCall }",
+            "-print('^2[rmc_dispatch]^7 Leitstelle bereit (Version 5)')",
+            "+print('^2[rmc_dispatch]^7 Leitstelle bereit (Version 7)')"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua.bak-hornboost-20261230",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/config.lua.bak-owner-20261229",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/fxmanifest.lua.bak-owner-20261229",
+          "status": "D",
+          "lines": [
+            "- Gelöscht"
           ]
         }
       ]
