@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-19T03:23:39+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80226
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[manuell_start]/ox_inventory/data/items.lua"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[manuell_start]/ox_inventory/data/items.lua",
-          "status": "M",
-          "lines": [
-            "-\t\tstack = false,",
-            "+\t\tstack = true,"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-19T10:23:04+02:00",
       "initial": false,
       "counts": {
@@ -212538,6 +212512,40 @@
             "-            \"sender_name\": \"Jasmin Rossi\",",
             "-            \"sender_identifier\": \"char4:f6a7d1d68111745581e11c74b2f45c0a9822fca5\"",
             "+            \"receiver_identifier\": \"cd_garage\""
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2026-12-31T18:21:06+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 70484
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "ox.db-shm",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "ox.db-shm",
+          "status": "M",
+          "lines": [
+            "(Binärdatei / kein Text-Diff)"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"updatedAt\":\"2026-12-31T09:01:10Z\",\"webhooks\":{\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"webhookId\":\"1474547103081566412\",\"channelId\":\"1474547082076622979\"},\"txadmin\":{\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"webhookId\":\"155298982621361771",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-31T17:01:20Z\",\"webhooks\":{\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"channelId\":\"1551519788675768410\",\"webhookId\":\"1551520460649406564\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578"
           ]
         }
       ]
