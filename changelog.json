@@ -2,32 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-19T10:23:04+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 80226
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
-          "status": "M",
-          "lines": [
-            "-{\"webhooks\":{\"willkommen\":{\"url\":\"https://discord.com/api/webhooks/1551161597853049005/***\",\"webhookId\":\"1551161597853049005\",\"channelId\":\"1551161595436990575\"},\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"webhookId\":\"1559665847771988080\",\"channelId\":\"15596658453309072",
-            "+{\"updatedAt\":\"2026-10-19T08:01:30Z\",\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"esx_chat\":{\"webhookId\":\"1557386337580220497\",\"channelId\":\"1557386335512305664\",\"url\":\"https://discord.com/api/webhooks/1557386337580220497/***\"},\"marriage\":{\"webhookId\":\"1467556382038429901\",\"channelId\":\"14675563434"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-19T14:23:16+02:00",
       "initial": false,
       "counts": {
@@ -212546,6 +212520,81 @@
           "lines": [
             "-{\"updatedAt\":\"2026-12-31T09:01:10Z\",\"webhooks\":{\"hotdog\":{\"url\":\"https://discord.com/api/webhooks/1474547103081566412/***\",\"webhookId\":\"1474547103081566412\",\"channelId\":\"1474547082076622979\"},\"txadmin\":{\"url\":\"https://discord.com/api/webhooks/1552989826213617715/***\",\"webhookId\":\"155298982621361771",
             "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-31T17:01:20Z\",\"webhooks\":{\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"channelId\":\"1551519788675768410\",\"webhookId\":\"1551520460649406564\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2027-01-01T00:21:04+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 2,
+        "deleted": 0,
+        "total": 70484
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
+          "status": "M",
+          "lines": [
+            "-    \"lastBackup\": 1798671966,",
+            "+    \"lastBackup\": 1798758572,",
+            "-            \"backupTimestamp\": 1798325570,",
+            "-            \"backupFile\": \"banlist_23_52_26_12_2026.json\",",
+            "-            \"backupDate\": \"23_52_26_12_2026\"",
+            "-        },",
+            "-        {",
+            "-            \"id\": 11,",
+            "-            \"backupTimestamp\": 1798325695,",
+            "-            \"backupFile\": \"banlist_23_54_26_12_2026.json\",",
+            "-            \"backupDate\": \"23_54_26_12_2026\"",
+            "-        },",
+            "-        {",
+            "-            \"id\": 11,",
+            "-            \"backupTimestamp\": 1798412131,",
+            "+            \"backupTimestamp\": 1798412131,",
+            "-            \"backupTimestamp\": 1798412256,",
+            "+            \"backupTimestamp\": 1798412256,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "-            \"backupTimestamp\": 1798498818,",
+            "+            \"backupTimestamp\": 1798498818,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "-            \"id\": 11,",
+            "+            \"id\": 11,",
+            "+        },",
+            "+        {",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_00_07_01_01_2027.json\",",
+            "+            \"backupTimestamp\": 1798758447,",
+            "+            \"backupDate\": \"00_07_01_01_2027\"",
+            "+        },",
+            "+        {",
+            "+            \"id\": 11,",
+            "+            \"backupFile\": \"banlist_00_09_01_01_2027.json\",",
+            "+            \"backupDate\": \"00_09_01_01_2027\",",
+            "+            \"backupTimestamp\": 1798758572"
+          ]
+        },
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-31T17:01:20Z\",\"webhooks\":{\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"channelId\":\"1551519788675768410\",\"webhookId\":\"1551520460649406564\"},\"esx_jobs\":{\"url\":\"https://discord.com/api/webhooks/1557386364578",
+            "+{\"categoryId\":\"1551161549018759170\",\"updatedAt\":\"2026-12-31T23:01:32Z\",\"webhooks\":{\"sperrzone\":{\"channelId\":\"1552971110457286766\",\"webhookId\":\"1552971115209564220\",\"url\":\"https://discord.com/api/webhooks/1552971115209564220/***\"},\"pepperspray\":{\"channelId\":\"1578547769025503283\",\"webhookId\":\"1578547"
           ]
         }
       ]
