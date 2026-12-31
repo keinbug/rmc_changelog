@@ -2,6 +2,3563 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-31 01:22 Uhr
+**+837** neu · **~4** geändert · **-45** gelöscht
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tanghulu.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tater_tots.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tea.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_temaki.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tempura_shrimp.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tequila_shot.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tequila_sunrise.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_thai_iced_tea.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_thermos.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tiki_mug.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tiramisu.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_toast_choco_spread.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_toast_fried_egg.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_toast_jam.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_toaster_pastry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tomato.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_torta.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tostada.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_trail_mix.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_triangle_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_turkey_leg.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_turkish_coffee.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_turkish_delight.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_twister_ice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_vada_pav.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_vodka_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_wafer_bar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_waffle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_waffle_ice_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_waffle_strawberry_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_water_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_watermelon_popsicle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_watermelon_slice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_whisky.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_whisky_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_white_russian.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_wine.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_wine_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_wooden_tankard.png`
+```diff
++ Neue Datei
+```
+`+ resources/[manuell_start]/ox_inventory/web/images/0r_con_yakitori.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/.fxap`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/README.md`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/es_extended/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/es_extended/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/es_extended/shared.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/qb-core/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/qb-core/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/qb-core/shared.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/qbx_core/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/qbx_core/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/qbx_core/shared.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/framework/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/init.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/codem-inventory/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/codem-inventory/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/core_inventory/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/core_inventory/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/es_extended/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/es_extended/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/origen_inventory/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/origen_inventory/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/ox_inventory/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/ox_inventory/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/qb-inventory/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/qb-inventory/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/qs-inventory/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/qs-inventory/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/tgiann-inventory/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/inventory/tgiann-inventory/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/notify/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/notify/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/bridge/textui/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/core/assets.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/core/drunk.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/core/hands.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/core/hint.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/core/hold.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/core/look.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/core/pose.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/core/session.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/core/sync.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/data/look.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/viewer/list.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/viewer/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/client/viewer/stage.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/config/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/data/ranking.json`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/fxmanifest.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/esx/items.sql`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_absinthe_glass.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_acai_bowl.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_affogato.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_apple.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_apple_pie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_apple_turnover.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_arancini.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_arepa.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_avocado_half.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_avocado_toast.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ayran.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bacon_on_stick.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_baklava.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_banana.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_banana_bread.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_banana_milk.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_banana_split.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bao_bun.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bbq_ribs.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bear_claw.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_beef_jerky.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_beef_stroganoff.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_beef_wellington.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_beer.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_beer_mug.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_beignet.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bento_box.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bibimbap.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_birthday_cake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_birthday_cake_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_birthday_cake_rainbow.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_biryani.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bloody_mary.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_blt_bagel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_blue_lagoon.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_blueberry_muffin.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boba_berry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boba_brown_sugar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boba_classic.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boba_cookies_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boba_galaxy.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boba_honeydew.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boba_mango.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boba_matcha.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boba_taro.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boiled_egg.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boiled_peanuts.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_boneless_rib_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_borek.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_borscht.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bratwurst_plate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bratwurst_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bread.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_bread_slice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_breakfast_muffin.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_breakfast_waffle_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_brioche.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_brown_bag_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_brownie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burger.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burger_bacon_bbq.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burger_double_cheese.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burger_hawaiian.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burger_jalapeno.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burger_mushroom_swiss.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burger_veggie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burrito.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burrito_breakfast.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burrito_red_chili.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_burrito_spinach.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_butter_chicken.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cafecito.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cake_pop.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_calamari_basket.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_calzone.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_can_ecola.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_can_ecola_cherry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_can_grape.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_can_grapefruit.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_can_lemon.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_can_orangotang.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_can_sprunk.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_can_watermelon.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_candy_apple.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_candy_bar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_candy_bar_caramel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_candy_bar_coconut.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_candy_bar_mint.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_candy_bar_peanut.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_candy_bar_zebrabar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_candy_cane.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_canele.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_canned_beans.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cannelloni.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cannoli.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cantaloupe_slice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_canteen.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cappuccino.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_carrot.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cereal_bowl.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ceviche.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_champagne.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cheese_wedge.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cheesecake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cheesecake_blueberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cheesecake_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cheesecake_mango.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chicken_drumstick.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chicken_noodle_soup.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chicken_tender.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chicken_waffle_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chicken_wings.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chili_bowl.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chimney_cake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chips.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chips_cheese_blast.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chips_hot_chili_lime.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chips_smoky_bbq.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chips_sour_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chips_spicy_herb.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_choco_banana.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chocolate_bunny.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chocolate_cookies_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chocolate_egg.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chocolate_hazelnut.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chocolate_mousse.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chocolate_orange.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chocolate_pistachio_kunafa.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chocolate_ruby.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_chocolate_white.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_churro.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cider_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cinnamon_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_clam_chowder.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_club_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cocktail.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_coconut_drink.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_coconut_macaroon.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_coconut_water_carton.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_coffee.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_coffee_botanical.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_coffee_cool_beans.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_coffee_mocha.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_coffee_pumpkin_spice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_coffee_winter.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cola_cup_burger_shot.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cola_cup_cluckin_bell.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cola_cup_ecola.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cola_cup_orangotang.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cola_cup_pizza_this.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cola_cup_sprunk.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cola_cup_taco_bomb.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cola_cup_up_n_atom.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cola_glass_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cookie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cookie_double_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cookie_peanut_butter.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cookie_rainbow_candy.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cookie_red_velvet.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cookie_white_macadamia.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_corn_cob.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_corn_dog.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_corn_dog_cheese.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cornish_pasty.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cosmopolitan.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cotton_candy.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_crab_cakes.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_crab_claw.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cream_puff.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_creme_caramel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_crepe_cone.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_crepes_plate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_crispy_chicken_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_croissant.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_croissant_almond.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_croissant_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_croissant_pistachio.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_croquette.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cruller.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cuban_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cucumber.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cup_noodles.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cupcake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cupcake_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cupcake_cookies_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cupcake_lemon_meringue.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cupcake_pistachio.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cupcake_red_velvet.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_cupcake_vanilla_confetti.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_curry_rice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_currywurst.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_dango.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_danish_pastry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_donut.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_donut_blueberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_donut_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_donut_cookies_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_donut_lemon_meringue.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_donut_maple_bacon.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_donut_pistachio.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_donut_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_donut_white.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_dragon_fruit.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_dumplings.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_durum.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_durum_adana.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_durum_chicken.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_eclair.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_eclair_caramel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_eclair_coffee.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_eclair_pistachio.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_eclair_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_edamame.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_egg_tart.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_eggnog.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_eggs_benedict.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_empanada.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_energy_drink.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_energy_drink_berry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_energy_drink_cherry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_energy_drink_coffee.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_energy_drink_ice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_energy_drink_tropical.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_english_tea.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_espresso.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_espresso_martini.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_falafel_pita.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fettuccine_alfredo.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fig.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fish_and_chips.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fish_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fish_taco.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_frappe.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_frappe_caramel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_frappe_cookies.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_frappe_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_frappe_unicorn.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_french_onion_soup.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fried_rice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fries.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fries_cheese_bacon.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_frozen_daiquiri.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fruit_salad.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fruit_skewer.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_fruit_tart.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_full_breakfast.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_garlic_bread.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gelato.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gelato_blueberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gelato_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gelato_cookies_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gelato_lemon.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gelato_mango.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gelato_mint_choc.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gelato_salted_caramel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gelato_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gelato_vanilla.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gin_tonic.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gingerbread_man.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_glass_soda_blue_raspberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_glass_soda_green_apple.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_glass_soda_root_beer.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_glass_soda_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gnocchi_pesto.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gold_leaf_burger.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_golden_chalice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gozleme.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_granola_bar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_grapes.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_grilled_cheese.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_grilled_salmon.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_guarapo.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gumbo.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gummy_bears.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_gyro_pita.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hash_brown.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hip_flask.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_honeycomb_candy.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_horchata.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hot_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hot_chocolate_mint.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hot_chocolate_white.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hot_toddy.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hotdog.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hotdog_chicago.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hotdog_chili_cheese.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hotdog_korean.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hotdog_mexican.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hotdog_new_york.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hummus_plate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_hurricane_cocktail.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_bar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_bar_caramel_biscuit.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_bar_cookies_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_bar_mint.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_bar_pistachio.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_bar_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_bar_white_almond.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_cream_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_cream_sandwich_cookie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_cream_sandwich_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_cream_sundae.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_cream_sundae_caramel_brownie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_cream_sundae_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_cream_sundae_tropical.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ice_cream_taco.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_iced_latte.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_iced_latte_caramel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_iced_latte_mocha.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_iced_latte_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_iced_tea.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_iced_tea_butterfly.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_iced_tea_mint.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_iced_tea_peach.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_iced_tea_raspberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_icli_kofte.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_irish_coffee.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_iskender.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_jamaican_patty.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_jambalaya.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_jello_cup.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_jianbing.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_juice_box.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_kebab.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_key_lime_pie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_kiwi_half.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_kokorec.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_kombucha_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_kumpir.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_kunefe.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lahmacun.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lamb_chop.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lasagna.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_latte.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_latte_caramel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_latte_golden.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_latte_matcha.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_latte_rose.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lava_cake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lemonade_jar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lemonade_jar_blueberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lemonade_jar_mint.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lemonade_jar_pink.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lettuce_wrap.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_licorice_twist.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lobster_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lollipop.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lollipop_galaxy.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_lollipop_watermelon.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mac_and_cheese.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_macaron.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_macaron_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_macaron_raspberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_macaron_salted_caramel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_madeleine.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mai_tai.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_maize_balls.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mango.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mango_juice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mango_on_stick.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mango_sticky_rice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mapo_tofu.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_marble_soda.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_margarita.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_margarita_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_marshmallow_stick.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_martini.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_matcha.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_matcha_blueberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_matcha_cookies_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_matcha_mango.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_matcha_ube.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_meatball_sub.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_meatballs_mash.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menemen.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_arepa.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_avocado_toast.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_bao.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_bbq_ribs.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_beef_jerky.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_blt_bagel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_borek.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_bratwurst.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_breakfast_muffin.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_brownie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_burger_beer.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_burger_float.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_burger_shake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_burrito.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_burrito_breakfast.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_burrito_red_chili.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_burrito_spinach.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_calzone.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_cannoli.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_chicken_tender.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_chicken_waffle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_churro.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_cinnamon_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_cookie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_cookie_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_corn_cob.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_corn_dog.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_corn_dog_cheese.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_cornish_pasty.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_crepe.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_crispy_chicken.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_croissant.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_croissant_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_croissant_pistachio.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_cuban_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_dango.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_donut.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_donut_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_donut_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_drumstick.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_durum.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_durum_adana.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_durum_chicken.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_empanada.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_falafel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_fish_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_fish_taco.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_gold_burger.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_gozleme.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_grilled_chicken.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_gyro.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_hotdog.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_hotdog_chicago.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_hotdog_chili_cheese.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_hotdog_korean.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_hotdog_mexican.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_hotdog_new_york.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_jianbing.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_kebab.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_kokorec.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_lahmacun.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_lamb_chop.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_lobster_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_meatball_sub.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_muffin.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_muffin_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_philly.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pide.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pineapple_stick.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pizza.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pizza_bbq_chicken.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pizza_buffalo.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pizza_cone.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pizza_four_cheese.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pizza_hawaiian.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pizza_margherita.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pizza_mushroom.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pizza_pesto.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pizza_veggie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_po_boy.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_potato_twister.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_prairie_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pretzel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pretzel_dog.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_protein.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_pulled_pork.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_quesadilla.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_reuben.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_rib_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_sausage_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_scone.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_shrimp_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_simit.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_spiral_burger.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_sub.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_sub_italian.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_sub_teriyaki.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_taco.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_taco_al_pastor.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_taco_birria.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_taco_chicken.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_taco_shrimp.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_taco_veggie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_taiyaki.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_tanghulu.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_temaki.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_torta.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_turkey_leg.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_waffle_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_menu_yakitori.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_milk_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_milk_carton.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_milk_carton_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_milkshake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_milkshake_banana.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_milkshake_blueberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_milkshake_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_milkshake_cookies_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_milkshake_mint_choc.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_milkshake_vanilla.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mimosa.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mint_julep.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mochi.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mojito.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mojito_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mooncake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_moonshine_jar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_moscow_mule.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_moussaka.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mozzarella_stick.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mudslide.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_muffin_double_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mulled_wine.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_mussels_pot.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_naan_bread.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_nachos.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_negroni.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_noodle_box.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_noodle_box_shrimp.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_nougat_bar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_nuggets.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_oatmeal_bowl.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_old_fashioned.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_omelette.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_onigiri.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_onion_rings.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_orange.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_orange_juice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_oysters.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pad_thai.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_paella.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pain_au_chocolat.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_palmier.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pancakes.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pancakes_blueberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pancakes_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_panna_cotta.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_party_cup.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pavlova.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_peach.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pear.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_persimmon.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pet_bottle_cranberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pet_bottle_ecola.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pet_bottle_ice_tea.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pet_bottle_orangotang.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_philly_cheesesteak.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pho.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pickle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pide.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pina_colada.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pineapple_cocktail.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pineapple_on_stick.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pisco_sour.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pizza.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pizza_bbq_chicken.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pizza_buffalo.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pizza_cone.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pizza_four_cheese.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pizza_hawaiian.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pizza_margherita.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pizza_mushroom.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pizza_pesto.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pizza_veggie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_po_boy.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_poke_bowl.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pomegranate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popcorn.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popcorn_ball.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popcorn_caramel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popcorn_cheddar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popcorn_chicken.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popcorn_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popcorn_rainbow.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popsicle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popsicle_blueberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popsicle_coconut.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popsicle_cola.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popsicle_kiwi.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popsicle_mango_chili.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_popsicle_rocket.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_potato_twister.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_poutine.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_prairie_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pretzel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pretzel_dog.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_prison_tray.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_profiteroles.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_protein_bar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_protein_bar_berry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_protein_bar_cookie_dough.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_protein_bar_egochaser.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_protein_shake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_protein_shake_banana.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_protein_shake_chocolate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_protein_shake_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pulled_pork_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_pupusa.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_push_pop.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_quesadilla.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_raki.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ramen.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ramen_seafood.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ramen_spicy_miso.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_ratatouille.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_reuben_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_reverse_chicken_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_rice_cake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_rice_crispy_treat.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_rice_pudding.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_roast_turkey_dinner.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_roasted_chestnuts.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_rock_candy.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_root_beer_float.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_rum_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_sake_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_salad.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_salami_stick.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_salmon_bagel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_samosa.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_sangria.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_sausage_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_scallion_pancake.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_schnitzel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_scone.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_scotch_egg.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_seafood_ravioli.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_shawarma_plate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_shrimp_cocktail.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_shrimp_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_simit.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_slush.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_slush_cherry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_slush_rainbow.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_smoothie_cup.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_smoothie_cup_green.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_smoothie_cup_mango.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_smoothie_cup_peach.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_smoothie_cup_pineapple_coconut.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_smoothie_cup_pitaya.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_smoothie_cup_strawberry_banana.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_smores.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_snow_cone.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_soda_cup_xl.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_soda_cup_xl_burger_shot.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_soda_cup_xl_cluckin_bell.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_soda_cup_xl_orangotang.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_soda_cup_xl_sprunk.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_soft_serve.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_soju_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_soup.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_spaghetti.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_spiral_burger.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_sports_drink.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_spring_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_spritz.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_sprunk_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_steak.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_stout_pint.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_strawberry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_stromboli.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_stroopwafel.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_strudel_slice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_stuffed_mussels.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_stuffed_peppers.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_sub_chicken_teriyaki.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_sub_italian.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_sub_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_summer_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_surf_and_turf.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_sushi_plate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_swiss_roll.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_taco.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_taco_al_pastor.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_taco_birria.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_taco_chicken.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_taco_shrimp.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_taco_veggie.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_taiyaki.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_takoyaki.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tall_beer_can.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tamale.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tanghulu.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tater_tots.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tea.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_temaki.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tempura_shrimp.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tequila_shot.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tequila_sunrise.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_thai_iced_tea.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_thermos.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tiki_mug.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tiramisu.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_toast_choco_spread.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_toast_fried_egg.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_toast_jam.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_toaster_pastry.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tomato.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_torta.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_tostada.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_trail_mix.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_triangle_sandwich.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_turkey_leg.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_turkish_coffee.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_turkish_delight.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_twister_ice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_vada_pav.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_vodka_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_wafer_bar.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_waffle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_waffle_ice_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_waffle_strawberry_cream.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_water_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_watermelon_popsicle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_watermelon_slice.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_whisky.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_whisky_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_white_russian.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_wine.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_wine_bottle.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_wooden_tankard.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_yakitori.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_yerba_mate.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/images/0r_con_yogurt_parfait.png`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/ox_inventory/items.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/install/qb-core/items.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/locales/de.json`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/locales/en.json`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/locales/tr.json`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/open/client.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/open/server.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/server/guard.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/server/main.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/server/viewer.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/shared/catalog.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/shared/data.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/shared/debug.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/shared/items.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/shared/locale.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/shared/needs.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/shared/prefix.lua`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/web/fonts/Geologica-OFL.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/web/fonts/PlusJakartaSans-OFL.txt`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/web/fonts/geologica-cyrillic-wght-normal.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/web/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/web/fonts/plus-jakarta-sans-latin-wght-normal.woff2`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/web/index.html`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/web/script.js`
+```diff
++ Neue Datei
+```
+`+ resources/[oresmon]/0r-consumables/web/style.css`
+```diff
++ Neue Datei
+```
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ ox.db-wal`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[manuell_start]/ox_inventory/data/items.lua`
+```diff
++
++
++	
++    ------------------------------------------------------------
++    -- Burgers, Pizza & Hot Dogs (23)
++    ------------------------------------------------------------
++    ['0r_con_hotdog'] = { label = 'Hot Dog', weight = 300, stack = true, close = true, client = { image = 'nui://0r-consumables/install/images/0r_con_hotdog.png' } },
++    ['0r_con_pizza'] = { label = 'Pizza Slice', weight = 300, stack = true, close = true, client = { image = 'nui://0r-consumables/install/images/0r_con_pizza.png' } },
++    ['0r_con_pizza_margherita'] = { label = 'Margherita Pizza', weight = 300, stack = true, close = true, client = { image = 'nui://0r-consumables/install/images/0r_con_pizza_margherita.png' } },
++    ['0r_con_pizza_mushroom'] = { label = 'Mushroom Pizza', weight = 300, stack = true, close = true, client = { image = 'nui://0r-consumables/install/images/0r_con_pizza_mushroom.png' } },
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"charsystem":{"channelId":"1579573031792148490","webhookId":"1579573034908393602","url":"https://discord.com/api/webhooks/1579573034908393602/***"},"pepperspray":{"channelId":"1578547769025503283","webhookId":"1578547771214921769","url":"https://disco
++{"webhooks":{"staff":{"url":"https://discord.com/api/webhooks/1552971123233394708/***","webhookId":"1552971123233394708","channelId":"1552971120460828763"},"esx_resources":{"url":"https://discord.com/api/webhooks/1557386349395583076/***","webhookId":"1557386349395583076","channelId":"15573863467822
+```
+`− resources/[devcore]/devcore_needs/.fxap`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/LICENSE.md`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/README.md`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/bridge/esx/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/bridge/esx/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/bridge/qb/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/bridge/qb/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/client/client.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/client/functions.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/client/utils.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/configs/config.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/configs/items.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/fxmanifest.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/server/server.lua`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/stream/devcore_fox@pour.ycd`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/stream/smoke_vape@devcore.ycd`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/alcotester.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/bleuterd.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/burger.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/chaser.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/coffe.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/cola.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/costa_del_perro.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/energy_drink.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/flute_glass.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/hotdog.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/meteorite.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/mount_whiskey.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/nogo_vodka.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/piswasser.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/raine.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/rockford_hill.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/shot_glass.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/sprunk.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/taco.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/tequila.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/vinewood_blanc.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/vinewood_red.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/whiskey_glass.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/icons/wine_glass.png`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/inventory/items.sql`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/inventory/ox_inventory_items.txt`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/inventory/qb_inventory_items.txt`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/inventory/qs_inventory_items.txt`
+```diff
+- Gelöscht
+```
+`− resources/[devcore]/devcore_needs/upload/sql/needs.sql`
+```diff
+- Gelöscht
+```
+
 ## 2026-12-31 00:21 Uhr
 **+8** neu · **~29** geändert · **-0** gelöscht
 `+ resources/[selfcode]/rmc_core/client/owner_panel.lua`
@@ -11554,204 +15111,4 @@ _… Liste gekürzt, siehe changelog.json_
 +
 +local asks = {}         -- [gefragte Person] = { from, netId, expires }
 +local dances = {}       -- [Besitzer] = { target, netId, expires }
-```
-
-## 2026-12-28 20:21 Uhr
-**+0** neu · **~12** geändert · **-25** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[esx_addons]/EasyAdmin/html/style.css`
-```diff
-+    --u: clamp(7px, 0.944vh, 20.4px);   /* Menügröße: 1.111vh = 100 %, 0.944vh = 85 % */
-+    font-size: calc(var(--u) * 1.6);
-```
-`~ resources/[selfcode]/rmc_core/client/extras.lua`
-```diff
--    rmc_core – Extras (Client): Laufstil, Tempolimit, Motor, Türen
-+    rmc_core – Extras (Client): Tempolimit, Motor, Türen
--
--RmcExtras.WALKS = {
--    { id = 'none', label = 'Normal' },
--    { id = 'move_m@confident', label = 'Selbstbewusst' },
--    { id = 'move_m@business@a', label = 'Geschäftlich' },
--    { id = 'move_m@gangster@generic', label = 'Gangster' },
--    { id = 'move_m@swagger', label = 'Lässig' },
--    { id = 'move_m@tough_guy@', label = 'Harter Kerl' },
-```
-`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
-```diff
--Pages.walk = function()
--    local current = RmcExtras.walk()
--    local items = {}
--    for _, style in ipairs(RmcExtras.WALKS) do
--        items[#items + 1] = { id = style.id, label = style.label, active = current == style.id or nil, keep = true,
--            run = function() RmcExtras.setWalk(style.id) end }
--    end
--    return 'Laufstil', items
--end
--
-```
-`~ resources/[selfcode]/rmc_core/client/vip.lua`
-```diff
--local pet = nil -- { index, ped, waiting }
-+local pet = nil -- { index, ped, waiting, waitPos, attack, trail, move, stopped }
-+local PET_GROUP = joaat('RMC_PET')
-+        NetworkRequestControlOfEntity(pet.ped)
--    if pet then pet.ped = nil end
-+    if pet then pet.ped, pet.move, pet.attack = nil, nil, nil end
--local function follow()
--    if not pet or not pet.ped then return end
--    ClearPedTasks(pet.ped)
--    TaskFollowToOffsetOfEntity(pet.ped, PlayerPedId(), 0.7, -0.9, 0.0, 5.0, -1, 1.5, true)
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
--    -- Neue Tiere einfach ergänzen (sitDict = Sitz-Animation, optional)
-+    -- Neue Tiere einfach ergänzen (sitDict = Sitz-Animation, attack = true: darf angreifen)
--        { label = 'Rottweiler',   model = 'a_c_rottweiler', sitDict = 'creatures@rottweiler@amb@world_dog_sitting@base' },
-+        { label = 'Rottweiler',   model = 'a_c_rottweiler', sitDict = 'creatures@rottweiler@amb@world_dog_sitting@base', attack = true },
-+        { label = 'Affe',         model = 'a_c_chimp', attack = true,
-+            attackAnim = { 'melee@unarmed@streamed_variations', 'plyr_takedown_front_slap', 1200 } },
-+        -- Mensch mit eigenem Aussehen: skin = JSON aus users.skin (männlich mp_m_freemode_01, weiblich mp_f_freemode_01)
-+        { label = 'Fabsi',        model = 'mp_m_freemode_01', attack = true,    -- false: läuft nur mit
-+            attackAnim = { 'melee@unarmed@streamed_variations', 'plyr_takedown_front_slap', 1200 },
-+            skin = [[{"neck_thickness":0,"blush_1":0,"eyebrows_3":0,"torso_2":0,"torso_1":620,"jaw_1":5,"chin_3":0,"lipstick_3":0,"hair_color_2":34,"nose_4":2,"lipstick_2":0,"helmet_2":0,"eyebrows_5":0,"beard_3":29,"bags_1":0,"mask_2":0,"chest_2":0,"chin_1":0,"chest_1":0,"complexion_1":0,"beard_2":
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"joinleave":{"channelId":"1570427413605781594","webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/1570427416076091415/***"},"me":{"channelId":"1513950191936344245","webhookId":"1513950212480307490","url":"https://discord.com/api/webhooks/1513950212480307490/***"}
-+{"webhooks":{"doors":{"url":"https://discord.com/api/webhooks/1559665847771988080/***","webhookId":"1559665847771988080","channelId":"1559665845330907296"},"poster":{"url":"https://discord.com/api/webhooks/1560007815156998144/***","webhookId":"1560007815156998144","channelId":"1560007812342489120"}
-```
-`~ resources/[selfcode]/rmc_core/html/photo/personalmenu.css`
-```diff
--    --u: clamp(8px, 1.111vh, 24px);
-+    --u: clamp(7px, 0.944vh, 20.4px);   /* Menügröße: 1.111vh = 100 %, 0.944vh = 85 % */
-```
-`~ resources/[selfcode]/rmc_core/html/photo/personalmenu.js`
-```diff
--        'footprints': '<path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0"/><path d="M16 17h4"/><
-```
-`~ resources/[selfcode]/rmc_core/server/arkser_config.lua`
-```diff
--    ApiKey = 'TPVx6kd4se4SGifp58XFKj3paawpiNSj',
-+    ApiKey = '',
-```
-`~ resources/[selfcode]/rmc_core/server/vip.lua`
-```diff
-+-- ============================================================ Haustier: Angriff auf Spieler
-+-- Schaden gibt es nur, wenn der Angreifer laut Server wirklich neben dem Opfer steht.
-+
-+local PA = C.PetAttack or {}
-+local ATTACKERS = {}
-+for _, p in ipairs(C.Pets or {}) do
-+    if p.attack then ATTACKERS[joaat(p.model)] = p.label end
-+end
-+
-+local attacks = {}        -- [source] = { target, netId, bites, last, expires }
-```
-`− resources/[esx_addons]/EasyAdmin/LICENSE.md`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/bot.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/chat_bridge.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/announce.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/ban.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/baninfo.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/cleanup.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/freeze.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/kick.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/mute.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/playerinfo.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/playerlist.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/refreshperms.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/screenshot.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/slap.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/unban.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/unfreeze.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/unmute.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/commands/warn.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/functions.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/logging.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/player_events.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/reports.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/roles.js`
-```diff
-- Gelöscht
-```
-`− resources/[esx_addons]/EasyAdmin/dist/server_status.js`
-```diff
-- Gelöscht
 ```
