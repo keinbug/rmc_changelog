@@ -2,6 +2,18 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2026-12-31 10:21 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ ox.db-shm`
+```diff
+(Binärdatei / kein Text-Diff)
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"webhooks":{"staff":{"url":"https://discord.com/api/webhooks/1552971123233394708/***","webhookId":"1552971123233394708","channelId":"1552971120460828763"},"esx_resources":{"url":"https://discord.com/api/webhooks/1557386349395583076/***","webhookId":"1557386349395583076","channelId":"15573863467822
++{"updatedAt":"2026-12-31T09:01:10Z","webhooks":{"hotdog":{"url":"https://discord.com/api/webhooks/1474547103081566412/***","webhookId":"1474547103081566412","channelId":"1474547082076622979"},"txadmin":{"url":"https://discord.com/api/webhooks/1552989826213617715/***","webhookId":"155298982621361771
+```
+
 ## 2026-12-31 01:22 Uhr
 **+837** neu · **~4** geändert · **-45** gelöscht
 `+ resources/[manuell_start]/ox_inventory/web/images/0r_con_tanghulu.png`
@@ -15036,79 +15048,4 @@ _… Liste gekürzt, siehe changelog.json_
 `− resources/[selfcode]/rmc_jailsystem/shared/utils.lua`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-28 21:21 Uhr
-**+0** neu · **~7** geändert · **-0** gelöscht
-`~ resources/[jaksam_scripte]/jobs_creator/current_config.json`
-```diff
--{"client":{"textFont":0,"freezeWhenSoftHandcuffed":false,"menuPosition":"left","useJSFourIdCard":true,"marketSellOnePerTime":true,"searchRequiresHandcuffState":true,"markerDistance":10,"enableAlarmWhenLockpicking":true,"freezeWhenHardHandcuffed":true,"targetingScript":"none","carLockpickTime":10,"l
-+{"shared":{"resetEmployeeWorkTimeEveryNDays":0,"dutyToggleDistance":20,"locale":"de","dutyFromActionsMenu":false,"externalScriptsNames":{"ox_inventory":"ox_inventory","billing_ui":"billing_ui","es_extended":"es_extended","qb-clothing":"qb-clothing","qb-target":"qb-target","qb-vehiclekeys":"qb-vehic
-```
-`~ resources/[okok]/okokBanking/transactions.json`
-```diff
--    "char1:66c02ef36d33a8fd6b8a8025e2fbb923addd21cb": [
-+    "char4:dcdd8750773c33c2ce3ff658853fe0c909367dba": [
--            "receiver_identifier": "bank",
--            "date": "2026/02/17 - 21:57:11",
--            "value": 100,
--            "sender_identifier": "char1:66c02ef36d33a8fd6b8a8025e2fbb923addd21cb",
--            "sender_name": "Nova Brandt",
--            "receiver_name": "Bank (Kartenerneuerung)"
--        },
-+            "reason": "Fahrzeugrückgabegebühr",
-```
-`~ resources/[selfcode]/rmc_core/client/personalmenu.lua`
-```diff
-+        if RmcVip.petCanDance() then
-+            local dancing = RmcVip.petDancing()
-+            items[#items + 1] = { id = 'dance', label = dancing and 'Tanz beenden' or 'Zusammen tanzen', icon = 'star', run = RmcVip.petDance }
-+            if not dancing then
-+                items[#items + 1] = { id = 'dance_with', label = 'Mit Person tanzen', icon = 'user', run = RmcVip.petDanceWith }
-+            end
-+        end
-```
-`~ resources/[selfcode]/rmc_core/client/vip.lua`
-```diff
--
--local OVERLAY_COLOR = { [1] = 1, [2] = 1, [4] = 2, [5] = 2, [8] = 2, [10] = 1 }
--local FEATURES = {
--    [0] = 'nose_1', 'nose_2', 'nose_3', 'nose_4', 'nose_5', 'nose_6', 'eyebrows_5', 'eyebrows_6',
--    'cheeks_1', 'cheeks_2', 'cheeks_3', 'eye_squint', 'lip_thickness', 'jaw_1', 'jaw_2',
--    'chin_1', 'chin_2', 'chin_3', 'chin_4', 'neck_thickness',
--}
--local OVERLAYS = {
--    [0] = { 'blemishes_1', 'blemishes_2' },
--    [1] = { 'beard_1', 'beard_2', 'beard_3', 'beard_4' },
-```
-`~ resources/[selfcode]/rmc_core/config.lua`
-```diff
--    -- Neue Tiere einfach ergänzen (sitDict = Sitz-Animation, attack = true: darf angreifen)
-+    -- Neue Tiere einfach ergänzen (sitDict = Sitz-Animation, attack = true: darf angreifen, dance = true: tanzt mit)
--        { label = 'Affe',         model = 'a_c_chimp', attack = true,
-+        { label = 'Affe',         model = 'a_c_chimp', attack = true, dance = true,
--        -- Mensch mit eigenem Aussehen: skin = JSON aus users.skin (männlich mp_m_freemode_01, weiblich mp_f_freemode_01)
--        { label = 'Fabsi',        model = 'mp_m_freemode_01', attack = true,    -- false: läuft nur mit
--            attackAnim = { 'melee@unarmed@streamed_variations', 'plyr_takedown_front_slap', 1200 },
--            skin = [[{"neck_thickness":0,"blush_1":0,"eyebrows_3":0,"torso_2":0,"torso_1":620,"jaw_1":5,"chin_3":0,"lipstick_3":0,"hair_color_2":34,"nose_4":2,"lipstick_2":0,"helmet_2":0,"eyebrows_5":0,"beard_3":29,"bags_1":0,"mask_2":0,"chest_2":0,"chin_1":0,"chest_1":0,"complexion_1":0,"beard_2":
-+    -- F5 → VIP → Haustier → Zusammen tanzen (Tiere mit dance = true, X bricht ab)
-+    PetDance = {
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"webhooks":{"doors":{"url":"https://discord.com/api/webhooks/1559665847771988080/***","webhookId":"1559665847771988080","channelId":"1559665845330907296"},"poster":{"url":"https://discord.com/api/webhooks/1560007815156998144/***","webhookId":"1560007815156998144","channelId":"1560007812342489120"}
-+{"updatedAt":"2026-12-28T20:11:19Z","webhooks":{"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","webhookId":"1551520460649406564","channelId":"1551519788675768410"},"charsystem":{"url":"https://discord.com/api/webhooks/1579573034908393602/***","webhookId":"15795730
-```
-`~ resources/[selfcode]/rmc_core/server/vip.lua`
-```diff
-+-- ============================================================ Haustier: mit einer anderen Person tanzen
-+-- Ohne Zustimmung der gefragten Person passiert nichts.
-+
-+local DANCERS = {}
-+for _, p in ipairs(C.Pets or {}) do
-+    if p.dance then DANCERS[joaat(p.model)] = p.label end
-+end
-+
-+local asks = {}         -- [gefragte Person] = { from, netId, expires }
-+local dances = {}       -- [Besitzer] = { target, netId, expires }
 ```
