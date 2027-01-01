@@ -2,6 +2,14 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2027-01-01 19:21 Uhr
+**+0** neu · **~1** geändert · **-0** gelöscht
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","updatedAt":"2027-01-01T17:00:56Z","webhooks":{"housing":{"webhookId":"1570424984998912021","url":"https://discord.com/api/webhooks/1570424984998912021/***","channelId":"1570424980183842916"},"basicneeds":{"webhookId":"1552971931869777932","url":"https://discord.
++{"categoryId":"1551161549018759170","webhooks":{"join":{"channelId":"1448120760391565352","url":"https://discord.com/api/webhooks/1552971091771924552/***","webhookId":"1552971091771924552"},"lager":{"channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***","
+```
+
 ## 2027-01-01 18:21 Uhr
 **+0** neu · **~2** geändert · **-0** gelöscht
 `~ resources/[prsim]/prism_loadingscreen/config.lua`
@@ -13319,16 +13327,4 @@ _… Liste gekürzt, siehe changelog.json_
 `~ ox.db-wal`
 ```diff
 (Binärdatei / kein Text-Diff)
-```
-
-## 2026-12-29 10:20 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
-```diff
--{"updatedAt":"2026-12-29T01:09:20Z","webhooks":{"esx_jobs":{"webhookId":"1557386364578955274","url":"https://discord.com/api/webhooks/1557386364578955274/***","channelId":"1557386361172918374"},"joinleave":{"webhookId":"1570427416076091415","url":"https://discord.com/api/webhooks/157042741607609141
-+{"updatedAt":"2026-12-29T09:00:56Z","webhooks":{"clothing_strip":{"channelId":"1551161585614061618","url":"https://discord.com/api/webhooks/1551161592467423353/***","webhookId":"1551161592467423353"},"esx_useractions":{"channelId":"1557386339866120252","url":"https://discord.com/api/webhooks/155738
 ```
