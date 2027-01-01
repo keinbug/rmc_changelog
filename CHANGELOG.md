@@ -2,6 +2,27 @@
 
 Automatisch generiert aus `/home/FiveM` — stündlich aktualisiert.
 
+## 2027-01-02 00:21 Uhr
+**+0** neu · **~2** geändert · **-0** gelöscht
+`~ resources/[esx_addons]/EasyAdmin/backups/_backups.json`
+```diff
+-    "lastBackup": 1798758572,
++    "lastBackup": 1798845198,
+-            "backupFile": "banlist_23_55_27_12_2026.json",
+-            "backupTimestamp": 1798412131,
+-            "backupDate": "23_55_27_12_2026"
+-        },
+-        {
+-            "id": 11,
+-            "backupFile": "banlist_23_57_27_12_2026.json",
+-            "backupTimestamp": 1798412256,
+```
+`~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
+```diff
+-{"categoryId":"1551161549018759170","webhooks":{"join":{"channelId":"1448120760391565352","url":"https://discord.com/api/webhooks/1552971091771924552/***","webhookId":"1552971091771924552"},"lager":{"channelId":"1551161580324921455","url":"https://discord.com/api/webhooks/1551161582942158879/***","
++{"webhooks":{"housing":{"url":"https://discord.com/api/webhooks/1570424984998912021/***","webhookId":"1570424984998912021","channelId":"1570424980183842916"},"freecam_photo":{"url":"https://discord.com/api/webhooks/1551520460649406564/***","webhookId":"1551520460649406564","channelId":"155151978867
+```
+
 ## 2027-01-01 19:21 Uhr
 **+0** neu · **~1** geändert · **-0** gelöscht
 `~ resources/[selfcode]/rmc_core/data/discord_webhooks.json`
@@ -13316,15 +13337,4 @@ _… Liste gekürzt, siehe changelog.json_
 `− rmc_boom/web/vite.config.ts`
 ```diff
 - Gelöscht
-```
-
-## 2026-12-29 12:21 Uhr
-**+0** neu · **~2** geändert · **-0** gelöscht
-`~ ox.db-shm`
-```diff
-(Binärdatei / kein Text-Diff)
-```
-`~ ox.db-wal`
-```diff
-(Binärdatei / kein Text-Diff)
 ```
