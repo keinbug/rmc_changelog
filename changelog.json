@@ -2,74 +2,6 @@
   "source": "/home/FiveM",
   "entries": [
     {
-      "time": "2026-10-19T21:23:01+02:00",
-      "initial": false,
-      "counts": {
-        "added": 0,
-        "modified": 1,
-        "deleted": 0,
-        "total": 78018
-      },
-      "truncated": false,
-      "added": [],
-      "modified": [
-        "resources/[esx_addons]/EasyAdmin/backups/_backups.json"
-      ],
-      "deleted": [],
-      "diffs": [
-        {
-          "path": "resources/[esx_addons]/EasyAdmin/backups/_backups.json",
-          "status": "M",
-          "lines": [
-            "-            \"id\": 11,",
-            "-            \"backupFile\": \"banlist_20_53_14_10_2026.json\",",
-            "-            \"backupTimestamp\": 1792003995,",
-            "-            \"backupDate\": \"20_53_14_10_2026\"",
-            "-        },",
-            "-        {",
-            "-            \"id\": 11,",
-            "-            \"backupFile\": \"banlist_20_55_14_10_2026.json\",",
-            "-            \"backupTimestamp\": 1792004120,",
-            "-            \"backupDate\": \"20_55_14_10_2026\"",
-            "-        },",
-            "-        {",
-            "+            \"backupTimestamp\": 1792090560,",
-            "-            \"backupTimestamp\": 1792090560,",
-            "+            \"backupTimestamp\": 1792090685,",
-            "-            \"backupTimestamp\": 1792090685,",
-            "+            \"backupTimestamp\": 1792177113,",
-            "-            \"backupTimestamp\": 1792177113,",
-            "+            \"backupTimestamp\": 1792177238,",
-            "-            \"backupTimestamp\": 1792177238,",
-            "+            \"backupTimestamp\": 1792263757,",
-            "-            \"backupTimestamp\": 1792263757,",
-            "+            \"backupTimestamp\": 1792263882,",
-            "-            \"backupTimestamp\": 1792263882,",
-            "+            \"backupTimestamp\": 1792350407,",
-            "-            \"backupDate\": \"21_06_18_10_2026\",",
-            "-            \"backupTimestamp\": 1792350407",
-            "+            \"backupDate\": \"21_06_18_10_2026\"",
-            "-            \"backupDate\": \"21_08_18_10_2026\",",
-            "+            \"backupDate\": \"21_08_18_10_2026\",",
-            "+        },",
-            "+        {",
-            "+            \"backupTimestamp\": 1792437006,",
-            "+            \"id\": 11,",
-            "+            \"backupFile\": \"banlist_21_10_19_10_2026.json\",",
-            "+            \"backupDate\": \"21_10_19_10_2026\"",
-            "+        },",
-            "+        {",
-            "+            \"backupTimestamp\": 1792437131,",
-            "+            \"id\": 11,",
-            "+            \"backupFile\": \"banlist_21_12_19_10_2026.json\",",
-            "+            \"backupDate\": \"21_12_19_10_2026\"",
-            "-    \"lastBackup\": 1792350532",
-            "+    \"lastBackup\": 1792437131"
-          ]
-        }
-      ]
-    },
-    {
       "time": "2026-10-20T00:22:27+02:00",
       "initial": false,
       "counts": {
@@ -193480,6 +193412,32 @@
           "lines": [
             "-{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"join\":{\"channelId\":\"1448120760391565352\",\"url\":\"https://discord.com/api/webhooks/1552971091771924552/***\",\"webhookId\":\"1552971091771924552\"},\"lager\":{\"channelId\":\"1551161580324921455\",\"url\":\"https://discord.com/api/webhooks/1551161582942158879/***\",\"",
             "+{\"webhooks\":{\"housing\":{\"url\":\"https://discord.com/api/webhooks/1570424984998912021/***\",\"webhookId\":\"1570424984998912021\",\"channelId\":\"1570424980183842916\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"webhookId\":\"1551520460649406564\",\"channelId\":\"155151978867"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "2027-01-02T10:21:06+01:00",
+      "initial": false,
+      "counts": {
+        "added": 0,
+        "modified": 1,
+        "deleted": 0,
+        "total": 70484
+      },
+      "truncated": false,
+      "added": [],
+      "modified": [
+        "resources/[selfcode]/rmc_core/data/discord_webhooks.json"
+      ],
+      "deleted": [],
+      "diffs": [
+        {
+          "path": "resources/[selfcode]/rmc_core/data/discord_webhooks.json",
+          "status": "M",
+          "lines": [
+            "-{\"webhooks\":{\"housing\":{\"url\":\"https://discord.com/api/webhooks/1570424984998912021/***\",\"webhookId\":\"1570424984998912021\",\"channelId\":\"1570424980183842916\"},\"freecam_photo\":{\"url\":\"https://discord.com/api/webhooks/1551520460649406564/***\",\"webhookId\":\"1551520460649406564\",\"channelId\":\"155151978867",
+            "+{\"categoryId\":\"1551161549018759170\",\"webhooks\":{\"doors\":{\"url\":\"https://discord.com/api/webhooks/1559665847771988080/***\",\"channelId\":\"1559665845330907296\",\"webhookId\":\"1559665847771988080\"},\"sozialstunden\":{\"url\":\"https://discord.com/api/webhooks/1552971083731181709/***\",\"channelId\":\"1552971081491"
           ]
         }
       ]
